@@ -1,0 +1,1 @@
+import"./B55UVW5G.js";var e=()=>`বন্ধ করুন`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

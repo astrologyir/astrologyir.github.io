@@ -1,0 +1,1 @@
+import"./BjMpJjtD.js";var e=()=>`تشه سپوږمۍ + راتلونکي اړخونه`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`وخت`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`سر`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`برج`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

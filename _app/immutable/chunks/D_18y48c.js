@@ -1,0 +1,1 @@
+import"./DtPwj8dQ.js";var e=()=>`планетарный час`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

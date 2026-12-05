@@ -1,0 +1,1 @@
+import"./DRh0LuK3.js";var e=()=>`خداوند ساعت`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DiyJmk0Y.js";var e=()=>`hari lunar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Mansion Bulan`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

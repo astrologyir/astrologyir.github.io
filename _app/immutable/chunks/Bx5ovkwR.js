@@ -1,0 +1,1 @@
+import"./BSuc0PKG.js";var e=()=>`Ay boşlukta + yaklaşan açılar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Saat`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cusp`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`burç`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

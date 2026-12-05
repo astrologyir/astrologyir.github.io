@@ -1,0 +1,1 @@
+import"./BjMpJjtD.js";var e=()=>`قرارداد:`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`راتلونکی`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./DtPwj8dQ.js";var e=()=>`Ҳисоб ноком шуд`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

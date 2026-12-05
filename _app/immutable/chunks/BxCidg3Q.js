@@ -1,0 +1,1 @@
+import"./DiyJmk0Y.js";var e=()=>`Tanggal`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

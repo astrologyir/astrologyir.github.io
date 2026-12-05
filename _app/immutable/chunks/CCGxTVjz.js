@@ -1,0 +1,1 @@
+import"./CdCRnxG9.js";var e=()=>`نقشہ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

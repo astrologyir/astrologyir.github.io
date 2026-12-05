@@ -1,0 +1,1 @@
+import"./MGIqh05f.js";var e=()=>`Lune vide de course + aspects à venir`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Heure`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cuspide`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`signe`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

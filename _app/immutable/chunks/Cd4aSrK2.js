@@ -1,0 +1,1 @@
+import{r as e}from"./Bhw_z55R.js";function t(e){if(e)return e;try{return Intl.DateTimeFormat().resolvedOptions().timeZone??`UTC`}catch{return`UTC`}}function n(t,n,r){let[i,a,o]=t.split(`-`).map(Number),s=/^(\d{1,2}):(\d{2})$/.exec(n||``),c=s?Math.min(23,Number(s[1])):12,l=s?Math.min(59,Number(s[2])):0;return e(i,a,o,c,l,r)}export{t as n,n as t};

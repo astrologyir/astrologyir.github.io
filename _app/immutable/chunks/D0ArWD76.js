@@ -1,0 +1,1 @@
+import"./BSuc0PKG.js";var e=()=>`gezegen saati`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

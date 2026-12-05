@@ -1,0 +1,1 @@
+import"./BstDtJkP.js";var e=()=>`Transit double`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DtPwj8dQ.js";var e=()=>`Дата`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

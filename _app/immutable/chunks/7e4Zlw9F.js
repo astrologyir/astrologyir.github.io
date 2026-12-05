@@ -1,0 +1,1 @@
+import"./MGIqh05f.js";var e=()=>`double transit`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

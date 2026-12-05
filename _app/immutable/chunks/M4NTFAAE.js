@@ -1,0 +1,1 @@
+import"./BjMpJjtD.js";var e=()=>`ورځنۍ نجومی کلکه`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

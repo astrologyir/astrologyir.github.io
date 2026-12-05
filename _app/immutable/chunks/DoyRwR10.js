@@ -1,0 +1,1 @@
+import"./CgjM1-YI.js";var e=()=>`جزئیات فنی`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

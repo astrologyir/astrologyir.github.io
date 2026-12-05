@@ -1,0 +1,1 @@
+import"./BkpI8xps.js";var e=()=>`المقالات`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

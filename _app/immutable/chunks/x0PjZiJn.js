@@ -1,0 +1,1 @@
+import"./BjMpJjtD.js";var e=()=>`بندول`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};
