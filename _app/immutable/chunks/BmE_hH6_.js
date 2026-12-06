@@ -1,0 +1,1 @@
+import"./CRTk4LeI.js";var e=()=>`任何城市和大会的穆斯林礼拜时间，以及太阳角度 - 在您的设备上计算。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

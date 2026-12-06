@@ -1,0 +1,1 @@
+import"./BA3vrYfi.js";var e=()=>`प्रार्थनेच्या वेळा`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

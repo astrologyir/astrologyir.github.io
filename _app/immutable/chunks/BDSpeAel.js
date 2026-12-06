@@ -1,0 +1,1 @@
+import{I as e,M as t,N as n,_ as r,h as i,s as a,u as o,v as s}from"./DMyHNzTj.js";function c(e){return typeof e==`object`&&!!e&&e.needsConfirm===!0}function l(){return{zodiac:e(),house:i(),nodes:r(),topocentric:t(),truePositions:n(),j2000:o(),nutation:s(),center:a()}}export{c as n,l as t};

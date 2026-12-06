@@ -1,0 +1,1 @@
+import"./iWynpq1L.js";var e=()=>`ora planetaria`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

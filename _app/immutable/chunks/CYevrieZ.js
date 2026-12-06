@@ -1,0 +1,1 @@
+import"./FE4jsbPT.js";var e=()=>`閉じる`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DFshX7j9.js";var e=()=>`e pavlefshme sigurisht`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

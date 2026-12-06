@@ -1,0 +1,1 @@
+import"./DFshX7j9.js";var e=()=>`Kohët e lutjes muslimane për çdo qytet dhe kongres, me kënde diellore - të llogaritura në pajisjen tuaj.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

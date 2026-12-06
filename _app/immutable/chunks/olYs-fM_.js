@@ -1,0 +1,1 @@
+import"./3ZKqjthw.js";var e=()=>`Wakkatiiji juulɓe ngam kala wuro e kawtal, bee limngal naange — hiisaama dow kaɓirgal ma.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

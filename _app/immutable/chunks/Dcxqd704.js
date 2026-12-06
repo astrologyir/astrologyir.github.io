@@ -1,0 +1,1 @@
+import"./1-mkzEaX.js";var e=()=>`গ্রহঘণ্টা`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

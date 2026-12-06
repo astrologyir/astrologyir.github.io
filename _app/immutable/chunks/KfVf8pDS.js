@@ -1,0 +1,1 @@
+import"./iWynpq1L.js";var e=()=>`Horários de oração muçulmanos para qualquer cidade e convenção, com ângulos solares - calculados no seu dispositivo.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

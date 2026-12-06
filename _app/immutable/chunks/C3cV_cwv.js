@@ -1,0 +1,1 @@
+import"./D2DUtRtK.js";var e=()=>`batal-tentunya`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BA3vrYfi.js";var e=()=>`ग्रह तास`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

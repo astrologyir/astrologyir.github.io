@@ -1,0 +1,1 @@
+import"./BJBYSfLr.js";var e=()=>`Sinastrija`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

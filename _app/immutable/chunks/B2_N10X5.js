@@ -1,0 +1,1 @@
+import"./3ZKqjthw.js";var e=()=>`Efemeris ñalnde kala`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

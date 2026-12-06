@@ -1,0 +1,1 @@
+import"./CGzc4CiC.js";var e=()=>`naxariis leh`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`waqti`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

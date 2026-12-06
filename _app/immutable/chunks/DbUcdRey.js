@@ -1,0 +1,1 @@
+import"./iWynpq1L.js";var e=()=>`gentile`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`tempo`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

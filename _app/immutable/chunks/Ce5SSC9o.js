@@ -1,0 +1,1 @@
+import"./1-mkzEaX.js";var e=()=>`কনভেনশন:`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`পরবর্তী`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

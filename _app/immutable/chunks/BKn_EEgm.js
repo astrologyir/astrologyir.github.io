@@ -1,0 +1,1 @@
+import"./D2DUtRtK.js";var e=()=>`Ephemeris Harian`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./1-mkzEaX.js";var e=()=>`গণনা ব্যর্থ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

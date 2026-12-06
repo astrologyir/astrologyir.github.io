@@ -1,0 +1,1 @@
+import"./D2DUtRtK.js";var e=()=>`belakang`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

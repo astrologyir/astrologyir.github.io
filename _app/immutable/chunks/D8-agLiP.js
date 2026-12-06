@@ -1,0 +1,1 @@
+import"./B44YvudV.js";var e=()=>`planetar sagady`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

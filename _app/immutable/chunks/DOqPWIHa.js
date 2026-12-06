@@ -1,0 +1,1 @@
+import"./DIbmr4vN.js";var e=()=>`Horaires de prière`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

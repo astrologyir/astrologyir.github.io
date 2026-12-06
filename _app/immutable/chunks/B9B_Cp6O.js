@@ -1,0 +1,1 @@
+import"./FE4jsbPT.js";var e=()=>`あらゆる都市や大会のイスラム教徒の礼拝時間と太陽の角度 - デバイス上で計算されます。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

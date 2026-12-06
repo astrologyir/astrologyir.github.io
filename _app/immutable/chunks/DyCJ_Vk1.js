@@ -1,0 +1,1 @@
+import"./CR6WcpNG.js";var e=()=>`Nyakati za swala ya Waislamu kwa jiji lolote na mikusanyiko, yenye pembe za jua - iliyokokotwa kwenye kifaa chako.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

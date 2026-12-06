@@ -1,0 +1,1 @@
+import"./DIbmr4vN.js";var e=()=>`convention :`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`suiv.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

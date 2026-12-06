@@ -1,0 +1,1 @@
+import"./BnWndGL4.js";var e=()=>`Lokutan addu'o'in musulmi na kowane birni da babban taro, tare da kusurwoyin rana - lissafta akan na'urarka.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

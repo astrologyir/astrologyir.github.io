@@ -1,0 +1,1 @@
+import"./BNRyDo-m.js";var e=()=>`Ephemeris Afirawọ lojoojumọ ṣe iṣiro ninu ẹrọ aṣawakiri rẹ: awọn ipo aye, almanac iyi, awọn ipele oṣupa, awọn akoko asan, awọn oṣupa oorun ati awọn iṣẹlẹ ọrun.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Ephemeris ojoojúmọ́: àwọn pílánẹ́ẹ̀tì àti Òṣùpá`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

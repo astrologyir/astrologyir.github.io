@@ -1,0 +1,1 @@
+import"./CR6WcpNG.js";var e=()=>`kompyuta...`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

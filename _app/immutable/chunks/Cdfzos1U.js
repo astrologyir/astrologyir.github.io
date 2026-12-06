@@ -1,0 +1,1 @@
+import"./CRTk4LeI.js";var e=()=>`约定：`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`下一个`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

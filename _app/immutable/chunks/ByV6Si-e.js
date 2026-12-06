@@ -1,0 +1,1 @@
+import"./DidGPFLZ.js";var e=()=>`Бүген`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

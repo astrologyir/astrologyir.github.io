@@ -1,0 +1,1 @@
+import"./DidGPFLZ.js";var e=()=>`Бекор кардан`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./B98NzA9B.js";var e=()=>`انصراف`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

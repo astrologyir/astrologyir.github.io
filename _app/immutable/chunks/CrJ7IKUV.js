@@ -1,0 +1,1 @@
+import"./qRo4bXtv.js";var e=()=>`chi tiết kỹ thuật`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

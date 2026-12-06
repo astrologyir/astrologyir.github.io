@@ -1,0 +1,1 @@
+import"./DidGPFLZ.js";var e=()=>`әрине бос`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

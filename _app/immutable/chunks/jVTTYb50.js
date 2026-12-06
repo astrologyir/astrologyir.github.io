@@ -1,0 +1,1 @@
+import"./BnWndGL4.js";var e=()=>`ranar wata`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Gidan wata`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

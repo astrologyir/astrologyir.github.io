@@ -1,0 +1,1 @@
+import"./qRo4bXtv.js";var e=()=>`Thời gian cầu nguyện của người Hồi giáo cho bất kỳ thành phố và hội nghị nào, với các góc mặt trời - được tính toán trên thiết bị của bạn.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

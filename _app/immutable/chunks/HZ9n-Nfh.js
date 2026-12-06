@@ -1,0 +1,1 @@
+import"./1-mkzEaX.js";var e=()=>`চান্দ্র দিন`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`চন্দ্রাবাস`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

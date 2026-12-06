@@ -1,0 +1,1 @@
+import"./D-D4Q_g6.js";var e=()=>`தொழுகை நேரங்கள்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

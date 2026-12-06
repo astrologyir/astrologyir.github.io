@@ -1,0 +1,1 @@
+import"./CeIJS9p6.js";var e=()=>`قمری دن`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`منزل قمر`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

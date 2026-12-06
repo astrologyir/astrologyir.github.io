@@ -1,0 +1,1 @@
+import"./fbHwchXt.js";var e=()=>`Günəş bucaqları ilə istənilən şəhər və konvensiya üçün müsəlman namaz vaxtları — cihazınızda hesablanır.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

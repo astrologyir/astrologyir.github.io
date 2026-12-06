@@ -1,0 +1,1 @@
+import"./BA3vrYfi.js";var e=()=>`सिनास्ट्री`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

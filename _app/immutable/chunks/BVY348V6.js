@@ -1,0 +1,1 @@
+import"./Dw7VpY6N.js";var e=()=>`ڕۆژانە ئیفێمێرس`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

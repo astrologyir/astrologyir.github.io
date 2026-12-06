@@ -1,0 +1,1 @@
+import"./CGzc4CiC.js";var e=()=>`Laba jibaaran gaadiidka`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./CGzc4CiC.js";var e=()=>`Waqtiyada salaadda muslimiinta ee magaalo kasta iyo shir kasta, oo leh xaglo qorraxdu - lagu xisaabiyay qalabkaaga.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

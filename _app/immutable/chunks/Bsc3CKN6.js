@@ -1,0 +1,1 @@
+import"./fbHwchXt.js";var e=()=>`Kunlik efemeris`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

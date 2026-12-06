@@ -1,0 +1,1 @@
+import"./DFshX7j9.js";var e=()=>`Efemeris ditore`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

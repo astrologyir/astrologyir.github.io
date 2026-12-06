@@ -1,0 +1,1 @@
+import"./BGlLek7a.js";var e=()=>`모든 도시와 대회에 대한 무슬림 기도 시간이 태양각과 함께 귀하의 기기에서 계산됩니다.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

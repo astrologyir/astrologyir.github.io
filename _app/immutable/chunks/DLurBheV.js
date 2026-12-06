@@ -1,0 +1,1 @@
+import"./3ZKqjthw.js";var e=()=>`Hiisawal e nder feerorde maa...`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./C6ybCzLV.js";var e=()=>`تریخ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

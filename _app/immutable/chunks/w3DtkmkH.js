@@ -1,0 +1,1 @@
+import"./BIcKT9Fw.js";var e=()=>`السيناستري`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

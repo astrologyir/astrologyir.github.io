@@ -1,0 +1,1 @@
+import"./CeIJS9p6.js";var e=()=>`منسوخ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./D-D4Q_g6.js";var e=()=>`கிரிகோரியன்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ஹிஜ்ரி`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ஜலாலி`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

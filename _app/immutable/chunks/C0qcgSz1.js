@@ -1,0 +1,1 @@
+import"./iWynpq1L.js";var e=()=>`sem curso`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

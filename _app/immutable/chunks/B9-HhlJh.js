@@ -1,0 +1,1 @@
+import"./D2DUtRtK.js";var e=()=>`Ephemeris astrologi harian dikira dalam penyemak imbas anda: kedudukan planet, almanak maruah, fasa Bulan, tempoh kosong, gerhana matahari dan peristiwa langit.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Efemeris astrologi harian: planet dan fasa bulan`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

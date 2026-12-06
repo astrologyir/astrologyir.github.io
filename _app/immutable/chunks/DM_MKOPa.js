@@ -1,0 +1,1 @@
+import"./BNRyDo-m.js";var e=()=>`Awọn akoko irun Musulumi fun eyikeyi ilu ati apejọ, pẹlu awọn igun oorun - ṣe iṣiro lori ẹrọ rẹ.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

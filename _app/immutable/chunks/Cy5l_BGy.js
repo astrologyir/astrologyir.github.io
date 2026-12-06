@@ -1,0 +1,1 @@
+import"./DFSLJHdy.js";var e=()=>`ئۆي`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

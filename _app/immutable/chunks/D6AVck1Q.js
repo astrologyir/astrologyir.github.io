@@ -1,0 +1,1 @@
+import"./qRo4bXtv.js";var e=()=>`thời gian cầu nguyện`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

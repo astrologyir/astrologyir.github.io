@@ -1,0 +1,1 @@
+import"./D-D4Q_g6.js";var e=()=>`வீடு`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

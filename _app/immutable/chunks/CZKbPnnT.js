@@ -1,0 +1,1 @@
+import"./GaBoIRn5.js";var e=()=>`Artículos`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

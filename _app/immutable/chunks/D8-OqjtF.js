@@ -1,0 +1,1 @@
+import"./Dw7VpY6N.js";var e=()=>`بەروار`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

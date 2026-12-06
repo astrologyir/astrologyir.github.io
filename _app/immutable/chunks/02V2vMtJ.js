@@ -1,0 +1,1 @@
+import"./BGlLek7a.js";var e=()=>`기도 시간`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

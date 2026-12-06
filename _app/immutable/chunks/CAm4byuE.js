@@ -1,0 +1,1 @@
+import"./7QnRiOMc.js";var e=()=>`Namaz vakitleri`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

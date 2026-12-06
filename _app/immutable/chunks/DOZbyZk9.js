@@ -1,0 +1,1 @@
+import"./BNRyDo-m.js";var e=()=>`Awọn iṣẹlẹ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

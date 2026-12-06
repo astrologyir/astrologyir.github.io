@@ -1,0 +1,1 @@
+import"./D-D4Q_g6.js";var e=()=>`சினாஸ்ட்ரி`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

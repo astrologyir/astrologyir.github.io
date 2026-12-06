@@ -1,0 +1,1 @@
+import"./DFSLJHdy.js";var e=()=>`ھېسابلاپ بېقىڭ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

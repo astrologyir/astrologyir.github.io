@@ -1,0 +1,1 @@
+import"./3ZKqjthw.js";var e=()=>`Girigoriyanke`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hijri`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Jalali`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

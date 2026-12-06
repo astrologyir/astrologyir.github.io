@@ -1,0 +1,1 @@
+import"./D2DUtRtK.js";var e=()=>`Waktu solat Muslim untuk mana-mana bandar dan konvensyen, dengan sudut suria — dikira pada peranti anda.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

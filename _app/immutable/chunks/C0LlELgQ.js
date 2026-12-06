@@ -1,0 +1,1 @@
+import"./BA3vrYfi.js";var e=()=>`रद्द करा`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

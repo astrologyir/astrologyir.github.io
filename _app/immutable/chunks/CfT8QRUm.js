@@ -1,0 +1,1 @@
+import"./BJBYSfLr.js";var e=()=>`Muslimansko vrijeme molitve za bilo koji grad i konvenciju, sa solarnim uglovima — izračunato na vašem uređaju.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./Dw7VpY6N.js";var e=()=>`گریگۆریان`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`هیجری`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`جەلالی`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

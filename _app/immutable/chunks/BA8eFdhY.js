@@ -1,0 +1,1 @@
+import"./FE4jsbPT.js";var e=()=>`地図`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

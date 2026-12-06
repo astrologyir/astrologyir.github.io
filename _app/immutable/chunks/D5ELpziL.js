@@ -1,0 +1,1 @@
+import"./B44YvudV.js";var e=()=>`Islendik şäher we ýygnak üçin musulmanlaryň doga wagtlary, gün burçlary bilen enjamyňyzda hasaplanýar.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

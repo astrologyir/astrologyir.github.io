@@ -1,0 +1,1 @@
+import"./FE4jsbPT.js";var e=()=>`ブラウザで計算される毎日の占星術暦: 惑星の位置、威厳暦、月の満ち欠け、コースのない期間、日食、空の出来事。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`毎日の占星術天文暦：惑星の位置・月相・日食と月食`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

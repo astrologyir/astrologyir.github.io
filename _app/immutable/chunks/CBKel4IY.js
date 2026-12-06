@@ -1,0 +1,1 @@
+import"./BnWndGL4.js";var e=()=>`Abubuwan da suka faru`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

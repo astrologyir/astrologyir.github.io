@@ -1,0 +1,1 @@
+import"./DidGPFLZ.js";var e=()=>`жабу`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

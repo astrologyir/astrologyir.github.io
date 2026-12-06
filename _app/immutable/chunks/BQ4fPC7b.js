@@ -1,0 +1,1 @@
+import"./BGlLek7a.js";var e=()=>`일일 천체력`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};
