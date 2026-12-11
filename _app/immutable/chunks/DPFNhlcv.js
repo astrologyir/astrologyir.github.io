@@ -1,0 +1,1 @@
+import"./BSBqf3fY.js";var e=()=>`A4 印刷シート + 計算を完全に忠実に再現した CSV エクスポート`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`あらゆる都市や大会のイスラム教徒の礼拝時間と太陽の角度 - デバイス上で計算されます。`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

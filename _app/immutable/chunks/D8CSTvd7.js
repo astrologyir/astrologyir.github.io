@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`Efemeris, kartaaje jibinannde e waktuuji juulde e nder wanngorde maa`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

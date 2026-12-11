@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`Ephemeris elýeterli däl - gaýtadan synanyşar.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Planetalaryň ýagdaýy`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Gün we Aý`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

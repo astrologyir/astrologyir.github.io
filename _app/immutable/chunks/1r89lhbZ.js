@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`Namazi falet gjithmonë drejt Qabes. Drejtimet e faltoreve janë për zijaret nga larg.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Shfaq drejtimin e faltoreve`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

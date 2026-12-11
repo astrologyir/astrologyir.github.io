@@ -1,0 +1,37 @@
+{
+  "v": 3,
+  "built": "2026-12-11T19:59:47.113Z",
+  "rows": 237779,
+  "cities": 237779,
+  "badTz": 0,
+  "altCities": 128955,
+  "shards": {
+    "latin": 45066,
+    "arabic": 29050,
+    "cyrillic": 28702,
+    "cjk": 75389,
+    "other": 103,
+    "indic": 7
+  },
+  "prefixes": 178317,
+  "prefixShards": {
+    "latin": 64,
+    "arabic": 64,
+    "cyrillic": 64,
+    "cjk": 64,
+    "other": 25,
+    "indic": 3
+  },
+  "countries": 246,
+  "countryFiles": 246,
+  "indexBytes": 3531062,
+  "topBytes": 9997,
+  "namesBytes": 9522624,
+  "countriesBytes": 3638,
+  "indexGz": 2232924,
+  "prefixShardBytes": 6335665,
+  "topGz": 7410,
+  "namesGz": 3700110,
+  "countriesGz": 1162,
+  "countryGzTotal": 9080521
+}

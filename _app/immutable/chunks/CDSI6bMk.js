@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`পঞ্জিকা পাওয়া যাচ্ছে না — আবার চেষ্টা হবে।`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`গ্রহের অবস্থান`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`সূর্য ও চাঁদ`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`फ़ारसी ज्योतिष के बारे में`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

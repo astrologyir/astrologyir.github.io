@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Artikel panjang tentang astrologi dan astronomi Persia.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

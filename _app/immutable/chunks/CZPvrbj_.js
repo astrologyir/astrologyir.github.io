@@ -1,0 +1,1 @@
+import"./BmJNLzIb.js";var e=()=>`بىكار قىلىش`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

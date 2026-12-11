@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`ব্যাকআপ ডাউনলোড করুন`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`আপনার প্রোফাইলগুলো শুধু এই ব্রাউজারে আছে। কখনো যেন হারিয়ে না যায়, তাই মাঝে মাঝে একটি ব্যাকআপ ডাউনলোড করুন।`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`এখন নয়`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

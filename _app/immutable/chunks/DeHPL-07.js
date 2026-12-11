@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Fars astrologiyası və astronomiyasına dair uzun formalı məqalə.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`Shkarko kopjen rezervë`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Profilet tuaja janë vetëm në këtë shfletues. Shkarkoni herë pas here një kopje rezervë që të mos humbasin kurrë.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Jo tani`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

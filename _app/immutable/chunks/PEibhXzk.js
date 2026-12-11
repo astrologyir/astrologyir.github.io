@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`Vendndodhja nuk disponohet - zgjidhni një qytet`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Përdor vendndodhjen time`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Position indisponible — choisissez une ville`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Utiliser ma position`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

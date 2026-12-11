@@ -1,0 +1,1 @@
+import"./l-xQDKY2.js";var e=()=>`நிச்சயமாக வெற்றிடத்தை`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BSpVNgBv.js";var e=()=>`Warqadda daabacaadda A4 + dhoofinta CSV oo leh daacadnimo xisaabin buuxda`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Waqtiyada salaadda muslimiinta ee magaalo kasta iyo shir kasta, oo leh xaglo qorraxdu - lagu xisaabiyay qalabkaaga.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

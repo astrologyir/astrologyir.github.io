@@ -1,0 +1,1 @@
+import"./Buj5riKn.js";var e=()=>`A4 print sheet + CSV export with full calculation fidelity`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Muslim prayer times for any city and convention, with solar angles — computed on your device.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

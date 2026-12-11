@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Bulan void-of-course + aspek mendatang`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hitung`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cusp`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`zodiak`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

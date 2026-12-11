@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`Scarica backup`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`I tuoi profili sono solo in questo browser. Scarica un backup ogni tanto per non perderli mai.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Non ora`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

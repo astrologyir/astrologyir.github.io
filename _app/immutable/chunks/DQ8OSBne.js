@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`技术细节`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

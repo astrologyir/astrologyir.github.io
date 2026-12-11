@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`Namaz elmydama Kägbä tarap okalýar. Zyýarathana ugurlary uzakdan zyýarat üçin.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Zyýarathanalaryň ugruny görkez`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

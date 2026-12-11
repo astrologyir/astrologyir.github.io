@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Efemeris mavjud emas — qayta urinish.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Sayyoralar holati`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Quyosh va Oy`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`detaje teknike`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

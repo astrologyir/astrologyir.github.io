@@ -1,0 +1,1 @@
+import"./DwBWgTay.js";var e=()=>`La oración siempre mira hacia la Kaaba. Las direcciones de los santuarios son para la ziyara a distancia.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Mostrar la dirección de los santuarios`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

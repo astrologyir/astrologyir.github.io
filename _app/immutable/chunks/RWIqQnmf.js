@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`بيڪ اپ ڊائونلوڊ ڪريو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`توهان جا پروفائل صرف هن برائوزر ۾ آهن. ڪڏهن ڪڏهن بيڪ اپ ڊائونلوڊ ڪريو ته جيئن اهي ڪڏهن به نه وڃن.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`اڃا نه`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

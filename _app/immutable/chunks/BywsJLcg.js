@@ -1,0 +1,1 @@
+import"./BSBqf3fY.js";var e=()=>`礼拝は常にカアバに向かって行います。聖廟の方角は遠くからの参詣（ズィヤーラ）のためのものです。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`聖廟の方角を表示`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

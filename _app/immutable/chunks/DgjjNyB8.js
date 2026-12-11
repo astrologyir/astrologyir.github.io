@@ -1,0 +1,1 @@
+import"./BmJNLzIb.js";var e=()=>`كېلەر ئاي`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ئالدىنقى ئاي`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

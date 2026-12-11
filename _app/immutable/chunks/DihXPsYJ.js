@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`Ko fayti e ganndal koode Perse`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

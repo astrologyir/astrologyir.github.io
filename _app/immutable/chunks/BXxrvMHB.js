@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`स्थान अनुपलब्ध - एक शहर चुनें`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`मेरे स्थान का उपयोग करें`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

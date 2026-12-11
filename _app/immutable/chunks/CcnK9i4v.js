@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`Makala ya muda mrefu juu ya unajimu wa Kiajemi na unajimu.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

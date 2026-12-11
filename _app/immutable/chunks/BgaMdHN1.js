@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`saituna ba za su dawwama a cikin wannan burauzar ba; suna rayuwa har kun rufe shafin`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

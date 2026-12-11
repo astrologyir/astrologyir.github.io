@@ -1,0 +1,1 @@
+import"./CXtug4VS.js";var e=()=>`فارسی نجوم تے فلکیات د‏‏ی تریخ اُتے مضامین ، چھ زباناں وچ ۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

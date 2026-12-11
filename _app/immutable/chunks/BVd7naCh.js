@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`A4 打印表 + CSV 导出，具有完全的计算保真度`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`任何城市和大会的穆斯林礼拜时间，以及太阳角度 - 在您的设备上计算。`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

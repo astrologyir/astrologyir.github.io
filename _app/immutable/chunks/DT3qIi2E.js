@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`कार्यक्रम`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

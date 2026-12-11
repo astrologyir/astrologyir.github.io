@@ -1,0 +1,1 @@
+import"./l-xQDKY2.js";var e=()=>`எபிமெரிஸ் கிடைக்கவில்லை - மீண்டும் முயற்சி செய்கிறேன்.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`கிரக நிலைகள்`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`சூரியனும் சந்திரனும்`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

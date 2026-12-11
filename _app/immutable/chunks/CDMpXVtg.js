@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`행성의 시간`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

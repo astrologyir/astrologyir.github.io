@@ -1,0 +1,1 @@
+import"./C9-0Jvsw.js";var e=()=>`الملفات الشخصية`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

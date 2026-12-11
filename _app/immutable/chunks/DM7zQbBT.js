@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`पर्शियन ज्योतिष आणि खगोलशास्त्र यावरील दीर्घ स्वरूपाचा लेख.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

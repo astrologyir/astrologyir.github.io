@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Bảng in A4 + xuất CSV với độ chính xác tính toán đầy đủ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Thời gian cầu nguyện của người Hồi giáo cho bất kỳ thành phố và hội nghị nào, với các góc mặt trời - được tính toán trên thiết bị của bạn.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

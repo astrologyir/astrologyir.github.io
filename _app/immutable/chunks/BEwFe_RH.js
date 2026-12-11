@@ -1,0 +1,1 @@
+import"./BSpVNgBv.js";var e=()=>`Ephemeris lama heli karo - dib ayuu isku dayi doonaa.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Jagooyinka Planetary`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Qorrax iyo Dayax`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

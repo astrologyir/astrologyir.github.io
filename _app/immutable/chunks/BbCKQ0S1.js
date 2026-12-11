@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`Game da falakin Farisa`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

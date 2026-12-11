@@ -1,0 +1,1 @@
+import"./BAkHldoj.js";var e=()=>`Gba ẹ̀dà ìpamọ́ sílẹ̀`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Àwọn àkọsílẹ̀ rẹ wà nínú aṣàwákiri yìí nìkan. Máa gba ẹ̀dà ìpamọ́ sílẹ̀ láti ìgbà dé ìgbà kí wọ́n má baà sọnù.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Kì í ṣe báyìí`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

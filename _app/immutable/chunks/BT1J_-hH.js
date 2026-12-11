@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`Ephemeris अनुपलब्ध — पुन्हा प्रयत्न करेल.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ग्रहांची स्थिती`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`सूर्य आणि चंद्र`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

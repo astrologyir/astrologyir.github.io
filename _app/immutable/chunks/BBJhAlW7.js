@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`페르시아 점성술과 천문학에 관한 장문의 기사입니다.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Hồ sơ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

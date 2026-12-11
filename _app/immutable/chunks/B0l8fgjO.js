@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`नमाज़ हमेशा काबा की ओर होती है। रौज़ों की दिशा दूर से ज़ियारत के लिए है।`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`दरगाहों की दिशा दिखाएँ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

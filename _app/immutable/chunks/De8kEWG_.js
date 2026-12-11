@@ -1,0 +1,1 @@
+import"./BAkHldoj.js";var e=()=>`Ìwé`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

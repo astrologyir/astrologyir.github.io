@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`Gregorian`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hijri`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Jelali`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`천문력을 사용할 수 없습니다. 다시 시도합니다.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`행성 위치`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`태양과 달`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

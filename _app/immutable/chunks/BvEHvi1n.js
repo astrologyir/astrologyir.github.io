@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`Aawto ɗenngol danndugol`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tinndi maa ina e ndee wanngorde tan. Aawto ɗenngol danndugol sahaaji fof ngam ɗi majjataa abadaa.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Wonaa jooni`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`आपके ब्राउज़र में पंचांग, जन्म कुंडली और नमाज़ का समय`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

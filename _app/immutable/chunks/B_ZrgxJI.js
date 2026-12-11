@@ -1,0 +1,1 @@
+import"./DwBWgTay.js";var e=()=>`Efemérides, cartas natales y horarios de oración en su navegador`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

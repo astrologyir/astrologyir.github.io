@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`mipangilio haitaendelea katika kivinjari hiki; wanaishi hadi ufunge ukurasa`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

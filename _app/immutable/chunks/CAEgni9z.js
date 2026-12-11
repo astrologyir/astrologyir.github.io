@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`parametrlər bu brauzerdə qalmayacaq; onlar səhifəni bağlayana qədər yaşayırlar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

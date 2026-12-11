@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`retour`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

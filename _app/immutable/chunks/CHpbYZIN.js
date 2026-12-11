@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Ephemeris tidak tersedia — akan mencuba semula.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Kedudukan planet`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Matahari dan Bulan`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

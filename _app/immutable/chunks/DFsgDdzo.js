@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`Efemérides indisponíveis – tentará novamente.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Posições planetárias`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Sol e Lua`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

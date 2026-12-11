@@ -1,0 +1,1 @@
+import"./BSBqf3fY.js";var e=()=>`惑星時間`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

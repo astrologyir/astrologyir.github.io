@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`میں`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`بند کریں`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

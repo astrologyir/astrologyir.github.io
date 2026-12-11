@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Oy bo‘shliqda + yaqin jihatlar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hisoblash`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cho‘qqi`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`burj`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

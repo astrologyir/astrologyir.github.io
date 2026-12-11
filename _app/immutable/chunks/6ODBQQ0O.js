@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Болжолдуу позициялар (оффлайн топтому күтүлүүдө)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

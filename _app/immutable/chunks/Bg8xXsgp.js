@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Ай юкка чыга + булачак яклар`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Санагыз`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`кусп`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`билге`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`La preghiera è sempre rivolta alla Kaaba. Le direzioni dei santuari servono per la ziyara a distanza.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Mostra la direzione dei santuari`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

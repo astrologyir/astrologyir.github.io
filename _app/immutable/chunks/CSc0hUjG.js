@@ -1,0 +1,1 @@
+import"./ClAcWdmn.js";var e=()=>`نماز همیشه رو به کعبه است. جهت حرم‌ها برای زیارت از راه دور است.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`نمایش جهت حرم‌ها`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

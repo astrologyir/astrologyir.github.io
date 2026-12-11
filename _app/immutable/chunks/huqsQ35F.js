@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`grégorien`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`hégirien`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`djalali`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Ephemeriden nicht verfügbar — wird erneut versucht.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Planetenpositionen`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Sonne und Mond`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

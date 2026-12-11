@@ -1,0 +1,1 @@
+import"./C9-0Jvsw.js";var e=()=>`ورقة طباعة A4 وتصدير CSV بدقة حسابية كاملة`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`مواقيت الصلاة لأي مدينة وبأي معيار، مع زوايا الشمس؛ تُحسب على جهازك.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

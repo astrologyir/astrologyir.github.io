@@ -1,0 +1,1 @@
+import"./BSBqf3fY.js";var e=()=>`ブラウザでコンピューティングしています…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

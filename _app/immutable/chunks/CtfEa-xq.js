@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Ай жараксыздык + алдыда боло турган аспектилер`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Эсептеңиз`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`чоку`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`белги`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

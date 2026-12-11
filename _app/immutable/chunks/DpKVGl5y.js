@@ -1,0 +1,1 @@
+import"./DwBWgTay.js";var e=()=>`Los ajustes no se guardan en este navegador; duran hasta cerrar la página`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

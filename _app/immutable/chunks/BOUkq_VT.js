@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`Pars astrologiýasy we astronomiýa barada uzyn görnüşli makala.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

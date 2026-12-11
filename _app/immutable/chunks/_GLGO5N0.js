@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`এই ব্রাউজারে সেটিংস থাকবে না; পেজ বন্ধ করা পর্যন্ত`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

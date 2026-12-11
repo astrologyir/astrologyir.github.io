@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Brauzerinizdə hesablanan gündəlik astrologiya efemerləri: planetar mövqelər, ləyaqət almanaxı, Ay fazaları, təbii ki boş dövrlər, günəş tutulmaları və səma hadisələri.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Gündəlik efemerida: planetlər və Ay fazaları`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

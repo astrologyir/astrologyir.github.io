@@ -1,0 +1,1 @@
+import"./CAXOmfJs.js";var e=()=>`د فارس ستورپوهنې او فلکیاتو تاریخ په اړه مقالې، په بېلابېلو ژبو کې.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

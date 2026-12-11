@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Brauzerinizdə efemerida, doğum xəritəsi və namaz vaxtları`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

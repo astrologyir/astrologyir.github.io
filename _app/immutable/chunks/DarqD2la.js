@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`Pakua nakala rudufu`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Wasifu wako uko kwenye kivinjari hiki tu. Pakua nakala rudufu mara kwa mara ili usiwapoteze.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Si sasa`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

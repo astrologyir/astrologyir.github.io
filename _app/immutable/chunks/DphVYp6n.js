@@ -1,0 +1,1 @@
+import"./CAXOmfJs.js";var e=()=>`امستنې په دې براوزر کې نه پاتې کېږي؛ تر پاڼې تړلو پورې دي`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

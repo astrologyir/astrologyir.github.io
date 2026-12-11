@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`নামাজ সবসময় কাবার দিকে। মাজারের দিক দূর থেকে জিয়ারতের জন্য।`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`মাজারের দিক দেখান`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./l-xQDKY2.js";var e=()=>`பாரசீக ஜோதிடம் பற்றி`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

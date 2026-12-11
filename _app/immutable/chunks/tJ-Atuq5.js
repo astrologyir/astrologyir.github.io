@@ -1,0 +1,1 @@
+import"./l-xQDKY2.js";var e=()=>`இடம் கிடைக்கவில்லை - நகரத்தைத் தேர்ந்தெடுக்கவும்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`எனது இருப்பிடத்தைப் பயன்படுத்தவும்`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`Lefol tappirde A4 + yaltinnde CSV e nuunɗal hiisawal timmungal`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Wakkatiiji juulɓe ngam kala wuro e kawtal, bee limngal naange — hiisaama dow kaɓirgal ma.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

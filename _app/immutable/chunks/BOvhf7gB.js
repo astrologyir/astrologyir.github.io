@@ -1,0 +1,1 @@
+import"./BSpVNgBv.js";var e=()=>`habayntu kuma sii jiri doonto browser-kan; way nool yihiin ilaa aad ka xidhid bogga`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

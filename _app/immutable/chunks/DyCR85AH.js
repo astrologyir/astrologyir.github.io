@@ -1,0 +1,1 @@
+import"./CAXOmfJs.js";var e=()=>`لمونځ تل د کعبې لور ته دی. د زیارتونو لوری له لرې زیارت لپاره دی.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`د زیارتونو لوری وښایاست`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

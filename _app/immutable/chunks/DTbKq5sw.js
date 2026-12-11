@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`नमाज नेहमी काबाकडे तोंड करून पढली जाते. रौजांची दिशा दुरून जियारतसाठी आहे.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`दर्ग्यांची दिशा दाखवा`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

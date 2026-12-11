@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Langer Artikel über persische Astrologie und Astronomie.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

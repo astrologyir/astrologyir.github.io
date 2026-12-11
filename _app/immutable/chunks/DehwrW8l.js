@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`مهيني جي نماز جو ٽائيم ٽيبل`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

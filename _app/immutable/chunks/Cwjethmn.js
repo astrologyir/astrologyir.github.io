@@ -1,0 +1,1 @@
+import"./l-xQDKY2.js";var e=()=>`நான்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`நெருக்கமான`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

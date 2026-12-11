@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`Lewru arooru nduu`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Lewru ɓennundu nduu`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Agenda du jour`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Cuspides`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

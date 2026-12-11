@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`A4 çap kagyzy + CSV doly hasaplama wepalylygy bilen eksport`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Islendik şäher we ýygnak üçin musulmanlaryň doga wagtlary, gün burçlary bilen enjamyňyzda hasaplanýar.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

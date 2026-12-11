@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`这条道路没有在我们的天空中绘制出来。回到今天的仪表板。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`迷失在轨道上`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`发生意外错误。回家再试一次。`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`偏离了航线`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Камдык көчүрмөнү жүктөө`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Профилдериңиз ушул браузерде гана. Эч качан жоголбошу үчүн кээде камдык көчүрмө жүктөп алыңыз.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Азыр эмес`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Solat sentiasa menghadap Kaabah. Arah makam adalah untuk ziarah dari jauh.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tunjukkan arah makam suci`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

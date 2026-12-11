@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`Localização indisponível – escolha uma cidade`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Usar minha localização`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

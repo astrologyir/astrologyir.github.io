@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`A4 인쇄 시트 + 전체 계산 충실도를 갖춘 CSV 내보내기`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`모든 도시와 대회에 대한 무슬림 기도 시간이 태양각과 함께 귀하의 기기에서 계산됩니다.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Tranzit ikiqat`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

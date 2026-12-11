@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`نماز ہمیشہ کعبہ کی طرف ہے۔ روضوں کی سمت دور سے زیارت کے لیے ہے۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`روضوں کی سمت دکھائیں`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

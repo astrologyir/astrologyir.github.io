@@ -1,0 +1,1 @@
+import"./ClAcWdmn.js";var e=()=>`تقویم ماهانه اوقات شرعی`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

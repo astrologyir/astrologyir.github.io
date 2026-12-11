@@ -1,0 +1,1 @@
+import"./l-xQDKY2.js";var e=()=>`சந்திரன் வெற்றிடம் + வரவிருக்கும் அம்சங்கள்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`கணக்கிடுங்கள்`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`சிகரம்`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`அடையாளம்`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

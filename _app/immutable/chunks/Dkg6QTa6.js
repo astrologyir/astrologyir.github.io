@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Lịch thiên văn, bản đồ sao và giờ cầu nguyện ngay trong trình duyệt`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

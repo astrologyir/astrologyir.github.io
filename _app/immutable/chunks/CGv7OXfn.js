@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`당연히 무효`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

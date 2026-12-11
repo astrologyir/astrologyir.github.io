@@ -1,0 +1,1 @@
+import"./CXtug4VS.js";var e=()=>`فارسی نجوم تے فلکیات تے لمبا مضمون۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

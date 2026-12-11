@@ -1,0 +1,1 @@
+function e({load:e,apply:t,fail:n,retryIf:r,maxRetries:i=5,retryDelayMs:a=0}){let o=!1,s=()=>!o,c=async i=>{let l;try{l={value:await e(s)}}catch(e){l={error:e}}if(!o){if(i>0&&r?.(l))return a>0&&await new Promise(e=>setTimeout(e,a)),o?void 0:c(i-1);`error`in l?n?.(l.error):t?.(l.value)}};return c(i),()=>{o=!0}}export{e as t};

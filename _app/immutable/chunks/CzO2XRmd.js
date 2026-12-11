@@ -1,0 +1,1 @@
+import"./BSBqf3fY.js";var e=()=>`計算に失敗しました`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

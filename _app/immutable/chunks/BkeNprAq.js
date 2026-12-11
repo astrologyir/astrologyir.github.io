@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`tehniki jikme-jiklikler`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

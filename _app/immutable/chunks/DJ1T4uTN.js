@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Unduh cadangan`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Profil Anda hanya ada di browser ini. Unduh cadangan sesekali agar tidak pernah hilang.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Nanti saja`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

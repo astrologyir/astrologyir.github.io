@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`关于波斯占星学和天文学的长篇文章。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

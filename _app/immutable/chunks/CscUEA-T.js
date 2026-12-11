@@ -1,0 +1,1 @@
+import"./dTg1SSN8.js";var e=()=>`مانگ void-of-course + لایەنەکانی داهاتوو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`حیساب بکە`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cusp`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`هێما`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

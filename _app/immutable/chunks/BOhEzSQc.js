@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`tetapan tidak akan berterusan dalam penyemak imbas ini; mereka hidup sehingga anda menutup halaman`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

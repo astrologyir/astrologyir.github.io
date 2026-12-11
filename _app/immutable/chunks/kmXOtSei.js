@@ -1,0 +1,1 @@
+import"./CAXOmfJs.js";var e=()=>`بیک اپ ښکته کړئ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ستاسو پروفایلونه یوازې په همدې براوزر کې دي. کله ناکله بیک اپ ښکته کړئ چې هېڅکله ورک نه شي.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`اوس نه`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

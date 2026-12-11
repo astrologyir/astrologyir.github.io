@@ -1,0 +1,1 @@
+import"./BmJNLzIb.js";var e=()=>`توركۆرگۈڭىزدە ئېفېمېرىدا، تۇغۇلۇش خەرىتىسى ۋە ناماز ۋاقىتلىرى`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`Laha ya kuchapisha ya A4 + usafirishaji wa CSV kwa uaminifu kamili wa hesabu`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Nyakati za swala ya Waislamu kwa jiji lolote na mikusanyiko, yenye pembe za jua - iliyokokotwa kwenye kifaa chako.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

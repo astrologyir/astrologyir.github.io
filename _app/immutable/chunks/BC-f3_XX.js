@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Эфемериды недоступны — повторная попытка.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Положения планет`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Солнце и Луна`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

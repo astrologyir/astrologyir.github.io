@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Éphémérides indisponibles — nouvel essai en cours.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Positions planétaires`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Soleil et Lune`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

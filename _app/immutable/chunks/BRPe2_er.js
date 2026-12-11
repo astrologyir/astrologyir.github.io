@@ -1,0 +1,1 @@
+import"./_6vJZUUd.js";var e=()=>`ayarlar bu tarayıcıda saklanmaz; sayfa kapanana dek geçerli`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

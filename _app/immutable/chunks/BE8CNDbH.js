@@ -1,0 +1,1 @@
+import"./ClAcWdmn.js";var e=()=>`دریافت نسخهٔ پشتیبان`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`پروفایل‌ها فقط در همین مرورگر می‌مانند. گاه‌به‌گاه یک نسخهٔ پشتیبان بگیرید تا از دست نروند.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`فعلاً نه`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

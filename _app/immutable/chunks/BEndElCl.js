@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`有关波斯占星学和天文学历史的文章，以六种语言提供。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

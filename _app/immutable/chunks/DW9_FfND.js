@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`브라우저에서 계산되는 일일 점성술 천문력: 행성 위치, 품위 달력, 달의 위상, 공허 기간, 일식 및 하늘 현상.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`매일의 점성술 천체력: 행성 위치, 달의 위상, 일식과 월식`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./ClAcWdmn.js";var e=()=>`خلو سیر قمر + اتصالات مقبله`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`محاسبه`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`مطلع بیت`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`برج`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

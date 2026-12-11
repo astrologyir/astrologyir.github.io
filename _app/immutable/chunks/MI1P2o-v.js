@@ -1,0 +1,1 @@
+import"./C9-0Jvsw.js";var e=()=>`اليوم القمري`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`منزل القمر`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

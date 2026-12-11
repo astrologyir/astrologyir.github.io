@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Helaian cetakan A4 + eksport CSV dengan ketepatan pengiraan penuh`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Waktu solat Muslim untuk mana-mana bandar dan konvensyen, dengan sudut suria — dikira pada peranti anda.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

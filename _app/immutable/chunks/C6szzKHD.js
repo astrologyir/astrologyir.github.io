@@ -1,0 +1,1 @@
+import"./BSBqf3fY.js";var e=()=>`場所が利用できません — 都市を選択してください`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`私の位置情報を使用する`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Éphémérides, thèmes nataux et horaires de prière dans votre navigateur`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

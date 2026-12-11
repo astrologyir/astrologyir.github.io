@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`Ephemeris za kila siku`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

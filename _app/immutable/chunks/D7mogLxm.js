@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`월간기도시간표`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

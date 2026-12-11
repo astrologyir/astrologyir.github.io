@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`Jadawalin sallar wata`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

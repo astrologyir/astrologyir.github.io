@@ -1,0 +1,1 @@
+import"./C9-0Jvsw.js";var e=()=>`التقويم غير متاح — ستُعاد المحاولة.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`مواقع الكواكب`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`الشمس والقمر`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

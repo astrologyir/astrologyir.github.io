@@ -1,0 +1,1 @@
+import"./BmJNLzIb.js";var e=()=>`تەخمىنىي ئورۇنلار (تورسىز بولاق ساقلىنىۋاتىدۇ)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

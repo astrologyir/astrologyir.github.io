@@ -1,0 +1,1 @@
+var e=[`en`,`fa`,`tr`];function t(t){return e.includes(t)}export{t as n,e as t};

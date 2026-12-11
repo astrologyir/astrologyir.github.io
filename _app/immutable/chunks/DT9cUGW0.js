@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`礼拜始终朝向克尔白。圣陵方向用于远方的朝拜（齐亚拉）。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`显示圣陵方向`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Lembar cetak A4 + ekspor CSV dengan presisi perhitungan penuh`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Waktu salat umat Muslim untuk kota dan konvensi apa pun, dengan sudut matahari — dihitung di perangkat Anda.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

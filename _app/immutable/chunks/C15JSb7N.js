@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`Eneo halipatikani - chagua jiji`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tumia eneo langu`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

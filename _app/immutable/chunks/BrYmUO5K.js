@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Articles sur l'histoire de l'astrologie et de l'astronomie persanes, en six langues.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

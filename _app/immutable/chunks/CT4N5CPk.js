@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`Cancelar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

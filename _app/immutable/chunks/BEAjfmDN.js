@@ -1,0 +1,1 @@
+import"./CXtug4VS.js";var e=()=>`بیک اپ ڈاؤن لوڈ کرو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`تہاڈے پروفائل صرف ایس براؤزر وچ نیں۔ کدی کدی بیک اپ ڈاؤن لوڈ کر لؤ تاں جے ایہہ کدی گواچن نہ۔`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ہنے نہیں`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`ফারসি জ্যোতিষশাস্ত্র সম্পর্কে`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

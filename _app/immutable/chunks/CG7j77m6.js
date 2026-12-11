@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`le impostazioni non persisteranno in questo browser; vivono finché non chiudi la pagina`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

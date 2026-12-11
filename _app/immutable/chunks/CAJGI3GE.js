@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`브라우저에서 계산하는 천체력, 출생 차트, 기도 시간`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

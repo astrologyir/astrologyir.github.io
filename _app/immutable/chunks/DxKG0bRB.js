@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Rencana panjang mengenai astrologi dan astronomi Parsi.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`Ephemeris, taswirar haihuwa da lokutan sallah a cikin burauzarka`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

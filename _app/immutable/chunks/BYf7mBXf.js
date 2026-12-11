@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`বলয়হীন`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

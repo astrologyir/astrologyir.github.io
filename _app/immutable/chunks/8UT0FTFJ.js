@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Bài viết dài về chiêm tinh và thiên văn học Ba Tư.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

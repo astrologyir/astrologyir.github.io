@@ -1,0 +1,1 @@
+import"./DwBWgTay.js";var e=()=>`Artículos sobre la historia de la astrología y la astronomía iraníes, en seis idiomas.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

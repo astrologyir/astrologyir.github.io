@@ -1,0 +1,1 @@
+import"./C9-0Jvsw.js";var e=()=>`عن الفلك الإيراني`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

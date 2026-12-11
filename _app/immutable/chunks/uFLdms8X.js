@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`Labari mai tsayi akan falaki da falaki na Farisa.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

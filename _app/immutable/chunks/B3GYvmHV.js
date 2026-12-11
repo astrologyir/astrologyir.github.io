@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`ترتیبات اس براؤزر میں نہیں رہیں گی؛ صفحہ بند ہونے تک ہیں`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

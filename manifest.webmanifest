@@ -1,0 +1,42 @@
+{
+  "name": "آسترولوژی",
+  "short_name": "Astro",
+  "id": "./",
+  "description": "زیج روزانه احکام نجوم در مرورگر: مواضع کواکب، تقویم حظوظ، اهله قمر، اوقات خلو سیر، کسوف‌ها و وقایع فلکی.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "auto",
+  "categories": [
+    "lifestyle",
+    "utilities"
+  ],
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

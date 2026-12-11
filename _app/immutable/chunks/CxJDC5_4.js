@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`시간을 알 수 없음`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Ephemeris, carta kelahiran, dan waktu salat langsung di browser Anda`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

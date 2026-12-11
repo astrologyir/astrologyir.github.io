@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`tất nhiên là vô hiệu`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

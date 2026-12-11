@@ -1,0 +1,1 @@
+import"./DwBWgTay.js";var e=()=>`Hoja A4 imprimible + exportación CSV con precisión total`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Horarios de oración para cualquier ciudad y convención, con ángulos solares, calculados en tu dispositivo.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`Effemeridi, carte natali e orari di preghiera nel tuo browser`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

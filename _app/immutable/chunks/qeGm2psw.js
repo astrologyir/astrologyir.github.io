@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Feuille A4 imprimable + export CSV avec précision de calcul`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Horaires de prière pour toute ville et toute convention, avec angles solaires — calculés sur votre appareil.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

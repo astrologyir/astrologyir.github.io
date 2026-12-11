@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`computação…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

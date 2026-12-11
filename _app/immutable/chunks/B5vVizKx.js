@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`Labarai kan tarihin falaki da falaki na Farisa, cikin harsuna shida.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

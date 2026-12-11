@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`बॅकअप डाउनलोड करा`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`तुमच्या प्रोफाइल फक्त या ब्राउझरमध्ये आहेत. त्या कधीही हरवू नयेत म्हणून अधूनमधून बॅकअप डाउनलोड करा.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`आत्ता नाही`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

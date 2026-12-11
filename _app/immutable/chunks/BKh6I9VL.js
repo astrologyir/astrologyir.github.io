@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Мақолаи муфассал оид ба ситорашиносӣ ва нуҷуми форсӣ.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

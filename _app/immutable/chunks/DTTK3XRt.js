@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`星历不可用 — 将重试。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`行星位置`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`太阳和月亮`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

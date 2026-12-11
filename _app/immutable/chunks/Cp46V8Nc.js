@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`Juulde ina ndaari Kaaba sahaa kala. Laabi nokkuuje ziyaara ko ngam ziyaara gila e woɗɗaandi.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hollu laawol nokkuuje ziyaara`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

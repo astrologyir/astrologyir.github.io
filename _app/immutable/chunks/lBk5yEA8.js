@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`A4-Druckbogen + CSV-Export mit voller Rechengenauigkeit`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Gebetszeiten für jede Stadt und Konvention, mit Sonnenwinkeln — auf Ihrem Gerät berechnet.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

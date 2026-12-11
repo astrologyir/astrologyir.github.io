@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`प्रोफ़ाइलें`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

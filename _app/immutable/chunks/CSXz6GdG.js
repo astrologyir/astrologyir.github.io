@@ -1,0 +1,1 @@
+import"./BhqFTHCI.js";var e=()=>`Tranzitni dupli`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

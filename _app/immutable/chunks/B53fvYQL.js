@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Tất nhiên là mặt trăng + các khía cạnh sắp tới`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tính toán`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`đỉnh`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`ký tên`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

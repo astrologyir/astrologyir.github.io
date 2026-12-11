@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`Informazioni sull'astrologia persiana`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

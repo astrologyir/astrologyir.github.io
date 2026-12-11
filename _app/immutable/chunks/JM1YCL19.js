@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`페르시아 점성술과 천문학의 역사에 관한 기사를 6개 언어로 제공합니다.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

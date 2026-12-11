@@ -1,0 +1,1 @@
+import"./CXtug4VS.js";var e=()=>`مقام دستیاب نئیں — کوئی شہر چنو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`میرا مقام ورتو`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

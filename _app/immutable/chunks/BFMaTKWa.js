@@ -1,0 +1,1 @@
+import"./_6vJZUUd.js";var e=()=>`Ben`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`kapat`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

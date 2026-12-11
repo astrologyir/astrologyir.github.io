@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`آپ کے براؤزر میں ایفےمریز، زائچہ پیدائش اور اوقات نماز`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

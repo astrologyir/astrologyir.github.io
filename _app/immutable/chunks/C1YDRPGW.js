@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Подробная статья о персидской астрологии и астрономии.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

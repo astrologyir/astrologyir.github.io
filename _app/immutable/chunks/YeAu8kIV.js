@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`Brauzeriňizde efemerida, doglan kartasy we namaz wagtlary`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Ephemeris жеткиликсиз — кайра аракет кылат.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Планетардык позициялар`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Күн жана Ай`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

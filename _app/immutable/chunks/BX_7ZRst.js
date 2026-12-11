@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`Efemeridet, hartat e lindjes dhe kohët e namazit në shfletuesin tuaj`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

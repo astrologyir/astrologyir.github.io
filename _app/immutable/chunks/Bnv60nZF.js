@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`dottaaɗe ɗee njokkataa e ndee feerorde; ɓe nguuri haa udduɗaa hello ngoo`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

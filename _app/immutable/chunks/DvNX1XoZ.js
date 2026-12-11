@@ -1,0 +1,1 @@
+import"./dTg1SSN8.js";var e=()=>`دابەزاندنی یەدەگ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`پرۆفایلەکانت تەنها لەم وێبگەڕەدان. جار جار پاشەکەوتێکی یەدەگ دابەزێنە بۆ ئەوەی هەرگیز ون نەبن.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ئێستا نا`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

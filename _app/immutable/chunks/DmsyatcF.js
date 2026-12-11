@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`음력의 날`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`문 맨션`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

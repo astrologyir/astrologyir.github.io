@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`Babu shakka wata + al'amura masu zuwa`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Yi lissafi`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cufki`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`alamar`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

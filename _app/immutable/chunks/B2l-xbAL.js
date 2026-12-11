@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Tôi`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`đóng`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

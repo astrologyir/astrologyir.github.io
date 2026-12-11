@@ -1,0 +1,1 @@
+import"./Buj5riKn.js";var e=()=>`Day agenda`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`House cusps`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

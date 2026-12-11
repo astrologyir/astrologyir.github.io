@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`To‘liq hisob aniqligi bilan A4 chop qog‘ozi + CSV eksport`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Har qanday shahar va konvensiya uchun quyosh burchaklari bilan namoz vaqtlari — qurilmangizda hisoblanadi.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

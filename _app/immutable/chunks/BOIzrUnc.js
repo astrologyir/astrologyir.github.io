@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`Utupu wa mwezi + vipengele vijavyo`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Kokotoa`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cusp`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`ishara`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

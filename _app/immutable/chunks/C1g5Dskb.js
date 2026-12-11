@@ -1,0 +1,1 @@
+import"./l-xQDKY2.js";var e=()=>`மாதாந்திர தொழுகை கால அட்டவணை`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

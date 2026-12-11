@@ -1,0 +1,1 @@
+import"./dTg1SSN8.js";var e=()=>`سیناستری`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

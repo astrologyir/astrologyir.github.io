@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`প্রোফাইল`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Artikel tentang sejarah astrologi dan astronomi Persia, dalam berbagai bahasa.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

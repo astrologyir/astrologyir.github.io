@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`দিনের কর্মসূচি`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ভাবশীর্ষ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

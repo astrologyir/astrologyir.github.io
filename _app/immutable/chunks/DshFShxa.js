@@ -1,0 +1,1 @@
+import"./Buj5riKn.js";var e=()=>`Browser-native ephemeris, natal charts and prayer times`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

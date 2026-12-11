@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`pengaturan tak tersimpan di browser ini; berlaku hingga halaman ditutup`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`Nafasi zinazokadiriwa (kifurushi cha nje ya mtandao kinasubiri)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

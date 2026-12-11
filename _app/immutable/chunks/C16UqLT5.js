@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Эфемериды, натальная карта и время намаза в вашем браузере`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

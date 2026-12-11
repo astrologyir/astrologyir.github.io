@@ -1,0 +1,1 @@
+import"./BAkHldoj.js";var e=()=>`Ìrun máa ń kọjú sí Kaaba nígbà gbogbo. Ìtọ́sọ́nà àwọn ojúbọ wà fún ziyara láti ọ̀nà jíjìn.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Fi ìtọ́sọ́nà àwọn ojúbọ hàn`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

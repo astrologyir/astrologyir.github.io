@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Vị trí gần đúng (gói ngoại tuyến đang chờ xử lý)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

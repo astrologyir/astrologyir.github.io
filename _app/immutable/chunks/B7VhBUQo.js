@@ -1,0 +1,1 @@
+import"./CXcK6_sO.js";var e=()=>`بارگیری رونوشت`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`نمایه‌ها تنها در همین مرورگر می‌مانند. گاه‌به‌گاه رونوشتی بردارید تا از دست نروند.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`اکنون نه`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

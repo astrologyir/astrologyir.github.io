@@ -1,0 +1,1 @@
+import"./BhqFTHCI.js";var e=()=>`Namaz se uvijek klanja prema Kabi. Smjerovi svetišta služe za zijaret iz daljine.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Prikaži smjer svetišta`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

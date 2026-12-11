@@ -1,0 +1,1 @@
+import"./CAXOmfJs.js";var e=()=>`پروفایلونه`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

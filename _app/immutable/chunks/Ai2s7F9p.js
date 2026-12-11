@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`Gündelik astrologiýa efemeri brauzeriňizde hasaplanýar: planetanyň pozisiýalary, mertebesi almanak, Aý fazalary, elbetde boş döwürler, Gün tutulmagy we asman wakalary.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Gündelik efemerida: planetalar we Aý fazalary`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

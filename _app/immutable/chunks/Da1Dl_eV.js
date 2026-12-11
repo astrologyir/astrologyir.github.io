@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`cài đặt sẽ không tồn tại trong trình duyệt này; chúng tồn tại cho đến khi bạn đóng trang`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

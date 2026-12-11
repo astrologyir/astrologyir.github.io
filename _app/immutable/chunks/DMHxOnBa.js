@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`फ़ारसी ज्योतिष और खगोल विज्ञान पर लंबा-चौड़ा लेख।`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

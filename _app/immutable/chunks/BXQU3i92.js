@@ -1,0 +1,1 @@
+import"./BSpVNgBv.js";var e=()=>`dib`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

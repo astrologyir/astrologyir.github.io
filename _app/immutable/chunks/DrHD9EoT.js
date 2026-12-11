@@ -1,0 +1,1 @@
+import"./CXtug4VS.js";var e=()=>`روزانہ ایفیمیریس`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

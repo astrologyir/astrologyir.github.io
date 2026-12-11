@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`A4 çap vərəqi + tam hesablama dəqiqliyi ilə CSV ixracı`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Günəş bucaqları ilə istənilən şəhər və konvensiya üçün müsəlman namaz vaxtları — cihazınızda hesablanır.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

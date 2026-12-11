@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`Gündelik efemeris`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

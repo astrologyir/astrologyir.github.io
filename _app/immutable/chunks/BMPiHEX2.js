@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`每日星历`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

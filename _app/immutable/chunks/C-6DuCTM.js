@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`Swala daima huelekea Kaaba. Mielekeo ya makaburi ni kwa ajili ya ziara ukiwa mbali.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Onyesha mwelekeo wa makaburi matakatifu`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

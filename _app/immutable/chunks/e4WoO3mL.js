@@ -1,0 +1,1 @@
+import"./BhqFTHCI.js";var e=()=>`Efemeride, natalne karte i vremena namaza u vašem pregledniku`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./Buj5riKn.js";var e=()=>`settings won't persist in this browser; they live until you close the page`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`Artikull i gjatë mbi astrologjinë dhe astronominë persiane.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

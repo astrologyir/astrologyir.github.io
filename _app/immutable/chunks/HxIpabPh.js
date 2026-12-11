@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`浏览器内的星历表、本命盘与礼拜时间`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

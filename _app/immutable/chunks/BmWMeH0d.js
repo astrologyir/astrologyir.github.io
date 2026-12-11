@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`Folha de impressão A4 + exportação CSV com total fidelidade de cálculo`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Horários de oração muçulmanos para qualquer cidade e convenção, com ângulos solares - calculados no seu dispositivo.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

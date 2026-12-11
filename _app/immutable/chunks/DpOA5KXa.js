@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`대략적인 위치(오프라인 팩 보류 중)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

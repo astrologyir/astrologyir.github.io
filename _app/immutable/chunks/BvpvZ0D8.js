@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Айдың бостығы + алдағы аспектілер`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Есептеу`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`шың`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`белгісі`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

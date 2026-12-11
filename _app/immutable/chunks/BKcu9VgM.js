@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`Sinastria`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

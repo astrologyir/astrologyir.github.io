@@ -1,0 +1,1 @@
+import"./BSpVNgBv.js";var e=()=>`Maqaallo ku saabsan taariikhda xiddigiska Faaris iyo xiddigiska, oo ku qoran lix luqadood.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

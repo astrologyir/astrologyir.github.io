@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`Foglio di stampa A4 + esportazione CSV con piena fedeltà di calcolo`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tempi di preghiera musulmani per qualsiasi città e convenzione, con angoli solari, calcolati sul tuo dispositivo.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

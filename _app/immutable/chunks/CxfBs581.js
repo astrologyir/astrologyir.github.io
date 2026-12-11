@@ -1,0 +1,1 @@
+import"./l-xQDKY2.js";var e=()=>`போக்குவரத்து இரட்டிப்பு`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

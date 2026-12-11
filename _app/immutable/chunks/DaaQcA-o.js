@@ -1,0 +1,1 @@
+import"./D-crIf_6.js";var e=()=>`sazlamalar bu brauzerde dowam etmez; sahypany ýapýançaňyz ýaşaýarlar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

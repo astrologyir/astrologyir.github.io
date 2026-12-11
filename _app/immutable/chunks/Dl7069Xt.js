@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`设置不会在此浏览器中保留；它们会一直存在，直到您关闭页面为止`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

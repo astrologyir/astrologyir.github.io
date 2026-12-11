@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`بیک اپ ڈاؤن لوڈ کریں`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`آپ کے پروفائل صرف اسی براؤزر میں ہیں۔ کبھی کبھار بیک اپ ڈاؤن لوڈ کر لیں تاکہ یہ کبھی ضائع نہ ہوں۔`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ابھی نہیں`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

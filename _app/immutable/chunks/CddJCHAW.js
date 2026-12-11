@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Các bài viết về lịch sử chiêm tinh và thiên văn học Ba Tư, bằng sáu thứ tiếng.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

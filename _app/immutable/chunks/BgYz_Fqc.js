@@ -1,0 +1,1 @@
+import"./BSBqf3fY.js";var e=()=>`来月`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`前月`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

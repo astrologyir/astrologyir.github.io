@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`Ephemeris i padisponueshëm - do të provohet sërish.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Pozicionet planetare`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Dielli dhe Hëna`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

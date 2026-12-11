@@ -1,0 +1,1 @@
+import"./BSBqf3fY.js";var e=()=>`ペルシャ占星術と天文学の歴史に関する記事を 6 か国語で掲載。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./CXcK6_sO.js";var e=()=>`جهت قبله`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

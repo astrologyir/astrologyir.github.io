@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`चंद्र शून्य-अर्थात + आगामी पैलू`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`गणना करा`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`कुप`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`चिन्ह`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

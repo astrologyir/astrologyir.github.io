@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`পরের মাস`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`আগের মাস`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

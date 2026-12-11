@@ -1,0 +1,1 @@
+import"./CxCN2aSJ.js";var e=()=>`Usafiri mara mbili`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

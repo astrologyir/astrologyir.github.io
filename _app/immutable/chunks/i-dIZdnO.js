@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`Sauke ajiya`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Bayanan martabarka suna cikin wannan burauza kawai. Ka sauke ajiya lokaci zuwa lokaci don kada su ɓace.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Ba yanzu ba`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`백업 내려받기`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`프로필은 이 브라우저에만 저장됩니다. 잃어버리지 않도록 가끔 백업을 내려받으세요.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`나중에`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

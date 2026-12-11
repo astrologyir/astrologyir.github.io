@@ -1,0 +1,1 @@
+import"./BhqFTHCI.js";var e=()=>`Članci o istoriji perzijske astrologije i astronomije, na šest jezika.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

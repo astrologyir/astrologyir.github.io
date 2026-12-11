@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`Ephemeris astroloji ñalnde kala hiisaama e nder navigateur maa : nokkuuji tagopeeje, almanak ndimaagu, fasaaji Lewru, sahaaji ɗi ngalaa laawol, lewru e kewuuji asamaan.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Efemeris ñalnde kala: koode e fasaaji Lewru`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`سیناسٹری`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

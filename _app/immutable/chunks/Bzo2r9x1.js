@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`oy kuni`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Oy manzili`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

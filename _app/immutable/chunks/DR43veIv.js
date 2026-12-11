@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Məkan mövcud deyil — şəhər seçin`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Mənim yerimdən istifadə edin`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

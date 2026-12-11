@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Muat turun sandaran`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Profil anda hanya ada dalam pelayar ini. Muat turun sandaran sekali-sekala supaya ia tidak hilang.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Bukan sekarang`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

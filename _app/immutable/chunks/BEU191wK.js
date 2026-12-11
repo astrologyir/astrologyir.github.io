@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`نماز هميشه ڪعبي ڏانهن آهي. درگاهن جو رخ پري کان زيارت لاءِ آهي.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`درگاهن جو رخ ڏيکاريو`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

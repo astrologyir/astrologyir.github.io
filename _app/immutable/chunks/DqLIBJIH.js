@@ -1,0 +1,1 @@
+import"./CXtug4VS.js";var e=()=>`نماز ہمیشہ کعبے ول اے۔ روضیاں دی سمت دوروں زیارت لئی اے۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`روضیاں دی سمت وکھاؤ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

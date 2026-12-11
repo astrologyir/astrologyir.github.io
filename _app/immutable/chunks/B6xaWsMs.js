@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Ehtiyat nüsxəni endir`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Profilləriniz yalnız bu brauzerdədir. Heç vaxt itməsinlər deyə arabir ehtiyat nüsxə endirin.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`İndi yox`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

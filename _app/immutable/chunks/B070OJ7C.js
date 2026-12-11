@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Моҳи беҷараён + ҷанбаҳои наздик`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Ҳисоб кардан`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`қулла`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`бурҷ`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Salat selalu menghadap Ka’bah. Arah makam untuk ziarah dari jauh.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tampilkan arah makam suci`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

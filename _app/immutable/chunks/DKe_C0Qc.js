@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Efemeris, carta kelahiran dan waktu solat terus dalam pelayar anda`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

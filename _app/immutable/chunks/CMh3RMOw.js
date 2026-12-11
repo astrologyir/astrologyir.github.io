@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Les réglages ne persistent pas dans ce navigateur ; ils vivent jusqu'à la fermeture`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

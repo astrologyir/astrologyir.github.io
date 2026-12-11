@@ -1,0 +1,1 @@
+import"./CXcK6_sO.js";var e=()=>`زیک آماده نشد — دوباره تلاش می‌شود.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`جایگاه اباختران`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`مهر و ماه`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

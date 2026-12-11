@@ -1,0 +1,1 @@
+import"./Buj5riKn.js";var e=()=>`Moon void-of-course + upcoming aspects`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Calculate`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cusp`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`sign`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

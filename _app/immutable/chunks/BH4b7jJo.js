@@ -1,0 +1,1 @@
+import"./BAkHldoj.js";var e=()=>`Iwe atẹjade A4 + okeere CSV pẹlu iṣootọ iṣiro kikun`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Awọn akoko irun Musulumi fun eyikeyi ilu ati apejọ, pẹlu awọn igun oorun - ṣe iṣiro lori ẹrọ rẹ.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

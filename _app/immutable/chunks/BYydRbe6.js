@@ -1,0 +1,1 @@
+import"./BAkHldoj.js";var e=()=>`Ephemeris ko si — yoo tun gbiyanju.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Planetary awọn ipo`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Oorun ati Oṣupa`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

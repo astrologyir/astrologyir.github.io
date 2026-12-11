@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`每日占星星历在您的浏览器中计算：行星位置、庙旺年历、月相、空期、日食和天空事件。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`每日占星星历：行星位置、月相、日食与月食`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

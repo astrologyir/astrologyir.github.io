@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`예배는 항상 카바를 향합니다. 성묘 방향은 멀리서 하는 참배(지야라)를 위한 것입니다.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`성묘 방향 표시`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

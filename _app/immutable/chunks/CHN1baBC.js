@@ -1,0 +1,1 @@
+import"./CPkNPS4C.js";var e=()=>`पंचांग अनुपलब्ध - पुनः प्रयास करेंगे।`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ग्रहों की स्थिति`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`सूर्य और चंद्रमा`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

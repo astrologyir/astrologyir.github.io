@@ -1,0 +1,1 @@
+import"./B486M1zN.js";var e=()=>`Void-of-Course-Mond + kommende Aspekte`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Berechnen`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Spitze`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Zeichen`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

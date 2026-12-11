@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`Ajandar rana`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Kusan gida`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

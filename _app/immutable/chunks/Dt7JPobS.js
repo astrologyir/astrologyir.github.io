@@ -1,0 +1,1 @@
+import"./BSpVNgBv.js";var e=()=>`Dayax madhan-dabcan + dhinacyo soo socda`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Xisaabi`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cufan`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`saxiix`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

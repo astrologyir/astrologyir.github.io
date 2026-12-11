@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`위치를 확인할 수 없습니다. 도시를 선택하세요.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`내 위치 사용`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./BhqFTHCI.js";var e=()=>`postavke se neće zadržati u ovom pretraživaču; žive dok ne zatvorite stranicu`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`Natyrisht e zbrazët e hënës + aspektet e ardhshme`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Llogaritni`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`majë`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`shenjë`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

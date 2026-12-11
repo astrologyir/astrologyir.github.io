@@ -1,0 +1,1 @@
+import"./BAkHldoj.js";var e=()=>`Ilọpo meji`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

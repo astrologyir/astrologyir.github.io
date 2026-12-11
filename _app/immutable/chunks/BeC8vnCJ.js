@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`Winndannde juutnde ko faati e ganndal koode e ganndal koode Perse.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

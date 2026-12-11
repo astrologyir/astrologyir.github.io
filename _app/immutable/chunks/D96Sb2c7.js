@@ -1,0 +1,1 @@
+import"./C9-0Jvsw.js";var e=()=>`لن تُحفظ الإعدادات في هذا المتصفح؛ تبقى حتى إغلاق الصفحة`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

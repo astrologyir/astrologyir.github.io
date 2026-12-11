@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Ayın boş olması + gələcək aspektlər`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hesablayın`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`zirvə`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`işarəsi`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

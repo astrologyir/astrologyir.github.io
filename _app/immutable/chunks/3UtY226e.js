@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Tải bản sao lưu`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hồ sơ của bạn chỉ nằm trong trình duyệt này. Thỉnh thoảng hãy tải bản sao lưu để không bao giờ bị mất.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Để sau`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`A4 print sheet + CSV fitarwa tare da cikakken lissafin aminci`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Lokutan addu'o'in musulmi na kowane birni da babban taro, tare da kusurwoyin rana - lissafta akan na'urarka.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

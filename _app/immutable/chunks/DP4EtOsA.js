@@ -1,0 +1,1 @@
+import"./Buj5riKn.js";var e=()=>`Articles on the history of Persian astrology and astronomy, in six languages.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

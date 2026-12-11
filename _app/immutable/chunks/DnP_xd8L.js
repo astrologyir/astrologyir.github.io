@@ -1,0 +1,1 @@
+import"./BSpVNgBv.js";var e=()=>`Ephemeris, jaantusyada dhalashada iyo waqtiyada salaadda ee browser-kaaga`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

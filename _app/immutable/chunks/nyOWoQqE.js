@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Lịch cầu nguyện hàng tháng`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./CFWCOv2F.js";var e=()=>`이 브라우저에서는 설정이 유지되지 않습니다. 당신이 페이지를 닫을 때까지 살아있습니다`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

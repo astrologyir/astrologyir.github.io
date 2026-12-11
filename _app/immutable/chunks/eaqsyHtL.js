@@ -1,0 +1,1 @@
+import"./C9-0Jvsw.js";var e=()=>`تنزيل نسخة احتياطية`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ملفاتك موجودة في هذا المتصفح فقط. نزّل نسخة احتياطية من حين لآخر حتى لا تضيع أبدًا.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ليس الآن`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

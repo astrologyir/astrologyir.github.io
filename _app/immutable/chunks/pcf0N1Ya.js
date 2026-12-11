@@ -1,0 +1,1 @@
+import"./CTUqV4kx.js";var e=()=>`Efemérides, mapas natais e horários de oração no seu navegador`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

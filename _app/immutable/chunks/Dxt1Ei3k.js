@@ -1,0 +1,1 @@
+import"./BAkHldoj.js";var e=()=>`Awọn nkan lori itan-akọọlẹ ti irawọ Persia ati imọ-jinlẹ, ni awọn ede mẹfa.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

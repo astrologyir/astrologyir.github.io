@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Fars astrologiyası və astronomiya tarixinə dair altı dildə məqalələr.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

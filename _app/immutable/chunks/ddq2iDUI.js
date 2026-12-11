@@ -1,0 +1,1 @@
+import"./_6vJZUUd.js";var e=()=>`Tam hesap hassasiyetiyle A4 baskı sayfası + CSV dışa aktarma`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Her şehir ve ekol için güneş açılarıyla namaz vakitleri — cihazınızda hesaplanır.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

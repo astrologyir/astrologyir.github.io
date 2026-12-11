@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`Namoz doim Kaʼbaga qarab oʻqiladi. Ziyoratgoh yoʻnalishlari uzoqdan ziyorat uchun.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Ziyoratgohlar yoʻnalishini koʻrsatish`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

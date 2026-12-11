@@ -1,0 +1,1 @@
+import"./BSpVNgBv.js";var e=()=>`Salaaddu had iyo jeer waxay u jeeddaa Kacbada. Jihada barxaduhu waa siyaaro meel fog laga sameeyo.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Muuji jihada barxadaha`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`вакыт билгесез`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

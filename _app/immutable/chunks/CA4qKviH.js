@@ -1,0 +1,1 @@
+import"./DleldQRa.js";var e=()=>`Bulan kosong-tentunya + aspek yang akan datang`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Kira`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`cusp`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`tanda`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

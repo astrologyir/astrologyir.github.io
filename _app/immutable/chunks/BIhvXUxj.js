@@ -1,0 +1,1 @@
+import"./D9KwMhFq.js";var e=()=>`下载备份`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`你的档案只保存在此浏览器中。请不时下载备份，以免丢失。`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`暂不`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

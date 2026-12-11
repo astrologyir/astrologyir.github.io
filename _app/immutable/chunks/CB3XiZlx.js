@@ -1,0 +1,1 @@
+import"./DEQozgfP.js";var e=()=>`cilësimet nuk do të vazhdojnë në këtë shfletues; ata jetojnë derisa të mbyllni faqen`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

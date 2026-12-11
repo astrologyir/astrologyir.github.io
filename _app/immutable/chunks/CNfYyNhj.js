@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`ফারসি জ্যোতিষশাস্ত্র ও জ্যোতির্বিজ্ঞান নিয়ে দীর্ঘ প্রবন্ধ।`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

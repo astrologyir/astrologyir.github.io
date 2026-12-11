@@ -1,0 +1,1 @@
+import"./BIztnvL_.js";var e=()=>`sozlamalar bu brauzerda saqlanmaydi; sahifa yopilgunga amal qiladi`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

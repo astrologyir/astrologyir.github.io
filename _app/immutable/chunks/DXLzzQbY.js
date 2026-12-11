@@ -1,0 +1,1 @@
+import"./l-xQDKY2.js";var e=()=>`உங்கள் உலாவியில் கணக்கிடுகிறது…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

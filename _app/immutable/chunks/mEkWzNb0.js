@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`چنڊ وائڊ آف ڪورس + ايندڙ پہلو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`حساب ڪر`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ڪپ`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`نشاني`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

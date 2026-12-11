@@ -1,0 +1,1 @@
+import"./BYrGuXn4.js";var e=()=>`lokacin da ba a sani ba`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

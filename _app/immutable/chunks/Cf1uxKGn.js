@@ -1,0 +1,1 @@
+import"./CAXOmfJs.js";var e=()=>`کلکه نشته — بیا هڅه کیږي.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`د سیارو موقعیت`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`لمر او سپوږمۍ`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

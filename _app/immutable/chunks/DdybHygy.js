@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Lễ nguyện luôn hướng về Kaaba. Hướng các đền thánh dùng cho việc viếng thăm (ziyarat) từ xa.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hiển thị hướng các đền thánh`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

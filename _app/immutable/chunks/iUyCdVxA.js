@@ -1,0 +1,1 @@
+import"./ClP_fBf1.js";var e=()=>`Ajenda ñalawma`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Cusps suudu`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

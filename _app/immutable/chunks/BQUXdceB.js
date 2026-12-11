@@ -1,0 +1,1 @@
+import"./DZgc2Be-.js";var e=()=>`Григориан`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Хижри`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Джалали`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

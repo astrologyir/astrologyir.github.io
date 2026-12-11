@@ -1,0 +1,1 @@
+import"./BmJNLzIb.js";var e=()=>`Ephemeris نى ئىشلەتكىلى بولمايدۇ - قايتا سىنايدۇ.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`سەييارە ئورۇن`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`قۇياش ۋە ئاي`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

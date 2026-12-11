@@ -1,0 +1,1 @@
+import"./DdpsLWMJ.js";var e=()=>`Lịch thiên văn không có sẵn — sẽ thử lại.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`vị trí hành tinh`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Mặt trời và mặt trăng`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./BmJNLzIb.js";var e=()=>`زاپاس نۇسخا چۈشۈرۈش`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ئارخىپلىرىڭىز پەقەت مۇشۇ توركۆرگۈدە. ھەرگىز يوقالماسلىقى ئۈچۈن ئارىلاپ زاپاس نۇسخا چۈشۈرۈۋېلىڭ.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ھازىر ئەمەس`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./CDCowZ1O.js";var e=()=>`আপনার ব্রাউজারে এফিমেরিস, জন্মছক ও নামাজের সময়`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

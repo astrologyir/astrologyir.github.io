@@ -1,0 +1,1 @@
+import"./BAkHldoj.js";var e=()=>`eto ko ni duro ninu ẹrọ aṣawakiri yii; wọn n gbe titi iwọ o fi pa oju-iwe naa`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./K1_hvORT.js";var e=()=>`افیمریس دستیاب نہیں — دوبارہ کوشش ہوگی۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`سیارات کے ارکان`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`سورج اور چاند`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

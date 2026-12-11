@@ -1,0 +1,1 @@
+import"./BSBqf3fY.js";var e=()=>`毎月の礼拜時刻割`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./Buj5riKn.js";var e=()=>`Ephemeris unavailable — will retry.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Planetary positions`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Sun and Moon`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};
