@@ -1,0 +1,1 @@
+import"./C8u7k4mm.js";var e=()=>`كۈن تەرتىپى`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`House cusps`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`كۈن چىققاندا ئاسمان`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`ئاي`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

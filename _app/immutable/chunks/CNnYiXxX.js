@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`페르시아 점성술에 대하여`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

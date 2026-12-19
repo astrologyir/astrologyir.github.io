@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`அடுத்த நாள்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`முந்தைய நாள்`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`இன்று`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

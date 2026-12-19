@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=()=>`Weli waxba ma kaydsan. Buuxi foom oo taabo Save si aad u ilaaliso qof ama dhacdo.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Profile-yada waxay ku sii jiraan browser-kan`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

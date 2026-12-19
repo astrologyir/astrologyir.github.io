@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=()=>`আকাশে কাজ করা হচ্ছে...`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`আনুমানিক (অফলাইন প্যাক আসছে)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

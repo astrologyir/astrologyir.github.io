@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=()=>`Bu kriterler yalnızca bu konum için hesaplanmıştır. Resmi veya dini merciler farklı bir kriteri ya da rüyeti esas alabilir. Bunlar dini hüküm değil, astronomik tahminlerdir.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`中转双人间`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

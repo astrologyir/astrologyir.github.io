@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=()=>`Ayanamsha`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Habka guriga`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

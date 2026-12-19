@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Làm việc trên bầu trời…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`gần đúng (gói ngoại tuyến đang chờ xử lý)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

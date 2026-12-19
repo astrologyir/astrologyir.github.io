@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`تصویر محفوظ کریں`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

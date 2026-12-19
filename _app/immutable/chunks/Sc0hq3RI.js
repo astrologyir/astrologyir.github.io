@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`जन्मस्थान`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`मी जिथे आहे`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

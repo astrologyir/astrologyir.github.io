@@ -1,0 +1,1 @@
+import"./C8u7k4mm.js";var e=()=>`تېخنىكىلىق تەپسىلاتلار`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`今晚的天空`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`设置不会在此浏览器中保留；它们会一直存在，直到您关闭页面为止`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

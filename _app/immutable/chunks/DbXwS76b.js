@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`governante do dia`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`hora planetária`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`dia lunar`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Mansão da lua`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

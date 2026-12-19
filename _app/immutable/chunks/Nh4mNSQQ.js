@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`لومړی ماښام هر معیار د لیدونکي لمر وړاندوینه کوي؛ د قمري میاشت بله ورځ پیل کیږي.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`په څلورو بجو نه`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`د قمري میاشت په ${e?.place} کې پیل کیږي`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

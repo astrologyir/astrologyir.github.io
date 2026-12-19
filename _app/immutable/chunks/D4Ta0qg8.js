@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`하늘을 운동하다…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`대략적인 수치(오프라인 팩 보류 중)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

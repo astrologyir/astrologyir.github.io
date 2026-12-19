@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Chọn một ngày`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Năm tới`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Năm trước`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Ngày`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`초승달 가시성`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

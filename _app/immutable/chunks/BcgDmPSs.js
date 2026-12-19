@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=()=>`Tarayıcınızda efemeris, doğum haritası ve namaz vakitleri`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

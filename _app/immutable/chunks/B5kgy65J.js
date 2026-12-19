@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`تخمیني حساب — د پرمخ لپاره تایید کړئ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`حساب کړئ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`څخه`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

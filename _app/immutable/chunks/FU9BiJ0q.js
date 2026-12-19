@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=e=>`दोहरा चार्ट - ${e?.a} जन्मजात शरीर, ${e?.b} ${e?.outer} शरीर, ${e?.c} परस्पर पहलू`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

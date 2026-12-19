@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Урыны мөмкин түгел - шәһәр сайлагыз`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Минем урынымны кулланыгыз`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`эзләү`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

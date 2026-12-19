@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Çap et / PDF`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

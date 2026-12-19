@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=e=>`gráfico duplo — ${e?.a} corpos natais, ${e?.b} ${e?.outer} corpos, ${e?.c} aspectos cruzados`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

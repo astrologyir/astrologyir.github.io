@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`ڏينهن جو حڪمران`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`سيارو ڪلاڪ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`قمري ڏينهن`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`چنڊ جي حويلي`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

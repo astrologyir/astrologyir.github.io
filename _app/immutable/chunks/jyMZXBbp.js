@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Tăng dần`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Thiên đỉnh (MC)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`nhà ở`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

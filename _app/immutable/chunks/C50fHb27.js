@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=()=>`Fars astrolojisi ve astronomisi üzerine uzun makale.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

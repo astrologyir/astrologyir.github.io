@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=()=>`চন্দ্রোদয়`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`চন্দ্রাস্ত`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

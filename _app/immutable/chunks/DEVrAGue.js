@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=e=>`carta berganda — ${e?.a} badan kelahiran, ${e?.b} ${e?.outer} badan, ${e?.c} aspek silang`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

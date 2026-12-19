@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`Vendndodhja nuk disponohet - zgjidhni një qytet`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Përdor vendndodhjen time`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`kërkimi`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

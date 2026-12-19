@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Ƙididdigar ƙididdiga - tabbatar da ci gaba`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Yi lissafi`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Daga`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

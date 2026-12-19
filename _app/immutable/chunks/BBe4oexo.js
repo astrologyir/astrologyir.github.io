@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=e=>`jaantus labajibbaaran - ${e?.a} jirka dhallaanka, ${e?.b} ${e?.outer} jir, ${e?.c} dhinacyada isdhaafsan`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

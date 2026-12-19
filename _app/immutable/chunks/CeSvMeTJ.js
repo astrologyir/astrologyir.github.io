@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`まだ何も保存されていません。人物またはイベントを保存するには、フォームに記入して [保存] を押します。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`プロファイルはこのブラウザ内に残ります。`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

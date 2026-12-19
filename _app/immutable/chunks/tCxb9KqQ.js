@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`Još ništa nije sačuvano. Popunite obrazac i pritisnite Sačuvaj da zadržite osobu ili događaj.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Profili ostaju u ovom pretraživaču.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

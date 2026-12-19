@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=()=>`تہاڈے براؤزر وچ جنتری، جنم کنڈلی تے نماز دے ویلے`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

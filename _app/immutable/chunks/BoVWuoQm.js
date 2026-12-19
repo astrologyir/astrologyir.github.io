@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`நாள் நிகழ்ச்சி நிரல்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ஹவுஸ் கப்ஸ்`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`சூரிய உதயத்தில் வானம்`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`சந்திரன்`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

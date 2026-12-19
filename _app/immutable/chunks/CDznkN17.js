@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=()=>`দিনের কর্মসূচি`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ভাবশীর্ষ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`সূর্যোদয়ে আকাশ`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`চাঁদ`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

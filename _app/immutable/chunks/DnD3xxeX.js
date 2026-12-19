@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Ungefähre Berechnung — bitte bestätigen`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Berechnen`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Von`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

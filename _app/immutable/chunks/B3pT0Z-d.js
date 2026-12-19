@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Natal diagramma`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

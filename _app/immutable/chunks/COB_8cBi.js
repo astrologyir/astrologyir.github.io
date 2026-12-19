@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Təxmini mövqelər (oflayn paket gözlənilir)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

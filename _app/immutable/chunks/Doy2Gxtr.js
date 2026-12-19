@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Travailler le ciel…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`approximatif (paquet hors ligne à venir)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

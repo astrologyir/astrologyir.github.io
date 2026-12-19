@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Über persische Astrologie`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

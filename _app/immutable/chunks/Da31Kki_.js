@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`مقالې`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

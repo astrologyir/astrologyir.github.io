@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Distributore`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Firdaria`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`casa ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Signore della sfera`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

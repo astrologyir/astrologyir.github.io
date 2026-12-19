@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=()=>`اج دی رات دا آسمان`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ترتیبات اس براؤزر چ برقرار نئیں رہن گیاں; اوہ اودوں تک رہندے نیں جدوں تک تسی صفحہ بند نئیں کردے`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`上升点`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`天顶`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`房子`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

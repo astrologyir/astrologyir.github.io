@@ -1,0 +1,1 @@
+var e=Object.freeze({TRUE:`True Node`,MEAN:`Mean Node`});function t(t){return t===`mean`?e.MEAN:e.TRUE}var n=Object.freeze({SIGN_IN:`sign in`,DEG_IN:`deg in`,DEG_OUT:`deg out`,SIGN_OUT:`sign out`});export{e as n,t as r,n as t};

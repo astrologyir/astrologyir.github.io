@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`Jaaynde`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Firdaariya`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`suudu ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Joomiraawo orb`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

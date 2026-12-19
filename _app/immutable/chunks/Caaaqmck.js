@@ -1,0 +1,1 @@
+import"./DYMLw-Bc.js";var e=()=>`آسمان امشب`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`سامان‌دهی در این مرورگر پایدار نمی‌ماند؛ تا بستن برگه می‌ماند`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

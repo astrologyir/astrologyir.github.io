@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=()=>`Yükselen`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Gökyüzü Ortası`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ev`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

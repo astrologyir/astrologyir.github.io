@@ -1,0 +1,1 @@
+import"./C7fZJozQ.js";var e=()=>`آسمان امشب`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`تنظیمات در این مرورگر ذخیره نمی‌شوند و با بستن صفحه بازنشانی خواهند شد.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

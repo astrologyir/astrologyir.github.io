@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`ditën e nesërme`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ditë më parë`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`sot`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

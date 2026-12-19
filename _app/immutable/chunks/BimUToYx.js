@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`Tonight's sky`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`dottaaɗe ɗee njokkataa e ndee feerorde; ɓe nguuri haa udduɗaa hello ngoo`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

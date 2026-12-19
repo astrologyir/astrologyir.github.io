@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Sene saýlaň`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Geljek ýyl`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Öňki ýyl`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Sene`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

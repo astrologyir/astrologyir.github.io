@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`Još nema sačuvanih profila. Kartu izračunatu ovdje možete sačuvati iz liste profila.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

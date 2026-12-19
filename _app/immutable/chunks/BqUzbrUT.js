@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`Kalendari i hënës`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

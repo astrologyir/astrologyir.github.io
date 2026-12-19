@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Agenda della giornata`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Cuspidi della casa`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Cielo all'alba`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Luna`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

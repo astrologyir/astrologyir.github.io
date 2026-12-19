@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`일 눈금자`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`행성의 시간`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`음력의 날`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`문 맨션`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

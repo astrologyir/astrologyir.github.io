@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Hələ saxlanmış profil yoxdur. Burada hesablanan xəritəni profil siyahısından saxlamaq olar.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

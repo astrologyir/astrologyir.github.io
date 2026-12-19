@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Il cielo di stasera`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`le impostazioni non persisteranno in questo browser; vivono finché non chiudi la pagina`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

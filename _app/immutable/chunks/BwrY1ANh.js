@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=()=>`এখনও কিছু সংরক্ষিত নেই। ফর্ম পূরণ করে «সংরক্ষণ» চাপুন, তাহলে কোনো ব্যক্তি বা ঘটনা রাখা যাবে।`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`প্রোফাইল শুধু এই ব্রাউজারেই থাকে।`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Hali saqlangan profil yoʻq. Bu yerda hisoblangan xaritani profillar roʻyxatidan saqlash mumkin.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

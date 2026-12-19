@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Местоположение недоступно — выберите город`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Использовать моё местоположение`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`поиск`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

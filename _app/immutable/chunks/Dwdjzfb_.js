@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Visibilité du croissant`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

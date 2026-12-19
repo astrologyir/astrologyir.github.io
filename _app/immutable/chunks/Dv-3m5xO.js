@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`चढत्या`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`दशम भाव (मध्य आकाश)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`घर`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

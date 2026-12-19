@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Tempat lahir`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tempat saya berada`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./D3z-iF7c.js";var e=e=>`double chart — ${e?.a} natal bodies, ${e?.b} ${e?.outer} bodies, ${e?.c} cross aspects`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

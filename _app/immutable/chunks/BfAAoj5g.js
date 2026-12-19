@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Биринчи кечинде ар бир критерий көрүнгөн жарым айды болжолдойт; ай айы кийинки күнү башталат.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Төрт кечинде эмес`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`Айдын башталышы ${e?.place}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`तुमच्या ब्राउझरमध्ये संगणन करत आहे...`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

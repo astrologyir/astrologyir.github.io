@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`Godišnja doba`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

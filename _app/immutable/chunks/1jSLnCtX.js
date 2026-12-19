@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Bu meyarlar yalnız bu məkan üçün hesablanıb. Rəsmi və ya dini qurumlar fərqli meyar və ya müşahidəni qəbul edə bilər. Bunlar dini hökm deyil, astronomik proqnozlardır.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

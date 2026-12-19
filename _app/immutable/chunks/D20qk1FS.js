@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Diese Kriterien gelten nur für diesen Standort. Offizielle oder religiöse Autoritäten können sich an anderen Kriterien oder bestätigten Sichtungen orientieren. Dabei handelt es sich um astronomische Vorhersagen, nicht um religiöse Entscheidungen.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

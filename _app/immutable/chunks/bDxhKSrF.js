@@ -1,0 +1,1 @@
+import"./Ct96Azb0.js";var e=()=>`ئاسێندەنت`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ناوەڕاستی ئاسمان`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`خانوو`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=e=>`thème double — ${e?.a} corps nataux, ${e?.b} corps ${e?.outer}, ${e?.c} aspects croisés`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

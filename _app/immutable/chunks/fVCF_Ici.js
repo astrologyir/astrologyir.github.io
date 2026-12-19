@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`sundimtar i ditës`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`orë planetare`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ditë hënore`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Rezidenca e Hënës`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

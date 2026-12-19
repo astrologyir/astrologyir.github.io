@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`día siguiente`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`día anterior`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`hoy`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

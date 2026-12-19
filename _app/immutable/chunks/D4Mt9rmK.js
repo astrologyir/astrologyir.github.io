@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Agenda du jour`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Cuspides`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Ciel au lever du soleil`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Lune`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

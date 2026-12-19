@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=e=>`ٻه چارٽ - ${e?.a} پيدائشي جسم، ${e?.b} ${e?.outer} جسم، ${e?.c} پار پاسا`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

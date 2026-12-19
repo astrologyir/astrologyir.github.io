@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=()=>`অবস্থান নেই — শহর বেছে নিন`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`আমার অবস্থান ব্যবহার করুন`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`খুঁজুন`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

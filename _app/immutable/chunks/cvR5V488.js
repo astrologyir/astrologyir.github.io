@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`ابھی تک کچھ محفوظ نہیں۔ فارم بھریں اور «محفوظ کریں» دبائیں تاکہ کوئی شخص یا واقعہ محفوظ رہے۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`پروفائلز صرف اسی براؤزر میں رہتے ہیں۔`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

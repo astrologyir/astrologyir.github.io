@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`Llogaritja e përafërt — konfirmoni për të vazhduar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Llogaritni`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Nga`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

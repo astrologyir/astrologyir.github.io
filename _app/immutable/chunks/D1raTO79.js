@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=e=>`dvostruki grafikon — ${e?.a} natalna tijela, ${e?.b} ${e?.outer} tijela, ${e?.c} unakrsni aspekti`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

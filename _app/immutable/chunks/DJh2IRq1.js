@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=e=>`Doppelhoroskop — ${e?.a} Geburtskörper, ${e?.b} ${e?.outer}-Körper, ${e?.c} Cross-Aspekte`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`翌日`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`前日`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`今日`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

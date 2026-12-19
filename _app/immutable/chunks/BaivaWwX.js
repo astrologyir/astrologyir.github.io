@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`د سپوږمۍ خاته`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`د سپوږمۍ پرېوته`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

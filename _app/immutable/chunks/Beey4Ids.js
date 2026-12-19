@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`चंद्रोदय`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`चंद्रास्त`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

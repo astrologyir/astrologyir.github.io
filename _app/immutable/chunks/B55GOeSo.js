@@ -1,0 +1,1 @@
+import{n as e}from"./z4f69Zdv.js";var t=new Map;async function n(n,r){if(typeof n!=`number`||!Number.isInteger(n)||n<=0)return null;let i=`${r}:${n}`,a=t.get(i);if(a!==void 0)return a;try{let a=await e.cityById(n,{locale:r}),o=typeof a?.name==`string`&&a.name&&!a.name.startsWith(`#`)?a.name:null;return o&&t.set(i,o),o}catch{return null}}export{n as t};

@@ -1,0 +1,1 @@
+import"./DYMLw-Bc.js";var e=()=>`جان‌بختار`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`فردار`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`خانهٔ ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`خداوند دور`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

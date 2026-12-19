@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=()=>`সিনাস্ট্রি`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

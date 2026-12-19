@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`Večerašnje nebo`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`postavke se neće zadržati u ovom pretraživaču; žive dok ne zatvorite stranicu`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Айдын чыгышы`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Айдын батышы`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`关于波斯占星术`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

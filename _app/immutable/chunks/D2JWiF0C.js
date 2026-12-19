@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`Kopirano.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Kopiraj link`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

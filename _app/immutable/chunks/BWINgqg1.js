@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`د فارس ستورپوهنې او فلکیاتو په اړه اوږده مقاله.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=e=>`ڈبل چارٹ — ${e?.a} پیدائشی اجرام، ${e?.b} ${e?.outer} اجرام، ${e?.c} متقابل نظرات`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

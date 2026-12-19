@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`sljedećeg dana`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`prethodnog dana`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`danas`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

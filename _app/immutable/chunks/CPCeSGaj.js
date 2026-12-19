@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Aucun profil enregistré. Un thème calculé ici peut être enregistré depuis la liste des profils.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

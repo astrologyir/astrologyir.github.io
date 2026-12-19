@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Транзит икеләтә`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

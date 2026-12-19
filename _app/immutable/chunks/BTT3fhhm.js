@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=e=>`ikiqat qrafik — ${e?.a} doğuş cisimləri, ${e?.b} ${e?.outer} bədənlər, ${e?.c} çarpaz aspektlər`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

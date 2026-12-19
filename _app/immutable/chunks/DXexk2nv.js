@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`アセンダント`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`MC（天頂）`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`家`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

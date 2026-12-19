@@ -1,0 +1,1 @@
+import"./C8u7k4mm.js";var e=()=>`ئاسماننى ئىشلەش…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`تەخمىنىي (تورسىز بولاق ساقلىنىۋاتىدۇ)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

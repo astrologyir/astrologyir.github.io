@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Den Himmel erarbeiten…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ungefähr (Offline-Paket folgt)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

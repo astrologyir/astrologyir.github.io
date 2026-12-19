@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`Zgjidhni një datë`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Vitin e ardhshëm`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Vitin e kaluar`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Data`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

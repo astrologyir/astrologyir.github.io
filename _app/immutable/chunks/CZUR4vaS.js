@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Tính toán gần đúng - xác nhận để tiếp tục`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tính toán`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Từ`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

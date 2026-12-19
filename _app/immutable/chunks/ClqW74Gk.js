@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`出生地`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`現在地`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

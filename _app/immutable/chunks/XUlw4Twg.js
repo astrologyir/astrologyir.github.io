@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Noch keine gespeicherten Profile. Ein hier berechnetes Horoskop lässt sich über die Profilliste speichern.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

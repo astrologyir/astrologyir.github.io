@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Calcolo approssimativo: confermare per procedere`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Calcola`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Da`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

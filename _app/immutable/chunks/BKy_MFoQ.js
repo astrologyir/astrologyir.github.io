@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`이미지 저장`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

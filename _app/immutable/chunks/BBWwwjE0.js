@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`Aún no hay perfiles guardados. Una carta calculada aquí se puede guardar desde la lista de perfiles.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

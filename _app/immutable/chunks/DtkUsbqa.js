@@ -1,0 +1,1 @@
+import"./Ct96Azb0.js";var e=()=>`کارنامەی ڕۆژ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`کۆسپەکانی ماڵ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ئاسمان لە کاتی خۆرهەڵاتندا`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`مانگ`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./BzGfyB_t.js";var e=()=>`Aṣalẹ akọkọ kọọkan ami iyasọtọ sọ asọtẹlẹ agbejade ti o han; osu oṣupa bẹrẹ ni ijọ keji.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Ko laarin mẹrin aṣalẹ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`Oṣu oṣupa bẹrẹ ni ${e?.place}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./CZ6cKtYo.js";var e=()=>`Bado hakuna wasifu uliohifadhiwa. Chati iliyokokotolewa hapa inaweza kuhifadhiwa kutoka orodha ya wasifu.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

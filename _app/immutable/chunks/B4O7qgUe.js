@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`时间领主`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

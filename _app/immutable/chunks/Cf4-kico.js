@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Ай календаре`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

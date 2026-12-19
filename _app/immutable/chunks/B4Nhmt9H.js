@@ -1,0 +1,1 @@
+import{s as e}from"./C_GJ5hA6.js";var t={name:`Tehran`,lat:35.6944,lon:51.4215,tz:`Asia/Tehran`},n={name:`Isfahan`,lat:32.6546,lon:51.668,tz:`Asia/Tehran`};function r(t){return{date:``,name:e(t),lat:t.lat,lon:t.lon,cityId:t.id>0?t.id:null,dem:t.id>0?t.dem??null:null,alt:t.id>0?t.dem??0:0,tz:t.tz??null}}var i=`2025-03-21`,a=`1990-05-20`;export{r as a,t as i,a as n,n as r,i as t};

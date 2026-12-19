@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`アヤナムシャ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ハウスシステム`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

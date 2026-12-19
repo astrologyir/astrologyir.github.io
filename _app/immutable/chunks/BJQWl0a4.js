@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`ホーム`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

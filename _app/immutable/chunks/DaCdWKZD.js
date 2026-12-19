@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Le ciel de ce soir`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Les réglages ne persistent pas dans ce navigateur ; ils vivent jusqu'à la fermeture`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

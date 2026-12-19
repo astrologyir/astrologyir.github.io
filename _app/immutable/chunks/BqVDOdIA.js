@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`Ashendent`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Mesi i Qiellit`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`shtëpi`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

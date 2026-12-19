@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`Estos criterios se aplican solo a esta ubicación. Las autoridades oficiales o religiosas pueden seguir otros criterios o avistamientos confirmados. Son predicciones astronómicas, no dictámenes religiosos.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

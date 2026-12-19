@@ -1,0 +1,1 @@
+import"./CZ6cKtYo.js";var e=()=>`Efemeridi, chati za kuzaliwa na nyakati za swala ndani ya kivinjari chako`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

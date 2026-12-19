@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=()=>`Tarih seç`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Sonraki yıl`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Önceki yıl`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Tarih`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

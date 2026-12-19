@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`laamɗo ñalawma`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`waktu tagofeere`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ñalawma lewru`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Mannda lewru`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

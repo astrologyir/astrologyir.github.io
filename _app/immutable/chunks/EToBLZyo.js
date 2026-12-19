@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`de volta`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

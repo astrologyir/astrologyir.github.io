@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`오늘 밤의 하늘`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`이 브라우저에서는 설정이 유지되지 않습니다. 당신이 페이지를 닫을 때까지 살아있습니다`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

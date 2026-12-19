@@ -1,0 +1,1 @@
+import"./CZ6cKtYo.js";var e=e=>`chati mbili — ${e?.a} miili ya asili, ${e?.b} ${e?.outer} miili, ${e?.c} vipengele mtambuka`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

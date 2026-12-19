@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`gün hökümdary`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`planetar sagady`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Aý güni`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Aý köşgi`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

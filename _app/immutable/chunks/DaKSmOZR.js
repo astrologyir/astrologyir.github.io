@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`تېرېدنې`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=e=>`goşa diagramma - ${e?.a} dogabitdi jisimler, ${e?.b} ${e?.outer} jisimler, ${e?.c} kesiş taraplary`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

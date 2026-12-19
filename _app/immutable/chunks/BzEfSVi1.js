@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`ký tên`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`tất nhiên là vô hiệu`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Məkan mövcud deyil — şəhər seçin`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Mənim yerimdən istifadə edin`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`axtarış`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`இடம் கிடைக்கவில்லை - நகரத்தைத் தேர்ந்தெடுக்கவும்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`எனது இருப்பிடத்தைப் பயன்படுத்தவும்`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`தேடல்`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

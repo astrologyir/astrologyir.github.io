@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=()=>`پرنٹ / پی ڈی ایف`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

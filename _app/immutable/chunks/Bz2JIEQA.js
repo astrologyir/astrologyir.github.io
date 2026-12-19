@@ -1,0 +1,1 @@
+import"./BzGfyB_t.js";var e=()=>`Kò sí profaili tí a fipamọ́ síbẹ̀. Àwòrán tí a ṣírò níbí lè jẹ́ fífipamọ́ láti inú àkójọ profaili.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

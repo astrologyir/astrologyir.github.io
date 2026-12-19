@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=()=>`Ajandaha maalinta`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Guryaha qallafsan`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Cirka qorrax ka soo baxa`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Dayax`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

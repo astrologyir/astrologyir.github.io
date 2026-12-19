@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=()=>`Gökyüzünü çalıştırıyoruz…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`yaklaşık (çevrimdışı paket yolda)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

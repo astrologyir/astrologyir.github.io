@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=()=>`Henüz kayıtlı profil yok. Burada hesaplanan bir harita profil listesinden kaydedilebilir.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

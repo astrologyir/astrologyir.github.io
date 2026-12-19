@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Bu ölçegler diňe şu ýere degişlidir. Resmi ýa-da dini guramalar dürli ölçeglere ýa-da tassyklanan görnüşlere eýerip bilerler. Bular dini kararlar däl-de, astronomiki çaklamalar.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

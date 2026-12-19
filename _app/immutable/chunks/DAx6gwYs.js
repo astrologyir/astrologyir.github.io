@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Kriteria ini digunakan untuk lokasi ini sahaja. Pihak berkuasa rasmi atau agama mungkin mengikut kriteria yang berbeza atau penampakan yang disahkan. Ini adalah ramalan astronomi, bukan ketetapan agama.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Tempi di preghiera`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

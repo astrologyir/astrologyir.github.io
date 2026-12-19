@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`尚未保存任何内容。填写表格并按保存以保留人员或事件。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`配置文件保留在此浏览器中。`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

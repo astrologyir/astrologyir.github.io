@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Барномаи рӯз`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Қуллаҳои хонаҳо`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Осмон ҳангоми тулуъ`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Моҳ`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

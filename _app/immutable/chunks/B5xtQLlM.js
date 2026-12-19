@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Təxmini hesablama — davam etmək üçün təsdiqləyin`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hesablayın`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`From`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

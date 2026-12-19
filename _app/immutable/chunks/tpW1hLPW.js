@@ -1,0 +1,1 @@
+import"./C7fZJozQ.js";var e=()=>`امتحان با یک نمونه`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

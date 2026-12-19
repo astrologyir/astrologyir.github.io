@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Biểu đồ sinh`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`已复制。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`复制链接`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

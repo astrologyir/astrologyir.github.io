@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`پہلی شام جب ہر معیار کے مطابق ہلال قابلِ رویت ہو؛ قمری مہینہ اگلے دن شروع ہوتا ہے۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`چار شاموں میں نظر نہیں آتا`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`${e?.place} میں قمری مہینے کا آغاز`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

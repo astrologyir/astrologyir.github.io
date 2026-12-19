@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=()=>`تصویر محفوظ کرو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=e=>`ڈبل چارٹ — ${e?.a} پیدائشی جسم، ${e?.b} ${e?.outer} جسم، ${e?.c} کراس پہلو`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

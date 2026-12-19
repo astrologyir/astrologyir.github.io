@@ -1,0 +1,1 @@
+import"./C7fZJozQ.js";var e=e=>`کامل‌بودن ${e?.time}`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t))),n=e=>`گاما ${e?.value}`,r=((e,t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`اندازه ${e?.value}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=e=>`پوشیدگی ${e?.value}`,s=((e,t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

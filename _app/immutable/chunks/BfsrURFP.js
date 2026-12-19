@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Zaɓi kwanan wata`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Shekara mai zuwa`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Shekarar data gabata`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Kwanan wata`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=()=>`آیانمشا`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`گھر دا نظام`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

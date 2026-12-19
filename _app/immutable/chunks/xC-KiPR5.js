@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Asmana göteriji`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Asmanyň ortasy`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`jaý`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

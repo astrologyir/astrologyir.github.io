@@ -1,0 +1,1 @@
+import"./Ct96Azb0.js";var e=()=>`مانگی داهاتوو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`مانگی پێشوو`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

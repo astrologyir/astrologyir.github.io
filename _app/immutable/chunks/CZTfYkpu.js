@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Babu wurin - zaɓi birni`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Yi amfani da wurina`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`bincika`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

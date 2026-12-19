@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Ainda não há perfis salvos. Um mapa calculado aqui pode ser salvo pela lista de perfis.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

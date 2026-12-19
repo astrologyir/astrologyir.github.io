@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Ascendant`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Milieu du Ciel`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`maison`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

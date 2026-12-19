@@ -1,0 +1,1 @@
+import"./D3z-iF7c.js";var e=()=>`About Persian astrology`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

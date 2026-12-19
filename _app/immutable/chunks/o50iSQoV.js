@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Local de nascimento`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Onde estou`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

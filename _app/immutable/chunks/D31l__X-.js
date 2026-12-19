@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`Ubicación no disponible — elige una ciudad`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Usar mi ubicación`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`buscar`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

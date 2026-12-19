@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=()=>`Jadwalka salaadda bilaha ah`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

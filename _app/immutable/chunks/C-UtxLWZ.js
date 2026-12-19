@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Ces critères s'appliquent uniquement à ce lieu. Les autorités officielles ou religieuses peuvent suivre un autre critère ou une observation confirmée. Il s'agit de prévisions astronomiques, non d'un avis religieux.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

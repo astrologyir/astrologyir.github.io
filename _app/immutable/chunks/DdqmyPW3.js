@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=()=>`ماہانہ نماز دا ٹائم ٹیبل`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

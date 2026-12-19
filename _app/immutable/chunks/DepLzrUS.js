@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Кор кардани осмон…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`тақрибӣ (бастаи офлайн дар роҳ)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

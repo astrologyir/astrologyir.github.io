@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Entek hiç zat saklanmady. Anketany dolduryň we adamy ýa-da wakany saklamak üçin Saklamak basyň.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tertipler bu brauzerde galýar.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

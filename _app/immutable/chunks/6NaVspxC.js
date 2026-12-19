@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Birinji agşam, her kriteriýa görünýän ýarym aýy çaklaýar; aý ertesi gün başlaýar.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Dört agşam däl`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`Aý aýy ${e?.place}-da başlaýar`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Babu bayanan martaba da aka adana tukuna. Ana iya adana taswirar da aka lissafa a nan daga jerin bayanan martaba.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

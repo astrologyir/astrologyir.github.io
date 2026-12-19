@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`저장된 프로필이 아직 없습니다. 여기서 계산한 차트는 프로필 목록에서 저장할 수 있습니다.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

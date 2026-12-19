@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=e=>`Totalität ${e?.time}`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t))),n=e=>`Gamma ${e?.value}`,r=((e,t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`Größe ${e?.value}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=e=>`Bedeckung ${e?.value}`,s=((e,t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

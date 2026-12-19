@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`अनुमानित पद (ऑफ़लाइन पैक लंबित)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

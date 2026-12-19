@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`保存したプロフィールはまだありません。ここで計算した図はプロフィール一覧から保存できます。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

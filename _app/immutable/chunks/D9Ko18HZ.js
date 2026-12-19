@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`آج کا ایجنڈا`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`گھروں کے راس`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`طلوع پر آسمان`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`چاند`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

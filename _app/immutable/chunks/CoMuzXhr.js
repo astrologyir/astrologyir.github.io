@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=e=>`carta doble — ${e?.a} cuerpos natales, ${e?.b} cuerpos ${e?.outer}, ${e?.c} aspectos cruzados`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

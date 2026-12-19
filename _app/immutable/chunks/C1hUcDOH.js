@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Шамамен есептеу — жалғастыру үшін растаңыз`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Есептеу`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`бастап`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

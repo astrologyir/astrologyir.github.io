@@ -1,0 +1,1 @@
+import"./C7fZJozQ.js";var e=()=>`مکان در دسترس نیست — شهری را برگزینید`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`استفاده از مکان من`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`جستجو`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

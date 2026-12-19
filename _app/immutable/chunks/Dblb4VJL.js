@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=e=>`чархи дучанд — ${e?.a} сайёраи таваллуд, ${e?.b} сайёраи ${e?.outer}, ${e?.c} ҷанбаи мутақобила`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./D7wm-dN7.js";var e=()=>`سماء الليلة`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`لن تُحفظ الإعدادات في هذا المتصفح؛ تبقى حتى إغلاق الصفحة`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

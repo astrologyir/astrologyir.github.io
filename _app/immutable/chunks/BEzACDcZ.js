@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`복사했습니다.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`링크 복사`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

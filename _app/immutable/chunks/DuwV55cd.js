@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`这些标准仅针对当前地点计算。官方或宗教机构可能采用不同标准或实测结果。仅为天文预测，并非宗教裁定。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`다음날`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`전날`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`오늘`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

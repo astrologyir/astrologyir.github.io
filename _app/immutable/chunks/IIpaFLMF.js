@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`د ورځې اجنډا`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`د کورونو سرونه`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`د لمرخاته پر مهال اسمان`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`سپوږمۍ`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

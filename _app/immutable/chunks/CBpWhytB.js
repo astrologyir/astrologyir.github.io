@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=e=>`முழுமை ${e?.time}`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t))),n=e=>`காமா ${e?.value}`,r=((e,t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`அளவு ${e?.value}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=e=>`மறைப்பு ${e?.value}`,s=((e,t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

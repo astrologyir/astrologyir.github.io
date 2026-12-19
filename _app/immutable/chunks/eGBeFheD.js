@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`Odaberite datum`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Sljedeće godine`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Prethodne godine`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Datum`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

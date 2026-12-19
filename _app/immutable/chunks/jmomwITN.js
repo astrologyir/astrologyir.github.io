@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=e=>`doppio tema: ${e?.a} corpi natali, ${e?.b} ${e?.outer} corpi, ${e?.c} aspetti incrociati`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

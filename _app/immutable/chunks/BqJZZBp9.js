@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`righello del giorno`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ora planetaria`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`giorno lunare`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Palazzo della Luna`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

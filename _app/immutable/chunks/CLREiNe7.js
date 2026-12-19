@@ -1,0 +1,1 @@
+import"./C8u7k4mm.js";var e=()=>`تارقاتقۇچى`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Firdaria`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`ئۆي ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Orb of Lord`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

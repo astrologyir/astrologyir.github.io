@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`다음 휴일`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

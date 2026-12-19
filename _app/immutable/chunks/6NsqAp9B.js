@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=e=>`ginshiƙi biyu - ${e?.a} jikin ɗan adam, ${e?.b} ${e?.outer} jikuna, ${e?.c} sassan giciye`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

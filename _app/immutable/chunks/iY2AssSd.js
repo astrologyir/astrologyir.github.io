@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`فارسي علم نجوم ۽ علم نجوم جي تاريخ تي ڇهن ٻولين ۾ مقالا.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

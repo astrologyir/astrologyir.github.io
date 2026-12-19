@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`आज रात्रीचे आकाश`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`या ब्राउझरमध्ये सेटिंग्ज कायम राहणार नाहीत; तुम्ही पेज बंद करेपर्यंत ते जगतात`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Das Gebet ist immer zur Kaaba gerichtet. Die Richtungen der Schreine dienen der Ziyara aus der Ferne.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Richtung der Schreine anzeigen`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

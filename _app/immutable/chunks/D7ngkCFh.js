@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Wata mai zuwa`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Watan da ya gabata`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

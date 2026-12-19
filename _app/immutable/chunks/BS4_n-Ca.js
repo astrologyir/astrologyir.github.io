@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`اڄ رات جو آسمان`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`هن برائوزر ۾ سيٽنگون برقرار نه رهنديون؛ اهي رهن ٿا جيستائين توهان صفحو بند نه ڪندا`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

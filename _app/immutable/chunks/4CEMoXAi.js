@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Langit malam ini`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`tetapan tidak akan berterusan dalam penyemak imbas ini; mereka hidup sehingga anda menutup halaman`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

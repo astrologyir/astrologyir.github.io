@@ -1,0 +1,1 @@
+import"./C7fZJozQ.js";var e=()=>`ذخیرهٔ تصویر`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

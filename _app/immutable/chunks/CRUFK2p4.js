@@ -1,0 +1,1 @@
+import"./CZ6cKtYo.js";var e=()=>`Vigezo hivi vinatumika kwa eneo hili pekee. Mamlaka rasmi au za kidini zinaweza kufuata vigezo tofauti au mionekano iliyothibitishwa. Haya ni matabiri ya unajimu, sio maamuzi ya kidini.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

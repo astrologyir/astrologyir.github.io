@@ -1,0 +1,1 @@
+import"./DYMLw-Bc.js";var e=()=>`شمارت تقریبی — برای رفتن تایید کنید`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`برشمردن`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`از`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

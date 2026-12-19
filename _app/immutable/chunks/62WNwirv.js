@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Calendário do Irã`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

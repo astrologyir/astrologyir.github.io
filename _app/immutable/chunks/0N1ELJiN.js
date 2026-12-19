@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`نن شپه اسمان`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`امستنې په دې براوزر کې نه پاتې کېږي؛ تر پاڼې تړلو پورې دي`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

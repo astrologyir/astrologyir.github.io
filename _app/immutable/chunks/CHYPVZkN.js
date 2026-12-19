@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Waɗannan sharuɗɗan sun shafi wannan wurin kawai. Hukumomin hukuma ko na addini na iya bin sharuɗɗa daban-daban ko abubuwan da aka tabbatar. Waɗannan tsinkaya ce ta falaki, ba hukunce-hukuncen addini ba.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

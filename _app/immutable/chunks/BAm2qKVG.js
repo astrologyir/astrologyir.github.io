@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=e=>`kartal ɗiɗmal — ${e?.a} ɓalli jibinannde, ${e?.b} ${e?.outer} ɓalli, ${e?.c} banngeeji cross`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

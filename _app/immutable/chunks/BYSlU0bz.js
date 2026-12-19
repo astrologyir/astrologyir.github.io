@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`آسمان تي ڪم ڪندي…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`لڳ ڀڳ (آف لائن پيڪ التوا ۾)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

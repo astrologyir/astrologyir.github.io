@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`当日议程`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`房子尖头`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`日出时的天空`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`月亮`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

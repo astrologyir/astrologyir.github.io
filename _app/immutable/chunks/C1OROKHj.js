@@ -1,0 +1,1 @@
+import"./BzGfyB_t.js";var e=()=>`Awọn ibeere wọnyi kan si ipo yii nikan. Awọn alaṣẹ ijọba tabi awọn alaṣẹ ẹsin le tẹle awọn agbekalẹ oriṣiriṣi tabi awọn iwoye ti a fọwọsi. Iwọnyi jẹ awọn asọtẹlẹ nipa irawo, kii ṣe awọn idajọ ẹsin.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

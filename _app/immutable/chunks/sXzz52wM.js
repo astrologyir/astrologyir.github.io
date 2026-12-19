@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`संकेत`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`बिल्कुल शून्य`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

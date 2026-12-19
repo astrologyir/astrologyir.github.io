@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=e=>`totalidade ${e?.time}`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t))),n=e=>`gama ${e?.value}`,r=((e,t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`magnitude ${e?.value}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=e=>`obscurecimento ${e?.value}`,s=((e,t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

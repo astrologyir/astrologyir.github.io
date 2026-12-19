@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=()=>`Ay takvimi`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

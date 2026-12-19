@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`Ovi kriteriji se odnose samo na ovu lokaciju. Službene ili vjerske vlasti mogu slijediti različite kriterije ili potvrđena viđenja. Ovo su astronomska predviđanja, a ne religijske odluke.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`날짜를 선택하세요`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`내년`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`전년도`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`날짜`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

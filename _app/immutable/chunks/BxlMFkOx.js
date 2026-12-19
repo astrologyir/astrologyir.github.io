@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Эфемеридаҳои рӯз`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

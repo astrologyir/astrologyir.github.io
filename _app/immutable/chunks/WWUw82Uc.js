@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Bu gecənin səması`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`parametrlər bu brauzerdə qalmayacaq; onlar səhifəni bağlayana qədər yaşayırlar`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

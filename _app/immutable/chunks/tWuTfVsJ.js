@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`Lindja e Hënës`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Perendimi i henes`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

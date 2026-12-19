@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Chưa có gì được lưu. Điền vào biểu mẫu và nhấn Lưu để giữ một người hoặc một sự kiện.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Hồ sơ vẫn ở trong trình duyệt này.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

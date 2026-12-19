@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=()=>`Caawa cirka`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`habayntu kuma sii jiri doonto browser-kan; way nool yihiin ilaa aad ka xidhid bogga`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

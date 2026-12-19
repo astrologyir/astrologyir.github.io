@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Kun rejasi`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Uylar cho'qqilari`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Chiqishda osmon`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Oy`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

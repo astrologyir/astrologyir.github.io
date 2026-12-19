@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=()=>`পরের ছুটি`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

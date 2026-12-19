@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Escolha uma data`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`No próximo ano`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Ano anterior`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Data`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=()=>`পরিবেশক`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ফিরদরিয়া`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`ঘর ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`অরবের প্রভু`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

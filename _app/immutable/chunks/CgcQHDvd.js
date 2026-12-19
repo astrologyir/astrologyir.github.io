@@ -1,0 +1,1 @@
+import"./BzGfyB_t.js";var e=()=>`Fagilee`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

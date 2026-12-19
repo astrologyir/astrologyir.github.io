@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=()=>`maalin taliye`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`saacada meeraha`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`maalinta dayaxa`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`guri dayax`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

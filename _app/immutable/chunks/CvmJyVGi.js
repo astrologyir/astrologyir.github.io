@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`நடால் விளக்கப்படம்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

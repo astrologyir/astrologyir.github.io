@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`नेटाल चार्ट`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`சந்திர நாட்காட்டி`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

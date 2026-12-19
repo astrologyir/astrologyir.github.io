@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`Siwtaare aroore`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

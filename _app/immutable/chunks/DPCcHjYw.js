@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Бүгүн түнкү асман`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`орнотуулар бул браузерде сакталбайт; алар сен баракты жапканга чейин жашайт`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

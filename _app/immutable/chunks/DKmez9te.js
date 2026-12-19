@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Article long sur l'astrologie et l'astronomie persanes.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

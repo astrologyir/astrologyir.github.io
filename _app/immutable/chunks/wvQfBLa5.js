@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Der heutige Nachthimmel`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Einstellungen werden in diesem Browser nicht gespeichert; sie gelten bis zum Schließen der Seite`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

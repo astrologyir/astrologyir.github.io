@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=()=>`Maqaal dheer oo ku saabsan falaga Faaris iyo xiddigiska.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

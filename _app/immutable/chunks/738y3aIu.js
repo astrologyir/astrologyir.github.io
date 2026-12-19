@@ -1,0 +1,1 @@
+import"./C8u7k4mm.js";var e=()=>`ئورنى يوق - شەھەر تاللاڭ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`مېنىڭ ئورنۇمنى ئىشلىتىڭ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ئىزدەش`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

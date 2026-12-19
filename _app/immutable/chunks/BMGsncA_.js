@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Pilih tarikh`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Tahun depan`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`tahun sebelumnya`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`tarikh`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

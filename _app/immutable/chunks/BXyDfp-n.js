@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`El cielo de esta noche`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Los ajustes no se guardan en este navegador; duran hasta cerrar la página`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

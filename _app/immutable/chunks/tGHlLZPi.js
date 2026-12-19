@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Những tiêu chí này chỉ áp dụng cho vị trí này. Các cơ quan chức năng hoặc tôn giáo có thể tuân theo các tiêu chí khác nhau hoặc những trường hợp nhìn thấy đã được xác nhận. Đây là những dự đoán thiên văn, không phải phán quyết tôn giáo.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

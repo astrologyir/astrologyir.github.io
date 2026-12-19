@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`आकाश से बाहर काम करना...`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`अनुमानित (ऑफ़लाइन पैक लंबित)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

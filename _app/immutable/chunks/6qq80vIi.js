@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=e=>`ダブル チャート — ${e?.a} ネイタル ボディ、${e?.b} ${e?.outer} ボディ、${e?.c} クロス アスペクト`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

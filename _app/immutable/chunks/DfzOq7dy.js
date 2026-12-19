@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`தோராயமான நிலைகள் (ஆஃப்லைன் பேக் நிலுவையில் உள்ளது)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

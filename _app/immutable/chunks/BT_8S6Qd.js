@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Hanya biyu`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

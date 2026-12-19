@@ -1,0 +1,1 @@
+import"./DYMLw-Bc.js";var e=()=>`روزنامه پیشامدها`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`مرزهای کده‌ها (خانه‌ها)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`آسمان هنگام برآمدن مهر`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`ماه`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

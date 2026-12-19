@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`علم نجوم و فلکیات فارسی کی تاریخ پر مضامین، مختلف زبانوں میں۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

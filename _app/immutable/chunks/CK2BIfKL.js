@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`अभी तक कुछ भी नहीं बचाया गया. किसी व्यक्ति या घटना को रखने के लिए एक फॉर्म भरें और सेव दबाएँ।`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`प्रोफ़ाइल इस ब्राउज़र में रहती हैं.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Ҷадвали моҳонаи намоз`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

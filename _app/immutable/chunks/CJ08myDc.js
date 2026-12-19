@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`தேதியைத் தேர்ந்தெடுக்கவும்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`அடுத்த வருடம்`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`முந்தைய ஆண்டு`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`தேதி`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

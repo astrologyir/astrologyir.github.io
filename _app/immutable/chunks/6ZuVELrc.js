@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`Ajenda ñalawma`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Cusps suudu`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Asamaan e fuɗnaange`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Lewru`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`販売代理店`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`フィルダリア`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`家 ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`オーブの主`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

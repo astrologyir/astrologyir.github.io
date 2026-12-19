@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Беренче кичтә һәр критерий күренгән айны фаразлый; ай икенче көнне башлана.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Дүрт кич эчендә түгел`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`Lunar month start in ${e?.place}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`日付を選択してください`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`来年`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`前年`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`日付`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Chưa có hồ sơ nào được lưu. Lá số tính ở đây có thể lưu từ danh sách hồ sơ.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

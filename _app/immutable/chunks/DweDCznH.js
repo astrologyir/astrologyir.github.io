@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=e=>`qo‘sh xarita — ${e?.a} tug‘ilish jismi, ${e?.b} ${e?.outer} jism, ${e?.c} o‘zaro jihat`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

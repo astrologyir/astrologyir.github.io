@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`Jaagorgal juulde lewru kala`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

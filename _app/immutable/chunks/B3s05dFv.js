@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Redaktə et`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Artigos sobre a história da astrologia e astronomia persa, em seis idiomas.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

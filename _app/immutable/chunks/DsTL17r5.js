@@ -1,0 +1,1 @@
+import"./C8u7k4mm.js";var e=()=>`Ayanamsha`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ئۆي سىستېمىسى`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

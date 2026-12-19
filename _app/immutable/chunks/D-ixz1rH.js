@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`Dugi članak o perzijskoj astrologiji i astronomiji.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

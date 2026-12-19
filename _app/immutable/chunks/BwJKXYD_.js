@@ -1,0 +1,1 @@
+import"./DYMLw-Bc.js";var e=()=>`نخستین شبی که بر پایهٔ هر سنجه، باریکه‌ماه پیدا خواهد بود؛ ماه مهی از روز پسین آغاز می‌شود.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`تا چهار شب بعد نه`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`آغاز ماه مهی در ${e?.place}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

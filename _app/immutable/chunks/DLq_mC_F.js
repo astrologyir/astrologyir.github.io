@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=e=>`кош диаграмма — ${e?.a} төрөт органдары, ${e?.b} ${e?.outer} денелер, ${e?.c} кайчылаш тараптар`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Ushbu mezonlar faqat ushbu manzilga tegishli. Rasmiy yoki diniy idoralar turli mezonlarga yoki tasdiqlangan kuzatuvlarga amal qilishi mumkin. Bular diniy hukmlar emas, astronomik bashoratlardir.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

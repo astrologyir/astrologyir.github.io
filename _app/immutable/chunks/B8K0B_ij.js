@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`日尺`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`行星小时`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`农历日`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`月亮公馆`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

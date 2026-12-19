@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Assendent`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Osmon o‘rtasi`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`uy`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./C7fZJozQ.js";var e=e=>`نمودار مضاعف — ${e?.a} جرم ولادت، ${e?.b} جرم ${e?.outer}، ${e?.c} اتصال متقابل`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

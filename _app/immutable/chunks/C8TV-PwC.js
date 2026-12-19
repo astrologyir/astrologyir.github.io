@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Artikel mengenai sejarah astrologi dan astronomi Parsi, dalam enam bahasa.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

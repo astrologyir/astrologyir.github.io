@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`chương trình nghị sự trong ngày`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Đỉnh nhà`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Bầu trời lúc bình minh`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`mặt trăng`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

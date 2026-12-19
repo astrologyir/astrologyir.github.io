@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=e=>`çift harita — ${e?.a} natal cisim, ${e?.b} ${e?.outer} cisim, ${e?.c} çapraz açı`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

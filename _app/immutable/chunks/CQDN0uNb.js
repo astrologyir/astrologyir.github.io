@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`锻炼天空...`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`近似值（离线包待定）`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

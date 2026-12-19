@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`பிறந்த இடம்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`நான் இருக்கும் இடம்`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

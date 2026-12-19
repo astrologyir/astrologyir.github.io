@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`O céu desta noite`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`as configurações não persistirão neste navegador; eles vivem até você fechar a página`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

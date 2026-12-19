@@ -1,0 +1,1 @@
+import"./CZ6cKtYo.js";var e=()=>`Kufanya kazi angani ...`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`takriban (kifurushi cha nje ya mtandao kinasubiri)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

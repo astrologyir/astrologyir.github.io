@@ -1,0 +1,1 @@
+import"./BzGfyB_t.js";var e=()=>`Ìkùnà Oòrùn àti Òṣùpá`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

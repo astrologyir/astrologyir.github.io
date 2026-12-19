@@ -1,0 +1,1 @@
+import"./He6DmNpT.js";var e=()=>`Doğum yeri`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Olduğum yer`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

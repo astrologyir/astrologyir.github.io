@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`还没有保存的档案。在此计算的星盘可以从档案列表保存。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

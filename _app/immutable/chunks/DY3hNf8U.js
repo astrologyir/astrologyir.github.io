@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Pengedar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Firdaria`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`rumah ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Tuhan bola`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

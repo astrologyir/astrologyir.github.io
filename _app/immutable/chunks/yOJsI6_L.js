@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`Cálculo aproximado — confirme para continuar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Calcular`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`De`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

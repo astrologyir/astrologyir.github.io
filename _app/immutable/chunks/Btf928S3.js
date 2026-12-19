@@ -1,0 +1,1 @@
+import"./BzGfyB_t.js";var e=()=>`alakoso ọjọ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`aye wakati`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`oṣupa ọjọ`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Ile nla oṣupa`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

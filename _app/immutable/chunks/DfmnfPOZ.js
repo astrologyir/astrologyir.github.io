@@ -1,0 +1,1 @@
+import"./CZ6cKtYo.js";var e=()=>`Chagua tarehe`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Mwaka ujao`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Mwaka uliopita`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Tarehe`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

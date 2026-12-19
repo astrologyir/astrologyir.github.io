@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`Binndanɗe daartol ganndal koode e ganndal koode Perse, e ɗemɗe jeegom.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

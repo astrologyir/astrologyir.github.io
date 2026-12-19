@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`Këto kritere zbatohen vetëm për këtë vendndodhje. Autoritetet zyrtare ose fetare mund të ndjekin kritere të ndryshme ose pamje të konfirmuara. Këto janë parashikime astronomike, jo vendime fetare.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

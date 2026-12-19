@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`출생 차트`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Дога вакыты`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

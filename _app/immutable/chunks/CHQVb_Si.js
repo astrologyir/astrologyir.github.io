@@ -1,0 +1,1 @@
+import"./C7fZJozQ.js";var e=()=>`نخستین شبی که بر پایهٔ هر معیار، هلال قابل رؤیت است؛ ماه قمری از روز بعد آغاز می‌شود.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`تا چهار شب بعد نه`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`آغاز ماه قمری در ${e?.place}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

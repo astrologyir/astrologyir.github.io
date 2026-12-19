@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`நாள் ஆட்சியாளர்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`கிரக மணி`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`சந்திர நாள்`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`சந்திரன் மாளிகை`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=()=>`Weli astaan lama keydin. Khariidad halkan lagu xisaabiyey waxaa laga keydin karaa liiska astaamaha.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

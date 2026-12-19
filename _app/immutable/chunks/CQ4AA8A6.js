@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`日定規`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`惑星時間`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`太陰日`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`ムーンマンション`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

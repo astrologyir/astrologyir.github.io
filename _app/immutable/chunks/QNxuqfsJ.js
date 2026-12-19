@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`Tinndi`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

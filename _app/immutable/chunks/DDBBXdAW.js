@@ -1,0 +1,1 @@
+import"./CZ6cKtYo.js";var e=()=>`mtawala wa siku`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`saa ya sayari`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`siku ya mwezi`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Jumba la mwezi`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

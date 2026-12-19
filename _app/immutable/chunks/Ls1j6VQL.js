@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`Calendario mensual de oración`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

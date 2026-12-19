@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`جڳھ دستياب ناهي - ھڪڙو شھر چونڊيو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`منهنجو مقام استعمال ڪريو`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ڳولا`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

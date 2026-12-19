@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=e=>`biểu đồ kép — ${e?.a} cơ thể sơ sinh, cơ thể ${e?.b} ${e?.outer}, ${e?.c} khía cạnh chéo`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

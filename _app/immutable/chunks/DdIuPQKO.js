@@ -1,0 +1,1 @@
+import"./D7wm-dN7.js";var e=()=>`العمل على السماء…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`تقريبي (حزمة عدم الاتصال قادمة)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

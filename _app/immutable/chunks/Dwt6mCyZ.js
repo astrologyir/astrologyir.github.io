@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Heniz saklanan profil ýok. Bu ýerde hasaplanan kartany profil sanawyndan saklap bolýar.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

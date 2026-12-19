@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=e=>`grafik i dyfishtë — ${e?.a} trupa natal, ${e?.b} ${e?.outer} trupa, ${e?.c} aspekte tërthore`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

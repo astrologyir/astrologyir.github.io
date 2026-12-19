@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`近似计算——确认继续`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`计算`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`来自`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

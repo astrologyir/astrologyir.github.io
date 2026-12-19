@@ -1,0 +1,1 @@
+import"./D3z-iF7c.js";var e=()=>`Nothing saved yet. Fill in a form and press Save to keep a person or an event.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Profiles stay in this browser.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

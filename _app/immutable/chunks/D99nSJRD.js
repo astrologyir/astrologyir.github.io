@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=e=>`қос диаграмма — ${e?.a} туылған денелер, ${e?.b} ${e?.outer} денелер, ${e?.c} көлденең аспектілер`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

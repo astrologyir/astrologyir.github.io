@@ -1,0 +1,1 @@
+import"./C7fZJozQ.js";var e=()=>`در حال محاسبهٔ آسمان…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`تقریبی (در انتظار بسته برون‌خط)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

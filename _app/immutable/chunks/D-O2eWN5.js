@@ -1,0 +1,1 @@
+import"./D7wm-dN7.js";var e=()=>`التقويم الفلكي اليومي`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

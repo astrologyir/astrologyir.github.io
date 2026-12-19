@@ -1,0 +1,1 @@
+import"./CZ6cKtYo.js";var e=()=>`Makala juu ya historia ya unajimu wa Kiajemi na unajimu, katika lugha sita.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

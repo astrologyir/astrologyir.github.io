@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`संक्रमण दुहेरी`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

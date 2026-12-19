@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Wurin haihuwa`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Inda nake`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

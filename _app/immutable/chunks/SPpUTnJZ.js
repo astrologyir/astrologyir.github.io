@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`대략적인 계산 - 계속 진행하려면 확인하세요.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`계산하다`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`에서`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

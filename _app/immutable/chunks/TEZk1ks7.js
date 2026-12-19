@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`کاپي شو.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`لینک کاپي کړئ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Anggaran kedudukan (pek luar talian belum selesai)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

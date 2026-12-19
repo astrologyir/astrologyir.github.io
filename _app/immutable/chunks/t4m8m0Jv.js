@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`最初の夕方、各基準は目に見える三日月を予測します。陰暦の月は翌日から始まります。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`4晩以内ではない`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`旧暦の月は ${e?.place} に始まります`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`Pomračenja`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

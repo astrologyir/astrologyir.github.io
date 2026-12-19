@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Eýran senenamasy`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

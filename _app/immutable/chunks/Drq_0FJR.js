@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=e=>`ډبل چارټ — ${e?.a} زېږدیزه سیارې، ${e?.b} ${e?.outer} سیارې، ${e?.c} متقابل اړخونه`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`هڪ تاريخ چونڊيو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ايندڙ سال`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`پوئين سال`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`تاريخ`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

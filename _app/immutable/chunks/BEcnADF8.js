@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`управитель дня`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`планетарный час`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`лунный день`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Лунная стоянка`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

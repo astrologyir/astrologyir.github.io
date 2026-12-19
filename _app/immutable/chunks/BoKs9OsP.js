@@ -1,0 +1,1 @@
+import"./Ct96Azb0.js";var e=()=>`ئاسمانی ئەمشەو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ڕێکخستنەکان لەم وێبگەڕەدا بەردەوام نابن؛ تا لاپەڕەکە دادەخەیت دەژین`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Elaborare il cielo...`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`approssimativo (pacchetto offline in attesa)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

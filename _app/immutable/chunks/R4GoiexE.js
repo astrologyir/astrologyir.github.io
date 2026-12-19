@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`概算の計算 — 確認して続行します`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`計算する`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`から`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

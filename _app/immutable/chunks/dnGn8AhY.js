@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`एक तारीख निवडा`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`पुढच्या वर्षी`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`मागील वर्षी`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`तारीख`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

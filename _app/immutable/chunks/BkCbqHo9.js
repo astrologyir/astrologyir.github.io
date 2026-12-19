@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Belum ada profil tersimpan. Bagan yang dihitung di sini bisa disimpan dari daftar profil.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`தோராயமான கணக்கீடு - தொடர உறுதிப்படுத்தவும்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`கணக்கிடுங்கள்`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`இருந்து`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

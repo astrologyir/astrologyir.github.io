@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`各标准预测首次可见新月的傍晚；新月份从次日开始。`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`四晚内均不可见`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`${e?.place} 阴历/伊斯兰历月初日期`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`په اسمان کې کار کول…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`تخمیني (آف لاین بسته په لار ده)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

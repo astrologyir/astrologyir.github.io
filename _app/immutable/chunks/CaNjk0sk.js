@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`첫 번째 저녁에는 각 기준에 따라 눈에 보이는 초승달이 나타날 것으로 예측됩니다. 음력 달은 다음 날부터 시작됩니다.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`4일 저녁 이내에는 안 됨`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`음력의 달은 ${e?.place}에 시작됩니다.`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`اڃان ڪجھ به نه بچيو آهي. هڪ فارم ڀريو ۽ پريس ڪريو محفوظ ڪريو هڪ شخص يا واقعو رکڻ لاءِ.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`پروفائلز ھن برائوزر ۾ رھندا آھن.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

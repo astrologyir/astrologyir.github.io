@@ -1,0 +1,1 @@
+import"./D3z-iF7c.js";var e=()=>`No saved profiles yet. A chart you calculate here can be saved from the profile list.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DYMLw-Bc.js";var e=e=>`چنبره دوگانه — ${e?.a} اختر زایش، ${e?.b} اختر ${e?.outer}، ${e?.c} نگرش رویاروی`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

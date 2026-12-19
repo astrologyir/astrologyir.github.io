@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=e=>`икеле диаграмма - ${e?.a} табигый тәннәр, ${e?.b} ${e?.outer} тәннәр, ${e?.c} кисешү аспектлары`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

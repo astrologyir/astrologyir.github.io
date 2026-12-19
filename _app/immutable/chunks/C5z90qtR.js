@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`पर्शियन ज्योतिष बद्दल`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

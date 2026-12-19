@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`打印/PDF`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

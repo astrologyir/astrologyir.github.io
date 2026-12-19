@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Браузерыгызда эфемеридалар, туу картасы һәм намаз вакытлары`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=e=>`이중 차트 — ${e?.a} 출생 신체, ${e?.b} ${e?.outer} 신체, ${e?.c} 교차 측면`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

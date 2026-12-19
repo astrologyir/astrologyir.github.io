@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`طالع`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`وسط السماء`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`گھر`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

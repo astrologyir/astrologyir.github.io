@@ -1,0 +1,1 @@
+import"./DSwXJJDW.js";var e=()=>`Nessun profilo salvato. Un tema calcolato qui si può salvare dall'elenco dei profili.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

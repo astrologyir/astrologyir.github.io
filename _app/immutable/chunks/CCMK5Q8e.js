@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`Taƴto`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

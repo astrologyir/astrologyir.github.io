@@ -1,0 +1,1 @@
+import"./Ct96Azb0.js";var e=e=>`هێڵکاری دووانە — ${e?.a} جەستەی لەدایکبوون، ${e?.b} ${e?.outer} جەستە، ${e?.c} لایەنە بڕاوەکان`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

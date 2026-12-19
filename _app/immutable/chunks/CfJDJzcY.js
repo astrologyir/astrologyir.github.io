@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Күн тандаңыз`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Кийинки жылы`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Мурунку жыл`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Дата`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

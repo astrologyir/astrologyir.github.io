@@ -1,0 +1,1 @@
+import"./8d_MNXT4.js";var e=()=>`Shuruudahan ayaa khuseeya goobtan oo keliya. Maamulka rasmiga ah ama diinta ayaa raaci kara shuruudo kala duwan ama aragtiyo la xaqiijiyay. Kuwani waa saadaal xiddigiyayaal, ma aha xukunno diimeed.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

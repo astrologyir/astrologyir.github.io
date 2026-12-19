@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=e=>`carta ganda — ${e?.a} benda natal, ${e?.b} benda ${e?.outer}, ${e?.c} aspek silang`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

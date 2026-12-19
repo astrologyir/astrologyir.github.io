@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Nơi sinh`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Nơi tôi đang ở`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

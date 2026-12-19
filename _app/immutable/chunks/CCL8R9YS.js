@@ -1,0 +1,1 @@
+import"./BzGfyB_t.js";var e=()=>`ojo keji`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ti tẹlẹ ọjọ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`loni`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`Nokku oo alaa — suɓo wuro`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Huutoro nokku am`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`njiylawu`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

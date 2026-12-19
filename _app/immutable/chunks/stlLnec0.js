@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=()=>`সময়ের প্রভুরা`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

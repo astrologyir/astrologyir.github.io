@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Về chiêm tinh học Ba Tư`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`Duke llogaritur në shfletuesin tuaj…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

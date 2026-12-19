@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`வானத்தில் வேலை செய்கிறது…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`தோராயமான (ஆஃப்லைன் பேக் நிலுவையில் உள்ளது)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

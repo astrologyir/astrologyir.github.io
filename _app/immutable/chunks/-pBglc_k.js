@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`Copiado.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Copiar enlace`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

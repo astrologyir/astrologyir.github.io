@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Calendrier mensuel de prière`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

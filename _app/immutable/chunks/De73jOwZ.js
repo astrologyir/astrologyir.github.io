@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Бірінші кеште әрбір критерий көрінетін жарты айды болжайды; ай айы келесі күні басталады.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Төрт кеште емес`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`Айдың басталуы ${e?.place}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

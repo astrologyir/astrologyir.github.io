@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Lokaci`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./C8u7k4mm.js";var e=e=>`قوش جەدۋەل - ${e?.a} تەبىئىي بەدەن ، ${e?.b} ${e?.outer} بەدەن ، ${e?.c} كېسىشمە تەرەپ`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

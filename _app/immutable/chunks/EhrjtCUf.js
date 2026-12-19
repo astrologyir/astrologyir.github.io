@@ -1,0 +1,1 @@
+import"./Okhkbr3A.js";var e=()=>`Gün planı`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Ev girişleri`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Doğuşta gökyüzü`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Ay`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

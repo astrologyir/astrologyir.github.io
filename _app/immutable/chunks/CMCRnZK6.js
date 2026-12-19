@@ -1,0 +1,1 @@
+import"./BzGfyB_t.js";var e=e=>`aworan atọka meji — ${e?.a} awọn ara ibimọ, ${e?.b} ${e?.outer} ara, ${e?.c} awọn aaye agbelebu`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

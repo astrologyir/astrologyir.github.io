@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Agenda hari`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Cusp rumah`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Langit ketika matahari terbit`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Bulan`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

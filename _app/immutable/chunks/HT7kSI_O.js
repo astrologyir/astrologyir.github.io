@@ -1,0 +1,1 @@
+import"./Ct96Azb0.js";var e=()=>`پۆستە نزیکەییەکان (پاکێتی ئۆفلاین لەبەردەمدایە)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

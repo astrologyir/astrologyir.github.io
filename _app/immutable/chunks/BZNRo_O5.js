@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`ブラウザで動く天文暦・ネイタルチャート・礼拝時刻`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

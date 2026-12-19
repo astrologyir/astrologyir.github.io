@@ -1,0 +1,1 @@
+import"./D7wm-dN7.js";var e=()=>`حاكم النهار`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`الساعة الكوكبية`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`اليوم القمري`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`منزل القمر`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

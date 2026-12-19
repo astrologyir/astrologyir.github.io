@@ -1,0 +1,1 @@
+import"./Di7KLsyB.js";var e=()=>`印刷/PDF`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

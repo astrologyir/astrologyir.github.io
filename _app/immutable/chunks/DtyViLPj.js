@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Sichtbarkeit der Mondsichel`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

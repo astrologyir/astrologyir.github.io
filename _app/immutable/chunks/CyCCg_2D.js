@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`अंदाजे पदे (ऑफलाइन पॅक प्रलंबित)`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

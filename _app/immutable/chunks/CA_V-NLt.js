@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`Artículo extenso sobre la astrología y la astronomía iraníes.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

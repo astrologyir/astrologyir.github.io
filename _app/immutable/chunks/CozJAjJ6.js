@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Зодгоҳ`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Ҷое ки ҳастам`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

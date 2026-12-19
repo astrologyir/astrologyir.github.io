@@ -1,0 +1,1 @@
+import"./DYMLw-Bc.js";var e=()=>`برگه چاپ A4 و برون‌بری CSV با دقت شمارش کامل`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`هنگام‌های نیایش برای هر شهر و آیین، با زوایای مهر — پردازش‌شده در ابزار شما.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

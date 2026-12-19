@@ -1,0 +1,1 @@
+import"./CZ6cKtYo.js";var e=()=>`Natal`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

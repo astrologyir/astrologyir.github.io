@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=e=>`двойная карта — ${e?.a} натальных тел, ${e?.b} тел ${e?.outer}, ${e?.c} взаимных аспектов`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

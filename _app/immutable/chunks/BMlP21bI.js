@@ -1,0 +1,1 @@
+import"./BwrZqOm4.js";var e=e=>`ডাবল ছক — ${e?.a} জন্ম গ্রহ, ${e?.b} ${e?.outer} গ্রহ, ${e?.c} ক্রস দৃষ্টি`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

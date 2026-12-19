@@ -1,0 +1,1 @@
+import"./DZ9GhHUM.js";var e=()=>`Санаро интихоб кунед`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Соли баъдӣ`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Соли қаблӣ`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Сана`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

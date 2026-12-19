@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`인쇄 / PDF`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

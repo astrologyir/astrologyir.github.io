@@ -1,0 +1,1 @@
+import"./BxIqS-8O.js";var e=()=>`कॉपी हो गया।`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`लिंक कॉपी करें`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./C7fZJozQ.js";var e=()=>`صاحب روز`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ساعت کوکب`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`روز قمری`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`منزل قمر`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

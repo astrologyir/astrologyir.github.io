@@ -1,0 +1,1 @@
+import"./D3z-iF7c.js";var e=()=>`Tonight's sky`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Settings cannot be saved in this browser and will reset when you close this page.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

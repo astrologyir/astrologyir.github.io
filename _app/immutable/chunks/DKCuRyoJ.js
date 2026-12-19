@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Bầu trời đêm nay`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`cài đặt sẽ không tồn tại trong trình duyệt này; chúng tồn tại cho đến khi bạn đóng trang`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

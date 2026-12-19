@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=()=>`விநியோகஸ்தர்`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ஃபிர்டாரியா`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`வீடு ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`உருண்டையின் இறைவன்`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,2 @@
+function e(e){let t=e??``;return/[",\r\n]/.test(t)?`"${t.replace(/"/g,`""`)}"`:t}function t(t,n){return`\uFEFF${[t,...n].map(t=>t.map(e).join(`,`)).join(`\r
+`)}\r\n`}function n(e,t,n){try{let r=new Blob([t],{type:`${n};charset=utf-8`}),i=URL.createObjectURL(r),a=document.createElement(`a`);return a.href=i,a.download=e,document.body.appendChild(a),a.click(),a.remove(),URL.revokeObjectURL(i),!0}catch{return!1}}export{t as n,n as t};

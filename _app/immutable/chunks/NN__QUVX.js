@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Choisir une date`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Année suivante`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Année précédente`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Date`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

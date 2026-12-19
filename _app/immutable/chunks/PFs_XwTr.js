@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`아직 저장된 내용이 없습니다. 사람이나 이벤트를 유지하려면 양식을 작성하고 저장을 누르세요.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`프로필은 이 브라우저에 유지됩니다.`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

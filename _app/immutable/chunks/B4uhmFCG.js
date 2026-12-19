@@ -1,0 +1,1 @@
+import"./CaTYR3Xy.js";var e=()=>`Ende nuk ka profile të ruajtura. Një hartë e llogaritur këtu mund të ruhet nga lista e profileve.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`第二天`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`前一天`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`今天`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

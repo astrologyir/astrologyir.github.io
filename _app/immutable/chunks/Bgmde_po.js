@@ -1,0 +1,1 @@
+import"./UZostXEO.js";var e=()=>`These criteria apply to this location only. Official or religious authorities may follow different criteria or confirmed sightings. These are astronomical predictions, not religious rulings.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

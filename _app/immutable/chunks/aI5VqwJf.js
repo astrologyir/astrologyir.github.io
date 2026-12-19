@@ -1,0 +1,1 @@
+import"./D8tGICSD.js";var e=()=>`dnevni vladar`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`planetarni sat`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`lunarni dan`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Moon mansion`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

@@ -1,0 +1,1 @@
+import"./D6tSPQzB.js";var e=()=>`پهرين شام جو هر معيار هڪ نمايان چنڊ جي اڳڪٿي ڪري ٿو. قمري مهينو ايندڙ ڏينهن کان شروع ٿئي ٿو.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`چار شام اندر نه`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`قمري مهينو ${e?.place} ۾ شروع ٿئي ٿو`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

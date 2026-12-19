@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`位置不可用 — 选择一个城市`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`使用我的位置`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`搜索`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

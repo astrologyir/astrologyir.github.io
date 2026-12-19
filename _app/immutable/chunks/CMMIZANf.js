@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`An kwafa.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Kwafi hanyar haɗi`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

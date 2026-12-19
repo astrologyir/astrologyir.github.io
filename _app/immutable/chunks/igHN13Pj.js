@@ -1,0 +1,1 @@
+import"./BniQtjMP.js";var e=()=>`대리점`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`피르다리아`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`집 ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`오브의 군주`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

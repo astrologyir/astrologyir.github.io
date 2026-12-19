@@ -1,0 +1,1 @@
+import"./QgGkMVHd.js";var e=()=>`Nhà phân phối`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Firdaria`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`nhà ${e?.n}`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Chúa tể quả cầu`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

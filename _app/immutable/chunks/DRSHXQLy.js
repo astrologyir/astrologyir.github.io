@@ -1,0 +1,1 @@
+import"./BFmAm_VP.js";var e=()=>`signo`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`fuera de curso`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./C22lIiuo.js";var e=()=>`طالع`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`وسط السما`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`کور`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

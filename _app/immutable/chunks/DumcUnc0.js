@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=()=>`ہلے تیکر کجھ نئیں بچایا گیا۔ کسے بندے یا کسے واقعے نوں رکھن لئی اک فارم بھرو تے سیو دباؤ۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`پروفائلز اس براؤزر وچ رہندے ہن۔`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Manage profiles`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

@@ -1,0 +1,1 @@
+import"./BlPqYJtd.js";var e=()=>`Belum ada profil tersimpan. Carta yang dikira di sini boleh disimpan daripada senarai profil.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./DYMLw-Bc.js";var e=()=>`درباره اخترشماری ساسانی و پارسی`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`rana mai mulki`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`duniyar sa'a`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ranar wata`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Gidan wata`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

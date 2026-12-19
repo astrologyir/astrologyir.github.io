@@ -1,0 +1,1 @@
+import"./C8u7k4mm.js";var e=()=>`ئاي كالېندارى`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

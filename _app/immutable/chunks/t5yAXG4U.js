@@ -1,0 +1,1 @@
+function e(e){let t=typeof e==`object`&&e?e.message:void 0;return String(t??e)}export{e as t};

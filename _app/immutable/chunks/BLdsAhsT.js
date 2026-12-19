@@ -1,0 +1,1 @@
+import"./D3z-iF7c.js";var e=()=>`Working out the sky…`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`approximate (offline pack pending)`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

@@ -1,0 +1,1 @@
+import"./Ct96Azb0.js";var e=()=>`بەروارێک هەڵبژێرە`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`ساڵی داهاتوو`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`ساڵی پێشوو`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`بەروار`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

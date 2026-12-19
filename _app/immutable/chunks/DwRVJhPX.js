@@ -1,0 +1,1 @@
+import"./CL6RQPRB.js";var e=()=>`Gün tertibi`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`Jaý gysgyçlary`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`Gün doganda asman`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`Aý`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

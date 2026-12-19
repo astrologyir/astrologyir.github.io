@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=()=>`پہلی شام ہر کسوٹی ایک مرئی ہلال کی پیش گوئی کرتی ہے۔ قمری مہینہ اگلے دن سے شروع ہوتا ہے۔`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`چار شام کے اندر نہیں۔`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=e=>`قمری مہینہ ${e?.place} میں شروع ہوتا ہے`,a=((e,t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

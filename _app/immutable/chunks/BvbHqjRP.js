@@ -1,0 +1,1 @@
+import"./CHXwDEFl.js";var e=()=>`Iran-Kalender`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

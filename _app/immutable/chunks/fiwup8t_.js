@@ -1,0 +1,1 @@
+import"./D7wm-dN7.js";var e=e=>`خريطة مزدوجة — ${e?.a} أجرام ميلاد، ${e?.b} أجرام ${e?.outer}، ${e?.c} اتصالات مشتركة`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

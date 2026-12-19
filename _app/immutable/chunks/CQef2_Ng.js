@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=e=>`双图表 — ${e?.a} 本命体、${e?.b} ${e?.outer} 体、${e?.c} 交叉相位`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

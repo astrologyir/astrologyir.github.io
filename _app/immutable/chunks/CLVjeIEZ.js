@@ -1,0 +1,1 @@
+import"./D-YkpTTW.js";var e=()=>`Saman daren yau`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`saituna ba za su dawwama a cikin wannan burauzar ba; suna rayuwa har kun rufe shafin`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e)));export{t as n,r as t};

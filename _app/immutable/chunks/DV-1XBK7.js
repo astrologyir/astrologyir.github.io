@@ -1,0 +1,1 @@
+import"./BZOnhUnb.js";var e=()=>`选择日期`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`明年`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`上一年`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e))),o=()=>`日期`,s=((e={},t={})=>(t.locale!==void 0&&t.locale,o(e)));export{t as i,a as n,r,s as t};

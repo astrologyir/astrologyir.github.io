@@ -1,0 +1,1 @@
+import"./CzyFJDdN.js";var e=()=>`لگ بھگ حساب کتاب — اگے ودھن لئی تصدیق کرو`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t))),n=()=>`حساب لاو`,r=((e={},t={})=>(t.locale!==void 0&&t.locale,n(e))),i=()=>`توں`,a=((e={},t={})=>(t.locale!==void 0&&t.locale,i(e)));export{r as n,t as r,a as t};

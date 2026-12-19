@@ -1,0 +1,1 @@
+import"./D3z-iF7c.js";var e=()=>`Long-form article on Persian astrology and astronomy.`,t=((t={},n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};

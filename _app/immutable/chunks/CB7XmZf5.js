@@ -1,0 +1,1 @@
+import"./BVr_j68j.js";var e=e=>`இரட்டை விளக்கப்படம் — ${e?.a} பிறப்பு உடல்கள், ${e?.b} ${e?.outer} உடல்கள், ${e?.c} குறுக்கு அம்சங்கள்`,t=((t,n={})=>(n.locale!==void 0&&n.locale,e(t)));export{t};
