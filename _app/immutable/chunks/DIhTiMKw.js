@@ -1,0 +1,1 @@
+var e=[`P`,`K`,`R`,`C`,`A`,`E`,`V`];export{e as t};

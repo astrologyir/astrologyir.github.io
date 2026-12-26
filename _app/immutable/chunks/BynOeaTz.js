@@ -1,0 +1,1 @@
+function e(e){if(!e||typeof e.scrollIntoView!=`function`)return!1;let t=typeof matchMedia==`function`&&matchMedia(`(prefers-reduced-motion: reduce)`).matches;return e.scrollIntoView({behavior:t?`auto`:`smooth`,block:`start`}),!0}export{e as t};

@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Aɗa hawra e aduna hoore-e-hoore. Others see someone direct, quick and willing to go first, even before you feel fully ready.",
+  "You come across as calm and steady. You take your time, trust what you can touch, and are hard to push off course.",
+  "You come across as lively and curious. Aɗa jokkondiri e haala, aɗa teskaa geɗe keewɗe e sahaa gooto, aɗa yaawi jokkondirde e sosiyetee keso.",
+  "Aɗa ɓadtoo nguurndam e newaare e ƴeewndo. You read the mood of a room first, and open up once you feel safe.",
+  "You arrive with warmth and presence. Yimɓe ina teskii ma, aɗa yiɗi hawrude e nguurndam e dow yarlitaare e ɓernde.",
+  "You come across as thoughtful and precise. You watch for details, like to be useful, and prefer to understand before you act.",
+  "You meet others with grace and fairness. You look for balance, mind how things appear, and often see both sides.",
+  "You come across as intense and private. You watch closely, reveal little at first, and commit fully once you decide.",
+  "You greet life with optimism and movement. Aɗa nanndi e udditiino, laaɓtuɗo, aɗa ƴattoroo kala ɗo ko ɓuri heewde e janngude.",
+  "You come across as serious, capable and self-controlled. You plan your steps and often grow lighter with age.",
+  "Aɗa nanndi e hoore maa, aɗa heewi seeɗa. You are friendly yet keep some distance, and like to do things your own way.",
+  "You come across as soft, open and hard to pin down. You pick up the feelings around you and adapt like water."
+ ],
+ "sign": {
+  "Sun": [
+   "Your core self is bold and pioneering. Aɗa ɓuri wuurde so a fuɗɗiima geɗe, aɗa haɓa, aɗa waɗa e cuusal maa.",
+   "Core self maa ina ɗaɓɓa deeƴre e huunde. Aɗa maha e muñal, aɗa weltoo e hakkillaaji, aɗa jokki e ko njiɗɗaa.",
+   "Core self maa ina wuuri e miijooji e mbaylaandi. Curiosity ina riiwta on, kadi feere ina jokki e ƴeewde e golloraade.",
+   "Core self maa ina ruttini e toppitagol e jeytaare. Aɗa reena ko woni maa, aɗa ardoo ɗum no feewi e jikku e siftorde.",
+   "Core self maa ina yiɗi tafde e jalbude. Warngo, mawnikinaare e yaafuya ko hakkunde ko ngonɗaa koo.",
+   "Core self maa ina moƴƴina ko memi. Aɗa heɓa maanaa e karallaagal, golle tiiɗɗe e wonde nafoore tigi rigi.",
+   "Core self maa ina ɗaɓɓa nanondiral e gollondiral. Aɗa faami hoore maa e woɗɓe aɗa faarnoroo nuunɗal e ŋarɗugol.",
+   "Core self maa ina yaha haa luggiɗi. Aɗa yiɗi goonga les njiimaandi, aɗa nana semmbe, aɗa waawi mahde hoore maa caggal kiris.",
+   "Core self maa ina yiyloo maanaa. Ndimaagu, janngude, yah-ngartaa e goongɗingol nuunɗungol ina addana ruuhu maa mawnude.",
+   "Core self maa ina yiɗi toowde e duumaade. Responsabilité, neɗɗaagu e keɓgol goonga ina ndokka on miijo nafoore.",
+   "Core self maa ina teddini ndimaagu e moƴƴere renndo. Aɗa miijoo yeeso aɗa sala ɓuuɓde e mooftirgel.",
+   "Core self maa ko miijo e yurmeende. Aɗa nana jokkondiri e huunde ɓurnde mawnude kadi aɗa sokli waktu ngam hoyɗude e artirde."
+  ],
+  "Moon": [
+   "Miijooji maa ina njaawna, ina njaawna. Aɗa sokli golle e jeytaare ngam heɓde kisal, e yiɗde waɗeede e fadde.",
+   "Aɗa heɓa cuusal e nder golle calminaaɗe, ñaamde moƴƴere e geɗe ganndaaɗe. Moods maa ina tiiɗi, waylo waylo ɗoon e ɗoon ina ustoo ma.",
+   "Aɗa huutoroo miijooji e haalde e miijaade ɗi. Ceerndagol ina soomi ma, bore ina addana ma ɓuuɓde.",
+   "Lewru ina laamii ndee maande, ko ɗum waɗi jikku ina ara e hoore mum. Aɗa sokli ɓadtaade e galle kisal, kadi siftor no yimɓe mbaɗiri ma.",
+   "Aɗa foti yiyeede e teddineede. Aɗa rokka giɗli no feewi kadi aɗa nana mette so weltaare maa yahdaani e teskaade.",
+   "Aɗa nana koɗki so nguurndam ina yahdi. Aɗa hollira hakkilantaagal e ballal kuuɓtodinngal, aɗa wondi e sunaare so geɗe ɗee ngoppaaka.",
+   "Aɗa haani jam e fedde. Feere ina ustoo ma, aɗa wondi e deeƴre so tawii jokkondiral ina moƴƴi, koɗki ina weltina.",
+   "Emotions maa ina doga ina luggiɗi ina keewi. Aɗa sokli hoolaare e nuunɗal timmungal, kadi a yejjittaa ko yaawi.",
+   "Aɗa sokli nokku, yaakaare e huunde nde ƴeewtotoɗaa. Weltaare ko reentaade maa, kadi jiyde aɗa ustii ina mettina ma.",
+   "Aɗa jogii miijooji e les njiimaandi, aɗa nana kisal so aɗa waawi. Accude woɗɓe ƴeewa ma ina ɗaɓɓi gollal.",
+   "Aɗa ruttoo caggal ngam faamde ko njiyɗaa. Aɗa sokli ndimaagu e sehilaagal, kadi aɗa tawa ɗaɓɓaande teeŋtunde e nder ɓernde ina ɓuuɓna.",
+   "Aɗa sooma mooɓondiral taariindi maa. Yurmeende ina ara e nofru, aɗa sokli deeƴre, jimɗi walla solitude ngam yiytude hoore maa kadi."
+  ],
+  "Mercury": [
+   "Aɗa miijoo ko yaawi, aɗa haalda no feewi. Aɗa nannga toɓɓere ndee laawol gootol, aɗa weltoo e jeewte, aɗa waawi diwde e joofnirde.",
+   "Aɗa miijoo seeɗa seeɗa, aɗa miijoo no feewi. Aɗa yiɗi geɗe kuuɓtodinɗe, aɗa famɗi waylude miijo maa, aɗa haala e daande tiiɗnde.",
+   "Merkiir ina laamii ndeeɗoo maande : hakkille maa ina yaawi, ina jogii hakkille, ina heewi geɗe. Aɗa jannga e ko yaawi kadi aɗa yiɗi konnguɗi e jokkondiral.",
+   "Aɗa miijoo e siftorde e jikku. Aɗa ƴetta tonngoode no loowdi nii, aɗa haala no moƴƴi so tawii ko haala kaa woni ko neɗɗo.",
+   "Aɗa hollita miijooji e hoolaare e colour. Aan ko a daartoowo naftowal mo yiɗaa yiyde miijo maa ina ɓuuɓnee.",
+   "Merkiir ina tiiɗi ɗoo : aɗa hiisa, aɗa renndina, aɗa laaɓtina. Aɗa teskaa majjere nde woɗɓe ŋakkiraa e teddinde ɗemngal laaɓngal, laaɓtungal.",
+   "Aɗa teskaa miijooji no moƴƴi, aɗa haalda e dipolomasi. Aɗa weltii e yeewtere laaɓtunde, hay so tawii fellitde ina waawi ƴettude waktu.",
+   "Aɗa miijoo no wiɗtoowo nii. Aɗa naamnoo naamne teskinɗe, aɗa annda ko haalaaka, aɗa jogoo ciimtol maa e hoore maa.",
+   "Aɗa miijoo e natal mawngal. Aɗa laaɓi e yarlitaare, aɗa yiɗi filosof, aɗa waawi ƴeewndaade geɗe tokoose.",
+   "Aɗa miijoo e mbaadi yuɓɓo, goonga. Aɗa peewna yeeso, aɗa haalda e faggudu, aɗa yiɗi miijooji baawɗi waɗeede e golle.",
+   "Aɗa miijoo asli e objektif. Siistemaaji kesi e miijooji ɗi keewaani ina njiyloo ma, aɗa jogoo tiiɗnaare e ciimtol maa.",
+   "Aɗa miijoo e natal e miijooji. Intuition ina ardoo ma ko ɓuri logic, kadi yimre walla jimɗi ina mbaawi wiyde ɗum ɓuri moƴƴude."
+  ],
+  "Venus": [
+   "Aɗa yiɗi e spark e direct. Aɗa weltii e dogdu, aɗa haala ko njiɗɗaa, aɗa sokli jokkondiral gonngal e nguurndam.",
+   "Venus ina laamii ndeeɗoo maande. Aɗa yiɗi e nuunɗal e jikkuuji, aɗa teddina kisal, aɗa weltoo e geɗe belɗe, peewnaaɗe no moƴƴi.",
+   "Aɗa fawii e wit e yeewtere moƴƴere. Aɗa yiɗi leefɗi e ceertugol e nder giɗli, e sehil mo njiɗɗaa anndude.",
+   "Aɗa yiɗi e neɗɗaagal e ndeenka. Aɗa hollira giɗli e rimɗinde e haajuuji ngam heɓde kisal e nder ɓernde.",
+   "A yiɗi e dow yarlitaare e e drama. Aɗa yiɗi nuunɗal e teddungal, kadi aɗa waɗa yimɓe ɓe njiɗɗaa ɓee ina njiytoo koye mum en.",
+   "Aɗa hollira yiɗde e hakkille e ballal kuuɓtodinngal. Aɗa newa e miijooji maa, aɗa suɓa no moƴƴi.",
+   "Venus ina laamii ndeeɗoo maande. Jokkondiral, neɗɗaagal e ŋarɗugol ina njogii nafoore mawnde e maa, kadi aɗa golloo ngam jokkude jokkondire.",
+   "Aɗa yiɗi fof walla hay huunde. Luggiɗde e nuunɗal ɓuri teeŋtude e wellitaare, kadi kaaɗdi ina waawi wonde caɗeele.",
+   "Aɗa yiɗi e dow wellitaare e yaakaare. Adventure renndinde e nuunɗal ina nodda on, jogaade ina ustoo on.",
+   "Aɗa yiɗi seertude e ko juuti. Aɗa hollira dewal e hoolaare, giɗli maa ina ɓeydoo luggiɗde e sahaa.",
+   "Aɗa teddini sehilaagal e nder yiɗde. Aɗa sokli nokku ngam wonde hoore maa kadi aɗa yiɗi yimɓe asliiji, jeytaare.",
+   "Aɗa yiɗi e yurmeende e miijo. Aɗa yaafnoo ko yaawi kadi aɗa waawi yiyde ko ɓuri moƴƴude e neɗɗo ko ɓuri goonga."
+  ],
+  "Mars": [
+   "Mars ina laamii ndeeɗoo maande : diwgol maa ko ɗoon e ɗoon, ngol hulaani. Aɗa waɗa ko adii, aɗa fotnoo haɓaade e peeñcu, aɗa selli e tikkere ko yaawi.",
+   "Aɗa waɗa seeɗa kono e muñal mawngal. So a diwii aɗa saɗi dartaade, tikkere ina maha ko ɓooyi hade mum hollirde.",
+   "Semmbe maa ina naata e konnguɗi e eɓɓooji keewɗi e sahaa gooto. Aɗa haɓa no moƴƴi kadi aɗa sokli feere ngam heddaade e motivation.",
+   "Aɗa waɗa e jikku e reende fiercely. Aɗa waawi ɓadtaade paandaale bannge, tikkere ina waawi hollirde ko moodiness.",
+   "Aɗa waɗa e mawnikinaare e cuusal. Aɗa rokka ko njiɗɗaa fof e ko njiɗɗaa, aɗa yiɗi darnde maa anndee.",
+   "Aɗa gollira e laaɓal e tiiɗnaare. Aɗa yiɗi feere laaɓtunde, kadi tikkere ina waawi waylude wonta ñiŋoore.",
+   "Oɗon mbaɗa ko e gollondiral e kaaldigal. A yiɗaa luural udditiingal, kono maa a haɓ no feewi e tooñannge.",
+   "Yiɗde maa ina tiiɗi, ina tiiɗi. Aɗa rewa paandaale e peeje, aɗa famɗi ɗo ndokkata walla hollirta junngo maa.",
+   "Semmbe maa ina rewi e ko ngoongɗinɗaa. Aɗa waɗa cuusal e yarlitaare, aɗa waawi ƴettude ko ɓuri ko mbaawɗaa timminde.",
+   "Mars ina toowni ɗoo : yiɗde ina diisnetee. Aɗa golloo e dow deeƴre feewde e paandaale woɗɗuɗe, aɗa huutoroo semmbe no moƴƴi.",
+   "Aɗa haɓa ngam miijooji e ngam pelle. Aɗa waɗa ko njiɗɗaa, sahaa e sahaa fof aɗa muñana, aɗa sala yamireede.",
+   "Drive maa ina rewi e inspiration ina ummoo ina fada no ndiyam nii. Aɗa waɗa ko moƴƴi e woɗɓe, aɗa waawi reenaade jokkere enɗam."
+  ],
+  "Jupiter": [
+   "Aɗa mawna e eɓɓoore. Hoolaare ina udditana on dame so on cuusii fuɗɗaade, hay so tawii yaawre ina waawi ɓurde.",
+   "Aɗa mawna e muñal e njuɓɓudi moƴƴiri. Jawdi ina heewi ɓeydaade so a mahii e dow deeƴre e renndinde ɗum.",
+   "Aɗa mawna e jaŋde e jokkondiral. Nafooje maa ina njaaji; luggiɗde ina ara so a suɓiima won e mum en, njokkondirɗaa e mum en.",
+   "Yupiteer ina toowni ɗoo. Yaakaare, toppitagol e jikku galle ina addana mawnugol e sifaa safaara reenoowo.",
+   "Aɗa mawna e hoolaare tagoore. Yaakaare maa ina ɓuuɓna woɗɓe, haa teeŋti noon so wonaa e alkule.",
+   "Aɗa mawna e karallaagal e gollal. Ɓeydagol tokosol, hakkille ina addana on ko ɓuri geɗe mawɗe.",
+   "Aɗa mawna e gollondiral e nuunɗal. Sehilaaɓe moƴƴuɓe, dipolomasi e njurum ina uddita laawol mon.",
+   "Aɗa mawna e luggiɗde e cuusal. Aɗa heɓa fartaŋŋe e wiɗtooji, e ngalu renndinngu e sahaaji waylooji.",
+   "Jupiter ina laamii ndee maande : goonɗinal, jaŋde e yah-ngartaa ina ngardi e tagoore, kadi ko moƴƴi ina heewi nawde ma yeeso.",
+   "Aɗa mawna e neɗɗaagu. Nafoore ummotoo ko e peeje goonga e kuuɓal ɓuri ummoraade e majjere.",
+   "Aɗa mawna e renndo e miijooji kesi. Aɗa muñana, aɗa jogii yaakaare e ko yimɓe mbaawi heɓde e nder renndo.",
+   "Jupiter ina laamii ndeeɗoo maande : yurmeende e hoolaare ina njaaji nguurndam maa. Golle ruuhu walla naalankaagal ina ñammina on."
+  ],
+  "Saturn": [
+   "Janngo maa ko waɗde e muñal. Hoolkisaade hoore mum ina waawi wonde riis e fuɗɗoode, wonta cuusal tiiɗngal e gollal.",
+   "Janngo maa ina jokkondiri e kisal e nafoore. Aɗa golloo no feewi ngam deeƴre, aɗa jannga ko aɗa ɓuri ko njogiɗaa koo.",
+   "Janngo maa ina jokkondiri e miijaade e haalde. Sikke e daande maa ina waawi mawnude haa wonta hakkille laaɓɗo, tiiɗɗo.",
+   "Jannde maa ina jokkondiri e jikkuuji kisal. Reserve arano e saraaji emotions ina waawi mawnude e toppitagol koolniingol wonande woɗɓe e hoore maa.",
+   "Janngo maa ko feewti e hollirde hoore. Aɗa waawi ƴattaade dingiral, caggal ɗuum daña laamu goonga e tafde no way fof.",
+   "Janngo maa ina jokkondiri e timmal e dewal. Toppitagol maa ko doole mawɗe so a woppii jogaade kala ŋakkeende ko ŋakkere.",
+   "Saturne ina toowni ɗoo : aɗa ƴetta alkule no feewi, aɗa waawi wonde nuunɗuɗo, muñɗo, koolaaɗo e gollondiral.",
+   "Janngo maa ina jokkondiri e hoolaare e jogaade. Haɓde e kulol ina rokka on muñal e luggiɗde ko heewi.",
+   "Janngo maa ko ko yowitii e goongɗinal. Aɗa ƴeewtoo miijooji hade maa hoolaade ɗi, aɗa maha filosof baawɗo jogaade teddungal.",
+   "Saturne ina laamii ndeeɗoo maande : yiɗde, mbaydi e muñal ko huunde nde alaa ko woni. Reento ngam nawde kala ko woni tan.",
+   "Saturne ina laamii ndeeɗoo maande : aɗa rokka mbaadi duumiindi e miijooji. Caɗeele maa ko heddaade e nguleeki tawa aɗa darii.",
+   "Janngo maa ko feewti e keeri. Hokkude mbaadi koyɗi e wiyde alaa ɗo haani waylata sensitivity e doole."
+  ],
+  "Uranus": [
+   "Yonta mon ina taƴa leydi kesiri e cuusal, ina teddina cuusal neɗɗo gooto e fuɗɗoode keso ɗoon e ɗoon.",
+   "Yonta mon ina diwta kaalis, leydi e nafooje jawdi, ina njiyloo laabi kesi ngam heddaade e kisal.",
+   "Yonta maa ina reinvent no yimɓe njokkondirta, miijotoo e yahrude.",
+   "Yonta mon ina wayla miijooji galle, galle e ɗo njeyaaɗen.",
+   "Yonta mon ina murtoo e hollirde hoore mum, e ƴellitde e sifaaji ardorde kesi.",
+   "Yonta mon ina wayla golle, cellal e karallaagal rewrude e peeje kese kuuɓtodinɗe.",
+   "Yonta mon ina miijotoo gollondiral, nuunɗal e kuule nguurndam.",
+   "Yonta mon ina luulndii taƴe, ina ɗaɓɓa waylo-waylo weeyo les njiimaandi.",
+   "Yonta mon ina yaaji gite, ina naamnoo geɗe, jaŋde e keeri.",
+   "Yonta mon ina upend juɓɓule ina maha njuɓɓudi kesi.",
+   "Uraanus woni ko e galle mum ɗoo : yonta mon ina haɓana ndimaagu, ganndal, resooji e waylo-waylo renndo.",
+   "Yonta mon ina ummina sifaaji kesi miijo, ruuhu e yurmeende."
+  ],
+  "Neptune": [
+   "Yonta mon ina hoyɗa jaambaaro e pioneer, ina waawi kadi idealisee golle e yiɗde neɗɗo gooto.",
+   "Yonta mon ina miijoo tagoore, kisal e wellitaare jawdi, ina naamnoo ko woni nafoore tigi rigi.",
+   "Yonta mon ina ɓuuɓna konnguɗi, jaayɗe e miijooji, ɗo goonga e fenaande ina newii ɓuuɓde.",
+   "Yonta mon ina idealise galle, leydi e jeytaare.",
+   "Yonta mon ina hoyɗa e naalankaagal, glamour e romance.",
+   "Yonta mon ina yiɗi miijooji e cellal, golle e sarwisaaji, ina waawi sikkitaade koyɗe mum.",
+   "Yonta mon ina yiɗi jam, giɗli e nanondiral hakkunde yimɓe.",
+   "Yonta maa ina fadi sirlu e tiiɗnaare, e fusde taƴe ɓooyɗe.",
+   "Yonta mon ina ɗaɓɓa goonga e nder diineeji e pine tawa ina waɗi miijooji ɗi njuumtaani.",
+   "Yonta mon ina fusa, ina miijotoo laamu, aadaaji e mbaydiiji renndo.",
+   "Yonta mon ina hoyɗi neɗɗaagu jokkondirngu, karallaagal renndungal e potal.",
+   "Neptune ina woni ɗoo e galle mum : yonta maa ina teskii yurmeende, miijo e ko yiyaaka."
+  ],
+  "Pluto": [
+   "Yonta maa ina wayla maanaa njiimaandi e cuusal, heewi ko rewrude e jiiɓru.",
+   "Yonta mon ina maantiniri mbayliigaaji luggiɗɗi e ngalu, e jawdi e leydi.",
+   "Yonta mon ina maantiniri mbayliigaaji doole e nder humpitooji e jokkondiral.",
+   "Yonta mon ina maantini e jiiɓru e nder galle, ngenndi e kisal.",
+   "Yonta mon ina maantini e hareeji ngam heɓde laamu, ardaade e hollirde hoore mum.",
+   "Yonta mon ina wayla golle, safaara e no nguurndam ñalnde kala yuɓɓinirtee.",
+   "Yonta mon ina wayla dewgal, sariya e ballondiral doole hakkunde yimɓe.",
+   "Pluton woni ko e galle mum ɗoo : yonta mon ina haɓa e doole, e taƴre e kiris hoore mum, ina ɗaɓɓa hesɗitinde.",
+   "Yonta mon ina wayla goongɗinal, diine e yettaade aduna aduna.",
+   "Yonta mon ina ɓuuɓna, ina mahta laamuuji, faggudu e juɓɓule.",
+   "Yonta mon ina wayla renndo rewrude e karallaagal, e resooji e doole denndaaɗe.",
+   "Yonta mon ina maantiniri fusde keeri ɓooyɗi e njiylawu maanaa."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Anndinde maa ina hollira. Aɗa yiɗi wuurdude e sarɗiiji maa, kadi gonndigal maa e nguurndam maa ina mbayla no woɗɓe njiyrata ma.",
+   "Aɗa heɓa hoore maa e ko keɓataa e mahde. Nafoore hoore e jawdi ko tiitooɗe cakkitiiɗe.",
+   "Aɗa jalba e jaŋde, haalde e winndude. Banndiraaɓe, hoɗdiiɓe e mbaylaandi ñalnde kala ina njogii nafoore e hakkille maa.",
+   "Galle, ɓesngu e ɗaɗi ko hakkunde. Aɗa waawi waɗde mahdi maa ɓurndi teeŋtude ndi woɗɗaani gite yimɓe.",
+   "Aɗa foti tafde e weltaade. Fijo, giɗli, sukaaɓe e hollirde hoore ina ngaddana on nguurndam.",
+   "Aɗa heɓa faandaare e golle, karallaagal e gollal. Cellal e golle ñalnde kala ina poti waɗteede hakkille no feewi.",
+   "Aɗa yiytoo hoore maa e gollondiral. Woɗɓe maantinɓe, sehilaaɓe ɓadtiiɓe e luulndiiɓe udditiiɓe ina tiiɗtina laawol maa.",
+   "Aɗa faddoo e ko renndini e ko suuɗii. Kiriis, intimité e jawdi woɗɓe ina mbaawi waylude ma.",
+   "Aɗa yiɗi ƴeewde ko ɓuri yaajde. Janngude, yahde, goongɗinde e jannginde ina ndokka nguurndam maa laawol.",
+   "Career e darnde renndo ina njogii nafoore mawnde. Aɗa yiɗi heɓde ko yiyata, ƴetta heen kuugal.",
+   "Aɗa naata e maa e nder sehilaaɓe e pelle, aɗa gollira yaakaare ɓurnde mawnude e hoore maa.",
+   "Aɗa sokli solitude ngam hesɗitinde hoore maa. Ko heewi e doole maa ina ngolloo e deeƴre, caggal gite."
+  ],
+  "Moon": [
+   "Miijooji maa ina kollita e yeeso maa. Aɗa jaaboo, aɗa wayla, yimɓe ina ngannda jikkuuji maa laawol gootol.",
+   "Kisal ko miijo e jawdi. Njoɓdi maa ina waawi ɓeydaade ustaade, jogaade geɗe ina waawi weltinde ma.",
+   "Hakkille maa ina colour e jikku. Aɗa yiɗi yah-ngartaa juutɗo, jokkondirde e banndiraaɓe, e haaldude geɗe.",
+   "Lewru woni ko e galle ɗoo. Ɓiɓɓe, galle e siftorde ko ankere maa, kadi aɗa sokli nokku keeriiɗo mo ngonɗaa oo.",
+   "Emotions maa ina njiɗi yaltinde tagoore. Romance, sukaaɓe e pijirlooji ina memi on no feewi.",
+   "Mood maa e cellal maa ina njokkondiri no feewi e golle ñalnde kala. Aɗa yiɗi toppitaade woɗɓe e laabi kuuɓtodinɗi.",
+   "Aɗa sokli ɓadtaade ɓernde e nder gollondiral, kadi aɗa waawi ndaarde woɗɓe ngam timminde no njiyruɗaa.",
+   "Aɗa nana geɗe no feewi. Intimacy, loss e kaalis renndinaaɗo ina ɓuuɓna jaabawuuli tiiɗɗi e jikkuuji luggiɗɗi.",
+   "Ɓernde maa ina yiɗi woɗɗude e maanaa. Pine goɗɗe, iimanaagal walla jaŋde ina mbaawi nanndude e galle.",
+   "Miijooji maa ina njokkondiri e golle maa e innde maa. Aɗa waawi gollanaade renndo walla waylude laawol ko ɓuri laawol gootol.",
+   "Sehilaaɓe ina nanndi e ɓesngu. Yaakaare maa ina wayloo e jikkuuji maa, kadi jeyeede e fedde ina wallita ma.",
+   "Nguurndam maa ndernderiijam ina alɗi, ina sirlu. Aɗa haani rewde, kadi aɗa waawi faamde geɗe hade maa faamnude ɗe."
+  ],
+  "Mercury": [
+   "Aɗa haala, aɗa jeertina, aɗa yaawi janngude. Yimɓe ina adii teskaade hakkille maa e no kaaldirtaa.",
+   "Hakkille maa ina ruttoo e kaalis e nafoore gollorde. Aɗa waawi dañde e konnguɗi, njulaagu walla ganndal.",
+   "Merkiir woni ko e galle ɗoo. Binndol, jaŋde e yeewtere ina ngara e ko yaawi, aɗa heddoo e ƴattaade ko taarii ma.",
+   "Galle ko nokku yeewtere e jaŋde. Daartol ɓesngu ina weltina on, kadi aɗa waawi golloraade gila e galle.",
+   "Aɗa miijoo e pijirlooji e peewal. Pijirlooji, daartol e jannginde sukaaɓe ina mbaawi weltinde ma.",
+   "Aɗa jogii hakkille ngam feere e detal. Hiisiwal ina wallita golle maa, hay so aɗa waawi ƴattaade geɗe tokoose.",
+   "Aɗa yiɗi sehil mo mbaawɗaa haaldude e mum. Kaaldigal, nanondiral e wasiyaaji ko leydi naftoori.",
+   "Aɗa yiɗi anndude ko woni fenaande suuɗnde. Wiɗtooji, hakkillaaji e njuɓɓudi kaalis renndinaaɗo ina njahdi e hakkille maa.",
+   "Aɗa yiɗi naamne mawɗe, ɗemɗe e yah-ngartaa. Janngude e bayyinde ina mbaawi waylude nguurndam maa.",
+   "Jokkondiral ina jeyaa e golle maa. Ina gasa tawa aɗa anndiraa ko kaalataa walla ko mbinndataa.",
+   "Oɗon mbayla miijooji e nder pelle e nder laylayti, e sehilaaɓe heewɓe e peeje ngam ko fayi arde.",
+   "Aɗa miijoo e deeƴre e nder ɓernde maa. Binndol e nder suudu ina wallita, kadi a haalataa ko ngannduɗaa."
+  ],
+  "Venus": [
+   "Aɗa jogii mbaadi jaɓndi kadi aɗa toppitii no njiyruɗaa hoore maa. Charm ina udditana on dame.",
+   "Aɗa weltii e wellitaare e geɗe belɗe, kadi aɗa waawi dañde e ñamri, naalankaagal walla jokkondiral moƴƴal.",
+   "Aɗa haala ko weli, aɗa jogoo jam hakkunde banndiraaɓe e hoɗdiiɓe. Konnguɗi e yah-ngartaa juutɗo ina ngadda weltaare.",
+   "You make home beautiful and harmonious. Giɗli nder galle ina jokki e maa.",
+   "Yiɗde, naalankaagal e wellitaare ina njibina ɗoo. Aɗa weltii e giɗli, e peewal e sahaa e sukaaɓe.",
+   "Aɗa yiɗi nokku gollorɗo belɗo e jokkondiral moƴƴal e gollodiiɓe. Ƴeewto balance e cellal e aadaaji.",
+   "Partnership is a major source of happiness. Aɗa nodda sehilaaɓe e aɗa teddina nuunɗal e nder gollal.",
+   "Intimacy ina luggiɗi, ina jokkondiri. Sehilaaɓe walla jawdi renndaandi ina mbaawi addude nafoore.",
+   "Aɗa ƴattoroo jananɗo e belɗo caggal leydi. Yiɗde ina waawi arde e jaŋde walla e yah-ngartaa.",
+   "Aɗa teddinee no feewi e nder jamaanu. Naalankaagal, ŋarɗugol walla dipolomasi ina mbaawi wallude golle maa.",
+   "Sehilaaɓe ina mbeltii, ina keewi. Pelle ina ngadda giɗli e ballal ngam yaakaare mon.",
+   "Your affections are private. Aɗa yiɗi deeƴre, aɗa weltoo e solitude, aɗa waawi rokkude tawa a yiyataa."
+  ],
+  "Mars": [
+   "Aɗa jogii semmbe, aɗa tiiɗi, aɗa jogii pottital. Aɗa waɗa ko yaawi, woɗɓe ina mbaawi yiyde ma ko a doole.",
+   "Aɗa golloo no feewi ngam heɓde kaalis, aɗa waawi huutoraade ɗum no yaawiri nii. Aɗa darana ko woni maa.",
+   "Aɗa haala e doole, aɗa miijoo e golle. Jeewte guurɗe, walla fitinaaji, e banndiraaɓe ina mbaawi.",
+   "Ko heewi e semmbe maa ina naata e nder galle e nder galle, ɗo luural walla peewnugol mawngol waawi ummoraade.",
+   "Aɗa werloo hoore maa e nder dingiral, e tagoore e giɗli. Aɗa yiɗi ƴettude riis ngam ko weltinta ma.",
+   "Aan ko a golloowo mo alaa ɗo haaɗi, jiɗɗo waɗde geɗe. Watch for strain and hasty accidents.",
+   "Jokkondire ko njiimaandi, sahaa e sahaa fof ko hare. Aɗa faddoo e sehilaaɓe tiiɗɓe e luure laaɓtuɗe.",
+   "Aɗa jogii yiɗde tiiɗnde e nerve e nder kiriis. Kaalis renndinaaɗo e ɓamtaare ina mbaawi wonde nokkuuji hare.",
+   "Aɗa haɓa ngam ko ngoongɗinɗaa, aɗa yiɗi adventure woɗɗude galle.",
+   "Aɗa yiɗi, aɗa hebii ngam haɓaade jappeere. Aɗa yiɗi ardaade golle maa.",
+   "Aɗa semmbina pelle, aɗa jokki e yaakaare maa e dow tiiɗnaare, hay so tawii noon luural hakkunde sehilaaɓe ina waawi ustaade.",
+   "Tikkere maa e riiwtude golle e nder gite. Yiytude jolɗe udditiiɗe ina reena semmbe maa e jam maa."
+  ],
+  "Jupiter": [
+   "Aɗa hawra e nguurndam e yaakaare e mbaadi yaafuya. Aɗa waawi feeñde aɗa ɓuri nguurndam mawnude, aɗa yiɗi yaajde.",
+   "Fartaŋŋeeji ngalu e ɓeydagol ina moƴƴi ɗoo, so tawii njaru yaajaani no feewi.",
+   "Hakkille maa ina yaaji ina weli. Aɗa naftoroo jaŋde, binndol, hoɗdiiɓe e banndiraaɓe.",
+   "Koɗorɗe ina njaakorii, ina njaɓɓoo. Ɓesngu walla jawdi ina waawi wonde ballal.",
+   "Aɗa ƴetta weltaare mawnde e tafde, fijde e yiɗde. Sukaaɓe e ventures ina mbaawi addude moƴƴere.",
+   "Golle ina keewi rokkude mawnugol, kadi wallude woɗɓe ina nafta on no feewi. Reento-ɗee ɓurde ɗum.",
+   "Jokkondiral ina addana en ɓeydagol e ballal. Aɗa yiɗi sehilaaɓe yaajɓe walla hakkillaaji.",
+   "Aɗa waawi naftoraade e sehilaaɓe, ndonu walla wiɗto, kadi aɗa heɓa maanaa e sahaaji waylooji.",
+   "Jupiter woni ko e galle mum ɗoo. Janngude toownde, yah-ngartaa, sariya e iimanaagal ina mbeltina nguurndam maa.",
+   "Nafoore e anndireede ina yiɗaa. Nuunɗal maa ina wallita ma ummoraade.",
+   "Friends and networks bring luck. Yaakaare mawnde ina heɓa wallitooɓe.",
+   "Aɗa jogii ndeenka deeƴka e goonɗinal. Ballal ina heewi arde so a rokkii tawa a ɗaminaaki ngartam."
+  ],
+  "Saturn": [
+   "Aɗa ara e reserved e responsable. Hoolaare ina ɓeydoo so aɗa hollita hoore maa e hoore maa.",
+   "Aɗa ƴetta kaalis no feewi, aɗa waawi hulde ŋakkeende. Hisnude muñal ina maha kisal duumotoongal.",
+   "Aɗa miijoo no feewi, aɗa haala e hakkille. Janngude arandeere walla jokkondiral banndiraaɓe ina waawi naamnaade ko heewi e maa.",
+   "Nguurndam galle ina waawi jogaade golle walla woɗɗude. Aɗa golla ngam mahde galle tiiɗɗo mo ngonɗaa oo.",
+   "Weltaare e hollirde hoore ina waawi waasde arde e weeyo. Neɗɗaagal tagoore e yiɗde muñal ina addana en njoɓdi luggiɗndi.",
+   "Aɗa jogii konngol e golle. Aadaaji dartiiɗi ina kuutoroo on ko ɓuri waktuuji juutɗi.",
+   "Aɗa ɓadtoo alɗude e hakkille. Jokkondiral duumingal, mawngal ina fotnoo e maa, ina ɓeydoo moƴƴude e sahaa.",
+   "Aɗa fotnoo haɓaade geɗe luggiɗe e sober. Hoolkisaade woɗɓe e ɓamtaare e kaalis renndinaaɗo ko jannde leelnde.",
+   "Aɗa ƴeewtoo goongɗingol no feewi. Janngude tiiɗnde ina waawi dañde ma laamu goonga.",
+   "Saturne ina tiiɗi ɗoo. Career ina naamndii darnde juutnde, ina waawi addude batte duumotooɗe e kuuɓal.",
+   "Aɗa suɓa sehilaaɓe no moƴƴi. Lolluɓe seeɗa ɓuri jamaanu nafoore.",
+   "Aɗa waawi nawde kulhuli cuuɗiiɗi. Solitude nuunɗuɗo e ballal ina mbaɗta ɗum en doole deƴƴuɗe."
+  ],
+  "Uranus": [
+   "Aɗa feeña asliijo mo anndaaka, aɗa sokli ndimaagu wonde hoore maa.",
+   "Njoɓdi ina waawi waylude ɗoon e ɗoon. Aɗa heɓa laabi ɗi keewaani ngam dañde e teddinde jeytaare dow kisal.",
+   "Hakkille maa ina gollira e fitirlaaji. Aɗa jogii miijooji ɗi ngonaa aadaaji e kabaruuji ɗi cikkataa e wonɓe e ɓadiiɓe.",
+   "Galle ina waawi waylude no feewi walla wayde no woɗɓe nii. Aɗa sokli ndimaagu e nder nguurndam ɓesngu.",
+   "Yiɗde e peeñcu ina mbeltini, ina ŋakki. Aɗa weltii e haayre e asli.",
+   "Aɗa sokli feere e ndimaagu e golle, kadi aɗa waawi yiɗde laabi kesi e nder cellal.",
+   "Partanɗe ina njiɗi nokku, ina mbaawi fuɗɗaade walla waylude ɗoon e ɗoon.",
+   "Waylooji ɗoon e ɗoon ina njirloo ma, ina ndimɗina ma. Aɗa yiɗi anndude ko fayti e toɓɓe tabitɗe.",
+   "Aɗa jogii goongɗingol keeriiɗo, aɗa ƴattoroo yah-ngartaa mo peewnaaka e fannuuji jaŋde kesi.",
+   "Golle maa ina mbaawi ƴettude mbaydiiji kaawniiɗi. Kesam-hesaagu walla gollal hoore mum ina waawi welde e maa.",
+   "Aɗa weltii e pelle jahruɗe yeeso e sehilaaɓe ɓe keewaani e yaakaare cuusal.",
+   "Aɗa jogii miijooji ɓuuɓɗi e streak murtuɗo golloowo les ɓuuɓol."
+  ],
+  "Neptune": [
+   "Aɗa nanndi e neɗɗaŋke, ɓuuɓɗo walla ɓuuɓɗo, woɗɓe ina mbaawi ƴettude natal mum en e dow maa.",
+   "Kaalis ina waawi nan’de ko laaɓaani. Konte laaɓtuɗe ina mballita, miijo ina waawi wonde ƴoogirde ngalu.",
+   "Aɗa miijoo e jimɗi e ƴoƴre. Reende luural e nder mbaylaandi ñalnde kala.",
+   "Galle e galle ina njogii yiɗde walla sirlu. Aɗa yiɗi hoɗorde, jam.",
+   "Aɗa yiɗi romantik e tagde e miijo. Ƴeewto miijooji e goonga.",
+   "Aɗa gollira e yurmeende. Sensitibilite ina noddi fooftere e hakkille no feewi e ko ƴettataa e nder maa.",
+   "Aɗa yiɗi sehil ruuhu. Yiyde sehilaaɓe laaɓnde kadi e yiɗde.",
+   "Aɗa nana ɓuuɓol suuɗngol e nder intimacy. Waɗde kaalis renndinaaɗo ina laaɓi.",
+   "Yiylaade ruuhu, nokkuuji woɗɗuɗi e iwdi ina ardoo yiyngo maa.",
+   "Aɗa waawi rewde noddaango e nder naalankaagal, toppitagol walla iimanaagal, hay so tawii laawol ngol ina waawi nanndude e sahaaji laaɓtuɗi.",
+   "Aɗa rennda miijooji e sehilaaɓe e pelle, kadi aɗa foti suɓaade sabaabuuji e gite udditiiɗe.",
+   "Neptune woni ko e galle ɗoo : koyɗi, miijo e solitude ina njokkondiri e maa e ɓuuɓri ndernderi luggiɗndi."
+  ],
+  "Pluto": [
+   "Aɗa jogii gonndigal doole, naatngal e reentaade hoore maa ko ɓuri laawol gootol.",
+   "Kaalis e nafoore ko geɗe tiiɗɗe. Aɗa waawi majjude e mahde, dañde hakkille.",
+   "Haala maa e miijo maa taƴii haa juuti. Aɗa wiɗta, aɗa muñana.",
+   "Daartol galle ina jogii doole keewɗe. Sellinde ɗaɗi maa ina wayla nguurndam maa.",
+   "Yiɗde e tagoore ko huunde fof. Tagɗo ina waawi hesɗitinde ma.",
+   "Aɗa gollira e tiiɗnaare mawnde, aɗa waawi waylude jikkuuji maa ñalnde kala.",
+   "Jokkondiral ina wayla on no feewi. Doole ina poti renndeede e nuunɗal.",
+   "Pluton woni ko e galle ɗoo. Aɗa mahaa ngam haɓaade kiris, majjugol e kesɗitingol e doole ɗe keewaani.",
+   "Goongɗinal maa ina yaaji, ina waawi wayleede e jaŋde walla e yah-ngartaa.",
+   "Aɗa doga ngam jogaade batte goonga e golle maa, kadi golle maa ina mbaawi jibineede.",
+   "Aɗa yiɗi waylo e nder pelle, sehilaaɓe ina mbaawi tiiɗde.",
+   "Aɗa jogii doole luggiɗe, cuuɗiiɗe. Ƴeewde nuunɗal nder ina yaltina ɗum."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Yiɗde e jikku ina mbaɗa ko gooto. Aɗa anndi ko njiɗɗaa, aɗa rewa ɗum e ɓernde maa fof, hay so aɗa waawi leeltude yiyde miijooji goɗɗi.",
+   "sxt": "Paandaale mon e haajuuji mon ina mballondira, ina ndokka jokkondiral weeɓngal e woɗɓe e jikkuuji laaɓtuɗi.",
+   "sqr": "Ko njiɗɗaa e ko njiɗɗaa pullo. Tension ina addana on mawnude e waɗde nokku e ɗiɗo fof.",
+   "tri": "Hoore e ɓernde ina njillondira. Aɗa weltii e hoore maa, aɗa selli no feewi e caɗeele.",
+   "opp": "Aɗa nana aɗa ƴakka hakkunde jikku maa e haajuuji maa walla jokkondiral maa ɓadtingal. Balance ina ara e yiyde banngeeji ɗiɗi ɗii fof."
+  },
+  "Sun-Mercury": {
+   "cnj": "Miijo maa e mbaydi maa ina njiidi no feewi. Aɗa haalda e hoore maa e hoolaare, hay so tawii ruttaade caggal ngam woɗɗude ina wallita."
+  },
+  "Sun-Venus": {
+   "cnj": "Warñeende, charm e yiɗde ŋarɗugol ina njeyaa e ko ngonɗaa koo. Aɗa yiɗi giɗli e nanondiral."
+  },
+  "Sun-Mars": {
+   "cnj": "Aɗa jogii semmbe e cuusal keewngal. Aɗa waɗa pellital, kadi aɗa sokli outlets mbele doole ngonaa muñal.",
+   "sxt": "Yiɗde maa e drive maa ina ngollodoo. Aɗa ƴetta fartaŋŋeeji e dow yaawre, aɗa golloda no moƴƴi e yimɓe gollotooɓe e golle.",
+   "sqr": "Semmbe hawri e reentaade, ina addana ɗum ɓuuɓri e doole mawɗe. Muñal ina wayla luural e keɓal.",
+   "tri": "Hoolaare e golle ina njillondiri e nafoore. Aɗa jogii semmbe e ardaade tawa aɗa doola.",
+   "opp": "Woɗɓe ina luulndii yiɗde maa. Koolondiral toowngal kono nuunɗungal ɓuri moƴƴude e maa ko jogaade walla ƴattaade."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Aɗa jogii hoolaare, aɗa yaakorii, aɗa yiɗi mawnude. Waɗde ƴeewto ɓurtugol e hoolaare ɓurtunde.",
+   "sxt": "Fartaŋŋeeji ina ngara e moƴƴere e cukaagu so a yettiima ɗi.",
+   "sqr": "Ambition ina waawi ɓurde keeri. Yaakaare mawnde ɓuri moƴƴude ko e peeje goonga.",
+   "tri": "Goongɗinal e nguurndam ina ara e ko yaawi, ina heewi kadi dañde ballal e moƴƴere.",
+   "opp": "Aɗa waawi fodande ko heewi walla luurondirde e ko ngoongɗinɗaa. Moƴƴinde e heɗaade ina addana mawnugol."
+  },
+  "Sun-Saturn": {
+   "cnj": "Aɗa seerti e jom hakkille. Sikke alaa ina waawi teeŋtude gila e cukaagu, ina mawna haa wonta laamu tiiɗngu.",
+   "sxt": "Neɗɗaagu ina wallita paandaale maa. Aɗa mahi haa laaɓa cer, aɗa hoolaare e golle.",
+   "sqr": "Aɗa hawra e caɗeele e ñiŋooje nder. Tiɗnaare e nder majji ina addana en semmbe goonga.",
+   "tri": "Muñal e faandaare ina ngollodoo. Eɓɓooje juutɗe ina njahra yeeso kadi hoolaare mon ina hormii.",
+   "opp": "Limooje laamu walla golle ina mbaawi nanndude e haɗde ma. Jogaade golle maa ina rimɗina ma."
+  },
+  "Sun-Uranus": {
+   "cnj": "Aɗa jeyaa e hoore maa, aɗa woni asli. Aɗa sokli ndimaagu kadi aɗa waawi waylude laawol ɗoon e ɗoon.",
+   "sxt": "Aɗa weltii e waylo-waylo e miijooji kesi kollitooji ko ngon-ɗaa koo.",
+   "sqr": "Deƴƴere ina pusnoo kala keerol. Suɓo murto maa, waylo wonta keso.",
+   "tri": "Asli ina ilna e no feewi. Aɗa adapta no moƴƴi kadi aɗa ɓuuɓna woɗɓe ngam wonde koye mum en.",
+   "opp": "Woɗɓe ina mbaawi ustude ma, walla aan ɓe. Jokkondiral ina haani ɓadtaade e suudu."
+  },
+  "Sun-Neptune": {
+   "cnj": "Aɗa miijoo e sensible, aɗa jogii self baawɗo nan’de porous. Paandaale laaɓtuɗe ina ndeena dokke maa.",
+   "sxt": "Ilmu e yurmeende ina tawee e golle mon e jokkondiral mon.",
+   "sqr": "Jiiɓru walla idealism ina waawi ɓuuɓnude tiitoonde maa. Grounding koyɗi maa ina haɗa ma mette.",
+   "tri": "Miijo e yurmeende ina njillondiri e naalankaagal, toppitagol walla nguurndam ruuhu.",
+   "opp": "Aɗa waawi idealise woɗɓe walla majjude hoore maa e maɓɓe. Keeri nuunɗuɗi ina mballa ma yiyde laaɓndal."
+  },
+  "Sun-Pluto": {
+   "cnj": "Aɗa jogii yiɗde tiiɗnde, aɗa rewa e waylooji luggiɗɗi. Doole kuutorteeɗe e hakkille ina mbaɗa ma doole ngam hesɗitinde.",
+   "sxt": "Aɗa waawi tappude resooji luggiɗɗi e addude waylo-waylo e mbaadi deeƴndi, baawndi.",
+   "sqr": "Hareeji doole ina jarriboo on. Woppude doole ɗo waawi wonde fof ina addana waylo-waylo.",
+   "tri": "Luggiɗde e doole ina ngarda e tagoore. Aɗa jogoo kiris e pellital.",
+   "opp": "Kawral e yimɓe doole ina hollita doole maa. Gollal ɓuri moƴƴude e njiimaandi."
+  },
+  "Moon-Mercury": {
+   "cnj": "Feeñde e miijo ina njokkondiri no feewi. Aɗa hollita miijooji maa e yaawre, aɗa miijoo e sensitivity.",
+   "sxt": "Aɗa jokkondiri e miijooji e dow weeyo, aɗa jannga yimɓe woɗɓe no moƴƴi.",
+   "sqr": "Hoore e ɓernde ina mbaawi luurondirde. Nerves e worry ina weeɓi so a innirii ko njiyɗaa.",
+   "tri": "Hakkille maa e jikkuuji maa ina ngolloo no moƴƴi, e siftorde moƴƴere e laawol nafoore e konnguɗi.",
+   "opp": "Aɗa ɓuuɓtoo hakkunde miijo e jikku. Yeewtere e woɗɓe ina wallita on e moƴƴitinde ɓe."
+  },
+  "Moon-Venus": {
+   "cnj": "Aɗa yiɗi, aɗa moƴƴi, aɗa sokli nanondiral, wellitaare e ŋarɗugol e sara maa.",
+   "sxt": "Moƴƴere e charm ina ngara e ko yaawi, ina mbaɗa on weltaare.",
+   "sqr": "Ko soomi ma e mo njiɗɗaa ina waawi luurondirde. Yeewtu indulgence nde miijooji ɗii njuumtaani.",
+   "tri": "Warngo ina ilna e sifaa. Aɗa rokka, aɗa heɓa giɗli e dow newaare.",
+   "opp": "Aɗa yiɗi ɓadtaade kono aɗa teddina ɗum e wellitaare maa. Naamndaade nuunɗal ina moƴƴina jokkondiral."
+  },
+  "Moon-Mars": {
+   "cnj": "Feere ina yaawi, ina tiiɗi. Aɗa jaaboo e cuusal e nguleeki, dille ina mballita e yaltinde ɗe.",
+   "sxt": "Aɗa gollira e instinct no moƴƴi, aɗa darii e ɓadtiiɓe ma.",
+   "sqr": "Irritaasiyoŋ e impulse ina mbaawi ustude nguurndam galle. Channel semmbe ko adii nde ina ɓuuɓtoo.",
+   "tri": "Emotion ina fuɗa golle no moƴƴi. Aɗa jaamba, aɗa tiiɗi, aɗa reentoo.",
+   "opp": "Woɗɓe ina newii ustude miijooji maa. Jogaade tikkere maa ina haɗa hareeji ɗi ngalaa nafoore."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Aɗa yaakorii, aɗa weltii, aɗa jogii yaakaare, aɗa jogii miijooji mawɗi e ɓernde mawnde.",
+   "sxt": "Sifaa welnere, balloowo ina addana neɗɗo moƴƴere e ballal.",
+   "sqr": "Feere ina waawi dogaade haa ɓurta. Moƴƴinde ina haɗa yaafuya wonde ko ɓuri heewde.",
+   "tri": "Hoolaare e moƴƴere e nder ɓernde ina ngarda e hoore mum, ina heewi wonde e jikku ƴeewteede.",
+   "opp": "Aɗa waawi rokkude ko heewi walla ɗaminaade ko heewi. Fotde ɗaminaare ina jogoo jokkondiral cellungal."
+  },
+  "Moon-Saturn": {
+   "cnj": "Aɗa reerɗi e golle e jikkuuji. Janngude jaɓde toppitaade ina softina keɗki ɓooyki.",
+   "sxt": "Deental ina wallita miijooji maa. Aɗa woni koolaaɗo e golloowo e les njiimaandi.",
+   "sqr": "Feere ina hawra e ñiŋde hoore mum walla teddungal. Neɗɗaagal e hoore maa ina maha muñal duumotoongal.",
+   "tri": "Aɗa calmina, aɗa muña, aɗa waawi nawde golle tawa aɗa ustoo ɓernde.",
+   "opp": "Ɓadtaade ina waawi nanndude e fartaŋŋe. Nanondiral laaɓngal, mawngal ina addana weltaare mawnude."
+  },
+  "Moon-Uranus": {
+   "cnj": "Aɗa sokli ndimaagu ɓernde e weltaare. Moods ina waawi waylude e nder lewru.",
+   "sxt": "Aɗa weltii e kesam-hesaagu, aɗa waɗa jokkondiral ngal aldaa e keewal, guurngal.",
+   "sqr": "Miijooji ɗi njuumtaani ina njibina rutti. Mahde nokku ngam ndimaagu e nder jokkondiral tiiɗngal ina wallita.",
+   "tri": "Instincts maa ko inventive kadi aɗa ƴetta waylo e stride maa.",
+   "opp": "Aɗa fawa yimɓe ɓe nganndaaka walla aɗa sokli distance ɗoon e ɗoon. Kisal e ndimaagu ina ɗaɓɓi ballondiral."
+  },
+  "Moon-Neptune": {
+   "cnj": "Aɗa luggiɗi e miijo, aɗa weeɓi yahde, aɗa sokli ruttaade e deeƴre.",
+   "sxt": "Yurmeende e miijo ina mbeltina jokkondiral mon e nofru.",
+   "sqr": "Moods ina waawi wonde foggy e keeri ɓuuɓɗi. Fooftere e geɗe laaɓtuɗe ina njokki e darnde.",
+   "tri": "Yurmeende e ƴoƴre ina njillondiri, ina ñammina naalankaagal, toppitagol e jikku ruuhu.",
+   "opp": "Aɗa waawi idealise walla hisnude woɗɓe. Yiyde yimɓe no ɓe ngoni nii ina reena ɓernde maa."
+  },
+  "Moon-Pluto": {
+   "cnj": "Emotions ina tiiɗi kadi fof walla hay huunde. Aɗa nana no feewi kadi aɗa wayla e ko nanataa koo.",
+   "sxt": "Faamde ɓernde ina wallita on e wallude woɗɓe e waylooji tiiɗɗi.",
+   "sqr": "Kulol majjude ina waawi addude doole walla kaaɗdi. Hoolaare ina mawna so miijooji ina njokkondiri e peeñcu.",
+   "tri": "Aɗa jogii semmbe mawɗo e nder ɓernde, aɗa yi’a les njiimaandi e dow weeyo.",
+   "opp": "Jokkondiral ɓadtingal ina ɓuuɓna miijooji luggiɗɗi e hareeji laamu. Nuunɗal ngal alaa ɗo haaɗi ina sellina ɓe."
+  },
+  "Mercury-Venus": {
+   "cnj": "Aɗa haala, aɗa winnda e moƴƴere. Tact e nofru naalankaagal ina colour miijo maa.",
+   "sxt": "Konnguɗi belɗi e mbelndi ina mballa on waɗde sehilaaɓe e nanondiral."
+  },
+  "Mercury-Mars": {
+   "cnj": "Hakkille maa ina tiiɗi, ina haɓa. Aɗa fellita ko yaawi, aɗa haala ko laaɓi.",
+   "sxt": "Aɗa wayla miijooji e golle e dow yaawre, aɗa haɓa e haala no moƴƴi.",
+   "sqr": "Konnguɗi ina mbaawi wonde kaɓirɗe. Joofnude hade jaabaade ina hisna luural.",
+   "tri": "Miijo yaawngo e semmbe ina ngollodoo, ina rokka hakkille kuuɓtodinɗo e cuusal e haala.",
+   "opp": "Debate ina fadi on.Heɗtaade ina addana hujjaaji mon tiiɗde no feewi."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Aɗa miijoo mawɗo kadi aɗa weltii e janngude, jannginde e yeewtidde miijooji.",
+   "sxt": "Curiosity e optimism ina uddita fartaŋŋeeji e jaŋde e jokkondiral.",
+   "sqr": "Yaakaare ina waawi ɓurde geɗe ɗee. Ƴeewto detaayuuji hade maa fodoore.",
+   "tri": "Aɗa hawra e yaajde e hakkille moƴƴo, aɗa hollita hoore maa e yaakaare.",
+   "opp": "Miijooji ina mbaawi luurondirde. Jogaade yiyannde maa ina yaaji ina yaaji."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Miijo maa ko tiiɗngo, laaɓtungo e laabi, sahaa e sahaa fof ina ɓuuɓna.",
+   "sxt": "Hakkille e peewnugol moƴƴol ina mballa on e jaŋde fannuuji naamniiɗi.",
+   "sqr": "Sikke ina waawi leeltinde haala maa walla jaŋde maa. Golle ina maha karallaagal goonga.",
+   "tri": "Aɗa miijoo no feewi e muñal, konngol maa ina hoolaare.",
+   "opp": "Aɗa hawra e ñiŋooje walla miijooji luulndiiɗi. Jaabtaade hujja ina semmbina hakkille maa."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Aɗa jogii hakkille jaawɗo, ciftorɗo, diwtuɗo yeeso woɗɓe.",
+   "sxt": "Miijooji kesi e karallaagal ina ngara e mon.",
+   "sqr": "Miijooji maa ina ndoga aɗa waawi ustude ngam heɓde batte. Grounding ina wallita leydi faamde.",
+   "tri": "Miijo asliijo ina ilna e laaɓal. Aɗa yi’a kuule kese.",
+   "opp": "Aɗa weltii e luulndaade miijooji jaɓaaɗi. Heɓtu nande bannge goɗɗo oo."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Aɗa miijoo e natal e miijooji. Miijo ina alɗi; ƴeewto geɗe ɗee.",
+   "sxt": "Aɗa hollita miijooji e miijooji laaɓtuɗi e sensitivity.",
+   "sqr": "Vagueness walla self-deception ina waawi naatde heen Winndude geɗe laaɓtuɗe ina wallita.",
+   "tri": "Intuition e hakkille ina ngollodoo, ina njiɗi yimre, jimɗi e faayiida.",
+   "opp": "Ina waawi tawa aɗa majjina walla aɗa waasa faamde. Naamndoɗee laaɓtuɗe."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Hakkille maa ina ɓuuɓtoo haa e ɗaɗol. Aɗa muñana, aɗa tiiɗi foolde.",
+   "sxt": "Aɗa jogii doole wiɗto e haalde ko ina haani.",
+   "sqr": "Miijooji ina mbaawi wonde obsessive walla hujjaaji jogorɗi jogaade. Yo won naamne foofto.",
+   "tri": "Aɗa faami miijooji cuuɗiiɗi e nofru, aɗa haala e doole deeƴɗe.",
+   "opp": "Hareeji doole haala ina mbaawi ummoraade. Goonga haalaaɗo tawa ƴattotaako ina heɓa ko ɓuri."
+  },
+  "Venus-Mars": {
+   "cnj": "Naatgol e yiɗde ina kawri. Aɗa yiɗi, aɗa yiɗi, aɗa jogii tagoore.",
+   "sxt": "Giɗli e eɓɓoore ina njillondiri no feewi, ina mballita giɗli e naalankaagal.",
+   "sqr": "Ko njiɗɗaa e ko riiwtata ina waawi luurondirde, addana ɗum nguleeki e jokkere enɗam.",
+   "tri": "Yiɗde e teddungal ina njillondiri e mbaydi naftoori.",
+   "opp": "Naatgol tiiɗngol e woɗɓe ina ardi e jokkere enɗam. Hokkude e ƴettude ina jogoo passion celluɗo."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Aɗa yaakorii, aɗa yiɗi weltaare e ŋarɗugol.",
+   "sxt": "Sehilaagal ina addana en fartaŋŋeeji belɗi e sehilaagal moƴƴal.",
+   "sqr": "Indulgence walla ƴaañgal ina waawi jarribaade ma. Naftoroo e peeje.",
+   "tri": "Moƴƴere e moƴƴere e nder jokkondiral ina ngara e nofru.",
+   "opp": "Aɗa waawi ɗaminaade ko heewi e yiɗde. Njettoor ina balansa ɗum."
+  },
+  "Venus-Saturn": {
+   "cnj": "Aɗa yiɗi hakkille e nuunɗal, aɗa waawi hulde jaɓde hade maa hoolaade.",
+   "sxt": "Goongɗinal e hakkille moƴƴo ina addana jokkondiral e kaalis duumaade.",
+   "sqr": "Yiɗde ina waawi nan’de ina reerɗi walla ina jaɓaaka. Nafoore hoore ko golle ɗoo.",
+   "tri": "Giɗli maa ina tiiɗi, ina ɓeydoo luggiɗde e sahaa. Aɗa crafta geɗe no moƴƴi.",
+   "opp": "Dewgal e giɗli ina njirloo. Golle mawɗe ina njuɓɓina ɓe."
+  },
+  "Venus-Uranus": {
+   "cnj": "Aɗa faddoo e ko wonaa ko woowaa, aɗa sokli ndimaagu e nder yiɗde.",
+   "sxt": "Sehilaaɓe welɓe e ɗaɗi naalankaagal kesi ina nguurtina nguurndam maa.",
+   "sqr": "Attractions ina mbaawi wonde ɗoon e ɗoon, ɗe ndartaaki. Ndimaagu yeewteteeɗo e peeñcu ina juuta.",
+   "tri": "Aɗa yiɗi e laawol udditiingol, asliwol ngol woɗɓe foofa.",
+   "opp": "Koɗdigal e jeytaare ina mbayloo. Njuɓɓudi nuunɗundi ina fotnoo e maa."
+  },
+  "Venus-Neptune": {
+   "cnj": "Aɗa yiɗi idealistically kadi aɗa jogii miijo laaɓtungo, koyɗol.",
+   "sxt": "Teddungal e sensitivite naalankaagal ina ngara e ko yaawi.",
+   "sqr": "Illusion walla mettere ina waawi rewde e idealisation romantique. Ƴeew hade maa rokkude hoore maa.",
+   "tri": "Giɗli yurmeende e ƴoƴre tagoore ina njillondiri e no feewi.",
+   "opp": "Aɗa waawi yiyde e sehil ko njiɗɗaa yiyde. Laɓɓingol ina reena dewal maa."
+  },
+  "Venus-Pluto": {
+   "cnj": "Yiɗde ina tiiɗi, ina wayla. Aɗa yiɗi luggiɗde timmunde.",
+   "sxt": "Aɗa waɗa jokkondire tiiɗɗe, luggiɗe, aɗa jogii ɗaɗi magnetik.",
+   "sqr": "Kaayitaaji walla doole ina mbaawi naatde e giɗli. Woppude ɗowgol ina artira ɗum.",
+   "tri": "Jikku luggiɗngo e nuunɗal ina njillondiri e tagoore, e doole tagoore tiiɗɗe.",
+   "opp": "Jokkondiral ina addana hareeji laamu e kesɗitingol. Potal ina haani."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Aɗa waɗa e cuusal e nder njuɓɓudi mawndi. Faandaare yarlitaare maa kadi ina heɓa ko heewi.",
+   "sxt": "Aɗa nannga fartaŋŋeeji e semmbe e sahaa moƴƴo.",
+   "sqr": "Ko ɓuri heewde e riis ina jarriboo on. Pace anniyaaji maa.",
+   "tri": "Golle hoolaare ina kawra e moƴƴere. Aɗa woni jom en hakkillaaji e peewal.",
+   "opp": "Aɗa waawi luurondirde e kuule. Sport e kawgel nuunɗungel ina kuutoroo semmbe no moƴƴi."
+  },
+  "Mars-Saturn": {
+   "cnj": "Drive hawri e reentaade. Aɗa waawi muñde ko heewi e golloraade neɗɗaagal tiiɗngal.",
+   "sxt": "Aɗa huutoroo doole e laabi, aɗa timmina ko puɗɗi-ɗaa koo.",
+   "sqr": "Ina wayi no ko yahde e fereeji. Pacing steady waylata mette e master.",
+   "tri": "Cuusal e muñal ina kawri, ina moƴƴi e golle tiiɗɗe, juutɗe.",
+   "opp": "Aɗa hawra e luulndo walla laamu hoore-e-hoore. Tiɗnaare tiiɗnde, calminaali ɓuri moƴƴude."
+  },
+  "Mars-Uranus": {
+   "cnj": "Semmbe maa ina puccitoo, ina jeyaa e hoore mum. Reentoɗee e yaawre.",
+   "sxt": "Aɗa waɗa peeje, aɗa weltoo e jarribooji cuusɗi.",
+   "sqr": "Muñal e yah-ngartaa ɗoon e ɗoon ina mbaawi addude aksidaaji walla ɓuuɓri. Hokku semmbe oo laawol kisal.",
+   "tri": "Aɗa waɗa ko yaawi e asli, e refleksuuji moƴƴi.",
+   "opp": "Woɗɓe ina njuumta murto mon. Suɓaade sahaa maa ina addana-ma ndimaagu tawa bonnaani."
+  },
+  "Mars-Neptune": {
+   "cnj": "Drive maa ina ɓuuɓna miijooji, hay so tawii semmbe ina waawi wonde mo fotaani.",
+   "sxt": "Aɗa waɗa golle e gollal miijo e yurmeende.",
+   "sqr": "Jiiɓru ina waawi sarde tiiɗnaare walla suuɗde tikkere. Laato laaɓɗo ko njiɗɗaa.",
+   "tri": "Aɗa gollira e sensitivity e moƴƴere, e naalankaagal, sellinde walla sabaabu.",
+   "opp": "Woɗɓe ina mbaawi majjude walla ustude on. Nuunɗal tiiɗngal ina reena doole maa."
+  },
+  "Mars-Pluto": {
+   "cnj": "Aɗa jogii doole e muñal kulɓiniingal. Huutoro ɗum e hakkille.",
+   "sxt": "Aɗa rewa paandaale e doole tiiɗɗe, peeñɗe.",
+   "sqr": "Hareeji laamu ina mbaawi waylude ngonka. Reento doole batte.",
+   "tri": "Doole mawɗe ina njillondiri ɗo haani, haa teeŋti noon e nder kiris.",
+   "opp": "Aɗa hawra e luutndiiɓe tiiɗɓe. Jaɓde naatde e njiimaandi ina jogoo doole maa."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Yaajde e reentaade ina ngollodoo so a mahii e muñal e dow yiytere mawnde.",
+   "sxt": "Optimism goonga ina wallita on e peewnugol e mawnude.",
+   "sqr": "Aɗa ɓuuɓtoo hakkunde yaakaare e sikke. Wakkati e ballal ko jannde.",
+   "tri": "Yiyngo e neɗɗaagal ina ngollodoo, ina njiɗi nafoore duumotoonde.",
+   "opp": "Mawnugol e kisal ina nanndi e luural. Tesko-ɗee ɗiɗo fof hade mon fellitde."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Udditgol ɗoon e ɗoon e yiɗde ndimaagu ina maantiniri ma e jibinɓe sara maa.",
+   "sxt": "Oɗon njaɓɓoo yahrude yeeso e kaawniiɗe saɗtuɗe.",
+   "sqr": "Riis-taking mo alaa fooftere ina waawi bonnude peeje. Mbaɗtu marge kisal.",
+   "tri": "Miijooji kesi ina ngadda fooftere saɗtunde.",
+   "opp": "Aɗa haɓa e dogmaaji no feewi. Ndimaagu ina mawna so renndinaama e woɗɓe."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Aɗa woni idealist kadi aɗa udditii e ruuhu, aɗa jogii miijo yaajngo.",
+   "sxt": "Yurmeende e goonɗinal ina njaajna aduna maa e dow deeƴre.",
+   "sqr": "Yaakaare mawnde ina waawi ɓuuɓde e fenaande. Fotndu ɓe no feewi.",
+   "tri": "Inspiration e moƴƴere ina njillondiri, ina mballita naalankaagal e nguurndam ruuhu.",
+   "opp": "Goongɗinal ina waawi ɓurde goonga. Hakkille ina reena yaakaare maa."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Aɗa jogii yiɗde mawnde e doole waylude.",
+   "sxt": "Aɗa huutoroo semmbe no moƴƴi kadi aɗa mawna e jaŋde luggiɗnde.",
+   "sqr": "Yiɗde doole walla yaakaare ina waawi ɓurde. Waɗde e ɓernde.",
+   "tri": "Aɗa regenerate e aɗa heɓa nafoore e pellital e yiytere.",
+   "opp": "Feere goonɗinal e doole ina jarriboo on. Udditgol ina jogoo doole maa."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Aan e fedde duuɓi maa ina ngolloo ngam naatde e keso oo e nder mbaydiiji duumotooɗi.",
+   "sxt": "Aɗa waawi reforme e muñal e golle.",
+   "sqr": "Hiiɗi e kesi ina njillondiri, ina ngadda jiiɓru hakkunde kisal e ndimaagu.",
+   "tri": "Kesam-hesaagu e neɗɗaagal ina mballondira.",
+   "opp": "Aada e waylo-waylo ina kaɓa. Suɓo ko jogori resde e ko hesɗitinaa."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Aɗa yiɗi rokkude mbaadi miijooji, sahaa e sahaa fof aɗa haɓa e sikke.",
+   "sxt": "Yurmeende gollorde ina wayla koyɗi e njeñtudi.",
+   "sqr": "Kulol e jiiɓru ina mbaawi jillondirde. Ɗaɗi beton tokoosi ina mballita.",
+   "tri": "Miijo ina heɓa mbaydi e muñal.",
+   "opp": "Goonga e miijooji ina ceerti. Kamɓe ɗiɗo fof ɓe poti ko nokku."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Aɗa fota e caɗeele tiiɗɗe e muñal mawngal.",
+   "sxt": "Pellital ina maha ko haani mahde.",
+   "sqr": "Doole teeŋtuɗe e geɗe ɗowgol ina jarriboo yonta maa. Ko muñal woni dokkal ngal.",
+   "tri": "Doole diisnondiral ina njahda e waylo mawngo.",
+   "opp": "Aɗa haɓa e doole ɗe njirlotaako. Muñal e nuunɗal ɓuri ɗum en juutde."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Yonta maa ina hawra e miijooji kesi.",
+   "sxt": "Yonta mon ina heɓa jokkondire kese hakkunde karallaagal, miijo e yurmeende.",
+   "sqr": "Yonta mon ina nana jokkere enɗam hakkunde waylo-waylo weeyo e koyɗi denndaaɗi.",
+   "tri": "Yonta maa ina hawra e asli e iwdi e ko yaawi.",
+   "opp": "Yonta maa ina ɓuuɓtoo hakkunde rewolisiyoŋ e majjere."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Yonta mon ina jogii doole ngam hesɗitinde radikal.",
+   "sxt": "Yonta mon ina addana mbayliigu e newingol e tiiɗnaare.",
+   "sqr": "Yonta mon ina wuuri e jiiɓru e ɗaɓɓaande ndimaagu e laamu ɓooyngu.",
+   "tri": "Yonta mon ina wayla renndo e hoolaare tagoore.",
+   "opp": "Yonta mon ina jogori haɓtaade luural hakkunde murto e laamu doolnungu."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Yonta mon ina yahra e waylo-waylo luggiɗngo e miijooji denndaaɗi.",
+   "sxt": "Yonta mon ina wayla seeɗa seeɗa ruuhu e miijo renndinngo.",
+   "sqr": "Yonta mon ina haɓa e majjere e remaking nafooje.",
+   "tri": "Yonta mon ina jogii feere weeɓnde heɓde hesɗitinde ruuhu luggiɗnde.",
+   "opp": "Yonta mon ina teddina miijooji e goongaaji laamu."
+  }
+ }
+}

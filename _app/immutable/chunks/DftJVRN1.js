@@ -1,0 +1,1 @@
+import"./_EbpNKZj.js";var e=Object.freeze({Sun:[4],Moon:[3],Mercury:[2,5],Venus:[1,6],Mars:[0,7],Jupiter:[8,11],Saturn:[9,10]}),t=Object.freeze({Sun:0,Moon:1,Mercury:5,Venus:11,Mars:9,Jupiter:3,Saturn:6});function n(n,r){let i=e[n];return i?i.includes(r)?`domicile`:t[n]===r?`exaltation`:i.some(e=>(e+6)%12===r)?`detriment`:(t[n]+6)%12===r?`fall`:null:null}export{n as t};

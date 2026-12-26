@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Bạn gặp trực tiếp thế giới. Những người khác thấy ai đó trực tiếp, nhanh chóng và sẵn sàng đi trước, ngay cả trước khi bạn cảm thấy hoàn toàn sẵn sàng.",
+  "Bạn có vẻ bình tĩnh và ổn định. Bạn dành thời gian, tin tưởng vào những gì bạn có thể chạm vào và khó có thể đi chệch hướng.",
+  "Bạn có vẻ sôi nổi và tò mò. Bạn kết nối thông qua trò chuyện, nhận thấy nhiều điều cùng một lúc và thích nghi nhanh chóng với công ty mới.",
+  "Bạn tiếp cận cuộc sống một cách nhẹ nhàng và thận trọng. Trước tiên, bạn đọc tâm trạng của căn phòng và mở cửa khi bạn cảm thấy an toàn.",
+  "Bạn đến với sự ấm áp và hiện diện. Mọi người chú ý đến bạn và bạn thích gặp gỡ cuộc sống một cách hào phóng và chân thành.",
+  "Bạn có vẻ chu đáo và chính xác. Bạn quan sát để biết chi tiết, thích hữu ích và thích tìm hiểu trước khi hành động.",
+  "Bạn gặp gỡ người khác một cách duyên dáng và công bằng. Bạn tìm kiếm sự cân bằng, quan tâm đến cách mọi thứ xuất hiện và thường nhìn thấy cả hai mặt.",
+  "Bạn có vẻ mãnh liệt và riêng tư. Bạn theo dõi chặt chẽ, ban đầu tiết lộ ít và cam kết hoàn toàn sau khi bạn quyết định.",
+  "Bạn chào đón cuộc sống bằng sự lạc quan và chuyển động. Bạn có vẻ cởi mở và thẳng thắn, và bạn bị thu hút đến bất cứ nơi nào có nhiều điều để học hỏi.",
+  "Bạn có vẻ nghiêm túc, có năng lực và tự chủ. Bạn lập kế hoạch cho các bước đi của mình và thường trở nên nhẹ nhàng hơn theo tuổi tác.",
+  "Bạn có vẻ độc lập và hơi khác thường. Bạn thân thiện nhưng vẫn giữ khoảng cách và thích làm mọi việc theo cách riêng của mình.",
+  "Bạn có vẻ mềm mại, cởi mở và khó xác định. Bạn đón nhận những cảm xúc xung quanh mình và thích nghi như nước."
+ ],
+ "sign": {
+  "Sun": [
+   "Bản chất cốt lõi của bạn là táo bạo và tiên phong. Bạn cảm thấy tràn đầy sức sống nhất khi bắt đầu mọi việc, cạnh tranh và hành động bằng lòng dũng cảm của chính mình.",
+   "Bản thân cốt lõi của bạn tìm kiếm sự ổn định và thực chất. Bạn kiên nhẫn xây dựng, tận hưởng các giác quan và trung thành với những gì bạn coi trọng.",
+   "Bản thân cốt lõi của bạn tồn tại thông qua các ý tưởng và trao đổi. Sự tò mò thúc đẩy bạn và sự đa dạng giúp bạn tỉnh táo và gắn kết.",
+   "Bản thân cốt lõi của bạn bắt nguồn từ sự quan tâm và thuộc về. Bạn bảo vệ những gì là của mình và được dẫn dắt mạnh mẽ bởi cảm giác và trí nhớ.",
+   "Bản chất cốt lõi của bạn muốn sáng tạo và tỏa sáng. Sự nồng nhiệt, kiêu hãnh và hào phóng là những điều cốt lõi tạo nên con người bạn.",
+   "Bản thân cốt lõi của bạn cải thiện những gì nó chạm vào. Bạn tìm thấy ý nghĩa trong kỹ năng, sự cẩn thận trong công việc và sự hữu dụng thực sự.",
+   "Bản thân cốt lõi của bạn tìm kiếm sự hòa hợp và hợp tác. Bạn hiểu bản thân mình thông qua người khác và quan tâm đến sự công bằng và vẻ đẹp.",
+   "Bản chất cốt lõi của bạn đi sâu hơn. Bạn muốn sự thật ẩn sâu bên trong, cảm thấy mạnh mẽ và có thể xây dựng lại bản thân sau khủng hoảng.",
+   "Bản thân cốt lõi của bạn tìm kiếm ý nghĩa. Tự do, học tập, du lịch và niềm tin chân thật giúp tinh thần của bạn ngày càng phát triển.",
+   "Bản thân cốt lõi của bạn hướng tới mục tiêu cao và lâu dài. Trách nhiệm, kỷ luật và thành tích thực sự mang lại cho bạn cảm giác có giá trị.",
+   "Bản thân cốt lõi của bạn coi trọng sự độc lập và lợi ích chung. Bạn suy nghĩ trước và chống lại việc bị ép vào khuôn.",
+   "Bản chất cốt lõi của bạn là giàu trí tưởng tượng và giàu lòng trắc ẩn. Bạn cảm thấy được kết nối với điều gì đó lớn lao hơn và cần thời gian để mơ ước và phục hồi."
+  ],
+  "Moon": [
+   "Cảm xúc của bạn bùng lên nhanh chóng và trôi qua nhanh chóng. Bạn cần hành động và sự độc lập để cảm thấy an toàn và không thích bị bắt phải chờ đợi.",
+   "Bạn tìm thấy sự thoải mái trong những thói quen bình tĩnh, thức ăn ngon và những điều quen thuộc. Tâm trạng của bạn ổn định và sự thay đổi đột ngột khiến bạn lo lắng.",
+   "Bạn xử lý cảm xúc bằng cách nói chuyện và suy nghĩ về chúng. Sự đa dạng giúp xoa dịu bạn, trong khi sự nhàm chán khiến bạn bồn chồn.",
+   "Mặt trăng cai quản cung này nên cảm giác sẽ đến một cách tự nhiên. Bạn cần sự gần gũi và một mái ấm an toàn, đồng thời hãy nhớ cách mọi người đối xử với bạn.",
+   "Bạn cần được nhìn thấy và đánh giá cao. Bạn thể hiện tình cảm một cách xa hoa và cảm thấy tổn thương khi sự ấm áp của bạn không được chú ý.",
+   "Bạn cảm thấy ổn định khi cuộc sống có trật tự. Bạn thể hiện sự quan tâm thông qua sự giúp đỡ thiết thực và lo lắng khi mọi việc còn dang dở.",
+   "Bạn cần hòa bình và bầu bạn. Xung đột làm bạn lo lắng và bạn cảm thấy bình tĩnh khi các mối quan hệ công bằng và môi trường xung quanh dễ chịu.",
+   "Cảm xúc của bạn rất sâu sắc và riêng tư. Bạn cần sự tin tưởng và sự trung thực hoàn toàn, và bạn không dễ dàng quên được.",
+   "Bạn cần không gian, hy vọng và điều gì đó để mong chờ. Vui vẻ là nơi trú ẩn của bạn, và cảm giác bị giam cầm làm bạn thất vọng.",
+   "Bạn kiểm soát được cảm xúc và cảm thấy an toàn khi bạn có năng lực. Để người khác chăm sóc bạn cần phải thực hành.",
+   "Bạn lùi lại để hiểu cảm giác của mình. Bạn cần sự tự do và tình bạn, đồng thời nhận thấy những nhu cầu nặng nề về tình cảm đang cạn kiệt.",
+   "Bạn hấp thụ những tâm trạng xung quanh bạn. Lòng trắc ẩn đến dễ dàng và bạn cần sự yên tĩnh, âm nhạc hoặc sự cô độc để tìm lại chính mình."
+  ],
+  "Mercury": [
+   "Bạn suy nghĩ nhanh và nói trực tiếp. Bạn nắm bắt được vấn đề ngay lập tức, thích tranh luận và có thể đi đến kết luận ngay lập tức.",
+   "Bạn suy nghĩ chậm rãi và kỹ lưỡng. Bạn thích những sự thật thực tế, hiếm khi thay đổi ý kiến ​​và nói chuyện với giọng điệu đều đều.",
+   "Sao Thủy cai trị cung này: trí óc của bạn nhanh nhạy, hóm hỉnh và linh hoạt. Bạn học dễ dàng và yêu thích các từ và sự kết nối.",
+   "Bạn suy nghĩ bằng trí nhớ và cảm giác. Bạn chọn giọng điệu cũng như nội dung và nói chuyện cẩn thận khi chủ đề mang tính cá nhân.",
+   "Bạn thể hiện ý tưởng với sự tự tin và màu sắc. Bạn là một người kể chuyện bẩm sinh và không thích quan điểm của mình bị gạt sang một bên.",
+   "Sao Thủy mạnh ở đây: bạn phân tích, sắp xếp và tinh chỉnh. Bạn nhận thấy những sai lầm mà người khác bỏ qua và đánh giá cao ngôn ngữ rõ ràng, chính xác.",
+   "Bạn cân nhắc các ý tưởng một cách cẩn thận và nói chuyện một cách ngoại giao. Bạn thích thảo luận công bằng, mặc dù việc quyết định có thể mất một thời gian.",
+   "Bạn suy nghĩ như một điều tra viên. Bạn đặt những câu hỏi thăm dò, cảm nhận những điều chưa được nói ra và giữ kết luận cho riêng mình.",
+   "Bạn suy nghĩ bằng những bức tranh lớn. Bạn thẳng thắn và nhiệt tình, yêu thích triết học và có thể lướt qua những chi tiết nhỏ.",
+   "Bạn suy nghĩ một cách có trật tự và thực tế. Bạn lên kế hoạch trước, nói chuyện với nền kinh tế và thích những ý tưởng có thể thực hiện được.",
+   "Bạn suy nghĩ ban đầu và khách quan. Những hệ thống mới và những ý tưởng khác thường thu hút bạn và bạn giữ vững kết luận của riêng mình.",
+   "Bạn suy nghĩ bằng hình ảnh và ấn tượng. Trực giác hướng dẫn bạn nhiều hơn là logic, và thơ ca hay âm nhạc có thể nói điều đó hay nhất."
+  ],
+  "Venus": [
+   "Bạn yêu bằng tia lửa và sự thẳng thắn. Bạn thích theo đuổi, nói những gì bạn muốn và cần một mối quan hệ vẫn tồn tại.",
+   "Sao Kim cai trị dấu hiệu này. Bạn yêu một cách chung thủy và đầy nhục cảm, coi trọng sự an toàn và thích những thứ đẹp đẽ, được làm tốt.",
+   "Bạn bị thu hút bởi sự hóm hỉnh và những cuộc trò chuyện thú vị. Bạn thích sự nhẹ nhàng và đa dạng trong tình yêu, đồng thời là một người luôn khiến bạn tò mò.",
+   "Bạn yêu một cách dịu dàng và bảo vệ. Bạn thể hiện tình cảm bằng cách nuôi dưỡng và cần cảm thấy an toàn về mặt cảm xúc.",
+   "Bạn yêu một cách hào phóng và đầy kịch tính. Bạn muốn lòng trung thành và sự ngưỡng mộ, đồng thời khiến những người bạn yêu thương cảm thấy đặc biệt.",
+   "Bạn thể hiện tình yêu thương thông qua sự quan tâm và giúp đỡ thiết thực. Bạn khiêm tốn về cảm xúc của mình và lựa chọn cẩn thận.",
+   "Sao Kim cai trị dấu hiệu này. Sự hợp tác, lịch sự và vẻ đẹp rất quan trọng đối với bạn và bạn nỗ lực để giữ cho các mối quan hệ được cân bằng.",
+   "Bạn yêu tất cả hoặc không có gì. Sự sâu sắc và lòng trung thành quan trọng hơn sự thoải mái, và sự ghen tị có thể là một thử thách.",
+   "Bạn yêu một cách tự do và đầy hy vọng. Cuộc phiêu lưu được chia sẻ và sự trung thực sẽ thu hút bạn, còn tính chiếm hữu sẽ khiến bạn chán nản.",
+   "Bạn yêu một cách nghiêm túc và lâu dài. Bạn thể hiện sự tận tâm thông qua độ tin cậy và tình cảm của bạn ngày càng sâu sắc theo thời gian.",
+   "Bạn coi trọng tình bạn trong tình yêu. Bạn cần có không gian để là chính mình và bị thu hút bởi những người độc lập, nguyên bản.",
+   "Bạn yêu bằng lòng trắc ẩn và trí tưởng tượng. Bạn dễ dàng tha thứ và có thể nhìn thấy lý tưởng ở ai đó hơn là thực tế."
+  ],
+  "Mars": [
+   "Sao Hỏa cai trị cung này: nỗ lực của bạn là ngay lập tức và không sợ hãi. Bạn hành động trước, cạnh tranh công khai và nhanh chóng phục hồi sau cơn tức giận.",
+   "Bạn hành động chậm rãi nhưng có sức chịu đựng tuyệt vời. Một khi đã di chuyển, bạn sẽ khó dừng lại và cơn giận sẽ tích tụ rất lâu trước khi nó bộc lộ.",
+   "Năng lượng của bạn chuyển thành lời nói và nhiều dự án cùng một lúc. Bạn tranh luận tốt và cần sự đa dạng để duy trì động lực.",
+   "Bạn hành động theo cảm tính và bảo vệ một cách quyết liệt. Bạn có thể tiếp cận các mục tiêu một cách lệch lạc và sự tức giận có thể biểu hiện dưới dạng tâm trạng ủ rũ.",
+   "Bạn hành động với niềm tự hào và lòng can đảm. Bạn cống hiến hết mình cho những gì bạn quan tâm và muốn nỗ lực của mình được công nhận.",
+   "Bạn làm việc với sự chính xác và kiên trì. Bạn thích một phương pháp rõ ràng, và sự khó chịu có thể biến thành sự chỉ trích.",
+   "Bạn hành động thông qua hợp tác và đàm phán. Bạn không thích xung đột công khai nhưng sẽ đấu tranh hết mình để chống lại sự bất công.",
+   "Ý chí của bạn rất mãnh liệt và tập trung. Bạn theo đuổi mục tiêu một cách chiến lược và hiếm khi bỏ cuộc hoặc ra tay.",
+   "Năng lượng của bạn đi theo niềm tin của bạn. Bạn hành động táo bạo và nhiệt tình và có thể đảm nhận nhiều việc hơn những gì bạn có thể hoàn thành.",
+   "Sao Hỏa được đề cao ở đây: tham vọng có tính kỷ luật. Bạn làm việc đều đặn hướng tới những mục tiêu xa xôi và sử dụng năng lượng một cách hiệu quả.",
+   "Bạn đấu tranh cho các ý tưởng và cho các nhóm. Bạn hành động độc lập, đôi khi nổi loạn và chống lại việc bị ra lệnh.",
+   "Động lực của bạn đi theo cảm hứng và lên xuống như thủy triều. Bạn hành động tốt vì người khác và có thể tránh đối đầu trực tiếp."
+  ],
+  "Jupiter": [
+   "Bạn phát triển nhờ sự chủ động. Sự tự tin sẽ mở ra cánh cửa cho bạn khi bạn dám bắt đầu, dù sự vội vàng có thể vượt quá giới hạn.",
+   "Bạn phát triển thông qua sự kiên nhẫn và quản lý tốt. Tài nguyên có xu hướng tăng lên khi bạn xây dựng đều đặn và chia sẻ chúng.",
+   "Bạn phát triển thông qua học tập và liên lạc. Sở thích của bạn rất rộng; chiều sâu đến khi bạn chọn một số và ở lại với chúng.",
+   "Sao Mộc được tôn cao ở đây. Sự hào phóng, quan tâm và ý thức về gia đình mang lại sự phát triển và một loại may mắn bảo vệ.",
+   "Bạn phát triển thông qua sự tự tin sáng tạo. Sự hào phóng của bạn truyền cảm hứng cho người khác, đặc biệt khi đó không phải là những tràng pháo tay.",
+   "Bạn phát triển thông qua kỹ năng và dịch vụ. Những cải tiến nhỏ, cẩn thận mang lại cho bạn nhiều điều hơn là những cử chỉ vĩ đại.",
+   "Bạn phát triển thông qua quan hệ đối tác và sự công bằng. Những đồng minh tốt, khả năng ngoại giao và ý thức công lý sẽ mở đường cho bạn.",
+   "Bạn trưởng thành nhờ chiều sâu và lòng can đảm. Bạn tìm thấy cơ hội trong nghiên cứu, nguồn lực được chia sẻ và thời điểm thay đổi.",
+   "Sao Mộc cai quản cung này: đức tin, học tập và du lịch đến một cách tự nhiên, và sự lạc quan thường đưa bạn tiến về phía trước.",
+   "Bạn trưởng thành thông qua kỷ luật. Thành công đến từ những kế hoạch thực tế và trách nhiệm hơn là từ cơ hội.",
+   "Bạn phát triển thông qua cộng đồng và những ý tưởng mới. Bạn là người khoan dung và đầy hy vọng về những gì mọi người có thể cùng nhau đạt được.",
+   "Sao Mộc cai trị cung này: lòng trắc ẩn và sự tin tưởng sẽ mở rộng cuộc sống của bạn. Việc theo đuổi tinh thần hoặc nghệ thuật nuôi dưỡng bạn."
+  ],
+  "Saturn": [
+   "Bài học của bạn là hành động với sự kiên nhẫn. Việc tự khẳng định bản thân ban đầu có thể mang lại cảm giác mạo hiểm nhưng sau đó sẽ trở thành lòng can đảm vững vàng khi luyện tập.",
+   "Bài học của bạn liên quan đến sự an toàn và giá trị. Bạn làm việc chăm chỉ để có được sự ổn định và học được rằng bạn còn hơn cả những gì bạn sở hữu.",
+   "Bài học của bạn liên quan đến suy nghĩ và nói. Sự nghi ngờ về giọng nói của bạn có thể trở thành trí thông minh chính xác và nghiêm túc.",
+   "Bài học của bạn liên quan đến cảm giác an toàn. Việc dự phòng sớm cảm xúc có thể phát triển thành sự quan tâm đáng tin cậy cho người khác và chính bạn.",
+   "Bài học của bạn liên quan đến sự tự thể hiện. Bạn có thể ngần ngại bước lên sân khấu, sau đó giành được quyền lực thực sự bằng cách sáng tạo.",
+   "Bài học của bạn liên quan đến sự hoàn hảo và nghĩa vụ. Sự quan tâm của bạn là sức mạnh to lớn khi bạn ngừng coi mọi khuyết điểm là thất bại.",
+   "Sao Thổ được đề cao ở đây: bạn thực hiện các cam kết một cách nghiêm túc và có thể công bằng, kiên nhẫn và đáng tin cậy trong quan hệ đối tác.",
+   "Bài học của bạn liên quan đến sự tin tưởng và kiểm soát. Đối mặt trực tiếp với nỗi sợ hãi mang lại cho bạn sức chịu đựng và chiều sâu khác thường.",
+   "Bài học của bạn liên quan đến niềm tin. Bạn thử nghiệm các ý tưởng trước khi tin tưởng chúng và xây dựng một triết lý có sức thuyết phục.",
+   "Sao Thổ cai trị cung này: tham vọng, tổ chức và sự kiên nhẫn là điều tự nhiên. Đề phòng việc mang mọi thứ một mình.",
+   "Sao Thổ cai trị cung này: bạn đưa ra hình thức lâu dài cho những lý tưởng. Thử thách của bạn là giữ ấm khi đứng xa nhau.",
+   "Bài học của bạn liên quan đến ranh giới. Tạo hình cho những ước mơ và nói không khi cần thiết sẽ biến sự nhạy cảm thành sức mạnh."
+  ],
+  "Uranus": [
+   "Thế hệ của bạn mạnh dạn khai phá những vùng đất mới, đề cao lòng can đảm của mỗi cá nhân và những khởi đầu mới đầy đột ngột.",
+   "Thế hệ của bạn thay đổi giá trị tiền bạc, đất đai và vật chất, tìm kiếm những cách mới để giữ an toàn.",
+   "Thế hệ của bạn sáng tạo lại cách mọi người giao tiếp, suy nghĩ và di chuyển.",
+   "Thế hệ của bạn thay đổi quan niệm về tổ ấm, gia đình và nơi chúng ta thuộc về.",
+   "Thế hệ của bạn nổi loạn thông qua sự thể hiện bản thân, sự sáng tạo và những kiểu lãnh đạo mới.",
+   "Thế hệ của bạn biến đổi công việc, sức khỏe và kỹ thuật thông qua đổi mới thực tế.",
+   "Thế hệ của bạn suy nghĩ lại về quan hệ đối tác, công lý và các quy tắc chung sống.",
+   "Thế hệ của bạn thách thức những điều cấm kỵ và tìm kiếm sự thay đổi căn bản bên dưới bề mặt.",
+   "Thế hệ của bạn mở rộng tầm nhìn, đặt câu hỏi về niềm tin, giáo dục và biên giới.",
+   "Thế hệ của bạn nâng cao thể chế và xây dựng các cấu trúc mới.",
+   "Sao Thiên Vương ở đây: thế hệ của bạn ủng hộ tự do, khoa học, mạng lưới và sự thay đổi tập thể.",
+   "Thế hệ của các bạn đánh thức những hình thức mới của trí tưởng tượng, tâm linh và lòng trắc ẩn."
+  ],
+  "Neptune": [
+   "Thế hệ của các bạn mơ về những anh hùng và những người tiên phong, đồng thời có thể lý tưởng hóa hành động và ý chí cá nhân.",
+   "Thế hệ của bạn lý tưởng hóa thiên nhiên, sự an toàn và tiện nghi vật chất, đồng thời đặt câu hỏi đâu là giá trị thực sự.",
+   "Thế hệ của bạn bị mê hoặc bởi ngôn từ, phương tiện truyền thông và ý tưởng, nơi mà sự thật và hư cấu dễ dàng bị xóa nhòa.",
+   "Thế hệ của bạn lý tưởng hóa tổ ấm, quê hương và sự thuộc về.",
+   "Thế hệ của bạn mơ ước về nghệ thuật, sự quyến rũ và lãng mạn.",
+   "Thế hệ của bạn tìm kiếm những lý tưởng về sức khỏe, công việc và dịch vụ, nhưng có thể hoài nghi về ước mơ của chính mình.",
+   "Thế hệ của các bạn khao khát hòa bình, tình yêu và sự hòa hợp giữa con người với nhau.",
+   "Thế hệ của bạn bị thu hút bởi sự bí ẩn và mãnh liệt cũng như việc xóa bỏ những điều cấm kỵ cũ.",
+   "Thế hệ của các bạn tìm kiếm sự thật qua các tín ngưỡng và nền văn hóa với chủ nghĩa lý tưởng không ngừng nghỉ.",
+   "Thế hệ của các bạn làm tan biến và hình dung lại quyền lực, truyền thống và các cấu trúc của xã hội.",
+   "Thế hệ của các bạn mơ ước về một nhân loại được kết nối, chia sẻ công nghệ và bình đẳng.",
+   "Sao Hải Vương ngự ở đây: thế hệ của bạn rất nhạy cảm với lòng trắc ẩn, trí tưởng tượng và những điều vô hình."
+  ],
+  "Pluto": [
+   "Thế hệ của các bạn biến đổi ý nghĩa của bản sắc và lòng dũng cảm, thường thông qua những biến động.",
+   "Thế hệ của các bạn được đánh dấu bằng những thay đổi sâu sắc về của cải, tài nguyên và trái đất.",
+   "Thế hệ của các bạn được đánh dấu bằng những thay đổi mạnh mẽ về thông tin và truyền thông.",
+   "Thế hệ của các bạn được đánh dấu bằng những biến động xung quanh quê hương, quốc gia và an ninh.",
+   "Thế hệ của bạn được đánh dấu bằng những cuộc đấu tranh giành quyền lực, khả năng lãnh đạo và thể hiện bản thân.",
+   "Thế hệ của bạn đang thay đổi công việc, y học và cách tổ chức cuộc sống hàng ngày.",
+   "Thế hệ của các bạn định hình lại hôn nhân, luật pháp và sự cân bằng quyền lực giữa con người với nhau.",
+   "Sao Diêm Vương ở đây: thế hệ của bạn đối đầu trực tiếp với quyền lực, điều cấm kỵ và khủng hoảng, đồng thời tìm kiếm sự đổi mới.",
+   "Thế hệ của các bạn biến đổi niềm tin, tôn giáo và tầm ảnh hưởng của một thế giới toàn cầu.",
+   "Thế hệ của bạn phá bỏ và xây dựng lại các chính phủ, nền kinh tế và thể chế.",
+   "Thế hệ của bạn biến đổi xã hội thông qua công nghệ, mạng lưới và sức mạnh tập thể.",
+   "Thế hệ của bạn được đánh dấu bằng việc xóa bỏ những ranh giới cũ và tìm kiếm ý nghĩa."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Danh tính của bạn được hiển thị. Bạn muốn sống theo cách riêng của mình, sự hiện diện và sức sống của bạn sẽ định hình cách người khác nhìn nhận bạn.",
+   "Bạn tìm thấy chính mình thông qua những gì bạn kiếm được và xây dựng. Giá trị bản thân và nguồn lực là chủ đề trung tâm.",
+   "Bạn tỏa sáng thông qua việc học, nói và viết. Anh chị em, hàng xóm và những trao đổi hàng ngày đều quan trọng đối với ý thức về bản thân của bạn.",
+   "Quê hương, gia đình và cội nguồn là trung tâm. Bạn có thể xây dựng tòa nhà quan trọng nhất của mình ở nơi khuất tầm nhìn của công chúng.",
+   "Bạn cần sáng tạo và tận hưởng. Vui chơi, lãng mạn, trẻ con và thể hiện bản thân mang lại sức sống cho bạn.",
+   "Bạn tìm thấy mục đích trong công việc, kỹ năng và dịch vụ. Sức khỏe và thói quen hàng ngày xứng đáng được quan tâm thực sự.",
+   "Bạn khám phá chính mình thông qua quan hệ đối tác. Những người quan trọng khác, đồng minh thân thiết và đối thủ mở sẽ định hình mạnh mẽ con đường của bạn.",
+   "Bạn bị thu hút bởi những gì được chia sẻ và ẩn giấu. Khủng hoảng, sự thân mật và nguồn lực của người khác có thể biến đổi bạn.",
+   "Bạn tìm kiếm một chân trời rộng lớn hơn. Học tập, du lịch, niềm tin và giảng dạy mang lại hướng đi cho cuộc đời bạn.",
+   "Sự nghiệp và vị thế trước công chúng có ý nghĩa rất lớn. Bạn muốn đạt được điều gì đó hữu hình và chịu trách nhiệm.",
+   "Bạn trở thành chính mình giữa bạn bè và nhóm, làm việc vì những hy vọng lớn hơn chính mình.",
+   "Bạn cần sự cô độc để làm mới bản thân. Phần lớn sức mạnh của bạn hoạt động một cách lặng lẽ, đằng sau hậu trường."
+  ],
+  "Moon": [
+   "Cảm xúc của bạn thể hiện trên khuôn mặt của bạn. Bạn là người nhạy bén và dễ thay đổi, đồng thời mọi người cũng cảm nhận được tâm trạng của bạn ngay lập tức.",
+   "An toàn là tình cảm và vật chất. Thu nhập của bạn có thể tăng giảm, và việc sở hữu mọi thứ có thể khiến bạn thoải mái.",
+   "Tâm trí bạn bị nhuốm màu bởi cảm giác. Bạn thích những chuyến đi ngắn, tiếp xúc gần gũi với người thân và trò chuyện.",
+   "Mặt trăng đang ở nhà đây. Gia đình, tổ ấm và ký ức là nơi neo đậu của bạn và bạn cần một nơi riêng tư cho riêng mình.",
+   "Cảm xúc của bạn tìm kiếm lối thoát sáng tạo. Sự lãng mạn, trẻ con và vui chơi khiến bạn cảm động sâu sắc.",
+   "Tâm trạng và sức khỏe của bạn có mối liên hệ chặt chẽ với thói quen hàng ngày. Bạn thích quan tâm đến người khác theo những cách thiết thực.",
+   "Bạn cần sự gần gũi về mặt tình cảm trong quan hệ đối tác và có thể tìm đến người khác để hoàn thiện cảm giác của bạn.",
+   "Bạn cảm nhận mọi thứ một cách mãnh liệt. Sự thân mật, mất mát và chia sẻ tài chính khuấy động những phản ứng mạnh mẽ và bản năng sâu sắc.",
+   "Trái tim bạn khao khát khoảng cách và ý nghĩa. Các nền văn hóa, đức tin hoặc học tập khác có thể mang lại cảm giác như ở nhà.",
+   "Cảm xúc của bạn gắn liền với công việc và danh tiếng của bạn. Bạn có thể phục vụ công chúng hoặc thay đổi hướng đi nhiều lần.",
+   "Bạn bè có cảm giác như gia đình. Hy vọng của bạn thay đổi theo tâm trạng của bạn và việc thuộc về một nhóm sẽ hỗ trợ bạn.",
+   "Đời sống nội tâm của bạn rất phong phú và riêng tư. Bạn cần rút lui và có thể cảm nhận được mọi thứ trước khi có thể giải thích chúng."
+  ],
+  "Mercury": [
+   "Bạn là người nói nhiều, lanh lợi và học hỏi nhanh. Đầu tiên mọi người sẽ chú ý đến tâm trí và cách nói chuyện của bạn.",
+   "Tâm trí của bạn hướng tới tiền bạc và giá trị thực tế. Bạn có thể kiếm tiền thông qua lời nói, giao dịch hoặc bí quyết.",
+   "Sao Thủy đang ở nhà đây. Viết, học và trò chuyện trở nên dễ dàng và bạn luôn tò mò về môi trường xung quanh.",
+   "Nhà là nơi trò chuyện và học tập. Lịch sử gia đình khiến bạn quan tâm và bạn có thể làm việc tại nhà.",
+   "Bạn suy nghĩ vui tươi và sáng tạo. Trò chơi, câu chuyện và việc dạy dỗ giới trẻ có thể phù hợp với bạn.",
+   "Bạn có đầu óc về phương pháp và chi tiết. Việc phân tích sẽ giúp ích cho công việc của bạn, mặc dù bạn có thể lo lắng về những điều nhỏ nhặt.",
+   "Bạn tìm kiếm một đối tác mà bạn có thể nói chuyện. Đàm phán, hợp đồng và tư vấn là nền tảng tự nhiên.",
+   "Bạn muốn biết những gì đang ẩn giấu. Nghiên cứu, tâm lý và quản lý tiền chia sẻ phù hợp với tâm trí của bạn.",
+   "Bạn yêu thích những câu hỏi lớn, ngôn ngữ và du lịch. Nghiên cứu và xuất bản có thể định hình cuộc sống của bạn.",
+   "Giao tiếp là một phần trong sự nghiệp của bạn. Bạn có thể được biết đến nhờ những gì bạn nói hoặc viết.",
+   "Bạn trao đổi ý tưởng trong các nhóm và mạng lưới, với nhiều loại bạn bè và các kế hoạch cho tương lai.",
+   "Bạn suy nghĩ lặng lẽ và hướng nội. Viết riêng sẽ hữu ích và không phải lúc nào bạn cũng nói ra những gì bạn biết."
+  ],
+  "Venus": [
+   "Bạn có cách cư xử dễ chịu và quan tâm đến cách bạn thể hiện bản thân. Sự quyến rũ mở ra cánh cửa cho bạn.",
+   "Bạn thích sự thoải mái và những thứ đẹp đẽ, và có thể kiếm tiền nhờ sở thích, nghệ thuật hoặc những mối quan hệ tốt.",
+   "Bạn ăn nói vui vẻ và giữ hòa khí giữa anh chị em và hàng xóm. Lời nói và những chuyến đi ngắn mang lại niềm vui.",
+   "Bạn làm cho ngôi nhà đẹp và hài hòa. Tình cảm trong gia đình duy trì bạn.",
+   "Tình yêu, nghệ thuật và niềm vui nảy nở ở đây. Bạn thích sự lãng mạn, sáng tạo và dành thời gian cho trẻ em.",
+   "Bạn thích một nơi làm việc dễ chịu và quan hệ tốt với đồng nghiệp. Chăm sóc sự cân bằng trong sức khỏe và thói quen.",
+   "Sự hợp tác là nguồn hạnh phúc chính. Bạn thu hút bạn đồng hành và coi trọng sự công bằng trong cam kết.",
+   "Sự thân mật sâu sắc và ràng buộc. Đối tác hoặc tài nguyên được chia sẻ có thể mang lại lợi ích.",
+   "Bạn bị thu hút bởi người nước ngoài và vẻ đẹp ở nước ngoài. Tình yêu có thể đến thông qua học tập hoặc du lịch.",
+   "Bạn được đánh giá cao ở nơi công cộng. Nghệ thuật, sắc đẹp hay ngoại giao có thể giúp ích cho sự nghiệp của bạn.",
+   "Tình bạn ấm áp và nhiều. Các nhóm mang lại tình cảm và sự hỗ trợ cho những hy vọng của bạn.",
+   "Tình cảm của bạn là riêng tư. Bạn yêu lặng lẽ, tận hưởng sự cô độc và có thể cho đi mà không bị ai nhìn thấy."
+  ],
+  "Mars": [
+   "Bạn là người năng động, thẳng thắn và có tính cạnh tranh. Bạn hành động nhanh chóng và những người khác có thể thấy bạn là người mạnh mẽ.",
+   "Bạn làm việc chăm chỉ để kiếm tiền và có thể tiêu nó nhanh chóng. Bạn bảo vệ những gì là của bạn.",
+   "Bạn nói mạnh mẽ và suy nghĩ bằng hành động. Có thể xảy ra những cuộc tranh luận sôi nổi hoặc xích mích với người thân.",
+   "Phần lớn năng lượng của bạn dành cho tổ ấm và gia đình, nơi có thể nảy sinh những cuộc cãi vã hoặc cải tạo lớn.",
+   "Bạn lao vào thể thao, sáng tạo và lãng mạn. Bạn thích chấp nhận rủi ro cho những gì khiến bạn hứng thú.",
+   "Bạn là một người làm việc không mệt mỏi và thích hoàn thành công việc. Đề phòng những tai nạn căng thẳng và vội vàng.",
+   "Các mối quan hệ rất đam mê và đôi khi gây tranh cãi. Bạn bị thu hút bởi những đối tác mạnh mẽ và những tranh chấp rõ ràng.",
+   "Bạn có khát vọng và nghị lực mạnh mẽ khi gặp khủng hoảng. Tiền bạc và sự thân mật được chia sẻ có thể là chiến trường.",
+   "Bạn đấu tranh cho niềm tin của mình và tìm kiếm cuộc phiêu lưu xa nhà.",
+   "Bạn có tham vọng và sẵn sàng cạnh tranh để giành lấy vị trí. Bạn muốn lãnh đạo công việc của riêng bạn.",
+   "Bạn tiếp thêm năng lượng cho các nhóm và tích cực theo đuổi hy vọng của mình, mặc dù sự ganh đua giữa bạn bè có thể bùng phát.",
+   "Sự tức giận và động lực của bạn không còn có thể nhìn thấy được. Tìm những lối thoát mở sẽ bảo vệ năng lượng và sự bình yên của bạn."
+  ],
+  "Jupiter": [
+   "Bạn gặp cuộc sống với sự lạc quan và thái độ rộng lượng. Bạn có thể trông lớn hơn cuộc sống và có xu hướng mở rộng.",
+   "Cơ hội thu nhập và tăng trưởng ở đây rất tốt, miễn là chi tiêu không tăng nhanh như vậy.",
+   "Tâm trí của bạn rộng mở và vui vẻ. Bạn được hưởng lợi thông qua việc học tập, viết lách, hàng xóm và anh chị em.",
+   "Nhà rất hào phóng và chào đón. Gia đình hoặc tài sản có thể là nguồn hỗ trợ.",
+   "Bạn có niềm vui lớn trong việc sáng tạo, vui chơi và yêu thương. Trẻ em và các hoạt động mạo hiểm có thể mang lại may mắn.",
+   "Công việc có xu hướng mang lại sự phát triển và việc giúp đỡ người khác sẽ mang lại lợi ích cho bạn. Tránh làm quá sức.",
+   "Quan hệ đối tác mang lại sự tăng trưởng và hỗ trợ. Bạn bị thu hút bởi những người bạn hào phóng hoặc khôn ngoan.",
+   "Bạn có thể được hưởng lợi thông qua các đối tác, kế thừa hoặc nghiên cứu và tìm thấy ý nghĩa trong thời điểm thay đổi.",
+   "Sao Mộc đang ở nhà ở đây. Việc học cao hơn, du lịch, luật pháp và đức tin sẽ làm phong phú thêm cuộc sống của bạn.",
+   "Thành công và sự công nhận được ưa chuộng. Sự chính trực giúp bạn vươn lên.",
+   "Bạn bè và mạng lưới mang lại may mắn. Hy vọng lớn tìm được người ủng hộ.",
+   "Bạn có sự bảo vệ và niềm tin thầm lặng. Sự giúp đỡ thường đến khi bạn cho đi mà không mong nhận lại."
+  ],
+  "Saturn": [
+   "Bạn có vẻ dè dặt và có trách nhiệm. Sự tự tin tăng lên khi bạn chứng tỏ bản thân với chính mình.",
+   "Bạn coi trọng tiền bạc và có thể sợ thiếu. Tiết kiệm bệnh nhân xây dựng sự an toàn lâu dài.",
+   "Bạn suy nghĩ cẩn thận và nói chuyện một cách thận trọng. Việc học sớm hoặc mối quan hệ anh chị em có thể đã đòi hỏi rất nhiều ở bạn.",
+   "Cuộc sống gia đình có thể có những trách nhiệm hoặc khoảng cách. Bạn làm việc để xây dựng một ngôi nhà vững chắc của riêng bạn.",
+   "Niềm vui và sự thể hiện bản thân có thể không đến một cách nhẹ nhàng. Kỷ luật sáng tạo và tình yêu kiên nhẫn mang lại phần thưởng sâu sắc.",
+   "Bạn là người tận tâm trong công việc. Những thói quen ổn định sẽ phục vụ bạn tốt hơn là làm việc nhiều giờ.",
+   "Bạn tiếp cận cam kết một cách thận trọng. Mối quan hệ hợp tác lâu dài, trưởng thành phù hợp với bạn và cải thiện theo thời gian.",
+   "Bạn đối mặt với những vấn đề sâu sắc một cách tỉnh táo. Tin tưởng người khác bằng sự thân thiết và chia sẻ tiền bạc là một bài học chậm rãi.",
+   "Bạn xem xét niềm tin một cách nghiêm túc. Nghiên cứu nghiêm túc có thể giúp bạn có được quyền lực thực sự.",
+   "Sao Thổ rất mạnh ở đây. Sự nghiệp đòi hỏi sự nỗ lực lâu dài và có thể mang lại thành tựu và trách nhiệm lâu dài.",
+   "Bạn chọn bạn bè một cách cẩn thận. Một vài người trung thành quan trọng hơn một đám đông.",
+   "Bạn có thể mang theo những lo lắng tiềm ẩn. Sự cô đơn và sự hỗ trợ chân thành biến họ thành sức mạnh thầm lặng."
+  ],
+  "Uranus": [
+   "Bạn có vẻ độc đáo và khó đoán, đồng thời cần tự do là chính mình.",
+   "Thu nhập có thể thay đổi đột ngột. Bạn tìm ra những cách khác thường để kiếm tiền và coi trọng sự độc lập hơn là sự an toàn.",
+   "Tâm trí của bạn làm việc trong nháy mắt. Bạn có những ý tưởng độc đáo và những tin tức bất ngờ từ những người ở gần.",
+   "Nhà có thể thay đổi thường xuyên hoặc trông không giống nhà của người khác. Bạn cần sự tự do trong cuộc sống gia đình.",
+   "Tình yêu và sự sáng tạo là thú vị và độc đáo. Bạn thích sự ngạc nhiên và độc đáo.",
+   "Bạn cần sự đa dạng và tự chủ trong công việc, đồng thời có thể ủng hộ các phương pháp mới về sức khỏe.",
+   "Quan hệ đối tác cần không gian và có thể bắt đầu hoặc thay đổi đột ngột.",
+   "Những biến đổi đột ngột làm rung chuyển bạn và giải phóng bạn. Bạn tò mò về những chủ đề cấm kỵ.",
+   "Bạn có niềm tin độc lập và bị cuốn hút vào những hành trình không có kế hoạch và các lĩnh vực nghiên cứu mới.",
+   "Sự nghiệp của bạn có thể có những bước ngoặt đáng ngạc nhiên. Đổi mới hoặc tự kinh doanh có thể phù hợp với bạn.",
+   "Bạn cảm thấy thoải mái trong những nhóm tiến bộ với những người bạn khác thường và những hy vọng táo bạo.",
+   "Bạn có trực giác bất ngờ và tính cách nổi loạn ẩn giấu bên trong."
+  ],
+  "Neptune": [
+   "Bạn có vẻ dịu dàng, khó nắm bắt hoặc quyến rũ và những người khác có thể chiếu hình ảnh của họ lên bạn.",
+   "Tiền có thể cảm thấy mơ hồ. Xóa tài khoản sẽ giúp ích, trong khi trí tưởng tượng có thể là một nguồn thu nhập.",
+   "Bạn suy nghĩ một cách thơ mộng và trực quan. Đề phòng những hiểu lầm trong trao đổi hàng ngày.",
+   "Tổ ấm và gia đình mang theo niềm khao khát hay bí ẩn. Bạn tìm kiếm một nơi trú ẩn an bình, che chở.",
+   "Bạn yêu một cách lãng mạn và sáng tạo bằng trí tưởng tượng. Kiểm tra lý tưởng so với thực tế.",
+   "Bạn phục vụ với lòng từ bi. Sự nhạy cảm đòi hỏi sự nghỉ ngơi và sự chú ý cẩn thận đến những gì bạn tiếp nhận.",
+   "Bạn tìm kiếm một người bạn đồng hành tâm hồn. Nhìn đối tác rõ ràng cũng như yêu thương.",
+   "Bạn cảm nhận được những dòng chảy ẩn giấu trong sự thân mật. Giữ tài chính chung được minh bạch.",
+   "Việc tìm kiếm tâm linh, những nơi xa xôi và nguồn cảm hứng hướng dẫn quan điểm của bạn.",
+   "Bạn có thể đi theo tiếng gọi trong nghệ thuật, sự quan tâm hoặc đức tin, mặc dù đôi khi con đường đó có vẻ không rõ ràng.",
+   "Bạn chia sẻ lý tưởng với bạn bè và nhóm, đồng thời nên chọn những nguyên nhân với cái nhìn cởi mở.",
+   "Sao Hải Vương ngự ở đây: những giấc mơ, thiền định và sự cô độc kết nối bạn với nguồn cội sâu thẳm bên trong."
+  ],
+  "Pluto": [
+   "Bạn có một sự hiện diện mạnh mẽ, sâu sắc và đã nhiều lần đổi mới bản thân.",
+   "Tiền bạc và giá trị là những vấn đề có cường độ cao. Bạn có thể mất đi và xây dựng lại, đạt được sự tháo vát.",
+   "Lời nói và suy nghĩ của bạn cắt sâu. Bạn điều tra và thuyết phục.",
+   "Lịch sử gia đình nắm giữ sức mạnh mạnh mẽ. Chữa lành gốc rễ của bạn sẽ thay đổi cuộc sống của bạn.",
+   "Tình yêu và sự sáng tạo là tất cả. Sự sáng tạo có thể đổi mới bạn.",
+   "Bạn làm việc với cường độ cao và có thể thay đổi thói quen hàng ngày của mình.",
+   "Các mối quan hệ thay đổi bạn một cách sâu sắc. Quyền lực phải được chia sẻ một cách công bằng.",
+   "Sao Diêm Vương đang ở nhà đây. Bạn được tạo ra để đối mặt với khủng hoảng, mất mát và đổi mới với sức mạnh phi thường.",
+   "Niềm tin của bạn đầy nhiệt huyết và có thể được chuyển hóa nhờ học tập hoặc du lịch.",
+   "Bạn được thúc đẩy để có ảnh hưởng thực sự trong công việc và sự nghiệp của bạn có thể được tái sinh.",
+   "Bạn tìm kiếm sự thay đổi thông qua các nhóm và tình bạn có thể rất bền chặt.",
+   "Bạn nắm giữ sức mạnh tiềm ẩn sâu sắc. Nhìn vào bên trong một cách thành thật sẽ giải phóng nó."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Ý chí và cảm giác hành động như một. Bạn biết mình muốn gì và hết lòng theo đuổi nó, mặc dù có thể bạn chậm nhìn ra những quan điểm khác.",
+   "sxt": "Mục tiêu và nhu cầu của các bạn hỗ trợ lẫn nhau, mang lại mối quan hệ dễ dàng với người khác và cảm giác ổn định về bản thân.",
+   "sqr": "Những gì bạn muốn và những gì bạn cần tách rời nhau. Sự căng thẳng thúc đẩy bạn phát triển và nhường chỗ cho cả hai.",
+   "tri": "Đầu và tim cùng chảy. Bạn cảm thấy thoải mái với chính mình và phục hồi tốt sau những thất bại.",
+   "opp": "Bạn cảm thấy bị giằng xé giữa hướng đi của chính mình và nhu cầu của bạn hoặc những mối quan hệ chặt chẽ. Sự cân bằng đến từ việc nhìn thấy cả hai mặt."
+  },
+  "Sun-Mercury": {
+   "cnj": "Suy nghĩ và bản sắc của bạn được hợp nhất chặt chẽ. Bạn tự nói lên quan điểm của mình với niềm tin chắc chắn, tuy nhiên việc lùi lại để giữ khoảng cách sẽ giúp ích."
+  },
+  "Sun-Venus": {
+   "cnj": "Sự ấm áp, quyến rũ và yêu cái đẹp là một phần con người bạn. Bạn tìm kiếm tình cảm và sự hòa hợp."
+  },
+  "Sun-Mars": {
+   "cnj": "Bạn có rất nhiều năng lượng và lòng can đảm. Bạn hành động dứt khoát và cần có lối thoát để vũ lực không trở thành thiếu kiên nhẫn.",
+   "sxt": "Ý chí và động lực của bạn hợp tác. Bạn dễ dàng nắm bắt cơ hội và làm việc tốt với những người năng động.",
+   "sqr": "Năng lượng gặp lực cản, tạo ra ma sát và lực truyền động lớn. Sự kiên nhẫn biến cãi vã thành thành tựu.",
+   "tri": "Sự tự tin và hành động diễn ra một cách tự nhiên. Bạn có sức chịu đựng và khả năng lãnh đạo mà không cần phải ép buộc.",
+   "opp": "Những người khác thách thức ý chí của bạn. Đối đầu trực tiếp nhưng công bằng sẽ có ích cho bạn hơn là giữ lại hoặc tấn công."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Bạn là người lạc quan, hào phóng và mong muốn phát triển. Hãy để mắt đến sự thái quá và quá tự tin.",
+   "sxt": "Cơ hội đến nhờ thiện chí và sự tò mò khi bạn tiếp cận chúng.",
+   "sqr": "Tham vọng có thể vượt quá giới hạn. Sự nhiệt tình lớn lao sẽ phát huy tác dụng tốt nhất khi có một kế hoạch thực tế.",
+   "tri": "Niềm tin vào cuộc sống đến dễ dàng và thường thu hút sự ủng hộ cũng như vận may.",
+   "opp": "Bạn có thể hứa hẹn nhiều hoặc xung đột về niềm tin. Sự điều độ và lắng nghe mang lại sự phát triển."
+  },
+  "Sun-Saturn": {
+   "cnj": "Bạn nghiêm túc và có tính kỷ luật cao. Sự nghi ngờ bản thân có thể nặng nề ngay từ đầu và trưởng thành thành quyền lực vững chắc.",
+   "sxt": "Kỷ luật hỗ trợ mục tiêu của bạn. Bạn xây dựng vững chắc và được tin tưởng giao trách nhiệm.",
+   "sqr": "Bạn gặp trở ngại và những lời chỉ trích nội tâm. Sự kiên trì thông qua chúng rèn nên sức mạnh thực sự.",
+   "tri": "Kiên nhẫn và mục đích làm việc cùng nhau. Các dự án dài hạn sẽ thành công và độ tin cậy của bạn được tôn trọng.",
+   "opp": "Những nhân vật hoặc nhiệm vụ có thẩm quyền dường như có thể cản trở bạn. Việc sở hữu trách nhiệm của mình sẽ giúp bạn được tự do."
+  },
+  "Sun-Uranus": {
+   "cnj": "Bạn độc lập và độc đáo. Bạn cần sự tự do và có thể thay đổi hướng đi một cách đột ngột.",
+   "sxt": "Bạn hoan nghênh sự thay đổi và những ý tưởng mới mẻ thể hiện con người bạn.",
+   "sqr": "Sự bồn chồn đẩy tới mọi giới hạn. Hãy chọn những cuộc nổi loạn của bạn, và sự thay đổi sẽ trở thành sự đổi mới.",
+   "tri": "Tính độc đáo chảy dễ dàng. Bạn thích nghi tốt và truyền cảm hứng để người khác được là chính mình.",
+   "opp": "Những người khác có thể làm bạn lo lắng, hoặc chính bạn là họ. Các mối quan hệ cần cả sự gần gũi và không gian."
+  },
+  "Sun-Neptune": {
+   "cnj": "Bạn giàu trí tưởng tượng và nhạy cảm, với bản thân có thể cảm thấy xốp. Mục đích rõ ràng bảo vệ quà tặng của bạn.",
+   "sxt": "Cảm hứng và lòng trắc ẩn luôn sẵn có trong công việc và các mối quan hệ của bạn.",
+   "sqr": "Sự nhầm lẫn hoặc chủ nghĩa duy tâm có thể che mờ hướng đi của bạn. Việc đặt nền móng cho ước mơ của bạn sẽ giúp bạn không bị thất vọng.",
+   "tri": "Trí tưởng tượng và sự đồng cảm chảy một cách tự nhiên vào nghệ thuật, sự quan tâm hoặc đời sống tinh thần.",
+   "opp": "Bạn có thể lý tưởng hóa người khác hoặc đánh mất chính mình trong họ. Ranh giới trung thực giúp bạn nhìn rõ."
+  },
+  "Sun-Pluto": {
+   "cnj": "Bạn có sức mạnh ý chí mãnh liệt và trải qua những thay đổi sâu sắc. Quyền lực được sử dụng một cách có ý thức sẽ khiến bạn trở thành động lực để đổi mới.",
+   "sxt": "Bạn có thể khai thác nguồn dự trữ sâu sắc và mang lại sự thay đổi một cách lặng lẽ và hiệu quả.",
+   "sqr": "Cuộc đấu tranh quyền lực kiểm tra bạn. Buông bỏ quyền kiểm soát nếu có thể sẽ mang lại sự biến đổi.",
+   "tri": "Chiều sâu và sức mạnh đến một cách tự nhiên. Bạn xử lý khủng hoảng bằng quyết tâm.",
+   "opp": "Gặp gỡ những người quyền lực sẽ bộc lộ sức mạnh của chính bạn. Hợp tác có ích hơn là thống trị."
+  },
+  "Moon-Mercury": {
+   "cnj": "Cảm giác và suy nghĩ có mối liên hệ chặt chẽ với nhau. Bạn thể hiện cảm xúc một cách dễ dàng và suy nghĩ nhạy cảm.",
+   "sxt": "Bạn truyền đạt cảm xúc một cách dễ dàng và đọc hiểu người khác rất tốt.",
+   "sqr": "Đầu và trái tim có thể không đồng ý. Sự căng thẳng và lo lắng sẽ giảm bớt khi bạn gọi tên những gì bạn cảm thấy.",
+   "tri": "Trí óc và bản năng của bạn phối hợp nhịp nhàng với nhau, với trí nhớ tốt và cách sử dụng ngôn từ một cách tự nhiên.",
+   "opp": "Bạn dao động giữa lý trí và cảm giác. Trò chuyện với người khác giúp bạn hòa giải họ."
+  },
+  "Moon-Venus": {
+   "cnj": "Bạn giàu tình cảm và duyên dáng, đồng thời cần sự hòa hợp, thoải mái và vẻ đẹp xung quanh mình.",
+   "sxt": "Lòng tốt và sự quyến rũ đến dễ dàng và khiến bạn trở thành người bạn đồng hành dễ chịu.",
+   "sqr": "Điều gì xoa dịu bạn và người bạn yêu thương có thể xung đột. Hãy để ý đến sự nuông chiều khi cảm xúc không được đáp ứng.",
+   "tri": "Sự ấm áp chảy tự nhiên. Bạn cho và nhận tình cảm một cách dễ dàng.",
+   "opp": "Bạn tìm kiếm sự gần gũi nhưng lại cân nhắc nó với sự thoải mái của chính bạn. Yêu cầu trung thực cải thiện mối quan hệ."
+  },
+  "Moon-Mars": {
+   "cnj": "Cảm giác rất nhanh và mạnh mẽ. Bạn phản ứng bằng lòng dũng cảm và sức nóng, và chuyển động sẽ giúp giải phóng chúng.",
+   "sxt": "Bạn hành động theo bản năng một cách hiệu quả và đứng lên bảo vệ những người thân thiết của mình.",
+   "sqr": "Sự cáu kỉnh và bốc đồng có thể làm căng thẳng cuộc sống gia đình. Truyền năng lượng trước khi nó tràn ra ngoài.",
+   "tri": "Cảm xúc thúc đẩy hành động trôi chảy. Bạn dũng cảm, thẳng thắn và bảo vệ.",
+   "opp": "Người khác dễ dàng kích động cảm xúc của bạn. Kiểm soát cơn giận của mình sẽ ngăn chặn những cuộc cãi vã không cần thiết."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Bạn là người hào phóng, ấm áp và đầy hy vọng, có nhiều cảm xúc và trái tim bao la.",
+   "sxt": "Tính cách vui vẻ, hay giúp đỡ sẽ thu hút được thiện chí và sự ủng hộ.",
+   "sqr": "Cảm xúc có thể chạy đến mức quá mức. Sự điều độ giữ cho sự hào phóng không trở nên quá đáng.",
+   "tri": "Sự tự tin về mặt cảm xúc và lòng tốt đến một cách tự nhiên, thường đi kèm với cảm giác được chăm sóc.",
+   "opp": "Bạn có thể cho đi quá nhiều hoặc mong đợi quá nhiều. Kỳ vọng được đo lường giữ cho trái phiếu lành mạnh."
+  },
+  "Moon-Saturn": {
+   "cnj": "Bạn dè dặt và nghiêm túc với cảm xúc. Học cách chấp nhận sự quan tâm làm dịu đi nỗi cô đơn cũ.",
+   "sxt": "Sự ổn định hỗ trợ cảm xúc của bạn. Bạn là người đáng tin cậy và thực tế dưới áp lực.",
+   "sqr": "Cảm xúc gặp phải sự tự phê bình hoặc nặng nề. Sự dịu dàng với chính mình sẽ xây dựng khả năng phục hồi lâu dài.",
+   "tri": "Bạn điềm tĩnh, kiên nhẫn và trung thành, có khả năng gánh vác trách nhiệm mà không mất lòng.",
+   "opp": "Sự gần gũi có thể giống như nghĩa vụ. Những thỏa thuận rõ ràng, chín chắn cho phép sự ấm áp ngày càng tăng lên."
+  },
+  "Moon-Uranus": {
+   "cnj": "Bạn cần tự do cảm xúc và hứng thú. Tâm trạng có thể thay đổi trong nháy mắt.",
+   "sxt": "Bạn thích sự mới lạ và tạo ra những kết nối sống động, khác thường.",
+   "sqr": "Cảm giác bồn chồn làm xáo trộn thói quen. Xây dựng không gian cho tự do thành những mối quan hệ chặt chẽ sẽ giúp ích.",
+   "tri": "Bản năng của bạn là sáng tạo và bạn luôn thay đổi trong bước đi của mình.",
+   "opp": "Bạn thu hút những người khó đoán hoặc cần khoảng cách đột ngột. An ninh và tự do yêu cầu phải được cân bằng."
+  },
+  "Moon-Neptune": {
+   "cnj": "Bạn rất nhạy cảm và giàu trí tưởng tượng, dễ bị lay động và cần sự tĩnh lặng.",
+   "sxt": "Sự đồng cảm và trí tưởng tượng nhẹ nhàng làm phong phú thêm các mối quan hệ của bạn.",
+   "sqr": "Tâm trạng có thể mù mịt và ranh giới mỏng manh. Nghỉ ngơi và hiểu rõ sự thật giúp bạn ổn định.",
+   "tri": "Dòng chảy từ bi và trực giác, nuôi dưỡng nghệ thuật, sự quan tâm và cảm giác tinh thần.",
+   "opp": "Bạn có thể lý tưởng hóa hoặc giải cứu người khác. Nhìn nhận mọi người như họ sẽ bảo vệ trái tim của bạn."
+  },
+  "Moon-Pluto": {
+   "cnj": "Cảm xúc rất mãnh liệt và tất cả hoặc không có gì. Bạn cảm nhận sâu sắc và được biến đổi bởi những gì bạn cảm nhận.",
+   "sxt": "Cái nhìn sâu sắc về cảm xúc giúp bạn hỗ trợ người khác vượt qua những thay đổi khó khăn.",
+   "sqr": "Nỗi sợ mất mát có thể mang lại sự kiểm soát hoặc sự ghen tị. Niềm tin tăng lên khi tình cảm được đối mặt một cách cởi mở.",
+   "tri": "Bạn có sức mạnh cảm xúc tuyệt vời và dễ dàng nhìn thấy bên dưới bề mặt.",
+   "opp": "Những mối liên kết chặt chẽ khuấy động những cảm xúc sâu sắc và những cuộc tranh giành quyền lực. Sự trung thực mà không kiểm soát sẽ chữa lành họ."
+  },
+  "Mercury-Venus": {
+   "cnj": "Bạn nói và viết một cách duyên dáng. Sự khéo léo và đôi tai nghệ thuật tô điểm cho suy nghĩ của bạn.",
+   "sxt": "Những lời nói dễ chịu và khiếu thẩm mỹ tốt giúp bạn kết bạn và thỏa thuận."
+  },
+  "Mercury-Mars": {
+   "cnj": "Tâm trí của bạn rất nhạy bén và hiếu chiến. Bạn quyết định nhanh chóng và nói thẳng.",
+   "sxt": "Bạn dễ dàng biến ý tưởng thành hành động và tranh luận tốt về một trường hợp.",
+   "sqr": "Lời nói có thể trở thành vũ khí. Tạm dừng trước khi trả lời sẽ tránh cãi vã.",
+   "tri": "Tư duy nhanh nhạy và năng lượng phối hợp với nhau, mang lại sự khéo léo thực tế và lòng can đảm trong lời nói.",
+   "opp": "Tranh luận thu hút bạn. Lắng nghe làm cho lập luận của bạn mạnh mẽ hơn nhiều."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Bạn nghĩ lớn và thích học tập, giảng dạy và thảo luận các ý tưởng.",
+   "sxt": "Sự tò mò và lạc quan mở ra cơ hội thông qua học tập và liên lạc.",
+   "sqr": "Sự nhiệt tình có thể vượt xa sự thật. Kiểm tra chi tiết trước khi hứa hẹn.",
+   "tri": "Bạn kết hợp bề rộng với ý thức tốt và thể hiện bản thân một cách hào phóng.",
+   "opp": "Ý kiến ​​có thể xung đột. Giữ tầm nhìn của bạn sẽ mở rộng nó một cách nhẹ nhàng."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Suy nghĩ của bạn nghiêm túc, chính xác và bài bản, đôi khi còn bi quan.",
+   "sxt": "Sự tập trung và lập kế hoạch tốt giúp bạn thành thạo các môn học đòi hỏi khắt khe.",
+   "sqr": "Sự nghi ngờ có thể làm chậm khả năng nói hoặc học tập của bạn. Thực hành xây dựng chuyên môn thực sự.",
+   "tri": "Bạn lý luận đúng đắn và kiên nhẫn, và lời nói của bạn được tin cậy.",
+   "opp": "Bạn gặp phải những lời chỉ trích hoặc quan điểm trái ngược. Trả lời bằng bằng chứng sẽ củng cố tâm trí của bạn."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Bạn có đầu óc nhanh nhạy, sáng tạo và luôn đi trước người khác.",
+   "sxt": "Những ý tưởng và công nghệ mới sẽ dễ dàng đến với bạn.",
+   "sqr": "Suy nghĩ của bạn chạy đua và bạn có thể kích động để đạt được hiệu quả. Tiếp đất giúp cho vùng đất sáng suốt.",
+   "tri": "Suy nghĩ ban đầu trôi chảy với sự rõ ràng. Bạn thấy những giải pháp mới.",
+   "opp": "Bạn thích những quan điểm được chấp nhận đầy thử thách. Hãy sẵn sàng để nghe phía bên kia."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Bạn suy nghĩ bằng hình ảnh và trực giác. Trí tưởng tượng rất phong phú; kiểm tra sự thật.",
+   "sxt": "Bạn thể hiện những cảm xúc và ý tưởng tinh tế một cách nhạy cảm.",
+   "sqr": "Sự mơ hồ hoặc tự lừa dối có thể len ​​lỏi vào. Viết ra mọi thứ một cách rõ ràng sẽ có ích.",
+   "tri": "Trực giác và trí tuệ hợp tác với nhau, thiên về thơ ca, âm nhạc và cái nhìn sâu sắc.",
+   "opp": "Bạn có thể bị nhầm lẫn hoặc hiểu lầm. Đặt câu hỏi rõ ràng."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Tâm trí của bạn đào sâu vào gốc rễ. Bạn có sức thuyết phục và khó bị lừa dối.",
+   "sxt": "Bạn có tài năng nghiên cứu và nói ra những điều quan trọng.",
+   "sqr": "Suy nghĩ có thể trở nên ám ảnh hoặc kiểm soát các cuộc tranh luận. Hãy để một số câu hỏi nghỉ ngơi.",
+   "tri": "Bạn dễ dàng hiểu được những động cơ ẩn giấu và nói với sức mạnh thầm lặng.",
+   "opp": "Những cuộc tranh giành quyền lực bằng lời nói có thể nảy sinh. Sự thật được nói ra mà không có áp lực sẽ thắng nhiều hơn."
+  },
+  "Venus-Mars": {
+   "cnj": "Sự hấp dẫn và ham muốn được hợp nhất. Bạn là người đam mê, có sức hút và sáng tạo.",
+   "sxt": "Tình cảm và sự chủ động hòa quyện một cách dễ chịu, giúp ích cho tình yêu và nghệ thuật.",
+   "sqr": "Những gì bạn yêu thích và những gì bạn theo đuổi có thể xung đột, mang lại sức nóng và căng thẳng cho chuyện tình cảm.",
+   "tri": "Ham muốn và dịu dàng chảy cùng với sự quyến rũ tự nhiên.",
+   "opp": "Sự thu hút mạnh mẽ đối với người khác đi kèm với sự xích mích. Cho và nhận giữ cho niềm đam mê luôn lành mạnh."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Bạn là người hào phóng, hòa đồng và thích thú vui và cái đẹp.",
+   "sxt": "Sự thân thiện mang đến những cơ hội thú vị và bầu bạn tốt.",
+   "sqr": "Sự buông thả hoặc ngông cuồng có thể cám dỗ bạn. Thưởng thức trong chừng mực.",
+   "tri": "Ân sủng và may mắn trong các mối quan hệ đến một cách dễ dàng.",
+   "opp": "Bạn có thể mong đợi rất nhiều từ tình yêu. Lòng biết ơn cân bằng nó."
+  },
+  "Venus-Saturn": {
+   "cnj": "Bạn yêu một cách thận trọng và chung thủy, và có thể sợ bị từ chối trước khi tin tưởng.",
+   "sxt": "Lòng trung thành và ý thức tốt làm cho các mối quan hệ và tài chính bền vững.",
+   "sqr": "Tình yêu có thể cảm thấy bị hạn chế hoặc không được đáp lại. Giá trị bản thân là công việc ở đây.",
+   "tri": "Tình cảm của bạn bền vững và sâu sắc hơn theo thời gian. Bạn làm mọi thứ rất tốt.",
+   "opp": "Trách nhiệm và tình cảm chống lại nhau. Cam kết trưởng thành sẽ hòa giải họ."
+  },
+  "Venus-Uranus": {
+   "cnj": "Bạn bị thu hút bởi những điều khác thường và cần sự tự do trong tình yêu.",
+   "sxt": "Tình bạn thú vị và hương vị nghệ thuật tươi mới làm sinh động cuộc sống của bạn.",
+   "sqr": "Các điểm tham quan có thể đột ngột và không ổn định. Tự do thảo luận công khai sẽ kéo dài lâu hơn.",
+   "tri": "Bạn yêu một cách cởi mở, nguyên bản để người khác có thể thở.",
+   "opp": "Sự gần gũi và độc lập xen kẽ nhau. Một sự sắp xếp trung thực phù hợp với bạn."
+  },
+  "Venus-Neptune": {
+   "cnj": "Bạn yêu một cách lý tưởng và có trí tưởng tượng tinh tế, mộng mơ.",
+   "sxt": "Sự dịu dàng và nhạy cảm nghệ thuật đến dễ dàng.",
+   "sqr": "Ảo tưởng hoặc thất vọng có thể theo sau việc lý tưởng hóa lãng mạn. Hãy quan sát trước khi bạn cho đi chính mình.",
+   "tri": "Tình yêu từ bi và cảm hứng sáng tạo dễ dàng tuôn chảy.",
+   "opp": "Bạn có thể thấy ở đối tác những điều bạn muốn thấy. Sự rõ ràng bảo vệ sự tận tâm của bạn."
+  },
+  "Venus-Pluto": {
+   "cnj": "Tình yêu mãnh liệt và biến đổi. Bạn muốn có chiều sâu tổng thể.",
+   "sxt": "Bạn hình thành những mối liên kết trung thành, sâu sắc và có sức lôi cuốn.",
+   "sqr": "Ghen tuông hoặc ép buộc có thể đi vào tình yêu. Việc giải phóng quyền kiểm soát sẽ khôi phục nó.",
+   "tri": "Cảm giác sâu sắc và lòng trung thành tuôn chảy một cách tự nhiên, với sức mạnh sáng tạo mạnh mẽ.",
+   "opp": "Các mối quan hệ mang lại sự tranh giành quyền lực và sự đổi mới. Bình đẳng là điều cần thiết."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Bạn hành động táo bạo và trên quy mô lớn. Hãy hướng tới sự nhiệt tình của bạn và nó sẽ đạt được nhiều thành tựu.",
+   "sxt": "Bạn nắm bắt cơ hội bằng nghị lực và thời điểm tốt.",
+   "sqr": "Việc tiếp cận quá mức và chấp nhận rủi ro cám dỗ bạn. Tăng tốc tham vọng của bạn.",
+   "tri": "Hành động tự tin gặp may mắn. Bạn là người dám nghĩ dám làm và công bằng.",
+   "opp": "Bạn có thể xung đột về các nguyên tắc. Thể thao và cạnh tranh trung thực sử dụng năng lượng tốt."
+  },
+  "Mars-Saturn": {
+   "cnj": "Lái xe đáp ứng sự kiềm chế. Bạn có thể chịu đựng rất nhiều và làm việc với kỷ luật quyết liệt.",
+   "sxt": "Bạn nỗ lực một cách có phương pháp và hoàn thành những gì bạn bắt đầu.",
+   "sqr": "Cảm giác giống như đang lái xe với phanh vậy. Nhịp độ ổn định biến sự thất vọng thành khả năng làm chủ.",
+   "tri": "Sự can đảm và kiên nhẫn kết hợp, lý tưởng cho những nhiệm vụ khó khăn và lâu dài.",
+   "opp": "Bạn gặp phải sự phản đối hoặc quyền lực trực diện. Kiên trì, bình tĩnh là tốt nhất."
+  },
+  "Mars-Uranus": {
+   "cnj": "Năng lượng của bạn bùng nổ và độc lập. Hãy cẩn thận với sự vội vàng.",
+   "sxt": "Bạn hành động sáng tạo và thích những thử nghiệm táo bạo.",
+   "sqr": "Sự thiếu kiên nhẫn và di chuyển đột ngột có thể gây ra tai nạn hoặc tan vỡ. Cung cấp cho năng lượng một lối thoát an toàn.",
+   "tri": "Bạn hành động nhanh chóng và nguyên bản, có phản xạ tốt.",
+   "opp": "Những người khác kích động sự nổi loạn của bạn. Chọn thời điểm của bạn giúp bạn tự do mà không bị thiệt hại."
+  },
+  "Mars-Neptune": {
+   "cnj": "Động lực của bạn được lấy cảm hứng từ những lý tưởng, mặc dù năng lượng có thể không đồng đều.",
+   "sxt": "Bạn hành động để phục vụ trí tưởng tượng và lòng trắc ẩn.",
+   "sqr": "Sự bối rối có thể làm tiêu tán nỗ lực hoặc che giấu sự tức giận. Hãy rõ ràng về những gì bạn muốn.",
+   "tri": "Bạn hành động với sự nhạy cảm và duyên dáng, trong nghệ thuật, chữa bệnh hoặc vì một mục đích nào đó.",
+   "opp": "Những người khác có thể đánh lừa hoặc làm bạn kiệt sức. Sự trung thực trực tiếp bảo vệ sức mạnh của bạn."
+  },
+  "Mars-Pluto": {
+   "cnj": "Bạn có ý chí và sức chịu đựng đáng gờm. Hãy sử dụng nó một cách có ý thức.",
+   "sxt": "Bạn theo đuổi các mục tiêu với lực lượng có tính chiến lược và tập trung.",
+   "sqr": "Cuộc tranh giành quyền lực có thể trở nên khốc liệt. Tránh ép buộc kết quả.",
+   "tri": "Sức mạnh to lớn chảy đến nơi cần thiết, đặc biệt là trong thời kỳ khủng hoảng.",
+   "opp": "Bạn gặp những đối thủ mạnh. Việc từ chối bị lôi kéo vào sự thống trị sẽ giữ được quyền lực của bạn."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Sự mở rộng và thận trọng phối hợp với nhau khi bạn kiên nhẫn xây dựng một tầm nhìn lớn.",
+   "sxt": "Sự lạc quan thực tế giúp bạn lập kế hoạch và phát triển.",
+   "sqr": "Bạn dao động giữa hy vọng và nghi ngờ. Thời gian và sự cân bằng là bài học.",
+   "tri": "Tầm nhìn và kỷ luật hợp tác, mang lại thành công lâu dài.",
+   "opp": "Tăng trưởng và an ninh có vẻ trái ngược nhau. Hãy cân nhắc cả hai trước khi quyết định."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Những cơ hội bất ngờ và tình yêu tự do đánh dấu bạn và những người sinh ra gần bạn.",
+   "sxt": "Bạn hoan nghênh sự tiến bộ và những bất ngờ may mắn.",
+   "sqr": "Việc không ngừng chấp nhận rủi ro có thể làm đảo lộn các kế hoạch. Giữ một giới hạn an toàn.",
+   "tri": "Những ý tưởng mới mang lại những cơ hội may mắn.",
+   "opp": "Bạn chống lại giáo điều một cách mạnh mẽ. Tự do tăng lên khi được chia sẻ với người khác."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Bạn là người duy tâm và cởi mở về mặt tinh thần, với trí tưởng tượng phong phú.",
+   "sxt": "Lòng từ bi và niềm tin lặng lẽ mở rộng thế giới của bạn.",
+   "sqr": "Những hy vọng lớn lao có thể thổi phồng thành ảo tưởng. Hãy thử chúng một cách nhẹ nhàng.",
+   "tri": "Dòng cảm hứng và lòng nhân ái, hỗ trợ nghệ thuật và đời sống tinh thần.",
+   "opp": "Niềm tin có thể vượt xa thực tế. Sự sáng suốt bảo vệ sự hào phóng của bạn."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Bạn có tham vọng lớn và sức mạnh để biến đổi.",
+   "sxt": "Bạn sử dụng ảnh hưởng tốt và phát triển thông qua nghiên cứu sâu.",
+   "sqr": "Sự thôi thúc về quyền lực hoặc sự chắc chắn có thể vượt quá giới hạn. Hãy hành động bằng lương tâm.",
+   "tri": "Bạn tái sinh và thành công nhờ quyết tâm và tầm nhìn.",
+   "opp": "Sự xung đột giữa niềm tin và quyền lực sẽ thử thách bạn. Sự cởi mở giúp giữ vững sức mạnh của bạn."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Bạn và nhóm tuổi của bạn làm việc để phù hợp với những cấu trúc mới lâu dài.",
+   "sxt": "Bạn có thể cải cách một cách kiên nhẫn và thực tế.",
+   "sqr": "Cái cũ và cái mới va chạm, mang lại sự căng thẳng giữa an ninh và tự do.",
+   "tri": "Sự đổi mới và kỷ luật hỗ trợ lẫn nhau.",
+   "opp": "Truyền thống và sự thay đổi đối đầu nhau. Chọn những gì cần giữ và những gì cần gia hạn."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Bạn tìm cách tạo hình thức cho lý tưởng, đôi khi phải vật lộn với sự nghi ngờ.",
+   "sxt": "Lòng trắc ẩn thực tế biến giấc mơ thành kết quả.",
+   "sqr": "Sợ hãi và bối rối có thể trộn lẫn. Các bước cụ thể nhỏ sẽ giúp ích.",
+   "tri": "Trí tưởng tượng đạt được cấu trúc và sức bền.",
+   "opp": "Thực tế và lý tưởng tách rời nhau. Cả hai đều xứng đáng có một vị trí."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Bạn phải đối mặt với những áp lực khó khăn với sức chịu đựng tuyệt vời.",
+   "sxt": "Quyết tâm xây dựng lại những gì cần xây dựng lại.",
+   "sqr": "Các vấn đề về quyền lực và kiểm soát nặng nề sẽ kiểm tra thế hệ của bạn. Khả năng phục hồi là một món quà.",
+   "tri": "Sức mạnh kỷ luật sẽ đưa bạn vượt qua những thay đổi lớn.",
+   "opp": "Bạn đối đầu với các lực lượng bất động. Sự kiên nhẫn và tính chính trực tồn tại lâu hơn họ."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Thế hệ của bạn kết hợp phát minh với những lý tưởng mới.",
+   "sxt": "Thế hệ của bạn tìm thấy những mối liên hệ mới mẻ giữa công nghệ, trí tưởng tượng và lòng trắc ẩn.",
+   "sqr": "Thế hệ của bạn cảm thấy căng thẳng giữa sự thay đổi đột ngột và những giấc mơ tập thể.",
+   "tri": "Thế hệ của bạn kết hợp sự độc đáo và cảm hứng một cách dễ dàng.",
+   "opp": "Thế hệ của bạn dao động giữa cách mạng và vỡ mộng."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Thế hệ của các bạn mang trong mình một sức mạnh đổi mới triệt để.",
+   "sxt": "Thế hệ của bạn mang lại sự thay đổi thông qua sự đổi mới và kiên trì.",
+   "sqr": "Thế hệ của bạn sống qua những biến động và đòi hỏi sự tự do khỏi quyền lực cũ.",
+   "tri": "Thế hệ của bạn định hình lại xã hội với sự tự tin sáng tạo.",
+   "opp": "Thế hệ của bạn phải đối mặt với sự đối đầu giữa sự nổi loạn và quyền lực cố thủ."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Thế hệ của các bạn trải qua một sự thay đổi sâu sắc về lý tưởng tập thể.",
+   "sxt": "Thế hệ của các bạn đang dần biến đổi tâm linh và trí tưởng tượng được chia sẻ.",
+   "sqr": "Thế hệ của bạn đang vật lộn với sự vỡ mộng và việc tái tạo các giá trị.",
+   "tri": "Thế hệ của bạn có thể dễ dàng tiếp cận với sự đổi mới tinh thần sâu sắc.",
+   "opp": "Thế hệ của bạn cân nhắc giữa lý tưởng và thực tế quyền lực."
+  }
+ }
+}

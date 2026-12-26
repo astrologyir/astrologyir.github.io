@@ -1,0 +1,321 @@
+{
+  "intro": "What old Chinese medicine read from the calendar: which channel an hour belongs to, which point is open, where the body spirit sits, and the illnesses of a year. It was written before modern medicine, and the calendar cannot show illness. Hours follow the Sun at this place, not the clock.",
+  "now": {
+    "title": "Treatment times now",
+    "hour": "Double hour",
+    "channel": "Channel of the hour",
+    "open": "Open point",
+    "joined": "Point of the joined day",
+    "joinedNote": "No point of this day is open now. The book then needles the point of the day joined to it.",
+    "none": "none in this double hour",
+    "turtle": "Eight methods, turtle form",
+    "flight": "Eight methods, flying form",
+    "men": "men",
+    "women": "women",
+    "clock": "The twelve hours and their channels"
+  },
+  "spirit": {
+    "title": "Seat of the body spirit today",
+    "note": "The book forbids needle, fire and wound at the place where the spirit sits.",
+    "lunarDay": "By lunar day {n}",
+    "hour": "By the hour",
+    "stem": "By the day stem",
+    "branch": "By the day branch",
+    "nine": "By age, round of nine",
+    "twelve": "By age, round of twelve",
+    "month": "The thirty days of the lunar month",
+    "all": "Today is on the list of days without needle or fire.",
+    "men": "Today is on the list of days on which men were not needled.",
+    "women": "Today is on the list of days on which women were not needled.",
+    "urgent": "The same book says these lists are later inventions, not found in the Suwen, and need not be kept in an urgent illness."
+  },
+  "part": {
+    "big-toe": "big toe",
+    "outer-ankle": "outer ankle",
+    "inner-thigh": "inner thigh",
+    "loins": "lower back",
+    "mouth-tongue": "mouth, tongue and throat",
+    "little-toe": "little toe",
+    "inner-ankle": "inner ankle",
+    "ankle-joint": "ankle joint",
+    "buttocks": "base of the spine",
+    "loins-back": "back and lower back",
+    "nose": "bridge of the nose",
+    "hairline": "hairline",
+    "teeth": "teeth",
+    "stomach": "pit of the stomach",
+    "whole-body": "the whole body",
+    "chest-breasts": "chest and breasts",
+    "groin": "groin",
+    "belly": "belly",
+    "instep": "top of the foot",
+    "below-knee": "below the knee",
+    "little-finger": "little finger",
+    "front-thigh": "front of the thigh",
+    "liver": "liver",
+    "hands-flanks": "hands and flanks",
+    "foot-yangming": "stomach channel of the leg",
+    "hands-feet": "hands and feet",
+    "knees": "knees",
+    "genitals": "genitals",
+    "knees-shins": "knees and shins",
+    "lower-belly": "lower belly down to the soles",
+    "ankles": "ankles",
+    "eyes": "eyes",
+    "face": "face",
+    "head": "head",
+    "hands": "hands",
+    "chest": "chest",
+    "heart": "heart",
+    "back": "back",
+    "neck": "neck",
+    "thighs": "thighs",
+    "throat": "throat",
+    "shoulders": "shoulders",
+    "spleen": "spleen",
+    "kidneys": "kidneys",
+    "feet": "feet",
+    "ears": "ears",
+    "navel": "navel",
+    "elbows": "elbows",
+    "mouth": "mouth",
+    "spine": "spine",
+    "crown": "crown of the head and neck",
+    "flanks": "flanks",
+    "shins": "shins"
+  },
+  "organ": {
+    "gallbladder": "gallbladder",
+    "liver": "liver",
+    "small-intestine": "small intestine",
+    "heart": "heart",
+    "stomach": "stomach",
+    "spleen": "spleen",
+    "large-intestine": "large intestine",
+    "lung": "lung",
+    "bladder": "bladder",
+    "kidney": "kidney",
+    "pericardium": "pericardium",
+    "triple-burner": "triple burner"
+  },
+  "area": {
+    "SP4": "heart, chest and stomach",
+    "GB41": "outer corner of the eye, behind the ears, cheeks, neck and shoulders",
+    "SI3": "inner corner of the eye, neck, ears, shoulders, small intestine and bladder",
+    "LU7": "lungs, throat, chest and diaphragm"
+  },
+  "climate": {
+    "title": "Climate and illness of the year",
+    "birthTitle": "Climate of the birth year",
+    "note": "The year of qi opens about 20 January and has six steps of some sixty days. This is said of whole years and countries, not of a person.",
+    "movement": "Movement of the year",
+    "excess": "in excess",
+    "deficit": "too weak",
+    "above": "Qi above (first half)",
+    "below": "Qi below (second half)",
+    "ills": "Illnesses",
+    "formula": "Remedies named",
+    "formulaNote": "Names only. Some of these mixtures hold aconite, a deadly poison.",
+    "steps": "The six steps",
+    "step": "Step {n}: {guest} over {host}",
+    "now": "now",
+    "birth": "birth",
+    "onset": "onset"
+  },
+  "meeting": {
+    "heaven": "The qi above matches the movement: a “year of heaven”.",
+    "place": "The branch of the year matches the movement: a “year in its place”.",
+    "great": "Both match the movement: a “great meeting”."
+  },
+  "meetingIll": {
+    "heaven": "An illness caught in it is quick and dangerous.",
+    "place": "An illness caught in it is slow and lasting.",
+    "great": "An illness caught in it is violent and ends in death."
+  },
+  "qi": {
+    "jueyin": "jueyin, wind",
+    "shaoyin": "shaoyin, heat",
+    "taiyin": "taiyin, damp",
+    "shaoyang": "shaoyang, fire",
+    "yangming": "yangming, dryness",
+    "taiyang": "taiyang, cold"
+  },
+  "year": {
+    "0": "Rain and damp flood, and the kidneys suffer: belly pain, cold hands and feet, low spirits, wasting flesh, weak feet with pain under them, fullness, poor appetite, limbs that will not lift.",
+    "1": "Fire prevails over weak metal: heavy shoulders and back, runny nose and sneezing, cough and panting, blood in the stool, pouring diarrhoea.",
+    "2": "Cold floods, and the heart suffers: a hot body with a restless heart, cold limbs, raving, heart pain, panting and cough, night sweats.",
+    "3": "Dryness prevails over weak wood: cold inside, pain in the flanks and lower belly, rumbling bowels, loose stool.",
+    "4": "Heat floods, and the lungs suffer: malaria, short breath, cough and panting, bleeding, blood in the stool, a hot body, bone pain, spreading sores.",
+    "5": "Wind prevails over weak earth: undigested diarrhoea, vomiting with diarrhoea, a heavy body, belly pain, shaking sinews and bones, twitching flesh, anger.",
+    "6": "Dryness floods, and the liver suffers: pain in the flanks and lower belly, deafness, red eyes, pain from the chest to the lower belly and from the hips down to the feet.",
+    "7": "Damp prevails over weak water: swelling and fullness, a heavy body, watery diarrhoea, weak feet, cold limbs, pain under the feet.",
+    "8": "Wind floods, and the spleen suffers: undigested diarrhoea, poor appetite, a heavy body, vexation, rumbling bowels, pain and fullness in the flanks.",
+    "9": "Cold prevails over weak fire: chest pain, full flanks, pain in the breast, back, shoulder blades and inner arms, dizziness and stupor, heart pain, sudden loss of the voice."
+  },
+  "step": {
+    "shaoyin": {
+      "1": "stiff joints, pain in the lower back, sores inside and out",
+      "2": "painful urine, red eyes, pent-up qi and heat",
+      "3": "cold limbs from inner heat, heart pain, chills and fever by turns, cough and panting, red eyes",
+      "4": "jaundice, nosebleeds, dry throat, vomiting of fluids",
+      "5": "people are well",
+      "6": "swelling of the upper body, cough and panting, in bad cases bleeding"
+    },
+    "taiyin": {
+      "1": "bleeding, stiff sinews and joints, a heavy body, weak muscles",
+      "2": "epidemics spread, near and far alike",
+      "3": "a heavy body, swelling, fullness in chest and belly",
+      "4": "hot skin, sudden bleeding, bloated belly, swelling",
+      "5": "cold enters the body through the skin",
+      "6": "stiff joints, pain in the lower back"
+    },
+    "shaoyang": {
+      "1": "warm fevers, bleeding, red eyes, headache, flooding from the womb, sores of the skin",
+      "2": "pent-up heat, cough, vomiting, headache, fever, stupor, sores with pus",
+      "3": "inner heat, deafness and blindness, bleeding, sores with pus, sore throat, red eyes",
+      "4": "a full belly, a heavy body",
+      "5": "people should keep from the cold",
+      "6": "heart pain, yang qi that is not stored, cough"
+    },
+    "yangming": {
+      "1": "inner heat and bloating, swollen face and eyes, runny nose and nosebleeds",
+      "2": "a great epidemic",
+      "3": "chills and fever",
+      "4": "sudden falls, shivering, raving, dry throat, heart pain, abscesses, blood in the stool",
+      "5": "people are at peace",
+      "6": "warm fevers"
+    },
+    "taiyang": {
+      "1": "a hot body, headache, vomiting, sores of the skin",
+      "2": "pent-up qi, fullness",
+      "3": "cold outside and heat inside, abscesses, pouring diarrhoea, a hot heart, stupor",
+      "4": "great heat, short breath, wasting flesh, weak feet, red and white flux",
+      "5": "people breathe freely",
+      "6": "grief and gloom"
+    },
+    "jueyin": {
+      "1": "cold under the right ribs",
+      "2": "inner heat",
+      "3": "tears, ringing ears, shaking and dizziness",
+      "4": "jaundice, swelling",
+      "5": "cold enters the body",
+      "6": "epidemics"
+    }
+  },
+  "stepDeath": {
+    "shaoyang": {
+      "3": "many die suddenly"
+    },
+    "yangming": {
+      "2": "many die suddenly"
+    },
+    "taiyang": {
+      "6": "unborn children die"
+    }
+  },
+  "pillars": {
+    "title": "Organs in the birth pillars",
+    "note": "The stem of the birth day names an organ and a part of the body. The Sanming Tonghui looks for trouble where the element of the day meets many characters of the element that controls it.",
+    "day": "Day stem",
+    "organ": "Organ",
+    "part": "Part of the body",
+    "counts": "Elements in the chart",
+    "missing": "Missing",
+    "under": "{self} meets {n} of {attacker}, the element that controls it. The book lists for this:",
+    "few": "{self} meets {n} of {attacker}, the element that controls it. The book lists illnesses only for many, read here as three or more.",
+    "rate": "About {n} charts in 100 have this.",
+    "inner": "Inside",
+    "outer": "Outside",
+    "women": "Women",
+    "children": "Children",
+    "need": "Enter a birth date and place to read the organs in the birth pillars.",
+    "noHour": "Without a birth time the hour pillar is left out."
+  },
+  "attacked": {
+    "0": {
+      "inner": "liver and gallbladder, fright and palpitations, consumption, numb hands and feet, pain in sinews and bones",
+      "outer": "dizziness, a crooked mouth or eye, paralysis of one side, falls and injuries",
+      "women": "blood and qi out of order, miscarriage",
+      "children": "convulsions, crying at night, cough"
+    },
+    "1": {
+      "inner": "heart pain, epilepsy, a stiff tongue, mouth pain, loss of the voice, convulsions, halting speech",
+      "outer": "fevers that come like tides, raving, dim eyes or blindness, hernia, sores with blood and pus, scanty urine",
+      "women": "dried-up blood, irregular periods",
+      "children": "pox and rashes, scabies and ringworm"
+    },
+    "2": {
+      "inner": "spleen and stomach at odds, vomiting, trouble swallowing, hiccups, swollen belly, diarrhoea, yellow swelling, nausea",
+      "outer": "a heavy right hand, sores from damp, blocked chest and belly",
+      "women": "no taste for food, sour stomach, weakness, yawning, weariness",
+      "children": "wasting and softness of the limbs, inner heat, drooling, a sallow face"
+    },
+    "3": {
+      "inner": "bleeding bowels, piles and fistula, cough with phlegm, panting, vomiting of blood, lost spirits, exhaustion",
+      "outer": "dry skin, a red nose, abscesses and carbuncles on the back, pus and blood, weakness",
+      "women": "cough with phlegm, bleeding in childbirth",
+      "children": "dysentery with pus and blood"
+    },
+    "4": {
+      "inner": "loss of semen, night sweats, ghosts in dreams, cloudy urine, weakness, shivering, grinding of teeth, deafness, blindness, chills",
+      "outer": "toothache, hernia, pain in the lower back and knees, scanty urine, vomiting and diarrhoea, dread of cold",
+      "women": "white discharge, false pregnancy, irregular periods",
+      "children": "sores in the ear, pain in the small intestine, crying at night"
+    }
+  },
+  "ill": {
+    "intro": "Three old Chinese rules for the moment an illness began.",
+    "grave": "The dates below are doctrine, not a forecast. Do not wait for one of them to see a doctor.",
+    "spirit": "Body spirit on that day",
+    "moment": "Moment of onset",
+    "pillars": "Day and hour pillar",
+    "course": "Course by organ",
+    "courseNote": "Suwen 22 gives each organ its good and bad days in the round of ten day stems. Find the organ of the illness and read its row; the round then starts again every ten days. The season beside each pair of days follows the same rule.",
+    "hours": "Hours of the day",
+    "avoid": "To avoid",
+    "taste": "Food",
+    "withheld": "What the book says of death is left out. Tick the box about survival in the form to see it.",
+    "ifSurvives": "The book adds to the worse days: “if the ill person does not die”, the illness holds and then lifts."
+  },
+  "phase": {
+    "eases": "heals",
+    "worse": "grows worse",
+    "holds": "holds",
+    "rises": "recovers strength"
+  },
+  "season": {
+    "0": "spring",
+    "1": "summer",
+    "2": "late summer",
+    "3": "autumn",
+    "4": "winter"
+  },
+  "hourState": {
+    "clear": "clear",
+    "worse": "worse",
+    "calm": "calm"
+  },
+  "time": {
+    "dawn": "dawn",
+    "sunrise": "sunrise",
+    "midday": "midday",
+    "afternoon": "early afternoon",
+    "late-afternoon": "late afternoon",
+    "midnight": "midnight",
+    "four-ends": "the last part of each quarter of the day"
+  },
+  "avoid": {
+    "0": "wind",
+    "1": "hot food and warm clothes",
+    "2": "hot food, overeating, damp ground and wet clothes",
+    "3": "cold food and drink, thin clothes",
+    "4": "scorching heat, hot food and clothes warmed at the fire"
+  },
+  "taste": {
+    "0": "pungent to disperse; pungent strengthens, sour drains",
+    "1": "salty to soften; salty strengthens, sweet drains",
+    "2": "sweet to relax; sweet strengthens, bitter drains",
+    "3": "sour to gather; sour strengthens, pungent drains",
+    "4": "bitter to harden; bitter strengthens, salty drains"
+  }
+}

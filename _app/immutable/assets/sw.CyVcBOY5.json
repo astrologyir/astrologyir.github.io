@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Unakutana na ulimwengu uso kwa uso. Wengine wanaona mtu moja kwa moja, haraka na tayari kwenda kwanza, hata kabla ya kujisikia tayari kabisa.",
+  "Unakuja kama mtulivu na thabiti. Unachukua muda wako, amini unachoweza kugusa, na ni vigumu kusukuma nje ya mkondo.",
+  "Unakuja kama mchangamfu na mdadisi. Unaunganishwa kupitia mazungumzo, unaona mambo mengi kwa wakati mmoja, na kukabiliana haraka na kampuni mpya.",
+  "Unakaribia maisha kwa upole na kwa uangalifu. Unasoma hali ya chumba kwanza, na kufungua mara tu unapohisi salama.",
+  "Unafika kwa joto na uwepo. Watu wanakuona, na unapenda kukutana na maisha kwa ukarimu na kutoka moyoni.",
+  "Unakuja kama mtu anayefikiria na sahihi. Unatazama maelezo, unapenda kuwa muhimu, na unapendelea kuelewa kabla ya kuchukua hatua.",
+  "Unakutana na wengine kwa neema na haki. Unatafuta usawa, zingatia jinsi mambo yanavyoonekana, na mara nyingi huona pande zote mbili.",
+  "Unakuja kama mkali na wa faragha. Unatazama kwa karibu, onyesha kidogo mwanzoni, na ujitoe kikamilifu mara tu unapoamua.",
+  "Unasalimu maisha kwa matumaini na harakati. Unaonekana wazi na mkweli, na unavutiwa popote kuna mengi ya kujifunza.",
+  "Unakutana na mtu mzito, mwenye uwezo na anayejidhibiti. Unapanga hatua zako na mara nyingi hukua nyepesi na uzee.",
+  "Unaonekana kuwa huru na sio kawaida kidogo. Wewe ni mtu wa urafiki lakini hauko mbali, na unapenda kufanya mambo kwa njia yako mwenyewe.",
+  "Unakutana na laini, wazi na ngumu kubandika. Unachukua hisia karibu nawe na kuzoea kama maji."
+ ],
+ "sign": {
+  "Sun": [
+   "Ubinafsi wako wa msingi ni ujasiri na upainia. Unajisikia hai zaidi unapoanzisha mambo, kushindana, na kutenda kwa ujasiri wako mwenyewe.",
+   "Ubinafsi wako wa msingi unatafuta utulivu na mali. Unajenga kwa subira, unafurahia hisia, na unabaki mwaminifu kwa kile unachokithamini.",
+   "Ubinafsi wako unaishi kupitia mawazo na kubadilishana. Udadisi hukusukuma, na anuwai hukuweka macho na kushiriki.",
+   "Ubinafsi wako wa msingi unatokana na utunzaji na mali. Unalinda kile ambacho ni chako na unaongozwa sana na hisia na kumbukumbu.",
+   "Binafsi yako ya msingi inataka kuunda na kung'aa. Joto, kiburi na ukarimu ni muhimu kwa wewe ni nani.",
+   "Ubinafsi wako wa kimsingi huboresha kile kinachogusa. Unapata maana katika ujuzi, kazi makini na kuwa wa matumizi halisi.",
+   "Ubinafsi wako wa msingi unatafuta maelewano na ushirikiano. Unajielewa mwenyewe kupitia wengine na unajali haki na uzuri.",
+   "Kiini chako kinaingia ndani kabisa. Unataka ukweli chini ya juu, jisikie kwa nguvu, na unaweza kujijenga upya baada ya shida.",
+   "Kiini chako kinatafuta maana. Uhuru, kujifunza, kusafiri na imani ya uaminifu huweka roho yako kukua.",
+   "Ubinafsi wako wa msingi unalenga juu na hudumu. Wajibu, nidhamu na mafanikio ya kweli hukupa hisia ya thamani.",
+   "Ubinafsi wako unathamini uhuru na manufaa ya wote. Unafikiria mbele na kupinga kubanwa kwenye ukungu.",
+   "Ubinafsi wako wa msingi ni wa kufikiria na mwenye huruma. Unajisikia kushikamana na kitu kikubwa na unahitaji muda wa kuota na kurejesha."
+  ],
+  "Moon": [
+   "Hisia zako hupuka haraka na hupita haraka. Unahitaji hatua na uhuru ili ujisikie salama, na usipende kufanyiwa kusubiri.",
+   "Unapata faraja katika taratibu za utulivu, chakula kizuri na mambo ya kawaida. Mihemko yako ni thabiti, na mabadiliko ya ghafla hukufadhaisha.",
+   "Unachakata hisia kwa kuzungumza na kuzifikiria vizuri. Aina mbalimbali hukutuliza, huku kuchoka hukufanya usitulie.",
+   "Mwezi hutawala ishara hii, kwa hivyo hisia huja kwa kawaida. Unahitaji ukaribu na nyumba salama, na kumbuka jinsi watu walivyokutendea.",
+   "Unahitaji kuonekana na kuthaminiwa. Unatoa mapenzi kwa wingi na kuhisi kuumia wakati joto lako halionekani.",
+   "Unajisikia kutulia wakati maisha yapo sawa. Unaonyesha kujali kupitia usaidizi wa vitendo, na kuwa na wasiwasi wakati mambo yameachwa bila kukamilika.",
+   "Unahitaji amani na ushirika. Migogoro inakusumbua, na unajisikia utulivu wakati mahusiano ni ya haki na mazingira ya kupendeza.",
+   "Hisia zako ni za kina na za faragha. Unahitaji uaminifu na uaminifu kamili, na huna kusahau kwa urahisi.",
+   "Unahitaji nafasi, matumaini na kitu cha kutazamia. Uchangamfu ndio kimbilio lako, na kuhisi kufungwa hukukatisha tamaa.",
+   "Unaweka hisia chini ya udhibiti na kujisikia salama wakati una uwezo. Kuwaruhusu wengine wakuangalie kunachukua mazoezi.",
+   "Unarudi nyuma ili kuelewa unachohisi. Unahitaji uhuru na urafiki, na kupata mahitaji mazito ya kihemko yakidhoofika.",
+   "Unachukua hisia karibu nawe. Huruma huja kwa urahisi, na unahitaji utulivu, muziki au upweke ili ujipate tena."
+  ],
+  "Mercury": [
+   "Unafikiri haraka na kuongea moja kwa moja. Unaelewa hoja mara moja, unafurahia mjadala, na unaweza kufikia hitimisho.",
+   "Unafikiri polepole na vizuri. Unapendelea ukweli wa vitendo, mara chache hubadili mawazo yako, na kuzungumza kwa sauti ya utulivu.",
+   "Mercury inatawala ishara hii: akili yako ni ya haraka, ya busara na yenye mchanganyiko. Unajifunza kwa urahisi na unapenda maneno na miunganisho.",
+   "Unafikiria kwa kumbukumbu na hisia. Unachukua sauti kama vile maudhui, na kuzungumza kwa makini wakati mada ni ya kibinafsi.",
+   "Unatoa mawazo kwa ujasiri na rangi. Wewe ni msimulizi wa asili ambaye hapendi maoni yako yakitupiliwa mbali.",
+   "Mercury ina nguvu hapa: unachambua, panga na kusafisha. Unaona makosa wengine hukosa na kuthamini lugha iliyo wazi na halisi.",
+   "Unapima mawazo kwa uangalifu na kuongea kidiplomasia. Unafurahia majadiliano ya haki, ingawa kuamua kunaweza kuchukua muda.",
+   "Unafikiri kama mpelelezi. Unauliza maswali ya uchunguzi, unaona kile ambacho hakijasemwa, na uweke mahitimisho yako mwenyewe.",
+   "Unafikiria kwenye picha kubwa. Wewe ni mkweli na mwenye shauku, unapenda falsafa, na unaweza kuruka juu ya maelezo madogo.",
+   "Unafikiri kwa utaratibu, kwa njia ya kweli. Unapanga mapema, zungumza na uchumi, na unapenda mawazo ambayo yanaweza kufanyiwa kazi.",
+   "Unafikiri awali na lengo. Mifumo mpya na mawazo yasiyo ya kawaida huvutia wewe, na unashikilia kwa uthabiti hitimisho lako mwenyewe.",
+   "Unafikiri katika picha na hisia. Intuition inakuongoza zaidi ya mantiki, na mashairi au muziki unaweza kusema bora."
+  ],
+  "Venus": [
+   "Unapenda kwa cheche na uwazi. Unafurahia kufukuzwa, sema unachotaka, na unahitaji uhusiano ambao unabaki hai.",
+   "Venus inatawala ishara hii. Unapenda kwa uaminifu na kimwili, unathamini usalama, na unafurahia mambo mazuri, yaliyotengenezwa vizuri.",
+   "Unavutiwa na akili na mazungumzo mazuri. Unapenda wepesi na aina mbalimbali katika mapenzi, na mshirika anayekufanya udadisi.",
+   "Unapenda kwa upole na ulinzi. Unaonyesha upendo kwa kusitawisha na unahitaji kujisikia salama kihisia-moyo.",
+   "Unapenda kwa ukarimu na kwa maigizo. Unataka uaminifu na pongezi, na kuwafanya watu unaowapenda wajisikie maalum.",
+   "Unaonyesha upendo kwa uangalifu na usaidizi wa vitendo. Wewe ni mnyenyekevu kuhusu hisia zako na chagua kwa uangalifu.",
+   "Venus inatawala ishara hii. Ushirikiano, adabu na urembo ni muhimu sana kwako, na unafanya kazi ili kudumisha uhusiano.",
+   "Unapenda yote au hakuna. Kina na uaminifu ni muhimu zaidi kuliko faraja, na wivu inaweza kuwa changamoto.",
+   "Unapenda kwa uhuru na kwa matumaini. Matukio ya pamoja na uaminifu hukuvutia, na umilikaji hukuweka kando.",
+   "Unapenda kwa dhati na kwa muda mrefu. Unaonyesha kujitolea kupitia kutegemewa, na mapenzi yako yanaongezeka kadri muda unavyopita.",
+   "Unathamini urafiki ndani ya upendo. Unahitaji nafasi ya kuwa wewe mwenyewe na kuvutiwa na watu wa asili, wanaojitegemea.",
+   "Unapenda kwa huruma na mawazo. Unasamehe kwa urahisi na unaweza kuona bora kwa mtu zaidi ya ukweli."
+  ],
+  "Mars": [
+   "Mars inatawala ishara hii: gari lako ni la haraka na lisilo na hofu. Unachukua hatua kwanza, shindana kwa uwazi na upone haraka kutokana na hasira.",
+   "Unatenda polepole lakini kwa uvumilivu mkubwa. Mara tu unaposonga ni vigumu kuacha, na hasira huongezeka muda mrefu kabla ya kuonekana.",
+   "Nguvu zako huenda kwa maneno na miradi mingi mara moja. Unabishana vizuri na unahitaji utofauti ili kukaa na motisha.",
+   "Unatenda kutokana na hisia na kulinda vikali. Unaweza kufikia malengo kando, na hasira inaweza kuonyesha kama hali ya kufurahi.",
+   "Unatenda kwa kiburi na ujasiri. Unajitolea kwa kila kitu unachojali na unataka juhudi zako kutambuliwa.",
+   "Unafanya kazi kwa usahihi na uvumilivu. Unapendelea njia wazi, na kuwasha kunaweza kugeuka kuwa ukosoaji.",
+   "Unatenda kwa ushirikiano na mazungumzo. Hupendi migogoro ya wazi, lakini utapigana kwa bidii dhidi ya ukosefu wa haki.",
+   "Utashi wako ni mkubwa na umakini. Unafuata malengo kimkakati na mara chache hukata tamaa au kuonyesha mkono wako.",
+   "Nguvu yako inafuata imani yako. Unatenda kwa ujasiri na kwa shauku, na unaweza kuchukua zaidi ya unaweza kumaliza.",
+   "Mars imeinuliwa hapa: tamaa ni nidhamu. Unafanya kazi kwa kasi kuelekea malengo ya mbali na unatumia nishati kwa ufanisi.",
+   "Unapigania mawazo na vikundi. Unatenda kwa kujitegemea, wakati mwingine kwa uasi, na kupinga kuamriwa.",
+   "Kuendesha kwako kunafuata msukumo na kupanda na kushuka kama wimbi. Unatenda vyema kwa wengine na unaweza kuepuka makabiliano ya moja kwa moja."
+  ],
+  "Jupiter": [
+   "Unakua kupitia mpango. Kujiamini kunakufungulia milango unapothubutu kuanza, ingawa haraka inaweza kukufikia.",
+   "Unakua kwa uvumilivu na uwakili mzuri. Rasilimali huelekea kuongezeka unapojenga kwa uthabiti na kuzishiriki.",
+   "Unakua kupitia kujifunza na mawasiliano. Maslahi yako ni mapana; kina huja unapochagua baadhi na kukaa nao.",
+   "Jupiter imeinuliwa hapa. Ukarimu, utunzaji na hisia ya familia huleta ukuaji na aina ya kinga ya bahati.",
+   "Unakua kupitia ujasiri wa ubunifu. Ukarimu wako huwatia moyo wengine, haswa wakati hauhusu kupiga makofi.",
+   "Unakua kupitia ujuzi na huduma. Uboreshaji mdogo, makini hukuletea zaidi ya ishara kuu.",
+   "Unakua kwa ushirikiano na haki. Washirika wazuri, diplomasia na hisia ya haki hufungua njia yako.",
+   "Unakua kwa kina na ujasiri. Unapata fursa katika utafiti, rasilimali za pamoja na nyakati za mabadiliko.",
+   "Jupita hutawala ishara hii: imani, kusoma na kusafiri huja kwa kawaida, na matumaini mara nyingi hukupeleka mbele.",
+   "Unakua kwa nidhamu. Mafanikio yanatokana na mipango halisi na uwajibikaji zaidi ya bahati nasibu.",
+   "Unakua kupitia jumuiya na mawazo mapya. Wewe ni mvumilivu na mwenye matumaini kuhusu kile ambacho watu wanaweza kufikia pamoja.",
+   "Jupiter inatawala ishara hii: huruma na uaminifu huongeza maisha yako. Shughuli za kiroho au za kisanii hukulisha."
+  ],
+  "Saturn": [
+   "Somo lako ni kutenda kwa subira. Kujidai kunaweza kuhisi hatari mwanzoni na kuwa ujasiri thabiti na mazoezi.",
+   "Somo lako linahusu usalama na thamani. Unafanya kazi kwa bidii kwa utulivu na kujifunza kuwa wewe ni zaidi ya kile unachomiliki.",
+   "Somo lako linahusu kufikiri na kuzungumza. Shaka juu ya sauti yako inaweza kukomaa na kuwa akili sahihi na nzito.",
+   "Somo lako linahusu kujisikia salama. Hifadhi ya mapema karibu na hisia inaweza kukua kuwa utunzaji unaotegemewa kwa wengine na wewe mwenyewe.",
+   "Somo lako linahusu kujieleza. Unaweza kusita kupanda jukwaani, kisha upate mamlaka halisi kwa kuunda hata hivyo.",
+   "Somo lako linahusu ukamilifu na wajibu. Utunzaji wako ni nguvu kubwa unapoacha kutibu kila dosari kama kutofaulu.",
+   "Zohali imeinuliwa hapa: unachukua ahadi kwa uzito na unaweza kuwa wa haki, mvumilivu na wa kutegemewa katika ushirikiano.",
+   "Somo lako linahusu uaminifu na udhibiti. Kukabiliana na hofu moja kwa moja hukupa uvumilivu usio wa kawaida na kina.",
+   "Somo lako linahusu imani. Unajaribu mawazo kabla ya kuyaamini na kujenga falsafa inayoweza kubeba uzito.",
+   "Saturn inatawala ishara hii: tamaa, muundo na uvumilivu ni asili. Jilinde dhidi ya kubeba kila kitu peke yako.",
+   "Saturn inatawala ishara hii: unatoa fomu ya kudumu kwa maadili. Changamoto yako ni kukaa joto wakati umesimama kando.",
+   "Somo lako linahusu mipaka. Kutoa sura kwa ndoto na kusema hapana inapohitajika hugeuza hisia kuwa nguvu."
+  ],
+  "Uranus": [
+   "Kizazi chako kitavunja msingi mpya kwa ujasiri, kikithamini ujasiri wa mtu binafsi na kuanza upya kwa ghafla.",
+   "Kizazi chako hutikisa pesa, ardhi na maadili ya nyenzo, kikitafuta njia mpya za kukaa salama.",
+   "Kizazi chako huanzisha upya jinsi watu wanavyowasiliana, kufikiri na kuzunguka.",
+   "Kizazi chako hubadilisha mawazo ya nyumba, familia na mahali tunapostahili.",
+   "Kizazi chako kinaasi kupitia kujieleza, ubunifu na aina mpya za uongozi.",
+   "Kizazi chako hubadilisha kazi, afya na mbinu kupitia uvumbuzi wa vitendo.",
+   "Kizazi chako kinafikiria upya ushirikiano, haki na sheria za kuishi pamoja.",
+   "Kizazi chako kinatoa changamoto kwa miiko na kutafuta mabadiliko makubwa chini ya uso.",
+   "Kizazi chako kinapanua upeo, kuhoji imani, elimu na mipaka.",
+   "Kizazi chako huinua taasisi na kujenga miundo mipya.",
+   "Uranus yuko nyumbani hapa: mabingwa wa kizazi chako uhuru, sayansi, mitandao na mabadiliko ya pamoja.",
+   "Kizazi chako huamsha aina mpya za mawazo, kiroho na huruma."
+  ],
+  "Neptune": [
+   "Kizazi chako kina ndoto za mashujaa na waanzilishi, na kinaweza kuboresha hatua na utashi wa mtu binafsi.",
+   "Kizazi chako kinaboresha asili, usalama na faraja ya nyenzo, na kinahoji ni nini cha thamani kweli.",
+   "Kizazi chako kimevutiwa na maneno, vyombo vya habari na mawazo, ambapo ukweli na tamthiliya hutiwa ukungu kwa urahisi.",
+   "Kizazi chako kinaboresha nyumba, nchi na mali.",
+   "Kizazi chako kinaota kupitia sanaa, urembo na mapenzi.",
+   "Kizazi chako kinatafuta maadili katika afya, kazi na huduma, na kinaweza kuwa na shaka na ndoto zake.",
+   "Kizazi chako kinatamani amani, upendo na maelewano kati ya watu.",
+   "Kizazi chako kinavutiwa na fumbo na nguvu, na kufuta miiko ya zamani.",
+   "Kizazi chako kinatafuta ukweli katika imani na tamaduni zilizo na udhanifu usiotulia.",
+   "Kizazi chako kinafuta na kufikiria upya mamlaka, mila na miundo ya jamii.",
+   "Kizazi chako kina ndoto ya ubinadamu uliounganishwa, teknolojia iliyoshirikiwa na usawa.",
+   "Neptune iko nyumbani hapa: kizazi chako ni nyeti kwa huruma, mawazo na yasiyoonekana."
+  ],
+  "Pluto": [
+   "Kizazi chako hubadilisha maana ya utambulisho na ujasiri, mara nyingi kupitia misukosuko.",
+   "Kizazi chako kina alama ya mabadiliko makubwa ya mali, rasilimali na ardhi.",
+   "Kizazi chako kina alama ya mabadiliko makubwa katika habari na mawasiliano.",
+   "Kizazi chako kina alama ya msukosuko nyumbani, taifa na usalama.",
+   "Kizazi chako kina alama ya mapambano juu ya mamlaka, uongozi na kujieleza.",
+   "Kizazi chako hubadilisha kazi, dawa na jinsi maisha ya kila siku yanavyopangwa.",
+   "Kizazi chako kinatengeneza upya ndoa, sheria na uwiano wa madaraka kati ya watu.",
+   "Pluto yuko nyumbani hapa: kizazi chako kinakabiliwa na nguvu, mwiko na shida moja kwa moja, na kinatafuta kusasishwa.",
+   "Kizazi chako hubadilisha imani, dini na ufikiaji wa ulimwengu wa kimataifa.",
+   "Kizazi chako kinabomoa na kujenga upya serikali, uchumi na taasisi.",
+   "Kizazi chako hubadilisha jamii kupitia teknolojia, mitandao na nguvu ya pamoja.",
+   "Kizazi chako kina alama ya kufutwa kwa mipaka ya zamani na kutafuta maana."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Utambulisho wako unaonyeshwa. Unataka kuishi kwa masharti yako mwenyewe, na uwepo wako na uchangamfu hutengeneza jinsi wengine wanavyokuona.",
+   "Unajikuta kupitia kile unachopata na kujenga. Kujithamini na rasilimali ni mada kuu.",
+   "Unaangaza kupitia kujifunza, kuzungumza na kuandika. Ndugu, majirani na kubadilishana kila siku ni muhimu kwa hali yako ya ubinafsi.",
+   "Nyumba, familia na mizizi ni kati. Unaweza kufanya jengo lako muhimu zaidi mbali na mtazamo wa umma.",
+   "Unahitaji kuunda na kufurahiya. Kucheza, mapenzi, watoto na kujieleza hukuletea uzima.",
+   "Unapata kusudi katika kazi, ujuzi na huduma. Afya na utaratibu wa kila siku unastahili uangalifu wa kweli.",
+   "Unajitambua kupitia ushirikiano. Wengine muhimu, washirika wa karibu na wapinzani wazi hutengeneza njia yako.",
+   "Unavutiwa na kile kinachoshirikiwa na kufichwa. Migogoro, urafiki na rasilimali za wengine zinaweza kukubadilisha.",
+   "Unatafuta upeo mpana zaidi. Kusoma, kusafiri, imani na mafundisho hupe mwelekeo wa maisha yako.",
+   "Kazi na msimamo wa umma ni muhimu sana. Unataka kufikia kitu kinachoonekana na kuchukua jukumu.",
+   "Unakuja kwako kati ya marafiki na vikundi, ukifanya kazi kwa matumaini makubwa kuliko wewe mwenyewe.",
+   "Unahitaji upweke ili ujifanye upya. Nguvu zako nyingi hufanya kazi kwa utulivu, nyuma ya pazia."
+  ],
+  "Moon": [
+   "Hisia zako zinaonekana kwenye uso wako. Wewe ni msikivu na unaweza kubadilika, na watu wanahisi hisia zako mara moja.",
+   "Usalama ni kihisia na nyenzo. Mapato yako yanaweza kupanda na kushuka, na kumiliki vitu kunaweza kukufariji.",
+   "Akili yako imechorwa na hisia. Unapenda safari fupi, mawasiliano ya karibu na jamaa, na kuzungumza mambo.",
+   "Mwezi uko nyumbani hapa. Familia, nyumba na kumbukumbu ndio nanga yako, na unahitaji eneo lako la faragha.",
+   "Hisia zako hutafuta njia ya ubunifu. Mapenzi, watoto na uchezaji hukugusa sana.",
+   "Hali yako na afya yako vinahusishwa kwa karibu na utaratibu wa kila siku. Unapenda kuwajali wengine kwa njia za vitendo.",
+   "Unahitaji ukaribu wa kihisia katika ushirikiano, na unaweza kuangalia kwa wengine kukamilisha jinsi unavyohisi.",
+   "Unahisi vitu vikali. Ukaribu, hasara na fedha za pamoja huchochea hisia kali na silika ya kina.",
+   "Moyo wako unatamani umbali na maana. Tamaduni zingine, imani au masomo yanaweza kujisikia kama nyumbani.",
+   "Hisia zako zimefungwa kwa kazi yako na sifa. Unaweza kuhudumia umma au kubadilisha mwelekeo zaidi ya mara moja.",
+   "Marafiki wanahisi kama familia. Matumaini yako yanabadilika kulingana na hisia zako, na kuwa wa kikundi kunakusaidia.",
+   "Maisha yako ya ndani ni tajiri na ya faragha. Unahitaji kurudi nyuma, na unaweza kuhisi mambo kabla ya kuyaeleza."
+  ],
+  "Mercury": [
+   "Wewe ni mzungumzaji, macho na mwepesi wa kujifunza. Watu kwanza wanaona akili yako na namna yako ya kuongea.",
+   "Akili yako inageukia pesa na thamani ya vitendo. Unaweza kupata pesa kupitia maneno, biashara au ujuzi.",
+   "Mercury iko nyumbani hapa. Kuandika, kujifunza na mazungumzo huja kwa urahisi, na unabakia kutaka kujua kuhusu mazingira yako.",
+   "Nyumbani ni mahali pa kuongea na kusoma. Historia ya familia inakuvutia, na unaweza kufanya kazi ukiwa nyumbani.",
+   "Unafikiri kwa kucheza na kwa ubunifu. Michezo, hadithi na kufundisha vijana vinaweza kukufaa.",
+   "Una akili ya mbinu na maelezo. Uchambuzi husaidia kazi yako, ingawa unaweza kuhangaikia mambo madogo.",
+   "Unatafuta mpenzi unayeweza kuzungumza naye. Majadiliano, mikataba na ushauri ni msingi wa asili.",
+   "Unataka kujua ni nini kimejificha. Utafiti, saikolojia na usimamizi wa pesa zinazoshirikiwa zinafaa akili yako.",
+   "Unapenda maswali makubwa, lugha na usafiri. Kusoma na uchapishaji kunaweza kubadili maisha yako.",
+   "Mawasiliano ni sehemu ya kazi yako. Unaweza kujulikana kwa kile unachosema au kuandika.",
+   "Mnabadilishana mawazo katika vikundi na mitandao, na marafiki wa aina nyingi na mipango ya siku zijazo.",
+   "Unafikiri kwa utulivu na ndani. Kuandika kwa faragha husaidia, na sio kila wakati husemi kile unachojua."
+  ],
+  "Venus": [
+   "Una namna inayokubalika na unajali jinsi unavyojionyesha. Charm inafungua milango kwako.",
+   "Unafurahia faraja na mambo mazuri, na unaweza kupata kupitia ladha, sanaa au mahusiano mazuri.",
+   "Unazungumza kwa kupendeza na kudumisha amani kati ya ndugu na majirani. Maneno na safari fupi huleta raha.",
+   "Unaifanya nyumba iwe nzuri na yenye usawa. Mapenzi ndani ya familia hukutegemeza.",
+   "Upendo, sanaa na raha hukua hapa. Unafurahia mapenzi, ubunifu na wakati na watoto.",
+   "Unapenda mahali pa kazi pazuri na uhusiano mzuri na wenzako. Angalia usawa katika afya na tabia.",
+   "Ushirikiano ni chanzo kikuu cha furaha. Unavutia masahaba na kuthamini haki katika kujitolea.",
+   "Ukaribu ni wa kina na wa kumfunga. Washirika au rasilimali zinazoshirikiwa zinaweza kuleta manufaa.",
+   "Unavutiwa na wageni na warembo nje ya nchi. Upendo unaweza kuja kwa kusoma au kusafiri.",
+   "Unazingatiwa vyema hadharani. Sanaa, urembo au diplomasia inaweza kusaidia kazi yako.",
+   "Urafiki ni wa joto na wengi. Vikundi huleta upendo na msaada kwa matumaini yako.",
+   "Mapenzi yako ni ya faragha. Unapenda kimya kimya, furahia upweke, na unaweza kutoa bila kuonekana."
+  ],
+  "Mars": [
+   "Wewe ni juhudi, moja kwa moja na ushindani. Unachukua hatua haraka, na wengine wanaweza kukuona kuwa una nguvu.",
+   "Unafanya kazi kwa bidii ili kupata pesa na unaweza kuzitumia haraka vile vile. Unatetea kilicho chako.",
+   "Unaongea kwa nguvu na kufikiria kwa vitendo. Mijadala hai, au msuguano, na watu wa ukoo inawezekana.",
+   "Nguvu zako nyingi huenda katika nyumba na familia, ambapo ugomvi au ukarabati mkubwa unaweza kutokea.",
+   "Unajitupa kwenye mchezo, ubunifu na mapenzi. Unapenda kuchukua hatari kwa kile kinachokufurahisha.",
+   "Wewe ni mfanyakazi asiyechoka ambaye anapenda kufanya mambo. Tazama mkazo na ajali za haraka.",
+   "Mahusiano ni ya shauku na wakati mwingine yanapambana. Unavutiwa na washirika wenye nguvu na migogoro iliyo wazi.",
+   "Una hamu kubwa na ujasiri katika migogoro. Pesa zilizoshirikiwa na urafiki zinaweza kuwa uwanja wa vita.",
+   "Unapigania imani yako na kutafuta matukio mbali na nyumbani.",
+   "Una tamaa na uko tayari kuwania nafasi. Unataka kuongoza kazi yako mwenyewe.",
+   "Unatia nguvu vikundi na kufuatilia matumaini yako kwa bidii, ingawa ushindani kati ya marafiki unaweza kupamba moto.",
+   "Hasira yako na kuendesha kazi nje ya macho. Kupata maeneo ya wazi hulinda nishati na amani yako."
+  ],
+  "Jupiter": [
+   "Unakutana na maisha kwa matumaini na namna ya ukarimu. Unaweza kuonekana mkubwa kuliko maisha na unaelekea kupanuka.",
+   "Fursa za mapato na ukuaji ni nzuri hapa, mradi tu matumizi hayapanuki haraka.",
+   "Akili yako ni pana na yenye furaha. Unafaidika kupitia kujifunza, kuandika, majirani na ndugu.",
+   "Nyumbani ni ya ukarimu na ya kukaribisha. Familia au mali inaweza kuwa chanzo cha msaada.",
+   "Unapata furaha kubwa katika kuunda, kucheza na kupenda. Watoto na biashara zinaweza kuleta bahati nzuri.",
+   "Kazi ina mwelekeo wa kutoa ukuaji, na kusaidia wengine kunakutumikia vyema. Epuka kupita kiasi.",
+   "Ushirikiano huleta ukuaji na usaidizi. Unavutwa kwa masahaba wakarimu au wenye busara.",
+   "Unaweza kufaidika kupitia washirika, urithi au utafiti, na kupata maana wakati wa mabadiliko.",
+   "Jupiter yuko nyumbani hapa. Masomo ya juu, usafiri, sheria na imani huboresha maisha yako.",
+   "Mafanikio na kutambuliwa vinapendelewa. Uadilifu wako hukusaidia kuinuka.",
+   "Marafiki na mitandao huleta bahati. Matumaini makubwa kupata wafuasi.",
+   "Una ulinzi wa utulivu na imani. Msaada mara nyingi huja unapotoa bila kutarajia kurudi."
+  ],
+  "Saturn": [
+   "Unakuja kama mtu aliyehifadhiwa na anayewajibika. Kujiamini hukua unapojithibitisha mwenyewe.",
+   "Unachukua pesa kwa uzito na unaweza kuogopa ukosefu. Kuokoa mgonjwa hujenga usalama wa kudumu.",
+   "Unafikiri kwa makini na kuzungumza kwa tahadhari. Masomo ya mapema au mahusiano ya ndugu yanaweza kuwa yameuliza mengi kutoka kwako.",
+   "Maisha ya familia yanaweza kuwa yamebeba majukumu au umbali. Unafanya kazi kujenga nyumba yako mwenyewe imara.",
+   "Furaha na kujieleza kunaweza kusiwe rahisi. Nidhamu ya ubunifu na upendo wenye subira huleta thawabu kubwa.",
+   "Wewe ni mwangalifu kazini. Tabia thabiti hutumikia bora kuliko masaa marefu.",
+   "Unakaribia kujitolea kwa uangalifu. Ushirikiano wa kudumu, uliokomaa unakufaa na unaboresha kadiri wakati.",
+   "Unakabiliwa na mambo mazito kwa kiasi. Kuamini wengine kwa urafiki na pesa za pamoja ni somo la polepole.",
+   "Unachunguza imani kwa umakini. Kusoma kwa bidii kunaweza kukupatia mamlaka halisi.",
+   "Zohali ni nguvu hapa. Kazi inaomba juhudi ndefu na inaweza kuleta mafanikio ya kudumu na uwajibikaji.",
+   "Unachagua marafiki kwa uangalifu. Waaminifu wachache ni muhimu zaidi kuliko umati.",
+   "Unaweza kubeba wasiwasi uliofichwa. Upweke wa kweli na usaidizi huwageuza kuwa nguvu tulivu."
+  ],
+  "Uranus": [
+   "Unaonekana asili na haitabiriki, na unahitaji uhuru kuwa wewe mwenyewe.",
+   "Mapato yanaweza kubadilika ghafla. Unapata njia zisizo za kawaida za kupata na kuthamini uhuru kuliko usalama.",
+   "Akili yako inafanya kazi kwa mwanga. Una mawazo yasiyo ya kawaida na habari zisizotarajiwa kutoka kwa walio karibu.",
+   "Nyumbani inaweza kubadilika mara kwa mara au kuonekana tofauti na ya wengine. Unahitaji uhuru katika maisha ya familia.",
+   "Upendo na ubunifu ni ya kusisimua na isiyo ya kawaida. Unafurahia mshangao na uhalisi.",
+   "Unahitaji anuwai na uhuru kazini, na unaweza kupendelea njia mpya za kiafya.",
+   "Ushirikiano unahitaji nafasi na unaweza kuanza au kubadilika ghafla.",
+   "Mabadiliko ya ghafla hukutikisa na kukuweka huru. Una hamu ya kujua kuhusu masomo ya mwiko.",
+   "Unashikilia imani huru na unavutiwa na safari zisizopangwa na nyanja mpya za masomo.",
+   "Kazi yako inaweza kuchukua zamu ya kushangaza. Ubunifu au kujiajiri kunaweza kukufaa.",
+   "Uko raha katika vikundi vinavyoendelea na marafiki wasio wa kawaida na matumaini ya ujasiri.",
+   "Una mawazo ya ghafla na mfululizo wa uasi unaofanya kazi chini ya uso."
+  ],
+  "Neptune": [
+   "Unaonekana kuwa mpole, haueleweki au unavutia, na wengine wanaweza kukuonyesha picha zao wenyewe.",
+   "Pesa inaweza kujisikia wazi. Akaunti wazi husaidia, wakati mawazo yanaweza kuwa chanzo cha mapato.",
+   "Unafikiria kwa ushairi na intuitively. Jilinde dhidi ya kutoelewana katika kubadilishana kila siku.",
+   "Nyumbani na familia hubeba hamu au siri. Unatafuta hifadhi, kimbilio la amani.",
+   "Unapenda kimapenzi na kuunda kwa mawazo. Angalia maadili dhidi ya ukweli.",
+   "Unatumikia kwa huruma. Usikivu unahitaji kupumzika na kuzingatia kwa uangalifu kile unachochukua.",
+   "Unatafuta mwenzi wa roho. Ona washirika kwa uwazi na kwa upendo.",
+   "Unahisi mikondo iliyofichwa katika urafiki. Weka uwazi fedha zinazoshirikiwa.",
+   "Utafutaji wa kiroho, maeneo ya mbali na maongozi huongoza mtazamo wako.",
+   "Unaweza kufuata mwito katika sanaa, utunzaji au imani, ingawa njia inaweza kuonekana kuwa wazi wakati mwingine.",
+   "Unashiriki maadili na marafiki na vikundi, na unapaswa kuchagua sababu kwa macho wazi.",
+   "Neptune yuko nyumbani hapa: ndoto, kutafakari na upweke hukuunganisha na chanzo cha ndani cha ndani."
+  ],
+  "Pluto": [
+   "Una uwepo wenye nguvu, unaopenya na ujizulie upya zaidi ya mara moja.",
+   "Pesa na thamani ni mambo ya nguvu. Unaweza kupoteza na kujenga upya, kupata ustadi.",
+   "Maneno na mawazo yako yalikata roho. Unachunguza na kushawishi.",
+   "Historia ya familia ina nguvu nyingi. Kuponya mizizi yako kunabadilisha maisha yako.",
+   "Upendo na ubunifu ni mwingi. Uumbaji unaweza kukufanya upya.",
+   "Unafanya kazi kwa bidii na unaweza kubadilisha tabia zako za kila siku.",
+   "Mahusiano yanakubadilisha sana. Nguvu lazima zigawanywe kwa haki.",
+   "Pluto yuko nyumbani hapa. Umejengwa ili kukabiliana na shida, hasara na upya kwa nguvu isiyo ya kawaida.",
+   "Imani yako ni ya shauku na inaweza kubadilishwa kwa kusoma au kusafiri.",
+   "Unasukumwa kuwa na ushawishi wa kweli katika kazi yako, na kazi yako inaweza kuzaliwa upya.",
+   "Unatafuta mabadiliko kupitia vikundi, na urafiki unaweza kuwa mkali.",
+   "Unashikilia nguvu ya kina, iliyofichwa. Kuangalia kwa uaminifu ndani huifungua."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Mapenzi na hisia hutenda kama kitu kimoja. Unajua unachotaka na ukifuate kwa moyo wote, ingawa unaweza kuwa mwepesi kuona maoni mengine.",
+   "sxt": "Malengo na mahitaji yako yanasaidiana, kutoa maelewano rahisi na wengine na hali ya ubinafsi iliyotulia.",
+   "sqr": "Unachotaka na unachohitaji vuta kando. Mvutano huo hukusukuma kukua na kutoa nafasi kwa wote wawili.",
+   "tri": "Kichwa na moyo hutiririka pamoja. Unajisikia raha na wewe mwenyewe na kupona vizuri kutokana na vikwazo.",
+   "opp": "Unahisi kuvunjika kati ya mwelekeo wako mwenyewe na mahitaji yako au uhusiano wa karibu. Usawa unakuja kwa kuona pande zote mbili."
+  },
+  "Sun-Mercury": {
+   "cnj": "Mawazo yako na utambulisho wako vimeunganishwa kwa karibu. Unajisemea kwa usadikisho, ingawa kurudi nyuma kwa umbali husaidia."
+  },
+  "Sun-Venus": {
+   "cnj": "Joto, haiba na upendo wa uzuri ni sehemu ya wewe ni nani. Unatafuta mapenzi na maelewano."
+  },
+  "Sun-Mars": {
+   "cnj": "Una nguvu nyingi na ujasiri. Unachukua hatua kwa uthabiti, na unahitaji njia ili nguvu isiwe na papara.",
+   "sxt": "Mapenzi yako na gari vinashirikiana. Unachukua fursa kwa urahisi na kufanya kazi vizuri na watu wanaofanya kazi.",
+   "sqr": "Nishati hukutana na upinzani, huzalisha msuguano na gari kubwa. Uvumilivu hugeuza ugomvi kuwa mafanikio.",
+   "tri": "Kujiamini na vitendo vinatiririka kawaida. Una stamina na kuongoza bila kulazimisha.",
+   "opp": "Wengine wanapinga mapenzi yako. Makabiliano ya moja kwa moja lakini ya haki hukutumikia vyema kuliko kujizuia au kushambulia."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Una matumaini, ukarimu na una hamu ya kukua. Kushika jicho juu ya kupita kiasi na kujiamini kupita kiasi.",
+   "sxt": "Fursa huja kwa nia njema na udadisi unapozifikia.",
+   "sqr": "Tamaa inaweza kuvuka mipaka. Shauku kubwa hufanya kazi vyema ukiwa na mpango wa kweli.",
+   "tri": "Imani katika maisha huja kwa urahisi, na mara nyingi huvutia msaada na bahati nzuri.",
+   "opp": "Unaweza kuahidi mengi au mgongano juu ya imani. Kiasi na kusikiliza huleta ukuaji."
+  },
+  "Sun-Saturn": {
+   "cnj": "Uko serious na una nidhamu binafsi. Kutojiamini kunaweza kuwa nzito mapema na kukomaa na kuwa mamlaka thabiti.",
+   "sxt": "Nidhamu inasaidia malengo yako. Unajenga kwa uthabiti na unaaminika kuwajibika.",
+   "sqr": "Unakutana na vikwazo na ukosoaji wa ndani. Kudumu kupitia kwao kunaleta nguvu halisi.",
+   "tri": "Uvumilivu na kusudi hufanya kazi pamoja. Miradi ndefu inafanikiwa na uaminifu wako unaheshimiwa.",
+   "opp": "Takwimu au majukumu ya mamlaka yanaweza kuonekana kukuzuia. Kumiliki majukumu yako kunakuweka huru."
+  },
+  "Sun-Uranus": {
+   "cnj": "Wewe ni huru na asili. Unahitaji uhuru na unaweza kubadilisha mkondo ghafla.",
+   "sxt": "Unakaribisha mabadiliko na mawazo mapya yanayoonyesha wewe ni nani.",
+   "sqr": "Kutotulia kunasukuma dhidi ya kila kikomo. Chagua uasi wako, na mabadiliko yanakuwa upya.",
+   "tri": "Uhalisi hutiririka kwa urahisi. Unabadilika vizuri na kuwahimiza wengine kuwa wao wenyewe.",
+   "opp": "Wengine wanaweza kukusumbua, au wewe wao. Mahusiano yanahitaji ukaribu na chumba."
+  },
+  "Sun-Neptune": {
+   "cnj": "Wewe ni mtu wa kufikiria na mwenye hisia, na ubinafsi ambao unaweza kuhisi uchungu. Malengo wazi hulinda zawadi zako.",
+   "sxt": "Msukumo na huruma zinapatikana kwa urahisi kwa kazi na mahusiano yako.",
+   "sqr": "Kuchanganyikiwa au mawazo bora yanaweza kuficha mwelekeo wako. Kutimiza ndoto zako hukuzuia kukata tamaa.",
+   "tri": "Mawazo na huruma hutiririka kwa kawaida katika sanaa, utunzaji au maisha ya kiroho.",
+   "opp": "Unaweza kuwafikiria wengine au kujipoteza ndani yao. Mipaka ya uaminifu hukusaidia kuona wazi."
+  },
+  "Sun-Pluto": {
+   "cnj": "Una nia kubwa na unapitia mabadiliko makubwa. Nguvu inayotumiwa kwa uangalifu hukufanya kuwa nguvu ya kufanya upya.",
+   "sxt": "Unaweza kugusa akiba ya kina na kuleta mabadiliko kwa njia tulivu na nzuri.",
+   "sqr": "Mapambano ya madaraka yanakujaribu. Kuacha udhibiti inapowezekana huleta mabadiliko.",
+   "tri": "Kina na nguvu huja kwa kawaida. Unashughulikia mgogoro kwa kutatua.",
+   "opp": "Kukutana na watu wenye nguvu huonyesha nguvu zako mwenyewe. Ushirikiano hutumikia bora kuliko utawala."
+  },
+  "Moon-Mercury": {
+   "cnj": "Hisia na mawazo vinaunganishwa kwa karibu. Unaonyesha hisia kwa urahisi na kufikiria kwa usikivu.",
+   "sxt": "Unawasiliana na hisia kwa urahisi na kusoma watu wengine vizuri.",
+   "sqr": "Kichwa na moyo vinaweza kutokubaliana. Mishipa na wasiwasi hupungua unapotaja unachohisi.",
+   "tri": "Akili yako na silika hufanya kazi vizuri pamoja, na kumbukumbu nzuri na njia ya asili kwa maneno.",
+   "opp": "Unazunguka kati ya hoja na hisia. Mazungumzo na wengine hukusaidia kuwapatanisha."
+  },
+  "Moon-Venus": {
+   "cnj": "Wewe ni mwenye upendo na mwenye neema, na unahitaji maelewano, faraja na uzuri karibu nawe.",
+   "sxt": "Fadhili na haiba huja kwa urahisi na kukufanya uwe kampuni ya kupendeza.",
+   "sqr": "Kinachokutuliza na unayempenda kinaweza kugombana. Jihadharini na tamaa wakati hisia hazijafikiwa.",
+   "tri": "Joto hutiririka kwa asili. Unatoa na kupokea mapenzi kwa urahisi.",
+   "opp": "Unatafuta ukaribu lakini unaupima dhidi ya faraja yako mwenyewe. Kuuliza kwa uaminifu kunaboresha uhusiano."
+  },
+  "Moon-Mars": {
+   "cnj": "Hisia ni za haraka na zenye nguvu. Unaitikia kwa ujasiri na joto, na harakati husaidia kuzifungua.",
+   "sxt": "Unatenda kwa silika kwa ufanisi na unasimama kwa wale walio karibu nawe.",
+   "sqr": "Kuwashwa na msukumo kunaweza kuharibu maisha ya nyumbani. Safisha nishati kabla ya kumwagika.",
+   "tri": "Hisia huchochea vitendo vizuri. Wewe ni jasiri, moja kwa moja na ulinzi.",
+   "opp": "Wengine huchochea hisia zako kwa urahisi. Kumiliki hasira yako huzuia mapigano yasiyo ya lazima."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Wewe ni mkarimu, mwenye joto na mwenye matumaini, na hisia kubwa na moyo mkubwa.",
+   "sxt": "Asili ya uchangamfu, yenye kusaidia huchota nia njema na usaidizi.",
+   "sqr": "Hisia zinaweza kukimbia kupita kiasi. Kiasi huzuia ukarimu usiwe wa kupindukia.",
+   "tri": "Kujiamini kihisia na fadhili huja kwa kawaida, mara nyingi kwa hisia ya kutunzwa.",
+   "opp": "Unaweza kutoa sana au kutarajia sana. Matarajio yaliyopimwa huweka vifungo vyema."
+  },
+  "Moon-Saturn": {
+   "cnj": "Umehifadhiwa na wachaji na hisia. Kujifunza kukubali utunzaji kunapunguza upweke wa zamani.",
+   "sxt": "Uthabiti unasaidia hisia zako. Wewe ni wa kutegemewa na wa vitendo chini ya shinikizo.",
+   "sqr": "Hisia hukutana na kujikosoa au uzito. Upole na wewe mwenyewe hujenga ujasiri wa kudumu.",
+   "tri": "Wewe ni mtulivu, mvumilivu na mwaminifu, anayeweza kubeba jukumu bila kukata tamaa.",
+   "opp": "Ukaribu unaweza kuhisi kama wajibu. Makubaliano yaliyo wazi, yaliyokomaa huruhusu joto kukua."
+  },
+  "Moon-Uranus": {
+   "cnj": "Unahitaji uhuru wa kihisia na msisimko. Mood zinaweza kubadilika kwa kasi.",
+   "sxt": "Unafurahia mambo mapya na kufanya miunganisho isiyo ya kawaida, hai.",
+   "sqr": "Hisia zisizotulia huvuruga utaratibu. Kujenga nafasi ya uhuru katika mahusiano ya karibu husaidia.",
+   "tri": "Silika yako ni ya uvumbuzi na unachukua mabadiliko katika hatua yako.",
+   "opp": "Unachora watu wasiotabirika au unahitaji umbali ghafla. Usalama na uhuru huomba kusawazishwa."
+  },
+  "Moon-Neptune": {
+   "cnj": "Wewe ni nyeti sana na wa kufikiria, unasogezwa kwa urahisi na unahitaji mafungo ya utulivu.",
+   "sxt": "Uelewa na mawazo kwa upole huboresha uhusiano wako.",
+   "sqr": "Mood inaweza kuwa na ukungu na mipaka nyembamba. Mambo yaliyopumzika na yaliyo wazi hukuweka thabiti.",
+   "tri": "Mtiririko wa huruma na angavu, sanaa ya lishe, utunzaji na hisia za kiroho.",
+   "opp": "Unaweza kufikiria au kuokoa wengine. Kuwaona watu jinsi walivyo kunalinda moyo wako."
+  },
+  "Moon-Pluto": {
+   "cnj": "Hisia ni kali na yote au hakuna. Unajisikia kwa undani na unabadilishwa na kile unachohisi.",
+   "sxt": "Maarifa ya kihisia hukusaidia kusaidia wengine kupitia mabadiliko magumu.",
+   "sqr": "Hofu ya kupoteza inaweza kuleta udhibiti au wivu. Kuaminiana hukua wakati hisia zinapokabiliwa kwa uwazi.",
+   "tri": "Una nguvu kubwa ya kihemko na unaona chini ya uso kwa urahisi.",
+   "opp": "Vifungo vya karibu huchochea hisia za kina na mapambano ya nguvu. Uaminifu bila udhibiti huwaponya."
+  },
+  "Mercury-Venus": {
+   "cnj": "Unaongea na kuandika kwa neema. Busara na sikio la kisanii hupaka rangi mawazo yako.",
+   "sxt": "Maneno ya kupendeza na ladha nzuri husaidia kufanya marafiki na makubaliano."
+  },
+  "Mercury-Mars": {
+   "cnj": "Akili yako ni mkali na ya kupambana. Unaamua haraka na kusema wazi.",
+   "sxt": "Unageuza mawazo kuwa vitendo kwa urahisi na kubishana vizuri.",
+   "sqr": "Maneno yanaweza kuwa silaha. Kusitisha kabla ya kujibu huokoa ugomvi.",
+   "tri": "Kufikiri kwa haraka na nishati hufanya kazi pamoja, kutoa ujuzi wa vitendo na ujasiri katika hotuba.",
+   "opp": "Mjadala hukuvutia. Usikilizaji hufanya hoja zako kuwa na nguvu zaidi."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Unafikiri sana na unafurahia kujifunza, kufundisha na kujadili mawazo.",
+   "sxt": "Udadisi na matumaini hufungua fursa kupitia masomo na mawasiliano.",
+   "sqr": "Shauku inaweza kushinda ukweli. Angalia maelezo kabla ya kuahidi.",
+   "tri": "Unachanganya upana na akili nzuri na kujieleza kwa ukarimu.",
+   "opp": "Maoni yanaweza kugongana. Kushikilia mtazamo wako kwa urahisi kunaupanua."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Mawazo yako ni mazito, sahihi na ya utaratibu, wakati mwingine ya kukata tamaa.",
+   "sxt": "Kuzingatia na kupanga vizuri hukusaidia kujua masomo yanayohitaji sana.",
+   "sqr": "Shaka inaweza kupunguza usemi wako au kujifunza. Mazoezi hujenga utaalamu wa kweli.",
+   "tri": "Unasababu kwa busara na kwa subira, na neno lako linaaminika.",
+   "opp": "Unakutana na ukosoaji au maoni yanayopingana. Kujibu kwa ushahidi huimarisha akili yako."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Una akili ya haraka na ya uvumbuzi ambayo huruka mbele ya wengine.",
+   "sxt": "Mawazo mapya na teknolojia huja kwako kwa urahisi.",
+   "sqr": "Mawazo yako yanakimbia na unaweza kusababisha athari. Kutuliza husaidia ardhi ya ufahamu.",
+   "tri": "Mawazo asilia hutiririka kwa uwazi. Unaona suluhisho mpya.",
+   "opp": "Unafurahia maoni yenye changamoto yanayokubalika. Kuwa tayari kusikia upande wa pili."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Unafikiri katika picha na intuitions. Mawazo ni tajiri; angalia ukweli.",
+   "sxt": "Unaonyesha hisia na mawazo ya hila kwa usikivu.",
+   "sqr": "Kutokuwa wazi au kujidanganya kunaweza kuingia ndani. Kuandika mambo kwa uwazi husaidia.",
+   "tri": "Intuition na akili hushirikiana, kupendelea mashairi, muziki na ufahamu.",
+   "opp": "Unaweza kupotoshwa au kutoeleweka. Uliza maswali wazi."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Akili yako inachimba mzizi. Wewe ni mshawishi na mgumu kudanganya.",
+   "sxt": "Una kipaji cha kutafiti na kusema mambo muhimu.",
+   "sqr": "Mawazo yanaweza kuwa ya kupita kiasi au kudhibiti mabishano. Acha maswali kadhaa yapumzike.",
+   "tri": "Unaelewa nia zilizofichwa kwa urahisi na unazungumza kwa nguvu ya utulivu.",
+   "opp": "Mapambano ya nguvu ya maneno yanaweza kutokea. Ukweli unaosemwa bila shinikizo hushinda zaidi."
+  },
+  "Venus-Mars": {
+   "cnj": "Kivutio na hamu vimeunganishwa. Una shauku, sumaku na mbunifu.",
+   "sxt": "Mapenzi na mpango huchanganyika kwa kupendeza, kusaidia upendo na sanaa.",
+   "sqr": "Kile unachopenda na unachokimbiza kinaweza kugongana, na hivyo kuleta joto na mvutano katika mahaba.",
+   "tri": "Tamaa na huruma hutiririka pamoja na haiba ya asili.",
+   "opp": "Mvuto mkubwa kwa wengine huja na msuguano. Kutoa na kuchukua huweka shauku kuwa na afya."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Wewe ni mkarimu, mwenye urafiki na unapenda raha na uzuri.",
+   "sxt": "Urafiki huleta fursa za kupendeza na kampuni nzuri.",
+   "sqr": "Ulafi au ubadhirifu unaweza kukujaribu. Furahiya kwa kipimo.",
+   "tri": "Neema na bahati nzuri katika mahusiano huja kwa urahisi.",
+   "opp": "Unaweza kutarajia mengi kutoka kwa upendo. Shukrani inasawazisha."
+  },
+  "Venus-Saturn": {
+   "cnj": "Unapenda kwa uangalifu na kwa uaminifu, na unaweza kuogopa kukataliwa kabla ya kuamini.",
+   "sxt": "Uaminifu na akili nzuri hufanya uhusiano na fedha kudumu.",
+   "sqr": "Upendo unaweza kuhisi kuwekewa vikwazo au kutokubaliwa. Kujithamini ni kazi hapa.",
+   "tri": "Mapenzi yako ni thabiti na yanaongezeka kadri muda unavyopita. Unatengeneza mambo vizuri.",
+   "opp": "Wajibu na mapenzi huvutana dhidi ya kila mmoja. Kujitolea kwa ukomavu kunawapatanisha."
+  },
+  "Venus-Uranus": {
+   "cnj": "Unavutiwa na isiyo ya kawaida na unahitaji uhuru katika upendo.",
+   "sxt": "Urafiki wa kusisimua na ladha mpya ya kisanii huhuisha maisha yako.",
+   "sqr": "Vivutio vinaweza kuwa vya ghafla na visivyo na utulivu. Uhuru unaojadiliwa kwa uwazi hudumu kwa muda mrefu.",
+   "tri": "Unapenda kwa njia ya wazi, asili inayowaruhusu wengine kupumua.",
+   "opp": "Ukaribu na uhuru hubadilishana. Mpangilio wa uaminifu unakufaa."
+  },
+  "Venus-Neptune": {
+   "cnj": "Unapenda kimawazo na una mawazo safi, yenye ndoto.",
+   "sxt": "Upole na usikivu wa kisanii huja kwa urahisi.",
+   "sqr": "Udanganyifu au tamaa inaweza kufuata mawazo ya kimapenzi. Angalia kabla ya kujitoa.",
+   "tri": "Upendo wa huruma na msukumo wa ubunifu hutiririka kwa urahisi.",
+   "opp": "Unaweza kuona kwa mwenzi kile unachotaka kuona. Uwazi hulinda kujitolea kwako."
+  },
+  "Venus-Pluto": {
+   "cnj": "Upendo ni mkali na unabadilika. Unataka kina jumla.",
+   "sxt": "Unaunda vifungo vya uaminifu, vya kina na kuwa na ladha ya magnetic.",
+   "sqr": "Wivu au kulazimishwa kunaweza kuingia kwenye upendo. Udhibiti wa kutolewa huirejesha.",
+   "tri": "Hisia za kina na uaminifu hutiririka kawaida, kwa nguvu kubwa ya ubunifu.",
+   "opp": "Mahusiano huleta mapambano ya madaraka na upya. Usawa ni muhimu."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Unatenda kwa ujasiri na kwa kiwango kikubwa. Lenga shauku yako na inafanikisha mengi.",
+   "sxt": "Unachukua fursa kwa nguvu na wakati mzuri.",
+   "sqr": "Kupita kiasi na kuchukua hatari hukujaribu. Kuharakisha matamanio yako.",
+   "tri": "Hatua ya kujiamini hukutana na bahati nzuri. Wewe ni mjasiriamali na mwadilifu.",
+   "opp": "Unaweza kugongana juu ya kanuni. Michezo na ushindani wa uaminifu hutumia nishati vizuri."
+  },
+  "Mars-Saturn": {
+   "cnj": "Hifadhi hukutana na vizuizi. Unaweza kuvumilia mengi na kufanya kazi kwa nidhamu kali.",
+   "sxt": "Unaweka juhudi kwa utaratibu na kumaliza kile unachoanza.",
+   "sqr": "Inahisi kama kuendesha gari ukiwa na breki. Mwendo thabiti hugeuza kuchanganyikiwa kuwa ustadi.",
+   "tri": "Ujasiri na uvumilivu huchanganyika, bora kwa kazi ngumu, ndefu.",
+   "opp": "Unakutana na upinzani au mamlaka moja kwa moja. Uvumilivu thabiti na utulivu hutumikia vyema zaidi."
+  },
+  "Mars-Uranus": {
+   "cnj": "Nishati yako ni ya kulipuka na huru. Jihadharini na haraka.",
+   "sxt": "Unatenda kwa ubunifu na unafurahia majaribio ya ujasiri.",
+   "sqr": "Kutokuwa na subira na hatua za ghafla zinaweza kusababisha ajali au mapumziko. Ipe nishati njia salama.",
+   "tri": "Unachukua hatua haraka na asili, na hisia nzuri.",
+   "opp": "Wengine wanachochea uasi wako. Kuchagua wakati wako hukuweka huru bila uharibifu."
+  },
+  "Mars-Neptune": {
+   "cnj": "Uendeshaji wako umechochewa na maadili, ingawa nishati inaweza kutofautiana.",
+   "sxt": "Unaweka hatua kwa huduma ya mawazo na huruma.",
+   "sqr": "Kuchanganyikiwa kunaweza kutawanya juhudi au kuficha hasira. Kuwa wazi juu ya kile unachotaka.",
+   "tri": "Unatenda kwa usikivu na neema, katika sanaa, uponyaji au sababu.",
+   "opp": "Wengine wanaweza kukupotosha au kukudhoofisha. Uaminifu wa moja kwa moja hulinda nguvu zako."
+  },
+  "Mars-Pluto": {
+   "cnj": "Una nia ya kutisha na stamina. Tumia kwa uangalifu.",
+   "sxt": "Unafuata malengo kwa umakini, nguvu ya kimkakati.",
+   "sqr": "Mapambano ya nguvu yanaweza kugeuka kuwa makali. Epuka kulazimisha matokeo.",
+   "tri": "Nguvu kubwa inapita pale inapohitajika, hasa katika mgogoro.",
+   "opp": "Unakutana na wapinzani wenye nguvu. Kukataa kuvutwa kwenye utawala huweka nguvu yako."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Upanuzi na tahadhari hufanya kazi pamoja unapojenga kwa subira juu ya maono makubwa.",
+   "sxt": "Matumaini ya kweli hukusaidia kupanga na kukua.",
+   "sqr": "Unazunguka kati ya tumaini na shaka. Muda na usawa ni somo.",
+   "tri": "Maono na nidhamu hushirikiana, na kupendelea mafanikio ya kudumu.",
+   "opp": "Ukuaji na usalama vinaonekana kupingwa. Pima zote mbili kabla ya kuamua."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Ufunguzi wa ghafla na upendo wa uhuru unaashiria wewe na wale waliozaliwa karibu nawe.",
+   "sxt": "Unakaribisha maendeleo na mshangao wa bahati.",
+   "sqr": "Kuchukua hatari bila utulivu kunaweza kukasirisha mipango. Weka ukingo wa usalama.",
+   "tri": "Mawazo mapya huleta mapumziko ya bahati.",
+   "opp": "Unapinga itikadi kali. Uhuru hukua unaposhirikiwa na wengine."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Wewe ni wa kimawazo na wazi kiroho, na mawazo ya ukarimu.",
+   "sxt": "Huruma na imani hupanua ulimwengu wako kimya kimya.",
+   "sqr": "Matumaini makubwa yanaweza kuingia katika udanganyifu. Wajaribu kwa upole.",
+   "tri": "Msukumo na fadhili hutiririka, kusaidia sanaa na maisha ya kiroho.",
+   "opp": "Imani inaweza kushinda ukweli. Utambuzi hulinda ukarimu wako."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Una tamaa kubwa na uwezo wa kubadilisha.",
+   "sxt": "Unatumia ushawishi vizuri na hukua kupitia masomo ya kina.",
+   "sqr": "Tamaa ya mamlaka au uhakika inaweza kuzidi. Tenda kwa dhamiri.",
+   "tri": "Unazaliwa upya na kufanikiwa kupitia azimio na maono.",
+   "opp": "Migongano ya imani na nguvu inakujaribu. Uwazi huweka nguvu zako sauti."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Wewe na kikundi chako cha umri mnafanya kazi ili kutosheleza mpya katika miundo ya kudumu.",
+   "sxt": "Unaweza kurekebisha kwa uvumilivu na vitendo.",
+   "sqr": "Zamani na mpya zinagongana, na kuleta mvutano kati ya usalama na uhuru.",
+   "tri": "Ubunifu na nidhamu vinasaidiana.",
+   "opp": "Mila na mabadiliko yanakabiliana. Chagua unachotaka kuweka na cha kusasisha."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Unatafuta kutoa fomu kwa maadili, wakati mwingine kushindana na shaka.",
+   "sxt": "Huruma ya vitendo hugeuza ndoto kuwa matokeo.",
+   "sqr": "Hofu na kuchanganyikiwa vinaweza kuchanganya. Hatua ndogo za saruji husaidia.",
+   "tri": "Mawazo hupata muundo na uvumilivu.",
+   "opp": "Ukweli na maadili hutengana. Wote wawili wanastahili nafasi."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Unakabiliana na mikazo migumu kwa uvumilivu mkubwa.",
+   "sxt": "Uamuzi hujenga upya kile kinachohitaji kujengwa upya.",
+   "sqr": "Masuala mazito ya nguvu na udhibiti hujaribu kizazi chako. Ustahimilivu ni zawadi.",
+   "tri": "Nguvu ya nidhamu hukubeba katika mabadiliko makubwa.",
+   "opp": "Unakabiliana na nguvu zisizohamishika. Uvumilivu na uadilifu huwazidi wao."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Kizazi chako huchanganya uvumbuzi na maadili mapya.",
+   "sxt": "Kizazi chako hupata viungo vipya kati ya teknolojia, mawazo na huruma.",
+   "sqr": "Kizazi chako kinahisi mvutano kati ya mabadiliko ya ghafla na ndoto za pamoja.",
+   "tri": "Kizazi chako huchanganya uhalisi na msukumo kwa urahisi.",
+   "opp": "Kizazi chako kinabadilika kati ya mapinduzi na kukata tamaa."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Kizazi chako kinabeba nguvu ya kufanya upya kabisa.",
+   "sxt": "Kizazi chako huleta mabadiliko kupitia uvumbuzi na kuendelea.",
+   "sqr": "Kizazi chako kinaishi kwa misukosuko na madai ya uhuru kutoka kwa mamlaka ya zamani.",
+   "tri": "Kizazi chako kinaunda upya jamii kwa ujasiri wa ubunifu.",
+   "opp": "Kizazi chako kinakabiliwa na makabiliano kati ya uasi na mamlaka iliyoimarishwa."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Kizazi chako kinapitia mabadiliko makubwa katika maadili ya pamoja.",
+   "sxt": "Kizazi chako polepole hubadilisha hali ya kiroho na mawazo ya pamoja.",
+   "sqr": "Kizazi chako kinapambana na kukata tamaa na kurekebisha maadili.",
+   "tri": "Kizazi chako kina ufikiaji rahisi wa upyaji wa kina wa kiroho.",
+   "opp": "Kizazi chako kinapima maadili dhidi ya uhalisia wa mamlaka."
+  }
+ }
+}

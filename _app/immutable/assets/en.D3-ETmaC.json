@@ -1,0 +1,802 @@
+{
+ "node": {
+  "sign": [
+   "Growth lies in acting on your own. Learn to choose first and trust your courage, even when keeping everyone comfortable feels easier.",
+   "Growth lies in building something steady. Learn to value simple things and your own worth, and let go of the pull toward drama and crisis.",
+   "Growth lies in curiosity and listening. Ask more than you declare, and let small facts teach you before you settle on the big truth.",
+   "Growth lies in feeling and belonging. Let yourself need people and care for them, rather than hiding behind duty and status.",
+   "Growth lies in showing yourself. Create, lead and risk being seen, instead of staying safely on the edge of the group.",
+   "Growth lies in practical service. Give your ideals a routine and a method, and finish the small tasks that make them real.",
+   "Growth lies in partnership. Learn to meet others halfway and weigh their view, without giving up the independence you already have.",
+   "Growth lies in depth and trust. Let yourself change and share what matters, instead of holding tightly to comfort and possessions.",
+   "Growth lies in seeking meaning. Commit to a view, travel and learn widely, and do not lose yourself in endless detail.",
+   "Growth lies in responsibility. Build a public role and carry it patiently, even when home and old moods call you back.",
+   "Growth lies in working with others for a shared aim. Be one of many, and care less about applause.",
+   "Growth lies in trust and compassion. Allow rest, mystery and kindness in, and loosen the need to control every detail."
+  ],
+  "house": [
+   "Your path asks you to define yourself. Stepping forward in your own name matters more than fitting into a partner's plans.",
+   "Your path asks you to earn and provide for yourself. Skills and steady resources give you more than relying on others does.",
+   "Your path runs through learning, speaking and writing close to home. Everyday exchange teaches you more than distant theories.",
+   "Your path leads inward, to home and family. Making a secure base matters more than public success.",
+   "Your path asks you to create and enjoy. Play, love and personal work open doors that group approval cannot.",
+   "Your path runs through daily work and care of the body. Order and usefulness pull you out of drifting.",
+   "Your path is learned with another person. Committed partnership teaches what acting alone cannot.",
+   "Your path asks you to share deeply, in money, intimacy and trust. Change comes when you stop guarding everything.",
+   "Your path widens through study, travel and belief. Look for the larger picture and then stand by it.",
+   "Your path leads into the world. A vocation and a public duty call you beyond private comfort.",
+   "Your path runs through friends, communities and hopes for the future. Join in and contribute.",
+   "Your path asks for quiet, reflection and service without credit. Inner life is where you grow."
+  ],
+  "aspect": {
+   "Sun": {
+    "cnj": "Your sense of purpose and your direction run together. Being fully yourself moves you forward.",
+    "soft": "Your will supports your growth. Confidence helps you take the next step naturally.",
+    "hard": "What you want to be can pull against where you need to grow. Choose the harder, newer road."
+   },
+   "Moon": {
+    "cnj": "Your feelings are tied closely to your path. Care, family or the public draw you on.",
+    "soft": "Instinct helps you find the right people and places for growth.",
+    "hard": "Old habits of comfort can hold you back. Notice when safety has become a cage."
+   },
+   "Mercury": {
+    "cnj": "Your mind is part of your calling. Words, study or trade lead you onward.",
+    "soft": "Talking things through helps you see the way ahead.",
+    "hard": "Overthinking or restless talk can scatter your direction. Decide, then act."
+   },
+   "Venus": {
+    "cnj": "Love, art or good relations are central to where you are heading.",
+    "soft": "Friendship and taste open helpful doors on your path.",
+    "hard": "The wish to please or to stay comfortable can delay you. Keep what you truly value."
+   },
+   "Mars": {
+    "cnj": "Your drive is bound to your path. You grow by acting, even before you are sure.",
+    "soft": "Courage and effort come readily when the goal is right.",
+    "hard": "Anger or haste can pull you off course. Aim your energy before you spend it."
+   },
+   "Jupiter": {
+    "cnj": "Luck and teachers gather around your direction. Think generously and share what you learn.",
+    "soft": "Opportunities tend to meet you when you move toward growth.",
+    "hard": "Big promises can distract you. Growth needs follow-through more than expansion."
+   },
+   "Saturn": {
+    "cnj": "Your path is serious and earned slowly. Duty and mentors shape it.",
+    "soft": "Patience and structure help you keep going where others stop.",
+    "hard": "Fear of failing can block the next step. Begin small and keep your word."
+   },
+   "Uranus": {
+    "cnj": "Your direction is unusual and may change suddenly. Freedom is part of the lesson.",
+    "soft": "New ideas and unexpected people open the way.",
+    "hard": "Restlessness can break what was growing. Change what is stale, not everything."
+   },
+   "Neptune": {
+    "cnj": "Your path has an ideal or spiritual colour. Compassion and imagination guide you.",
+    "soft": "Intuition helps you sense where you belong.",
+    "hard": "Vagueness or escape can blur the way. Check dreams against facts."
+   },
+   "Pluto": {
+    "cnj": "Your path asks for deep change. You grow through intense, decisive experiences.",
+    "soft": "You can draw on hidden strength when a turning point comes.",
+    "hard": "Power struggles or old compulsions can stand in the way. Let go of the need to win."
+   }
+  }
+ },
+ "chiron": {
+  "sign": [
+   "A tender spot around your right to exist and act. Helping others find their courage can heal your own.",
+   "A tender spot around worth, money and the body. You learn that you have value before you have proof.",
+   "A tender spot around being heard or being clever enough. Patient words become a gift you can offer.",
+   "A tender spot around belonging and care. You can become the shelter you once wished for.",
+   "A tender spot around being seen and loved for yourself. Encouraging others to create heals you too.",
+   "A tender spot around imperfection and health. Kindness toward flaws, yours first, is the remedy.",
+   "A tender spot around relationships and fairness. You learn to stay yourself while you stay close.",
+   "A tender spot around trust, loss and power. Having been there, you can sit with others in the dark.",
+   "A tender spot around faith and meaning. Honest questions serve you better than borrowed certainty.",
+   "A tender spot around success, authority and approval. You can lead gently because you know the pressure.",
+   "A tender spot around fitting in. Your difference can make a place for other outsiders.",
+   "A tender spot around boundaries and helplessness. Compassion heals when it also includes you."
+  ],
+  "house": [
+   "The sensitive place is your own presence. You may feel unsure how you come across, yet others find your openness healing.",
+   "The sensitive place is security and self-worth. Skills you build slowly restore your confidence.",
+   "The sensitive place is speech, schooling or siblings. Finding your own voice matters.",
+   "The sensitive place is home and family history. Making a kind home repairs much.",
+   "The sensitive place is joy, love affairs or children. Playing without judging yourself helps.",
+   "The sensitive place is work and health. Gentle routines do more than harsh discipline.",
+   "The sensitive place is partnership. Old hurts show up there, and can be mended there.",
+   "The sensitive place is intimacy, debts and loss. Honest sharing slowly builds trust.",
+   "The sensitive place is belief and higher study. You may teach best what you had to search for.",
+   "The sensitive place is career and reputation. Your struggle can become your authority.",
+   "The sensitive place is friendship and groups. You can welcome others who stand outside.",
+   "The sensitive place is hidden fear and solitude. Quiet work and support bring it into light."
+  ],
+  "aspect": {
+   "Sun": {
+    "cnj": "An old hurt touches your identity. Owning it gives you real warmth toward others.",
+    "soft": "You can turn what hurt you into confidence that helps others.",
+    "hard": "Pride and self-doubt can rub against each other. Be seen before you feel ready."
+   },
+   "Moon": {
+    "cnj": "Feelings run close to an old wound, often from early care. Learn to comfort yourself.",
+    "soft": "You sense other people's pain and know how to soothe it.",
+    "hard": "Moods can reopen old hurts. Ask for care plainly."
+   },
+   "Mercury": {
+    "cnj": "Words can wound and heal you deeply. You may speak for what is hard to say.",
+    "soft": "You explain painful things clearly and helpfully.",
+    "hard": "Fear of sounding foolish can silence you. Say it anyway, slowly."
+   },
+   "Venus": {
+    "cnj": "Love and worth are tender ground. You grow by receiving as well as giving.",
+    "soft": "Affection and art help you mend, and help you mend others.",
+    "hard": "Old rejection can colour new bonds. Judge each person freshly."
+   },
+   "Mars": {
+    "cnj": "Anger and action sit close to the wound. Brave, measured steps heal it.",
+    "soft": "You can act well in a crisis and defend the vulnerable.",
+    "hard": "You may hold back and then strike out. Practise saying no early."
+   },
+   "Jupiter": {
+    "cnj": "Faith and teaching are part of your healing. Share what you have learned.",
+    "soft": "Hope and good guides help you recover.",
+    "hard": "Promising too much can hide the hurt. Stay honest about limits."
+   },
+   "Saturn": {
+    "cnj": "The hurt is tied to duty or harsh judgement. Patience with yourself is the work.",
+    "soft": "Steady effort slowly turns weakness into mastery.",
+    "hard": "Self-criticism can harden the wound. Set fair standards."
+   },
+   "Uranus": {
+    "cnj": "Feeling different is part of the wound and of the gift.",
+    "soft": "Fresh methods and unusual friends help you heal.",
+    "hard": "Sudden breaks can reopen old pain. Pause before cutting ties."
+   },
+   "Neptune": {
+    "cnj": "You feel the world's suffering keenly. Keep a boundary while you care.",
+    "soft": "Imagination, music or prayer soothe the sore place.",
+    "hard": "Escape or rescuing others can delay healing. Name the hurt."
+   },
+   "Pluto": {
+    "cnj": "The wound runs deep and can transform you. Good help is worth seeking.",
+    "soft": "You recover strongly and can guide others through change.",
+    "hard": "Control can be a shield over old pain. Loosen it a little."
+   }
+  }
+ },
+ "synastry": {
+  "aspect": {
+   "Sun-Sun": {
+    "cnj": "You recognise yourselves in each other. It can feel natural, though you may compete for the same space.",
+    "soft": "Your basic natures support each other. You encourage what the other is trying to become.",
+    "hard": "Your wills pull different ways. Respect for the difference keeps it lively rather than tiring."
+   },
+   "Sun-Moon": {
+    "cnj": "A strong sense of fit. One leads with purpose and the other answers with care and feeling.",
+    "soft": "You feel at ease together. Daily life and larger aims tend to agree.",
+    "hard": "What one wants and what the other needs can clash. Name needs openly."
+   },
+   "Sun-Mercury": {
+    "cnj": "You talk about what matters. One helps the other put identity into words.",
+    "soft": "Conversation flows and ideas are welcomed.",
+    "hard": "One may feel judged or unheard. Listen before answering."
+   },
+   "Sun-Venus": {
+    "cnj": "Warmth and liking come easily. You enjoy being seen by each other.",
+    "soft": "Affection and admiration support the bond.",
+    "hard": "Tastes or ways of loving differ. Appreciation has to be spoken."
+   },
+   "Sun-Mars": {
+    "cnj": "High energy and attraction, with a spark of rivalry.",
+    "soft": "You motivate each other and act well as a team.",
+    "hard": "Friction and pride can flare. Give each other room to act."
+   },
+   "Sun-Jupiter": {
+    "cnj": "You bring out confidence and generosity in each other.",
+    "soft": "Encouragement and shared growth come easily.",
+    "hard": "You can inflate each other's plans. Keep promises modest."
+   },
+   "Sun-Saturn": {
+    "cnj": "A serious, lasting tie. One gives structure, which can also feel like weight.",
+    "soft": "Loyalty and steady support build over time.",
+    "hard": "One may feel criticised or held back. Praise as well as correct."
+   },
+   "Sun-Uranus": {
+    "cnj": "Exciting and unpredictable. You wake each other up.",
+    "soft": "You give each other freedom and fresh ideas.",
+    "hard": "Closeness and independence tug against each other."
+   },
+   "Sun-Neptune": {
+    "cnj": "A dreamy pull and deep sympathy. See the real person, not the ideal.",
+    "soft": "Gentle understanding and shared imagination.",
+    "hard": "Confusion or unmet hopes are possible. Be clear and honest."
+   },
+   "Sun-Pluto": {
+    "cnj": "An intense, transforming bond. Guard against control.",
+    "soft": "You strengthen each other through change.",
+    "hard": "Power struggles can arise. Neither should have to shrink."
+   },
+   "Moon-Moon": {
+    "cnj": "You feel things in a similar way and settle easily together.",
+    "soft": "Moods and habits blend well. Home feels comfortable.",
+    "hard": "You seek comfort differently. Learn each other's rhythms."
+   },
+   "Moon-Mercury": {
+    "cnj": "You can talk about feelings as they happen.",
+    "soft": "Understanding comes through everyday conversation.",
+    "hard": "Words can bruise, or reason can dismiss feeling. Slow down."
+   },
+   "Moon-Venus": {
+    "cnj": "Tenderness and care, one of the gentlest ties.",
+    "soft": "Affection is shown in small, steady ways.",
+    "hard": "Hurt can hide behind politeness. Say what you miss."
+   },
+   "Moon-Mars": {
+    "cnj": "Strong feeling and passion, quick to heat.",
+    "soft": "Protective, lively and emotionally direct.",
+    "hard": "Irritation comes easily. Cool off before arguing."
+   },
+   "Moon-Jupiter": {
+    "cnj": "Generous, hopeful feeling. You comfort and enlarge each other.",
+    "soft": "Kindness and trust grow naturally.",
+    "hard": "Care can become excess or over-promising."
+   },
+   "Moon-Saturn": {
+    "cnj": "Commitment with emotional gravity. Warmth must be chosen.",
+    "soft": "Dependable support in hard times.",
+    "hard": "One may feel shut out or burdened. Show softness."
+   },
+   "Moon-Uranus": {
+    "cnj": "A thrilling but unsettled emotional tie.",
+    "soft": "You refresh each other's habits and give breathing room.",
+    "hard": "Sudden distance can unsettle. Agree on what stays steady."
+   },
+   "Moon-Neptune": {
+    "cnj": "Almost wordless sympathy. Keep your own feelings distinct.",
+    "soft": "Compassion and imagination nourish you both.",
+    "hard": "Misreading each other is easy. Ask rather than guess."
+   },
+   "Moon-Pluto": {
+    "cnj": "Deep emotional hold on each other.",
+    "soft": "You can share what you hide from others.",
+    "hard": "Jealousy or emotional pressure can grow. Protect trust."
+   },
+   "Mercury-Mercury": {
+    "cnj": "You think alike and finish each other's sentences.",
+    "soft": "Easy exchange and shared humour.",
+    "hard": "Different styles of thinking. Check what the other meant."
+   },
+   "Mercury-Venus": {
+    "cnj": "Pleasant, affectionate talk.",
+    "soft": "You express liking well and enjoy the same culture.",
+    "hard": "Charm and frankness may collide."
+   },
+   "Mercury-Mars": {
+    "cnj": "Sharp, quick debate that stimulates.",
+    "soft": "Ideas turn into action together.",
+    "hard": "Arguments can turn cutting. Attack the problem, not the person."
+   },
+   "Mercury-Jupiter": {
+    "cnj": "Big conversations and learning from each other.",
+    "soft": "Optimistic, broad-minded exchange.",
+    "hard": "One may overstate while the other picks at details."
+   },
+   "Mercury-Saturn": {
+    "cnj": "Serious talk and careful planning.",
+    "soft": "Sound advice flows both ways.",
+    "hard": "One may feel silenced or lectured."
+   },
+   "Mercury-Uranus": {
+    "cnj": "Sparks of insight and surprising talk.",
+    "soft": "Original ideas come easily together.",
+    "hard": "Talk jumps about and agreements change."
+   },
+   "Mercury-Neptune": {
+    "cnj": "Intuitive, poetic understanding.",
+    "soft": "You read between each other's lines.",
+    "hard": "Misunderstandings and vague promises. Confirm the facts."
+   },
+   "Mercury-Pluto": {
+    "cnj": "Probing talk that reaches secrets.",
+    "soft": "Honest research into what lies beneath.",
+    "hard": "Persuasion can become pressure."
+   },
+   "Venus-Venus": {
+    "cnj": "Shared tastes and a similar way of loving.",
+    "soft": "Harmony, enjoyment and good manners between you.",
+    "hard": "You value different things, including money. Trade turns."
+   },
+   "Venus-Mars": {
+    "cnj": "Classic attraction and chemistry.",
+    "soft": "Desire and affection work together.",
+    "hard": "Magnetic but restless. Wanting and liking can fight."
+   },
+   "Venus-Jupiter": {
+    "cnj": "Joy, generosity and good times.",
+    "soft": "The bond feels lucky and kind.",
+    "hard": "Indulgence or unequal giving."
+   },
+   "Venus-Saturn": {
+    "cnj": "Love that wants to endure.",
+    "soft": "Loyal, mature affection.",
+    "hard": "One may feel coolness or duty where warmth is wanted."
+   },
+   "Venus-Uranus": {
+    "cnj": "Sudden attraction and electricity.",
+    "soft": "Love with freedom and novelty.",
+    "hard": "On and off. Security needs attention."
+   },
+   "Venus-Neptune": {
+    "cnj": "Romantic, idealising love.",
+    "soft": "Tender, artistic sympathy.",
+    "hard": "Illusion or disappointment. Love the real person."
+   },
+   "Venus-Pluto": {
+    "cnj": "Passionate, absorbing love.",
+    "soft": "Deep loyalty and lasting attraction.",
+    "hard": "Possessiveness can creep in."
+   },
+   "Mars-Mars": {
+    "cnj": "Matched drive, ally or rival.",
+    "soft": "You work and play energetically together.",
+    "hard": "Tempers collide. Agree fair rules for conflict."
+   },
+   "Mars-Jupiter": {
+    "cnj": "Bold ventures together.",
+    "soft": "Enthusiasm and courage multiply.",
+    "hard": "Risk-taking and overreach."
+   },
+   "Mars-Saturn": {
+    "cnj": "Effort meets restraint. Powerful when aligned.",
+    "soft": "Discipline makes action effective.",
+    "hard": "One pushes, one brakes. Frustration needs an outlet."
+   },
+   "Mars-Uranus": {
+    "cnj": "Explosive, exciting energy.",
+    "soft": "Inventive action and shared daring.",
+    "hard": "Sudden quarrels. Avoid rash moves."
+   },
+   "Mars-Neptune": {
+    "cnj": "Attraction with a fantasy edge.",
+    "soft": "Action serves a shared ideal.",
+    "hard": "Hidden resentment or muddled intentions."
+   },
+   "Mars-Pluto": {
+    "cnj": "Very intense drive and desire.",
+    "soft": "Great stamina when you pursue one aim.",
+    "hard": "Battles for control. Never use force to win."
+   },
+   "Jupiter-Jupiter": {
+    "cnj": "Shared beliefs and appetite for life.",
+    "soft": "Your hopes encourage one another.",
+    "hard": "Differing values or excess."
+   },
+   "Jupiter-Saturn": {
+    "cnj": "Vision joined to structure.",
+    "soft": "Good partners for building something.",
+    "hard": "Optimism meets caution and each may frustrate the other."
+   },
+   "Jupiter-Uranus": {
+    "cnj": "Sudden opportunities together.",
+    "soft": "Progressive, adventurous outlook.",
+    "hard": "Impulsive schemes."
+   },
+   "Jupiter-Neptune": {
+    "cnj": "Shared ideals and faith.",
+    "soft": "Kindness and inspiration.",
+    "hard": "Wishful thinking about money or plans."
+   },
+   "Jupiter-Pluto": {
+    "cnj": "Large ambitions together.",
+    "soft": "You empower each other to grow.",
+    "hard": "Clashes over power or belief."
+   },
+   "Saturn-Saturn": {
+    "cnj": "Similar duties and life stage.",
+    "soft": "Compatible sense of responsibility.",
+    "hard": "Different timetables and fears."
+   },
+   "Saturn-Uranus": {
+    "cnj": "Old and new meet inside the bond.",
+    "soft": "Change is made practical.",
+    "hard": "Tradition against freedom."
+   },
+   "Saturn-Neptune": {
+    "cnj": "Ideals are tested by reality.",
+    "soft": "Dreams can be given form.",
+    "hard": "Doubt and discouragement. Be patient."
+   },
+   "Saturn-Pluto": {
+    "cnj": "A weighty, enduring tie.",
+    "soft": "Resilience through hardship.",
+    "hard": "Control and rigidity."
+   },
+   "Uranus-Uranus": {
+    "cnj": "Same generation, shared restlessness.",
+    "soft": "You welcome change in similar ways.",
+    "hard": "Generations or styles of rebellion differ."
+   },
+   "Uranus-Neptune": {
+    "cnj": "A shared generational vision.",
+    "soft": "Ideas and ideals inspire each other.",
+    "hard": "Ideals and methods diverge."
+   },
+   "Uranus-Pluto": {
+    "cnj": "Shared appetite for upheaval.",
+    "soft": "You adapt to large changes together.",
+    "hard": "Different views on how the world should change."
+   },
+   "Neptune-Neptune": {
+    "cnj": "A common generational dream.",
+    "soft": "Similar sensibilities.",
+    "hard": "Different ideals."
+   },
+   "Neptune-Pluto": {
+    "cnj": "Deep generational currents between you.",
+    "soft": "Quiet shared undercurrents.",
+    "hard": "Differences of outlook from your times."
+   },
+   "Pluto-Pluto": {
+    "cnj": "The same generational depth.",
+    "soft": "You meet change in compatible ways.",
+    "hard": "Different generations face power differently."
+   }
+  },
+  "planet": {
+   "Sun": "Their vitality lights up this part of your life.",
+   "Moon": "Their feelings and habits settle into this part of your life.",
+   "Mercury": "Their talk and ideas stir this part of your life.",
+   "Venus": "Their affection brings pleasure to this part of your life.",
+   "Mars": "Their drive energises, and sometimes heats, this part of your life.",
+   "Jupiter": "Their goodwill expands this part of your life.",
+   "Saturn": "Their seriousness brings duty and structure to this part of your life.",
+   "Uranus": "Their presence brings surprise and change to this part of your life.",
+   "Neptune": "Their presence adds longing and some haze to this part of your life.",
+   "Pluto": "Their presence deeply transforms this part of your life."
+  },
+  "house": [
+   "It falls on your self and appearance.",
+   "It falls on your money and sense of worth.",
+   "It falls on daily talk, errands and learning.",
+   "It falls on home, family and roots.",
+   "It falls on romance, play, creativity and children.",
+   "It falls on work, routine and health.",
+   "It falls on partnership and commitment.",
+   "It falls on intimacy, shared money and trust.",
+   "It falls on belief, study and travel.",
+   "It falls on career and public standing.",
+   "It falls on friends and hopes.",
+   "It falls on the private, hidden side of you."
+  ]
+ },
+ "composite": {
+  "asc": [
+   "As a couple you seem direct and energetic.",
+   "As a couple you seem settled and dependable.",
+   "As a couple you seem talkative and curious.",
+   "As a couple you seem close and protective.",
+   "As a couple you seem warm and noticeable.",
+   "As a couple you seem modest, useful and careful.",
+   "As a couple you seem gracious and well matched.",
+   "As a couple you seem private and intense.",
+   "As a couple you seem open and adventurous.",
+   "As a couple you seem serious and purposeful.",
+   "As a couple you seem friendly and unconventional.",
+   "As a couple you seem gentle and hard to define."
+  ],
+  "planet": {
+   "Sun": "The purpose of this bond shows most clearly here.",
+   "Moon": "The bond's emotional home and daily needs rest here.",
+   "Mercury": "Your shared talk and thinking gather here.",
+   "Venus": "Affection and enjoyment flow most easily here.",
+   "Mars": "Your joint energy, and your quarrels, show up here.",
+   "Jupiter": "The relationship grows and finds hope here.",
+   "Saturn": "The relationship is tested and made solid here.",
+   "Uranus": "The relationship breaks habits and surprises you here.",
+   "Neptune": "You idealise, dream and sometimes lose clarity here.",
+   "Pluto": "The relationship is intensely remade here."
+  },
+  "house": [
+   "First house: how you appear as a couple.",
+   "Second house: shared resources and values.",
+   "Third house: conversation and daily movement.",
+   "Fourth house: home and family.",
+   "Fifth house: romance, play and children.",
+   "Sixth house: routines, chores and health.",
+   "Seventh house: partnership itself.",
+   "Eighth house: intimacy, shared money and deep change.",
+   "Ninth house: beliefs, travel and learning.",
+   "Tenth house: your public life and goals.",
+   "Eleventh house: friends and shared hopes.",
+   "Twelfth house: what stays private or unspoken."
+  ],
+  "aspect": {
+   "Sun-Moon": {
+    "cnj": "Purpose and feeling act as one.",
+    "soft": "The bond's aims and needs support each other.",
+    "hard": "What the couple wants and what it needs compete."
+   },
+   "Sun-Mercury": {
+    "cnj": "Talking is part of the bond's identity.",
+    "soft": "Plans are easy to discuss.",
+    "hard": "Explaining yourselves takes effort."
+   },
+   "Sun-Venus": {
+    "cnj": "Warmth is at the centre.",
+    "soft": "Affection supports your direction.",
+    "hard": "Pleasure and purpose need balancing."
+   },
+   "Sun-Mars": {
+    "cnj": "A vigorous, active partnership.",
+    "soft": "You act well together.",
+    "hard": "Competition can run the show."
+   },
+   "Sun-Jupiter": {
+    "cnj": "Big-hearted and hopeful.",
+    "soft": "Growth comes readily.",
+    "hard": "Excess or overconfidence."
+   },
+   "Sun-Saturn": {
+    "cnj": "A serious bond built to carry weight.",
+    "soft": "Steady commitment.",
+    "hard": "Duty can dim the joy; make room for play."
+   },
+   "Sun-Uranus": {
+    "cnj": "An unconventional union.",
+    "soft": "Freedom keeps it alive.",
+    "hard": "Instability asks for agreements."
+   },
+   "Sun-Neptune": {
+    "cnj": "A romantic or spiritual tone.",
+    "soft": "Shared imagination.",
+    "hard": "Roles blur; be clear."
+   },
+   "Sun-Pluto": {
+    "cnj": "A bond that transforms you both.",
+    "soft": "Strength through change.",
+    "hard": "Power needs honest handling."
+   },
+   "Moon-Mercury": {
+    "cnj": "Feelings are talked through.",
+    "soft": "Easy understanding at home.",
+    "hard": "Head and heart miss each other."
+   },
+   "Moon-Venus": {
+    "cnj": "Tender and comforting.",
+    "soft": "Kindness comes naturally.",
+    "hard": "Comfort and affection feel out of step."
+   },
+   "Moon-Mars": {
+    "cnj": "Passionate, quick feeling.",
+    "soft": "Lively, protective warmth.",
+    "hard": "Irritable home life; cool down first."
+   },
+   "Moon-Jupiter": {
+    "cnj": "Generous emotional climate.",
+    "soft": "Trust and good humour.",
+    "hard": "Indulgence or unmet promises."
+   },
+   "Moon-Saturn": {
+    "cnj": "Sober, loyal, reserved.",
+    "soft": "Reliable care.",
+    "hard": "Coldness can set in; show warmth."
+   },
+   "Moon-Uranus": {
+    "cnj": "Changeable emotional rhythm.",
+    "soft": "Refreshing independence.",
+    "hard": "Unsettled home life."
+   },
+   "Moon-Neptune": {
+    "cnj": "Deep, wordless sympathy.",
+    "soft": "Compassionate atmosphere.",
+    "hard": "Unclear needs and disappointment."
+   },
+   "Moon-Pluto": {
+    "cnj": "Very deep emotional ties.",
+    "soft": "Closeness that heals.",
+    "hard": "Jealousy or control."
+   },
+   "Mercury-Venus": {
+    "cnj": "Pleasant communication.",
+    "soft": "Gracious talk.",
+    "hard": "Tact and truth collide."
+   },
+   "Mercury-Mars": {
+    "cnj": "Sharp discussion.",
+    "soft": "Quick decisions together.",
+    "hard": "Arguments."
+   },
+   "Mercury-Jupiter": {
+    "cnj": "Lively ideas and plans.",
+    "soft": "Open, learning exchange.",
+    "hard": "Overstatement."
+   },
+   "Mercury-Saturn": {
+    "cnj": "Careful, practical talk.",
+    "soft": "Sensible planning.",
+    "hard": "Heavy silences or criticism."
+   },
+   "Mercury-Uranus": {
+    "cnj": "Inventive conversation.",
+    "soft": "Fresh thinking together.",
+    "hard": "Scattered plans."
+   },
+   "Mercury-Neptune": {
+    "cnj": "Intuitive talk.",
+    "soft": "Creative understanding.",
+    "hard": "Misunderstandings."
+   },
+   "Mercury-Pluto": {
+    "cnj": "Searching conversation.",
+    "soft": "Insight into hidden matters.",
+    "hard": "Pressure in discussions."
+   },
+   "Venus-Mars": {
+    "cnj": "Strong attraction.",
+    "soft": "Desire and affection agree.",
+    "hard": "Push and pull in love."
+   },
+   "Venus-Jupiter": {
+    "cnj": "Joyful and generous.",
+    "soft": "Good times come easily.",
+    "hard": "Overspending or excess."
+   },
+   "Venus-Saturn": {
+    "cnj": "Lasting, restrained love.",
+    "soft": "Faithful affection.",
+    "hard": "Affection feels like duty."
+   },
+   "Venus-Uranus": {
+    "cnj": "Electric attraction.",
+    "soft": "Love with room to breathe.",
+    "hard": "On-off tension."
+   },
+   "Venus-Neptune": {
+    "cnj": "Idealised romance.",
+    "soft": "Artistic tenderness.",
+    "hard": "Illusion."
+   },
+   "Venus-Pluto": {
+    "cnj": "Absorbing passion.",
+    "soft": "Deep devotion.",
+    "hard": "Possessiveness."
+   },
+   "Mars-Jupiter": {
+    "cnj": "Enterprising energy.",
+    "soft": "Bold, successful effort.",
+    "hard": "Recklessness."
+   },
+   "Mars-Saturn": {
+    "cnj": "Hard work, or blocked drive.",
+    "soft": "Disciplined effort.",
+    "hard": "Frustration and stalemate."
+   },
+   "Mars-Uranus": {
+    "cnj": "Volatile excitement.",
+    "soft": "Daring action together.",
+    "hard": "Sudden blow-ups."
+   },
+   "Mars-Neptune": {
+    "cnj": "Drive serves a dream.",
+    "soft": "Inspired effort.",
+    "hard": "Confused aims or resentment."
+   },
+   "Mars-Pluto": {
+    "cnj": "Formidable intensity.",
+    "soft": "Great joint stamina.",
+    "hard": "Fights for control."
+   },
+   "Jupiter-Saturn": {
+    "cnj": "Ambition with structure.",
+    "soft": "Building patiently.",
+    "hard": "Expanding against holding back."
+   },
+   "Jupiter-Uranus": {
+    "cnj": "Lucky surprises.",
+    "soft": "Adventurous growth.",
+    "hard": "Rash ventures."
+   },
+   "Jupiter-Neptune": {
+    "cnj": "Shared faith and ideals.",
+    "soft": "Inspired generosity.",
+    "hard": "Wishful thinking."
+   },
+   "Jupiter-Pluto": {
+    "cnj": "Powerful ambitions.",
+    "soft": "Growth through commitment.",
+    "hard": "Zeal and power clashes."
+   },
+   "Saturn-Uranus": {
+    "cnj": "Stability meets change.",
+    "soft": "Reform that lasts.",
+    "hard": "Stuck between old and new."
+   },
+   "Saturn-Neptune": {
+    "cnj": "Dreams meet limits.",
+    "soft": "Ideals made real.",
+    "hard": "Doubt and fatigue."
+   },
+   "Saturn-Pluto": {
+    "cnj": "Heavy, enduring pressure.",
+    "soft": "Resilience.",
+    "hard": "Rigidity and control."
+   },
+   "Uranus-Neptune": {
+    "cnj": "A generational vision in the bond.",
+    "soft": "Imaginative change.",
+    "hard": "Unsettled ideals."
+   },
+   "Uranus-Pluto": {
+    "cnj": "A current of upheaval.",
+    "soft": "Adapting together.",
+    "hard": "Disruption."
+   },
+   "Neptune-Pluto": {
+    "cnj": "A deep undercurrent.",
+    "soft": "Quiet shared depth.",
+    "hard": "Unspoken differences."
+   }
+  }
+ },
+ "transit": {
+  "planet": {
+   "Mars": {
+    "cnj": "Mars brings a burst of energy. Act, but watch haste and temper.",
+    "soft": "Mars lends drive that flows well. A good time to push something forward.",
+    "hard": "Mars brings friction. Channel the heat into effort rather than quarrels."
+   },
+   "Jupiter": {
+    "cnj": "Jupiter opens a new chapter of growth. Say yes thoughtfully.",
+    "soft": "Jupiter eases the way. Help and opportunity are easier to find.",
+    "hard": "Jupiter tempts you to overdo it. Check promises and spending."
+   },
+   "Saturn": {
+    "cnj": "Saturn asks you to take stock and commit. Slow, serious work counts now.",
+    "soft": "Saturn rewards steady effort. Build something that will last.",
+    "hard": "Saturn presses with delays and duty. Patience and honesty get you through."
+   },
+   "Uranus": {
+    "cnj": "Uranus shakes up routine. Expect change and a wish for freedom.",
+    "soft": "Uranus brings welcome novelty. Try the new method.",
+    "hard": "Uranus unsettles. Leave room for surprises and avoid rash breaks."
+   },
+   "Neptune": {
+    "cnj": "Neptune softens edges. Inspiration rises, and so can confusion.",
+    "soft": "Neptune favours imagination and compassion.",
+    "hard": "Neptune clouds judgement. Verify before you trust."
+   },
+   "Pluto": {
+    "cnj": "Pluto begins a deep change. Something old has to go.",
+    "soft": "Pluto supports quiet, powerful renewal.",
+    "hard": "Pluto brings pressure around power and control. Let go of what is finished."
+   }
+  },
+  "target": {
+   "Sun": "It touches your identity and vitality.",
+   "Moon": "It touches your feelings, home and body.",
+   "Mercury": "It touches your thinking and communication.",
+   "Venus": "It touches love, money and pleasure.",
+   "Mars": "It touches your drive and anger.",
+   "Jupiter": "It touches your hopes and beliefs.",
+   "Saturn": "It touches your duties and limits.",
+   "Uranus": "It touches your need for freedom.",
+   "Neptune": "It touches your ideals and dreams.",
+   "Pluto": "It touches your deepest motives.",
+   "ASC": "It touches how you meet the world.",
+   "MC": "It touches your career and direction."
+  },
+  "house": [
+   "Now in your first house: yourself and a fresh start.",
+   "Now in your second house: money and worth.",
+   "Now in your third house: talk, study and short journeys.",
+   "Now in your fourth house: home and family.",
+   "Now in your fifth house: creativity, love and children.",
+   "Now in your sixth house: work and health.",
+   "Now in your seventh house: partnerships.",
+   "Now in your eighth house: shared money, intimacy and change.",
+   "Now in your ninth house: study, travel and belief.",
+   "Now in your tenth house: career and reputation.",
+   "Now in your eleventh house: friends and plans.",
+   "Now in your twelfth house: rest, reflection and closure."
+  ]
+ }
+}

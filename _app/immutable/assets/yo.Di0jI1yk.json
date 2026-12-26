@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "O pade aye ni ori-lori. Awọn miiran rii ẹnikan taara, iyara ati setan lati lọ ni akọkọ, paapaa ṣaaju ki o to ni rilara ti o ti ṣetan ni kikun.",
+  "O wa kọja bi idakẹjẹ ati iduroṣinṣin. O gba akoko rẹ, gbẹkẹle ohun ti o le fi ọwọ kan, ati pe o ṣoro lati Titari kuro ni ọna.",
+  "O wa kọja bi iwunlere ati iyanilenu. O sopọ nipasẹ ọrọ sisọ, ṣe akiyesi ọpọlọpọ awọn nkan ni ẹẹkan, ki o ṣe deede ni iyara si ile-iṣẹ tuntun.",
+  "O sunmọ aye ni rọra ati ni iṣọra. O kọkọ ka iṣesi ti yara kan, ki o ṣii ni kete ti o ba ni ailewu.",
+  "O de pẹlu igbona ati wiwa. Awọn eniyan ṣe akiyesi rẹ, ati pe o nifẹ lati pade igbesi aye lọpọlọpọ ati lati ọkan.",
+  "O wa kọja bi laniiyan ati kongẹ. O wo fun awọn alaye, fẹran lati wulo, o fẹran lati loye ṣaaju ṣiṣe.",
+  "O ba awọn elomiran pade pẹlu oore-ọfẹ ati ododo. O wa iwọntunwọnsi, lokan bi awọn nkan ṣe han, ati nigbagbogbo rii awọn ẹgbẹ mejeeji.",
+  "O wa kọja bi intense ati ni ikọkọ. O wo ni pẹkipẹki, ṣafihan diẹ ni akọkọ, ati ṣe ni kikun ni kete ti o ba pinnu.",
+  "O kí aye pẹlu ireti ati ronu. O dabi ẹni ti o ṣii ati otitọ, ati pe o fa si ibikibi ti o wa diẹ sii lati kọ ẹkọ.",
+  "O wa kọja bi pataki, ti o lagbara ati iṣakoso ara ẹni. O gbero awọn igbesẹ rẹ ati nigbagbogbo dagba fẹẹrẹfẹ pẹlu ọjọ ori.",
+  "O dabi ominira ati kekere kan dani. O jẹ ọrẹ sibẹsibẹ tọju ijinna diẹ, o fẹran lati ṣe awọn nkan ni ọna tirẹ.",
+  "O wa kọja bi rirọ, ṣii ati lile lati pin si isalẹ. O gbe awọn ikunsinu ti o wa ni ayika rẹ ki o mu bi omi."
+ ],
+ "sign": {
+  "Sun": [
+   "Ara rẹ mojuto jẹ igboya ati aṣáájú-ọnà. O lero pupọ julọ laaye nigbati o bẹrẹ awọn nkan, dije, ti o si ṣe lori igboya tirẹ.",
+   "Ara rẹ mojuto n wa iduroṣinṣin ati nkan. O kọ sũru, gbadun awọn imọ-ara, ki o duro ni aduroṣinṣin si ohun ti o ṣe pataki.",
+   "Rẹ mojuto ara ngbe nipasẹ ero ati paṣipaarọ. Iwariiri n ṣafẹri rẹ, ati awọn oriṣiriṣi jẹ ki o ṣọna ati ṣiṣe.",
+   "Rẹ mojuto ara ti wa ni fidimule ni itọju ati ohun ini. O daabobo ohun ti o jẹ tirẹ ati pe o ni itọsọna ni agbara nipasẹ rilara ati iranti.",
+   "Ara rẹ mojuto fẹ lati ṣẹda ati lati tàn. Ooru, igberaga ati ilawo jẹ aringbungbun si ẹniti o jẹ.",
+   "Ara rẹ mojuto ṣe ilọsiwaju ohun ti o kan. O ri itumo ni olorijori, ṣọra iṣẹ ati jije ti gidi lilo.",
+   "Ara rẹ mojuto n wa isokan ati ajọṣepọ. O ye ara rẹ nipasẹ awọn miiran ati ki o bikita nipa didara ati ẹwa.",
+   "Rẹ mojuto ara lọ jin. O fẹ otitọ ni isalẹ dada, rilara ni agbara, ati pe o le tun ara rẹ kọ lẹhin aawọ kan.",
+   "Rẹ mojuto ara wiwa fun itumo. Ominira, ẹkọ, irin-ajo ati igbagbọ otitọ jẹ ki ẹmi rẹ dagba.",
+   "Rẹ mojuto ara ifọkansi ga ati ki o na. Ojuse, ibawi ati aṣeyọri gidi fun ọ ni oye ti iye.",
+   "Rẹ mojuto ara iye ominira ati awọn ti o wọpọ ti o dara. O ronu siwaju ki o kọju lati fun pọ sinu apẹrẹ kan.",
+   "Rẹ mojuto ara jẹ imaginative ati aanu. O lero ti sopọ si nkan ti o tobi ati pe o nilo akoko lati ala ati mu pada."
+  ],
+  "Moon": [
+   "Awọn ikunsinu rẹ yara yara ki o kọja ni iyara. O nilo igbese ati ominira lati lero ailewu, ati ikorira ni ṣiṣe lati duro.",
+   "O wa itunu ni awọn ipa ọna idakẹjẹ, ounjẹ to dara ati awọn nkan ti o faramọ. Awọn iṣesi rẹ duro, ati pe iyipada lojiji ko da ọ duro.",
+   "O ṣe ilana awọn ikunsinu nipa sisọ ati ronu wọn nipasẹ. Oriṣiriṣi yoo mu ọ lọrun, lakoko ti aidunnu jẹ ki o ni isinmi.",
+   "Oṣupa n ṣe akoso ami yii, nitorina rilara wa nipa ti ara. O nilo isunmọ ati ile ailewu, ki o ranti bi awọn eniyan ṣe tọju rẹ.",
+   "O nilo lati rii ati riri. O funni ni ifẹ lavishly ati ki o ni ipalara nigbati iferan rẹ ko ni akiyesi.",
+   "O lero nibẹ nigbati aye wa ni ibere. O ṣe afihan itọju nipasẹ iranlọwọ ti o wulo, ati aibalẹ nigbati awọn nkan ko pari.",
+   "O nilo alafia ati ile-iṣẹ. Rogbodiyan ko yanju rẹ, ati pe o ni ifọkanbalẹ nigbati awọn ibatan ba jẹ ododo ati agbegbe ti o dun.",
+   "Rẹ emotions ṣiṣe jin ati ni ikọkọ. O nilo igbẹkẹle ati otitọ pipe, ati pe o ko gbagbe ni irọrun.",
+   "O nilo aaye, ireti ati nkan lati nireti. Idunnu ni ibi aabo rẹ, ati rilara ti o ni ihamọ mu ọ bajẹ.",
+   "O tọju awọn ikunsinu labẹ iṣakoso ati rilara ailewu nigbati o ba ni oye. Jẹ ki awọn miiran tọju rẹ gba adaṣe.",
+   "O pada sẹhin lati ni oye ohun ti o lero. O nilo ominira ati ọrẹ, ati rii awọn ibeere ẹdun ti o wuwo.",
+   "O fa awọn iṣesi ni ayika rẹ. Aanu wa ni irọrun, ati pe o nilo idakẹjẹ, orin tabi adashe lati wa ararẹ lẹẹkansi."
+  ],
+  "Mercury": [
+   "O ronu ni iyara ati sọ taara. O loye aaye naa ni ẹẹkan, gbadun ariyanjiyan, o le fo si awọn ipari.",
+   "O ronu laiyara ati daradara. O fẹ awọn otitọ to wulo, ṣọwọn yi ọkan rẹ pada, ki o sọrọ pẹlu ohun ti o duro.",
+   "Makiuri ṣe akoso ami yii: ọkan rẹ yara, ọgbọn ati wapọ. O kọ ẹkọ ni irọrun ati nifẹ awọn ọrọ ati awọn asopọ.",
+   "O ronu pẹlu iranti ati rilara. O gba ohun orin pupọ bi akoonu, ki o sọ ni pẹkipẹki nigbati koko-ọrọ naa jẹ ti ara ẹni.",
+   "O ṣe afihan awọn imọran pẹlu igboya ati awọ. Iwọ jẹ akọsọ itan-akọọlẹ ti ara ẹni ti o ko nifẹ pe ki a fọ ​​wiwo rẹ si apakan.",
+   "Makiuri lagbara nibi: o ṣe itupalẹ, too ati ṣatunṣe. O ṣe akiyesi awọn aṣiṣe ti awọn miiran padanu ati pe o mọye, ede gangan.",
+   "O ṣe iwọn awọn imọran ni pẹkipẹki ki o sọrọ ni ijọba ilu. O gbadun ijiroro ododo, botilẹjẹpe ipinnu le gba igba diẹ.",
+   "O ro bi oluṣewadii. O beere awọn ibeere iwadii, loye ohun ti a ko sọ, ki o si pa awọn ipinnu rẹ mọ si ararẹ.",
+   "O ro ni awọn aworan nla. O jẹ otitọ ati itara, ifẹ imoye, ati pe o le ṣabọ lori awọn alaye kekere.",
+   "O ronu lọna tito, ati ojulowo. O gbero siwaju, sọrọ pẹlu ọrọ-aje, ati bii awọn imọran ti a le fi si iṣẹ.",
+   "O ro akọkọ ati idi. Awọn ọna ṣiṣe tuntun ati awọn imọran dani ṣe ifamọra ọ, ati pe o dimu ṣinṣin si awọn ipinnu tirẹ.",
+   "O ronu ninu awọn aworan ati awọn iwunilori. Intuition ṣe itọsọna fun ọ diẹ sii ju ọgbọn lọ, ati pe ewi tabi orin le sọ pe o dara julọ."
+  ],
+  "Venus": [
+   "O nifẹ pẹlu sipaki ati taara. O gbadun awọn Chase, sọ ohun ti o fẹ, ati ki o nilo a ibasepo ti o duro laaye.",
+   "Venus ṣe akoso ami yii. O nifẹ pẹlu otitọ ati ti ara, iye aabo, ati gbadun awọn ohun ẹlẹwa, ti a ṣe daradara.",
+   "O ti fa si ọgbọn ati ibaraẹnisọrọ to dara. O fẹ lightness ati orisirisi ni ife, ati a alabaṣepọ ti o ntọju o iyanilenu.",
+   "O nifẹ tutu ati aabo. O fi ìfẹni hàn nipa títọjú ati ki o nilo lati lero taratara aabo.",
+   "O nifẹ pupọ ati pẹlu eré. O fẹ iṣootọ ati iwunilori, ki o jẹ ki awọn eniyan ti o nifẹ lero pataki.",
+   "O ṣe afihan ifẹ nipasẹ akiyesi ati iranlọwọ ti o wulo. O jẹ iwọntunwọnsi nipa awọn ikunsinu rẹ ati yan ni pẹkipẹki.",
+   "Venus ṣe akoso ami yii. Ibaṣepọ, iteriba ati ẹwa ṣe pataki fun ọ, ati pe o ṣiṣẹ lati jẹ ki awọn ibatan jẹ iwọntunwọnsi.",
+   "O nifẹ gbogbo tabi nkankan. Ìjìnlẹ̀ àti ìdúróṣinṣin ṣe pàtàkì ju ìtùnú lọ, owú sì lè jẹ́ ìpèníjà kan.",
+   "O nifẹ larọwọto ati ireti. Irin ajo ti o pin ati otitọ ṣe ifamọra rẹ, ati nini nini mu ọ kuro.",
+   "O nifẹ pataki ati fun igba pipẹ. O ṣe afihan ifarakanra nipasẹ igbẹkẹle, ati ifẹ rẹ yoo jinlẹ pẹlu akoko.",
+   "O iye ore laarin ife. O nilo yara lati jẹ ara rẹ ati pe o fa si atilẹba, eniyan ominira.",
+   "O nifẹ pẹlu aanu ati oju inu. O dariji ni imurasilẹ ati pe o le rii apẹrẹ ninu ẹnikan diẹ sii ju otitọ lọ."
+  ],
+  "Mars": [
+   "Mars ṣe akoso ami yii: awakọ rẹ jẹ lẹsẹkẹsẹ ati aibalẹ. O ṣe akọkọ, dije ni gbangba ati gba pada lati ibinu ni kiakia.",
+   "O ṣe laiyara ṣugbọn pẹlu ifarada nla. Ni kete ti gbigbe o ṣoro lati da duro, ati pe ibinu duro ni pipẹ ṣaaju ki o to han.",
+   "Agbara rẹ lọ sinu awọn ọrọ ati ọpọlọpọ awọn iṣẹ akanṣe ni ẹẹkan. O jiyan daradara ati pe o nilo ọpọlọpọ lati duro ni itara.",
+   "O ṣe lati rilara ati aabo ni imuna. O le sunmọ awọn ibi-afẹde ni ẹgbẹ, ati ibinu le fihan bi iṣesi.",
+   "O ṣe pẹlu igberaga ati igboya. O fi gbogbo rẹ fun ohun ti o bikita ati pe o fẹ ki igbiyanju rẹ jẹ idanimọ.",
+   "O ṣiṣẹ pẹlu konge ati itẹramọṣẹ. O fẹran ọna ti o han gbangba, ati ibinu le yipada si ibawi.",
+   "O ṣe nipasẹ ifowosowopo ati idunadura. O ko fẹran ija gbangba, sibẹsibẹ yoo ja lile lodi si aiṣododo.",
+   "Agbara ifẹ rẹ jẹ kikan ati idojukọ. O lepa awọn ibi-afẹde ni ilana ati ṣọwọn fi silẹ tabi ṣafihan ọwọ rẹ.",
+   "Agbara rẹ tẹle awọn igbagbọ rẹ. O ṣe igboya ati itara, ati pe o le gba diẹ sii ju o le pari.",
+   "Mars ti wa ni ga nibi: okanjuwa ti wa ni disciplined. O ṣiṣẹ ni imurasilẹ si awọn ibi-afẹde ti o jinna ati lo agbara daradara.",
+   "O ja fun awọn ero ati fun awọn ẹgbẹ. O ṣe ni ominira, nigbakan ni iṣọtẹ, ati kọju lati paṣẹ nipa.",
+   "Wakọ rẹ tẹle awokose o dide ati ṣubu bi ṣiṣan. O ṣe daradara fun awọn miiran ati pe o le yago fun ifarakanra taara."
+  ],
+  "Jupiter": [
+   "O dagba nipasẹ ipilẹṣẹ. Igbẹkẹle ṣi awọn ilẹkun fun ọ nigbati o ba ni igboya lati bẹrẹ, botilẹjẹpe iyara le bori.",
+   "O dagba nipasẹ sũru ati iṣẹ iriju to dara. Awọn orisun maa n pọ si nigbati o ba kọ ni imurasilẹ ati pin wọn.",
+   "O dagba nipasẹ kikọ ati awọn olubasọrọ. Rẹ anfani ni o wa jakejado; ijinle ba wa nigba ti o ba yan diẹ ninu awọn ki o si duro pẹlu wọn.",
+   "Jupiter ni a gbega nibi. Ilawọ, itọju ati ori ti idile mu idagbasoke ati iru orire aabo kan.",
+   "O dagba nipasẹ igbẹkẹle ẹda. Inurere rẹ ṣe iwuri fun awọn ẹlomiran, paapaa nigbati kii ṣe nipa ìyìn.",
+   "O dagba nipasẹ ọgbọn ati iṣẹ. Kekere, awọn ilọsiwaju iṣọra mu ọ ni diẹ sii ju awọn afaraju nla lọ.",
+   "O dagba nipasẹ ajọṣepọ ati ododo. Awọn ọrẹ to dara, diplomacy ati ori ti idajọ ṣii ọna rẹ.",
+   "O dagba nipasẹ ijinle ati igboya. O wa aye ni iwadii, awọn orisun pinpin ati awọn akoko iyipada.",
+   "Jupiter ṣe akoso ami yii: igbagbọ, iwadi ati irin-ajo wa nipa ti ara, ati ireti nigbagbogbo n gbe ọ siwaju.",
+   "O dagba nipasẹ ibawi. Aṣeyọri wa lati awọn ero ojulowo ati ojuse diẹ sii ju lati ayeraye.",
+   "O dagba nipasẹ agbegbe ati awọn imọran titun. O jẹ ọlọdun ati ireti nipa ohun ti eniyan le ṣaṣeyọri papọ.",
+   "Jupiter ṣe akoso ami yii: aanu ati igbẹkẹle jẹ ki igbesi aye rẹ gbooro. Awọn ilepa ti ẹmi tabi iṣẹ ọna ṣe itọju rẹ."
+  ],
+  "Saturn": [
+   "Ẹkọ rẹ ni lati ṣiṣẹ pẹlu sũru. Isọdi ara ẹni le ni eewu ni akọkọ ati di igboya duro pẹlu adaṣe.",
+   "Ẹkọ rẹ kan aabo ati iye. O ṣiṣẹ takuntakun fun iduroṣinṣin ati kọ ẹkọ pe o jẹ diẹ sii ju ohun ti o ni lọ.",
+   "Ẹkọ rẹ kan ironu ati sisọ. Iyemeji nipa ohun rẹ le dagba sinu kongẹ, oye pataki.",
+   "Ẹkọ rẹ ṣe ifiyesi rilara ailewu. Ipamọ ni kutukutu ni ayika awọn ẹdun le dagba si itọju igbẹkẹle fun awọn miiran ati funrararẹ.",
+   "Ẹkọ rẹ kan ikosile ti ara ẹni. O le ṣiyemeji lati mu ipele naa, lẹhinna jo'gun aṣẹ gidi nipa ṣiṣẹda lonakona.",
+   "Ẹkọ rẹ kan pipe ati ojuse. Itọju rẹ jẹ agbara nla nigbati o da itọju gbogbo abawọn bi ikuna.",
+   "Saturn ti wa ni igbega nibi: o gba awọn adehun ni pataki ati pe o le jẹ otitọ, alaisan ati igbẹkẹle ni ajọṣepọ.",
+   "Ẹkọ rẹ kan igbẹkẹle ati iṣakoso. Ti nkọju si awọn ibẹru taara fun ọ ni ifarada dani ati ijinle.",
+   "Ẹkọ rẹ kan igbagbọ. O ṣe idanwo awọn imọran ṣaaju ki o to gbẹkẹle wọn ki o kọ imọ-jinlẹ ti o le jẹ iwuwo.",
+   "Saturn ṣe akoso ami yii: okanjuwa, eto ati sũru jẹ adayeba. Ṣọra fun gbigbe ohun gbogbo nikan.",
+   "Saturn ṣe akoso ami yii: o fun fọọmu pipẹ si awọn apẹrẹ. Ipenija rẹ jẹ igbona lakoko ti o duro lọtọ.",
+   "Ẹkọ rẹ kan awọn aala. Fifun apẹrẹ si awọn ala ati sisọ ko si ibiti o nilo yi ifamọ sinu agbara."
+  ],
+  "Uranus": [
+   "Iran rẹ fi opin si ilẹ tuntun ni igboya, ni ẹbun igboya olukuluku ati awọn ibẹrẹ alabapade lojiji.",
+   "Iran rẹ mì owo, ilẹ ati awọn iye ohun elo, n wa awọn ọna tuntun lati duro ni aabo.",
+   "Rẹ iran reinvents bi eniyan ibasọrọ, ro ati ki o gbe nipa.",
+   "Rẹ iran ayipada ero ti ile, ebi ati ibi ti a wa.",
+   "Iran rẹ ṣọtẹ nipasẹ ikosile ti ara ẹni, iṣẹda ati awọn iru adari tuntun.",
+   "Iran rẹ ṣe iyipada iṣẹ, ilera ati ilana nipasẹ isọdọtun ti o wulo.",
+   "Iran rẹ tun ronu ajọṣepọ, idajọ ododo ati awọn ofin ti gbigbe papọ.",
+   "Iran rẹ koju awọn taboos ati pe o n wa iyipada ipilẹṣẹ labẹ dada.",
+   "Iran rẹ gbooro awọn iwoye, awọn igbagbọ ibeere, ẹkọ ati awọn aala.",
+   "Iran rẹ ṣe agbega awọn ile-iṣẹ ati kọ awọn ẹya tuntun.",
+   "Uranus wa ni ile nibi: awọn aṣaju iran rẹ ominira, imọ-jinlẹ, awọn nẹtiwọọki ati iyipada apapọ.",
+   "Iran rẹ ji awọn ọna oju inu tuntun, ẹmi ati aanu."
+  ],
+  "Neptune": [
+   "Awọn ala iran rẹ ti awọn akikanju ati awọn aṣáájú-ọnà, ati pe o le ṣe agbekalẹ iṣe ati ifẹ ti olukuluku.",
+   "Iran rẹ bojumu iseda, aabo ati awọn ohun elo itunu, ati ibeere ohun ti o jẹ iwongba ti iye.",
+   "Iran rẹ jẹ iyanilẹnu nipasẹ awọn ọrọ, media ati awọn imọran, nibiti otitọ ati itan-akọọlẹ jẹ irọrun.",
+   "Rẹ iran idealises ile, Ile-Ile ati ohun ini.",
+   "Rẹ iran ala nipasẹ aworan, isuju ati fifehan.",
+   "Iran rẹ n wa awọn apẹrẹ ni ilera, iṣẹ ati iṣẹ, ati pe o le ṣiyemeji ti awọn ala tirẹ.",
+   "Iran re nfe alafia, ife ati isokan laarin awon eniyan.",
+   "Iran rẹ ti fa si ohun ijinlẹ ati kikankikan, ati lati tu awọn taboo atijọ kuro.",
+   "Iran rẹ n wa otitọ kọja awọn igbagbọ ati awọn aṣa pẹlu bojumu ti ko ni isinmi.",
+   "Rẹ iran dissolves ati reimagines aṣẹ, atọwọdọwọ ati awọn ẹya ti awujo.",
+   "Awọn ala iran rẹ ti eniyan ti o ni asopọ, imọ-ẹrọ pinpin ati dọgbadọgba.",
+   "Neptune wa ni ile nibi: iran rẹ ni itara si aanu, oju inu ati airi."
+  ],
+  "Pluto": [
+   "Iran rẹ ṣe iyipada itumọ idanimọ ati igboya, nigbagbogbo nipasẹ rudurudu.",
+   "Rẹ iran ti wa ni samisi nipasẹ jin ayipada ninu oro, oro ati aiye.",
+   "Iran rẹ jẹ aami nipasẹ awọn iyipada ti o lagbara ni alaye ati ibaraẹnisọrọ.",
+   "Iran rẹ ti samisi nipasẹ rudurudu ni ayika ile, orilẹ-ede ati aabo.",
+   "Iran rẹ jẹ aami nipasẹ awọn ijakadi lori agbara, adari ati ikosile ti ara ẹni.",
+   "Iran rẹ ṣe iyipada iṣẹ, oogun ati ọna ti a ṣeto igbesi aye ojoojumọ.",
+   "Iran rẹ ṣe atunṣe igbeyawo, ofin ati iwọntunwọnsi agbara laarin awọn eniyan.",
+   "Pluto wa ni ile nibi: iran rẹ dojukọ agbara, taboo ati aawọ ori-lori, o si n wa isọdọtun.",
+   "Iran rẹ ṣe iyipada igbagbọ, ẹsin ati arọwọto agbaye agbaye kan.",
+   "Awọn iran rẹ tuka ati tun ṣe awọn ijọba, awọn ọrọ-aje ati awọn ile-iṣẹ.",
+   "Iran rẹ ṣe iyipada awujọ nipasẹ imọ-ẹrọ, awọn nẹtiwọọki ati agbara apapọ.",
+   "Rẹ iran ti wa ni samisi nipasẹ awọn titu ti atijọ aala ati ki o kan àwárí fun itumo."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Idanimọ rẹ wa lori ifihan. O fẹ lati gbe lori awọn ofin tirẹ, ati wiwa ati agbara rẹ ṣe apẹrẹ bi awọn miiran ṣe rii ọ.",
+   "O rii ararẹ nipasẹ ohun ti o jo'gun ati kọ. Iye ara ẹni ati awọn orisun jẹ awọn akori aringbungbun.",
+   "O tan imọlẹ nipasẹ kikọ, sisọ ati kikọ. Awọn tegbotaburo, awọn aladugbo ati paṣipaarọ ojoojumọ ṣe pataki si ori ti ara ẹni.",
+   "Ile, idile ati awọn gbongbo jẹ aarin. O le ṣe ile ti o ṣe pataki julọ kuro ni wiwo gbogbo eniyan.",
+   "O nilo lati ṣẹda ati gbadun. Ere, fifehan, awọn ọmọde ati ikosile ti ara ẹni mu ọ wa si igbesi aye.",
+   "O wa idi ni iṣẹ, ọgbọn ati iṣẹ. Ilera ati ilana ojoojumọ yẹ akiyesi gidi.",
+   "O ṣe iwari ararẹ nipasẹ ajọṣepọ. Awọn miiran pataki, awọn ọrẹ ti o sunmọ ati awọn abanidije ṣiṣii ṣe apẹrẹ ọna rẹ ni agbara.",
+   "O fa si ohun ti o pin ati ti o farapamọ. Awọn rogbodiyan, ifaramọ ati awọn orisun miiran le yi ọ pada.",
+   "O wa oju-aye ti o gbooro. Ikẹkọ, irin-ajo, igbagbọ ati ikọni fun itọsọna igbesi aye rẹ.",
+   "Iṣẹ ati iduro gbangba jẹ pataki pupọ. O fẹ lati ṣaṣeyọri nkan ti o han ki o gba ojuse.",
+   "O wa sinu tirẹ laarin awọn ọrẹ ati awọn ẹgbẹ, ṣiṣẹ fun awọn ireti ti o tobi ju ara rẹ lọ.",
+   "O nilo adashe lati tunse ara rẹ. Pupọ ti agbara rẹ n ṣiṣẹ ni idakẹjẹ, lẹhin awọn iṣẹlẹ."
+  ],
+  "Moon": [
+   "Awọn ikunsinu rẹ fihan lori oju rẹ. O jẹ idahun ati iyipada, ati pe eniyan ni oye awọn iṣesi rẹ ni ẹẹkan.",
+   "Aabo jẹ ẹdun ati ohun elo. Owo ti n wọle le dide ki o ṣubu, ati nini awọn nkan le tù ọ ninu.",
+   "Ọkàn rẹ jẹ awọ nipasẹ rilara. O fẹran awọn irin-ajo kukuru, ibatan sunmọ pẹlu awọn ibatan, ati sisọ awọn nkan lori.",
+   "Oṣupa wa ni ile nibi. Idile, ile ati iranti jẹ oran rẹ, ati pe o nilo aaye ikọkọ ti tirẹ.",
+   "Rẹ emotions wá Creative iṣan. Fifehan, awọn ọmọde ati ere fọwọkan ọ jinna.",
+   "Iṣesi rẹ ati ilera ni asopọ pẹkipẹki si iṣẹ ṣiṣe ojoojumọ. O fẹ lati tọju awọn miiran ni awọn ọna ṣiṣe.",
+   "O nilo isunmọ ẹdun ni ajọṣepọ, ati pe o le wo awọn miiran lati pari bi o ṣe lero.",
+   "O lero ohun intensely. Ibaṣepọ, pipadanu ati awọn inawo pinpin ṣe ru awọn aati ti o lagbara ati awọn instincts jin.",
+   "Ọkàn rẹ nfẹ fun ijinna ati itumọ. Awọn aṣa miiran, igbagbọ tabi ikẹkọ le lero bi ile.",
+   "Awọn ikunsinu rẹ ni asopọ si iṣẹ ati orukọ rẹ. O le sin gbogbo eniyan tabi yi itọsọna pada diẹ sii ju ẹẹkan lọ.",
+   "Awọn ọrẹ lero bi idile. Awọn ireti rẹ yipada pẹlu awọn iṣesi rẹ, ati jijẹ ẹgbẹ kan ṣe atilẹyin fun ọ.",
+   "Igbesi aye inu rẹ jẹ ọlọrọ ati ikọkọ. O nilo ipadasẹhin, ati pe o le ni oye awọn nkan ṣaaju ki o to ṣe alaye wọn."
+  ],
+  "Mercury": [
+   "O jẹ agbọrọsọ, gbigbọn ati yara lati kọ ẹkọ. Awọn eniyan kọkọ ṣakiyesi ọkan rẹ ati ọna sisọ rẹ.",
+   "Ọkàn rẹ yipada si owo ati iye to wulo. O le jo'gun nipasẹ awọn ọrọ, iṣowo tabi imọ-bi o.",
+   "Makiuri wa ni ile nibi. Kikọ, kikọ ati ibaraẹnisọrọ wa ni irọrun, ati pe o wa iyanilenu nipa agbegbe rẹ.",
+   "Ile jẹ aaye ti ọrọ ati ikẹkọ. Itan idile nifẹ rẹ, ati pe o le ṣiṣẹ lati ile.",
+   "O ro playfully ati ki o Creative. Awọn ere, awọn itan ati kikọ awọn ọdọ le baamu fun ọ.",
+   "O ni ọkan fun ọna ati apejuwe awọn. Onínọmbà ṣe iranlọwọ iṣẹ rẹ, botilẹjẹpe o le binu lori awọn nkan kekere.",
+   "O wa alabaṣepọ ti o le sọrọ pẹlu. Idunadura, awọn adehun ati imọran jẹ ilẹ adayeba.",
+   "O fẹ lati mọ kini o farasin. Iwadi, imọ-ọkan ati iṣakoso owo pinpin ba ọkan rẹ mu.",
+   "O nifẹ awọn ibeere nla, awọn ede ati irin-ajo. Ikẹkọ ati titẹjade le ṣe apẹrẹ igbesi aye rẹ.",
+   "Ibaraẹnisọrọ jẹ apakan ti iṣẹ rẹ. O le jẹ mimọ fun ohun ti o sọ tabi kọ.",
+   "O paarọ awọn imọran ni awọn ẹgbẹ ati awọn nẹtiwọọki, pẹlu awọn ọrẹ ti ọpọlọpọ awọn iru ati awọn ero fun ọjọ iwaju.",
+   "O ronu ni idakẹjẹ ati inu. Kikọ ni ikọkọ ṣe iranlọwọ, ati pe o ko nigbagbogbo sọ ohun ti o mọ."
+  ],
+  "Venus": [
+   "O ni ọna itẹwọgba ati bikita bi o ṣe ṣafihan ararẹ. Ẹwa ṣi awọn ilẹkun fun ọ.",
+   "O gbadun itunu ati awọn ohun ẹlẹwa, ati pe o le jo'gun nipasẹ itọwo, aworan tabi awọn ibatan to dara.",
+   "O sọrọ daradara ki o tọju alaafia laarin awọn arakunrin ati awọn aladugbo. Awọn ọrọ ati awọn irin ajo kukuru mu idunnu.",
+   "O ṣe ile lẹwa ati ibaramu. Ìfẹ́ni nínú ìdílé ń gbé ẹ ró.",
+   "Ifẹ, aworan ati igbadun n dagba nibi. O gbadun fifehan, àtinúdá ati akoko pẹlu awọn ọmọde.",
+   "O fẹran ibi iṣẹ igbadun ati awọn ibatan to dara pẹlu awọn ẹlẹgbẹ. Ṣe abojuto iwọntunwọnsi ni ilera ati awọn ihuwasi.",
+   "Ibaṣepọ jẹ orisun pataki ti idunnu. O ṣe ifamọra awọn ẹlẹgbẹ ati iye ododo ni ifaramọ.",
+   "Ibaṣepọ ti jin ati abuda. Awọn alabaṣepọ tabi awọn orisun pinpin le mu anfani wa.",
+   "O ti wa ni kale si awọn ajeji ati awọn lẹwa odi. Ifẹ le wa nipasẹ ikẹkọ tabi irin-ajo.",
+   "O ti wa ni daradara kasi ni gbangba. Iṣẹ ọna, ẹwa tabi diplomacy le ṣe iranlọwọ iṣẹ rẹ.",
+   "Awọn ọrẹ jẹ gbona ati lọpọlọpọ. Awọn ẹgbẹ mu ifẹ ati atilẹyin fun awọn ireti rẹ.",
+   "Awọn ifẹ rẹ jẹ ikọkọ. O nifẹ ni idakẹjẹ, gbadun idawa, ati pe o le funni laisi ri."
+  ],
+  "Mars": [
+   "O jẹ alagbara, taara ati ifigagbaga. O ṣe yarayara, ati pe awọn miiran le rii pe o lagbara.",
+   "O ṣiṣẹ takuntakun fun owo ati pe o le na rẹ ni iyara. O dabobo ohun ti o jẹ tirẹ.",
+   "O sọrọ pẹlu agbara ati ronu ni iṣe. Awọn ariyanjiyan iwunlere, tabi ija, pẹlu awọn ibatan ṣee ṣe.",
+   "Pupọ ti agbara rẹ lọ sinu ile ati ẹbi, nibiti awọn ariyanjiyan tabi awọn atunṣe nla le dide.",
+   "O jabọ ara rẹ sinu ere idaraya, ẹda ati fifehan. O nifẹ lati mu awọn ewu fun ohun ti o dun ọ.",
+   "O jẹ oṣiṣẹ alainilara ti o nifẹ lati ṣe awọn nkan. Ṣọra fun igara ati awọn ijamba iyara.",
+   "Awọn ibatan jẹ itara ati nigbakan ija. O ti fa si awọn alabaṣepọ ti o lagbara ati ki o ko awọn ariyanjiyan.",
+   "O ni ifẹ ti o lagbara ati aifọkanbalẹ ninu awọn rogbodiyan. Pipin owo ati intimacy le jẹ awọn ogun.",
+   "O ja fun awọn igbagbọ rẹ ki o wa ìrìn ti o jinna si ile.",
+   "O ti ni itara ati setan lati dije fun ipo. O fẹ lati darí iṣẹ tirẹ.",
+   "O fun awọn ẹgbẹ ni agbara ati lepa awọn ireti rẹ ni itara, botilẹjẹpe idije laarin awọn ọrẹ le tan.",
+   "Rẹ ibinu ati lé ṣiṣẹ jade ti oju. Wiwa awọn ita gbangba ṣe aabo agbara ati alaafia rẹ."
+  ],
+  "Jupiter": [
+   "O pade igbesi aye pẹlu ireti ati ọna oninurere. O le farahan ti o tobi ju igbesi aye lọ ati ki o ṣọ lati faagun.",
+   "Awọn aye fun owo oya ati idagbasoke dara nibi, ti o ba jẹ pe inawo ko faagun bi iyara.",
+   "Ọkàn rẹ gbooro ati idunnu. O ni anfani nipasẹ kikọ, kikọ, awọn aladugbo ati awọn arakunrin.",
+   "Ile jẹ oninurere ati aabọ. Idile tabi ohun-ini le jẹ orisun atilẹyin.",
+   "O gba ayọ nla ni ṣiṣẹda, ṣiṣere ati ifẹ. Awọn ọmọde ati awọn ile-iṣẹ le ni anfani to dara.",
+   "Iṣẹ duro lati funni ni idagbasoke, ati iranlọwọ awọn miiran ṣe iranṣẹ fun ọ daradara. Yago fun aṣeju.",
+   "Awọn ajọṣepọ mu idagbasoke ati atilẹyin. O fa si awọn ẹlẹgbẹ oninurere tabi ọlọgbọn.",
+   "O le ni anfani nipasẹ awọn alabaṣepọ, ogún tabi iwadi, ati ki o wa itumọ ni awọn akoko iyipada.",
+   "Jupiter wa ni ile nibi. Ikẹkọ giga, irin-ajo, ofin ati igbagbọ ṣe alekun igbesi aye rẹ.",
+   "Aṣeyọri ati idanimọ jẹ ojurere. Iduroṣinṣin rẹ ṣe iranlọwọ fun ọ dide.",
+   "Awọn ọrẹ ati awọn nẹtiwọki mu orire. Awọn ireti nla wa awọn olufowosi.",
+   "O ni aabo idakẹjẹ ati igbagbọ. Iranlọwọ igba de nigba ti o ba fun lai reti pada."
+  ],
+  "Saturn": [
+   "O wa kọja bi ipamọ ati lodidi. Igbẹkẹle n dagba bi o ṣe fi ara rẹ han si ararẹ.",
+   "O gba owo ni pataki ati pe o le bẹru aini. Nfipamọ awọn alaisan ṣe aabo aabo ayeraye.",
+   "O ronu daradara ki o sọrọ pẹlu iṣọra. Ìkẹ́kọ̀ọ́ àkọ́kọ́ tàbí àjọṣepọ̀ ẹ̀gbọ́n tàbí àbúrò lè ti béèrè púpọ̀ lọ́wọ́ rẹ.",
+   "Igbesi aye ẹbi le ti gbe awọn iṣẹ tabi ijinna. O ṣiṣẹ lati kọ ile ti o lagbara ti tirẹ.",
+   "Ayọ ati ikosile ti ara ẹni le ma wa laipẹ. Ibawi ẹda ati ifẹ suuru mu ere ti o jinna wa.",
+   "O ni itara ni iṣẹ. Awọn ihuwasi iduro ṣe iranṣẹ fun ọ dara julọ ju awọn wakati pipẹ lọ.",
+   "O sunmọ ifaramo ni iṣọra. Pipe, awọn ajọṣepọ ti ogbo ba ọ mu ati ilọsiwaju pẹlu akoko.",
+   "O dojukọ awọn ọran ti o jinlẹ pẹlu iṣọra. Gbẹkẹle awọn elomiran pẹlu ibaramu ati owo pinpin jẹ ẹkọ ti o lọra.",
+   "O ṣe ayẹwo awọn igbagbọ ni pataki. Ikẹkọ pataki le fun ọ ni aṣẹ gidi.",
+   "Saturn lagbara nibi. Iṣẹ n beere fun igbiyanju pipẹ ati pe o le mu aṣeyọri ati ojuse pipẹ wa.",
+   "O yan awọn ọrẹ ni pẹkipẹki. Awọn aduroṣinṣin diẹ ṣe pataki ju ogunlọgọ lọ.",
+   "O le gbe awọn aniyan farasin. Idaduro otitọ ati atilẹyin yi wọn pada si agbara idakẹjẹ."
+  ],
+  "Uranus": [
+   "O han atilẹba ati airotẹlẹ, ati pe o nilo ominira lati jẹ funrararẹ.",
+   "Owo ti n wọle le yipada lojiji. O wa awọn ọna dani lati jo'gun ati iye ominira lori aabo.",
+   "Ọkàn rẹ ṣiṣẹ ni awọn filasi. O ni awọn imọran aiṣedeede ati awọn iroyin airotẹlẹ lati ọdọ awọn ti o wa nitosi.",
+   "Ile le yipada nigbagbogbo tabi dabi awọn miiran'. O nilo ominira laarin igbesi aye ẹbi.",
+   "Ifẹ ati ẹda jẹ moriwu ati aiṣedeede. O gbadun iyalẹnu ati atilẹba.",
+   "O nilo orisirisi ati ominira ni iṣẹ, ati pe o le ṣe ojurere awọn ọna tuntun ni ilera.",
+   "Awọn ajọṣepọ nilo aaye ati pe o le bẹrẹ tabi yipada lojiji.",
+   "Awọn iyipada lojiji yoo mì ọ ati ki o gba ọ laaye. O ṣe iyanilenu nipa awọn koko-ọrọ taboo.",
+   "O di awọn igbagbọ olominira mu ati pe o fa si awọn irin-ajo ti a ko gbero ati awọn aaye ikẹkọ tuntun.",
+   "Iṣẹ rẹ le gba awọn iyipada iyalẹnu. Innovation tabi iṣẹ-ara-ẹni le baamu fun ọ.",
+   "O wa ni irọrun ni awọn ẹgbẹ ilọsiwaju pẹlu awọn ọrẹ dani ati awọn ireti igboya.",
+   "O ni awọn intuitions lojiji ati ṣiṣan ọlọtẹ ti o ṣiṣẹ labẹ ilẹ."
+  ],
+  "Neptune": [
+   "O dabi ẹni pe o jẹ onírẹlẹ, aibikita tabi iyalẹnu, ati pe awọn miiran le ṣe agbekalẹ awọn aworan tiwọn si ọ.",
+   "Owo le lero aiduro. Ko awọn akọọlẹ ṣe iranlọwọ, lakoko ti oju inu le jẹ orisun ti owo-wiwọle.",
+   "O ro poetically ati intuitively. Ṣọra lodi si awọn aiyede ni paṣipaarọ ojoojumọ.",
+   "Ile ati ebi gbe npongbe tabi ohun ijinlẹ. O wa ibi aabo, aabo alaafia.",
+   "O nifẹ romantically ati ṣẹda pẹlu oju inu. Ṣayẹwo awọn apẹrẹ lodi si otito.",
+   "O sin pẹlu aanu. Ifamọ awọn ipe fun isinmi ati akiyesi ṣọra si ohun ti o gba wọle.",
+   "O wá a ọkàn ẹlẹgbẹ. Wo awọn alabaṣepọ ni kedere bi daradara bi ifẹ.",
+   "O mọ awọn ṣiṣan ti o farapamọ ni ibaramu. Jeki pín inawo sihin.",
+   "Wiwa ti ẹmi, awọn aaye ti o jinna ati awokose ṣe itọsọna iwoye rẹ.",
+   "O le tẹle ipe kan ni iṣẹ ọna, itọju tabi igbagbọ, botilẹjẹpe ọna naa le dabi ẹnipe koyewa ni awọn igba miiran.",
+   "O pin awọn apẹrẹ pẹlu awọn ọrẹ ati awọn ẹgbẹ, ati pe o yẹ ki o yan awọn idi pẹlu awọn oju ṣiṣi.",
+   "Neptune wa ni ile nibi: awọn ala, iṣaro ati adashe so ọ pẹlu orisun inu ti o jinlẹ."
+  ],
+  "Pluto": [
+   "O ni wiwa ti o lagbara, ti nwọle ki o ṣe atunṣe ararẹ diẹ sii ju ẹẹkan lọ.",
+   "Owo ati iye jẹ awọn ọrọ ti kikankikan. O le padanu ki o tun ṣe, nini agbara.",
+   "Ọrọ rẹ ati ero ge jin. O ṣe iwadii ati yi pada.",
+   "Itan idile ni awọn ipa agbara. Iwosan awọn gbongbo rẹ yipada igbesi aye rẹ.",
+   "Ifẹ ati ẹda jẹ gbogbo-n gba. Ẹda le tunse o.",
+   "O ṣiṣẹ pẹlu kikankikan nla ati pe o le yi awọn iṣesi ojoojumọ rẹ pada.",
+   "Ibasepo ayipada ti o jinle. Agbara gbọdọ pin ni deede.",
+   "Pluto wa ni ile nibi. O ti kọ lati koju idaamu, ipadanu ati isọdọtun pẹlu agbara dani.",
+   "Awọn igbagbọ rẹ ni itara ati pe o le yipada nipasẹ ikẹkọ tabi irin-ajo.",
+   "O ti wa ni iwakọ lati ni ipa gidi ninu iṣẹ rẹ, ati pe iṣẹ rẹ le jẹ atunbi.",
+   "O wa iyipada nipasẹ awọn ẹgbẹ, ati awọn ọrẹ le jẹ kikan.",
+   "O di jinlẹ, agbara pamọ. Wiwa otitọ inu ti o tu silẹ."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Yoo ati rilara ṣe bi ọkan. O mọ ohun ti o fẹ ki o lepa rẹ tọkàntọkàn, botilẹjẹpe o le lọra lati rii awọn iwo miiran.",
+   "sxt": "Awọn ifọkansi ati awọn iwulo rẹ ṣe atilẹyin fun ara wọn, fifun ni ibaraẹnisọrọ rọrun pẹlu awọn miiran ati ori ti ara ẹni ti o yanju.",
+   "sqr": "Ohun ti o fẹ ati ohun ti o nilo fa yato si. Ẹdọfu naa nmu ọ lọ lati dagba ati lati ṣe aye fun awọn mejeeji.",
+   "tri": "Ori ati okan san papo. O ni irọra pẹlu ara rẹ ati gba pada daradara lati awọn ifaseyin.",
+   "opp": "O lero ti ya laarin itọsọna tirẹ ati awọn aini rẹ tabi awọn ibatan to sunmọ. Iwontunwonsi wa nipasẹ wiwo awọn ẹgbẹ mejeeji."
+  },
+  "Sun-Mercury": {
+   "cnj": "Rẹ ero ati idanimo ti wa ni pẹkipẹki dapọ. O sọ fun ara rẹ pẹlu idalẹjọ, botilẹjẹpe titẹ sẹhin fun iranlọwọ ijinna."
+  },
+  "Sun-Venus": {
+   "cnj": "Ooru, ifaya ati ifẹ ẹwa jẹ apakan ti ẹni ti o jẹ. O wa ifẹ ati isokan."
+  },
+  "Sun-Mars": {
+   "cnj": "O ni agbara pupọ ati igboya. O ṣe ni ipinnu, o nilo awọn iÿë ki ipá ma ba di aisisuuru.",
+   "sxt": "Ifẹ ati awakọ rẹ ṣe ifowosowopo. O gba awọn aye ni imurasilẹ ati ṣiṣẹ daradara pẹlu awọn eniyan ti nṣiṣe lọwọ.",
+   "sqr": "Agbara pade resistance, iṣelọpọ ija ati awakọ nla. Sùúrù sọ ìja di àṣeyọrí.",
+   "tri": "Igbẹkẹle ati iṣe nṣàn nipa ti ara. O ni agbara ati asiwaju laisi ipa.",
+   "opp": "Awọn miiran koju ifẹ rẹ. Ifarabalẹ taara ṣugbọn ododo ṣe iranṣẹ fun ọ ju didimuduro tabi ikọlu."
+  },
+  "Sun-Jupiter": {
+   "cnj": "O ni ireti, oninurere ati itara lati dagba. Jeki ohun oju lori excess ati apọju.",
+   "sxt": "Awọn aye wa nipasẹ ifẹ-inu rere ati iwariiri nigbati o ba de ọdọ wọn.",
+   "sqr": "Okanjuwa le ju awọn ifilelẹ lọ. Itara nla ṣiṣẹ dara julọ pẹlu ero ojulowo.",
+   "tri": "Igbagbọ ninu igbesi aye wa ni irọrun, ati pe o nigbagbogbo ṣe ifamọra atilẹyin ati orire to dara.",
+   "opp": "O le ṣe ileri pupọ tabi koju lori awọn igbagbọ. Iwọntunwọnsi ati gbigbọ nfa idagbasoke."
+  },
+  "Sun-Saturn": {
+   "cnj": "Ti o ba wa pataki ati awọn ara-disciplined. Iṣiyemeji ara ẹni le wuwo ni kutukutu ati pe o dagba si aṣẹ to lagbara.",
+   "sxt": "Ibawi ṣe atilẹyin awọn ipinnu rẹ. O kọ ni imurasilẹ ati pe o ni igbẹkẹle pẹlu ojuse.",
+   "sqr": "O pade awọn idiwọ ati ibawi ti inu. Ifarada nipasẹ wọn ṣe agbara gidi.",
+   "tri": "Suuru ati idi ṣiṣẹ papọ. Awọn iṣẹ ṣiṣe gigun ṣaṣeyọri ati pe a bọwọ fun igbẹkẹle rẹ.",
+   "opp": "Awọn isiro alaṣẹ tabi awọn iṣẹ le dabi lati di ọ lọwọ. Nini awọn ojuse rẹ sọ ọ di ominira."
+  },
+  "Sun-Uranus": {
+   "cnj": "O jẹ ominira ati atilẹba. O nilo ominira ati pe o le yipada ipa-ọna lojiji.",
+   "sxt": "O ṣe itẹwọgba iyipada ati awọn imọran tuntun ti o ṣafihan ẹni ti o jẹ.",
+   "sqr": "Ibanujẹ titari lodi si gbogbo opin. Yan awọn iṣọtẹ rẹ, ati iyipada di isọdọtun.",
+   "tri": "Atilẹba n lọ ni irọrun. O ṣe adaṣe daradara ati gba awọn miiran niyanju lati jẹ ara wọn.",
+   "opp": "Awọn miiran le yọ ọ lẹnu, tabi iwọ wọn. Awọn ibatan nilo mejeeji isunmọ ati yara."
+  },
+  "Sun-Neptune": {
+   "cnj": "O jẹ oju inu ati ifarabalẹ, pẹlu ara ẹni ti o le ni rilara la kọja. Awọn ibi-afẹde mimọ ṣe aabo awọn ẹbun rẹ.",
+   "sxt": "Awokose ati aanu wa ni imurasilẹ wa si iṣẹ rẹ ati awọn ibatan.",
+   "sqr": "Idarudapọ tabi bojumu le awọsanma itọsọna rẹ. Gbigbe awọn ala rẹ jẹ ki o ni ibanujẹ.",
+   "tri": "Oju inu ati itara nṣàn nipa ti ara sinu iṣẹ ọna, itọju tabi igbesi aye ẹmi.",
+   "opp": "O le ṣe akiyesi awọn miiran tabi padanu ararẹ ninu wọn. Awọn aala otitọ ṣe iranlọwọ fun ọ lati rii kedere."
+  },
+  "Sun-Pluto": {
+   "cnj": "O ni agbara ifẹ ki o lọ nipasẹ awọn iyipada nla. Agbara ti a lo ni mimọ jẹ ki o ni agbara fun isọdọtun.",
+   "sxt": "O le tẹ awọn ifiṣura jinlẹ ki o mu iyipada wa ni idakẹjẹ, ọna ti o munadoko.",
+   "sqr": "Awọn igbiyanju agbara ṣe idanwo fun ọ. Gbigbe iṣakoso lọ nibiti o ti ṣeeṣe mu iyipada wa.",
+   "tri": "Ijinle ati agbara wa nipa ti ara. O mu aawọ pẹlu ipinnu.",
+   "opp": "Awọn alabapade pẹlu awọn eniyan alagbara ṣe afihan agbara tirẹ. Ifowosowopo Sin dara ju gaba."
+  },
+  "Moon-Mercury": {
+   "cnj": "Rilara ati ero ni asopọ pẹkipẹki. O ṣe afihan awọn ẹdun ni imurasilẹ ati ronu pẹlu ifamọ.",
+   "sxt": "O ṣe ibasọrọ awọn ikunsinu pẹlu irọrun ati ka awọn eniyan miiran daradara.",
+   "sqr": "Ori ati okan le koo. Awọn ara ati aibalẹ irọrun nigbati o ba lorukọ ohun ti o lero.",
+   "tri": "Okan rẹ ati instincts ṣiṣẹ laisiyonu papo, pẹlu kan ti o dara iranti ati adayeba ọna pẹlu awọn ọrọ.",
+   "opp": "O n yipada laarin ero ati rilara. Ibaraẹnisọrọ pẹlu awọn miiran ṣe iranlọwọ fun ọ lati ba wọn laja."
+  },
+  "Moon-Venus": {
+   "cnj": "O jẹ onifẹẹ ati oore-ọfẹ, ati nilo isokan, itunu ati ẹwa ni ayika rẹ.",
+   "sxt": "Inurere ati ifaya wa ni irọrun ati jẹ ki o jẹ ile-iṣẹ aladun.",
+   "sqr": "Ohun ti o tu ọ ati ẹniti o nifẹ le rogbodiyan. Ṣọra fun indulgence nigbati awọn ikunsinu ko ba pade.",
+   "tri": "Ooru ti nṣàn nipa ti ara. O funni ati gba ifẹ pẹlu irọrun.",
+   "opp": "O wa isunmọ sibẹ sibẹsibẹ ṣe iwọn rẹ si itunu tirẹ. Ibeere otitọ mu awọn ibatan dara si."
+  },
+  "Moon-Mars": {
+   "cnj": "Awọn ikunsinu yara ati lagbara. O fesi pẹlu igboya ati ooru, ati gbigbe ṣe iranlọwọ lati tu wọn silẹ.",
+   "sxt": "O ṣiṣẹ lori instinct ni imunadoko ati duro fun awọn ti o sunmọ ọ.",
+   "sqr": "Ibinu ati itara le fa igbesi aye ile. Ṣe ikanni agbara ṣaaju ki o to tan.",
+   "tri": "Imolara epo igbese laisiyonu. O jẹ akọni, taara ati aabo.",
+   "opp": "Àwọn mìíràn máa ń tètè bínú. Nini ibinu rẹ ṣe idilọwọ awọn ija ti ko wulo."
+  },
+  "Moon-Jupiter": {
+   "cnj": "O jẹ oninurere, gbona ati ireti, pẹlu awọn ẹdun nla ati ọkan nla.",
+   "sxt": "Idunnu, iseda iranlọwọ ṣe ifamọra ifẹ ati atilẹyin.",
+   "sqr": "Awọn ikunsinu le ṣiṣe si apọju. Ìwọ̀ntúnwọ̀nsì máa ń jẹ́ kí ìwà ọ̀làwọ́ má bàa di àṣejù.",
+   "tri": "Igbẹkẹle ẹdun ati inurere wa nipa ti ara, nigbagbogbo pẹlu imọlara ti itọju.",
+   "opp": "O le fun ni pupọ tabi nireti pupọ. Awọn ireti wiwọn jẹ ki awọn ifunmọ ni ilera."
+  },
+  "Moon-Saturn": {
+   "cnj": "O ti wa ni ipamọ ati dutiful pẹlu ikunsinu. Kíkọ́ láti gba ìtọ́jú ń jẹ́ kí ìdánìkanwà àtijọ́ rọ.",
+   "sxt": "Iduroṣinṣin ṣe atilẹyin awọn ẹdun rẹ. O jẹ igbẹkẹle ati ilowo labẹ titẹ.",
+   "sqr": "Awọn ikunsinu pade ibawi ara ẹni tabi iwuwo. Iwa pẹlẹ pẹlu ararẹ n ṣe agberaga pipẹ.",
+   "tri": "O wa ni idakẹjẹ, suuru ati oloootitọ, o ni anfani lati gbe ojuṣe lai padanu ọkan.",
+   "opp": "Isunmọ le lero bi ọranyan. Awọn adehun ti o ṣe kedere, ti o dagba gba laaye itara lati dagba."
+  },
+  "Moon-Uranus": {
+   "cnj": "O nilo ominira ẹdun ati idunnu. Awọn iṣesi le yipada ni filasi kan.",
+   "sxt": "O gbadun aratuntun ati ki o ṣe dani, iwunlere awọn isopọ.",
+   "sqr": "Awọn ikunsinu ti ko ni isinmi ṣe idamu baraku. Ilé aaye fun ominira sinu awọn ibatan sunmọ iranlọwọ.",
+   "tri": "Awọn instincts rẹ jẹ inventive ati pe o ṣe iyipada ninu igbesẹ rẹ.",
+   "opp": "O fa awọn eniyan ti ko ni asọtẹlẹ tabi nilo ijinna lojiji. Aabo ati ominira beere lati wa ni iwọntunwọnsi."
+  },
+  "Moon-Neptune": {
+   "cnj": "O jẹ ifarabalẹ jinna ati oju inu, gbigbe ni irọrun ati iwulo ipadasẹhin idakẹjẹ.",
+   "sxt": "Empathy ati oju inu rọra jẹki awọn ibatan rẹ.",
+   "sqr": "Awọn iṣesi le jẹ kurukuru ati awọn aala tinrin. Sinmi ati awọn otitọ ko o jẹ ki o duro ṣinṣin.",
+   "tri": "Aanu ati ṣiṣan intuition, aworan ounjẹ, itọju ati rilara ti ẹmi.",
+   "opp": "O le ṣe apẹrẹ tabi gba awọn miiran là. Wiwo eniyan bi wọn ṣe ṣe aabo ọkan rẹ."
+  },
+  "Moon-Pluto": {
+   "cnj": "Imolara ni o wa intense ati gbogbo tabi ohunkohun. O lero jinna ati pe o yipada nipasẹ ohun ti o lero.",
+   "sxt": "Imọye ẹdun ṣe iranlọwọ fun ọ lati ṣe atilẹyin fun awọn miiran nipasẹ awọn ayipada lile.",
+   "sqr": "Iberu pipadanu le mu iṣakoso tabi owú wa. Igbẹkẹle n dagba nigbati awọn ikunsinu ba dojukọ ni gbangba.",
+   "tri": "O ni agbara ẹdun nla ati rii labẹ dada pẹlu irọrun.",
+   "opp": "Awọn ifunmọ sunmọ ru awọn ikunsinu jinlẹ ati awọn ija agbara. Otitọ laisi iṣakoso mu wọn larada."
+  },
+  "Mercury-Venus": {
+   "cnj": "O sọrọ ati kọ pẹlu oore-ọfẹ. Ọgbọ́n àti etí iṣẹ́ ọnà ṣe àkópọ̀ ìrònú rẹ.",
+   "sxt": "Awọn ọrọ idunnu ati itọwo to dara ṣe iranlọwọ fun ọ lati ṣe awọn ọrẹ ati awọn adehun."
+  },
+  "Mercury-Mars": {
+   "cnj": "Ọkàn rẹ jẹ didasilẹ ati ija. O pinnu ni kiakia ati ki o sọ laisiyonu.",
+   "sxt": "O yi awọn imọran pada si iṣe ni imurasilẹ ati jiyan ọran kan daradara.",
+   "sqr": "Awọn ọrọ le di ohun ija. Dídánudúró kí ó tó fèsì ń gba ìja là.",
+   "tri": "Lilọ ni iyara ati agbara ṣiṣẹ pọ, fifun ọgbọn ati igboya ninu ọrọ sisọ.",
+   "opp": "Ifọrọwanilẹnuwo n fa ọ wọle. Igbọran jẹ ki awọn ariyanjiyan rẹ lagbara pupọ."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "O ronu nla ati gbadun kikọ ẹkọ, kikọ ati jiroro awọn imọran.",
+   "sxt": "Iwariiri ati ireti ṣi awọn aye nipasẹ ikẹkọ ati awọn olubasọrọ.",
+   "sqr": "Ìtara lè ju òtítọ́ lọ. Ṣayẹwo awọn alaye ṣaaju ṣiṣe ileri.",
+   "tri": "O darapọ ibú pẹlu ọgbọn ti o dara ati ṣafihan ararẹ lọpọlọpọ.",
+   "opp": "Awọn ero le koju. Diduro wiwo rẹ ni didan yoo jẹ ki o gbooro sii."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Ironu rẹ ṣe pataki, kongẹ ati ilana, nigbakan aibikita.",
+   "sxt": "Ifojusi ati igbero to dara ṣe iranlọwọ fun ọ lati ṣakoso awọn koko-ọrọ ibeere.",
+   "sqr": "Iṣiyemeji le fa fifalẹ ọrọ rẹ tabi ẹkọ. Iṣeṣe kọ imọran gidi.",
+   "tri": "Ìwọ ń ronú jinlẹ̀ àti sùúrù, ọ̀rọ̀ rẹ sì jẹ́ ìgbẹ́kẹ̀lé.",
+   "opp": "O pade ibawi tabi awọn iwo atako. Dídáhùn pẹ̀lú ẹ̀rí ń fún ọkàn rẹ lókun."
+  },
+  "Mercury-Uranus": {
+   "cnj": "O ni iyara, ọkan inventive ti o n fo siwaju awọn miiran.",
+   "sxt": "Awọn imọran tuntun ati imọ-ẹrọ wa ni imurasilẹ si ọ.",
+   "sqr": "Awọn ero rẹ dije ati pe o le ru fun ipa. Ilẹ-ilẹ ṣe iranlọwọ ilẹ oye.",
+   "tri": "Atilẹba ero nṣàn pẹlu wípé. O ri titun solusan.",
+   "opp": "O gbadun awọn iwo ti o gba nija. Ṣetan lati gbọ apa keji."
+  },
+  "Mercury-Neptune": {
+   "cnj": "O ro ni awọn aworan ati awọn intuitions. Oju inu jẹ ọlọrọ; ṣayẹwo awọn mon.",
+   "sxt": "O ṣe afihan awọn ikunsinu arekereke ati awọn imọran pẹlu ifamọ.",
+   "sqr": "Aifokanbalẹ tabi ẹtan ara ẹni le wọ inu. Kikọ awọn nkan silẹ ni gbangba ṣe iranlọwọ.",
+   "tri": "Intuition ati ọgbọn ifọwọsowọpọ, favoring oríkì, orin ati ìjìnlẹ òye.",
+   "opp": "O le jẹ ṣina tabi gbọye. Beere awọn ibeere ti o ṣe kedere."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Ọkàn rẹ ma wà si root. O jẹ oludaniloju ati lile lati tan.",
+   "sxt": "O ni talenti fun iwadii ati fun sisọ kini o ṣe pataki.",
+   "sqr": "Awọn ero le di afẹju tabi awọn ariyanjiyan iṣakoso. Jẹ ki awọn ibeere kan sinmi.",
+   "tri": "O loye awọn idi ti o farapamọ ni irọrun ati sọrọ pẹlu ipa idakẹjẹ.",
+   "opp": "Isoro agbara ija le dide. Otitọ sọ laisi titẹ bori diẹ sii."
+  },
+  "Venus-Mars": {
+   "cnj": "Ifamọra ati ifẹ ti wa ni idapo. O jẹ itara, oofa ati ẹda.",
+   "sxt": "Ifẹ ati ipilẹṣẹ dapọ ni idunnu, iranlọwọ ifẹ ati aworan.",
+   "sqr": "Ohun ti o nifẹ ati ohun ti o lepa le koju, mu ooru ati ẹdọfu wa si fifehan.",
+   "tri": "Ifẹ ati tutu nṣàn papọ pẹlu ifaya adayeba.",
+   "opp": "Ifamọra ti o lagbara si awọn miiran wa pẹlu edekoyede. Fun ati mu jẹ ki ifẹkufẹ ni ilera."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Ti o ba wa oninurere, sociable ati ife ti idunnu ati ẹwa.",
+   "sxt": "Ore Ọdọọdún ni dídùn anfani ati ti o dara ile-.",
+   "sqr": "Indulgence tabi extravagance le dan o. Gbadun ni iwọn.",
+   "tri": "Oore-ọfẹ ati ọrọ rere ni awọn ibatan wa ni irọrun.",
+   "opp": "O le nireti ohun nla lati ifẹ. Ọpẹ ṣe iwọntunwọnsi rẹ."
+  },
+  "Venus-Saturn": {
+   "cnj": "O nifẹ pẹlu iṣọra ati otitọ, ati pe o le bẹru ijusile ṣaaju ki o to gbẹkẹle.",
+   "sxt": "Iṣootọ ati oye ti o dara jẹ ki awọn ibatan ati awọn inawo duro.",
+   "sqr": "Ìfẹ́ lè nímọ̀lára ìhámọ́ tàbí àìdábọ̀. Iṣeduro ti ara ẹni ni iṣẹ nibi.",
+   "tri": "Awọn ifẹ rẹ duro duro ati ki o jinle pẹlu akoko. O ṣe awọn nkan daradara.",
+   "opp": "Ojuse ati ìfẹni fa lodi si kọọkan miiran. Ogbo ifaramo reconciles wọn."
+  },
+  "Venus-Uranus": {
+   "cnj": "O ti wa ni kale si awọn dani ati ki o nilo ominira ni ife.",
+   "sxt": "Awọn ọrẹ alarinrin ati itọwo iṣẹ ọna tuntun n gbe igbesi aye rẹ laaye.",
+   "sqr": "Awọn ifamọra le jẹ lojiji ati riru. Ominira ti a jiroro ni gbangba yoo pẹ to.",
+   "tri": "O nifẹ ni ṣiṣi, ọna atilẹba ti o jẹ ki awọn miiran simi.",
+   "opp": "Isunmọ ati ominira miiran. Eto ooto kan ba ọ mu."
+  },
+  "Venus-Neptune": {
+   "cnj": "O nifẹ ti o dara ati pe o ni imudara, oju inu ala.",
+   "sxt": "Irora ati ifamọ iṣẹ ọna wa ni imurasilẹ.",
+   "sqr": "Iruju tabi oriyin le tẹle romantic idealising. Wo ṣaaju ki o to fi ara rẹ silẹ.",
+   "tri": "Ifẹ aanu ati awokose iṣẹda ṣiṣan ni irọrun.",
+   "opp": "O le rii ninu alabaṣepọ ohun ti o fẹ lati ri. Mimọ ṣe aabo fun ifọkansin rẹ."
+  },
+  "Venus-Pluto": {
+   "cnj": "Ifẹ jẹ kikan ati iyipada. O fẹ ijinle lapapọ.",
+   "sxt": "O ṣe iṣootọ, awọn iwe ifowopamosi ti o jinlẹ ati ni itọwo oofa.",
+   "sqr": "Owú tabi ipaniyan le wọ inu ifẹ. Iṣakoso idasile tun mu pada.",
+   "tri": "Rilara ti o jinlẹ ati iṣootọ ṣiṣan nipa ti ara, pẹlu agbara ẹda ti o lagbara.",
+   "opp": "Ibasepo mu agbara sisegun ati isọdọtun. Idogba jẹ pataki."
+  },
+  "Mars-Jupiter": {
+   "cnj": "O ṣe igboya ati ni iwọn nla. Ṣe ifọkansi itara rẹ ati pe o ṣaṣeyọri pupọ.",
+   "sxt": "O lo awọn anfani pẹlu agbara ati akoko to dara.",
+   "sqr": "Iwaju ati gbigbe eewu ṣe idanwo rẹ. Pace rẹ ambitions.",
+   "tri": "Igbekele igbese pade ti o dara orire. Ti o ba wa enterprising ati itẹ.",
+   "opp": "O le koju lori awọn ilana. Idaraya ati idije otitọ lo agbara daradara."
+  },
+  "Mars-Saturn": {
+   "cnj": "Drive pàdé ikara. O le farada iṣẹ nla ati ṣiṣẹ pẹlu ibawi imuna.",
+   "sxt": "O lo ipa ọna ati pari ohun ti o bẹrẹ.",
+   "sqr": "O kan lara bi wiwakọ pẹlu idaduro lori. Iduroṣinṣin pacing n yi ibanujẹ pada si iṣakoso.",
+   "tri": "Ìgboyà ati sũru darapọ, apẹrẹ fun lile, awọn iṣẹ-ṣiṣe gigun.",
+   "opp": "O pade alatako tabi aṣẹ ni ori-lori. Iduroṣinṣin, ifarabalẹ jẹ iṣẹ ti o dara julọ."
+  },
+  "Mars-Uranus": {
+   "cnj": "Agbara rẹ jẹ ibẹjadi ati ominira. Ṣe abojuto pẹlu iyara.",
+   "sxt": "O ṣe adaṣe ati gbadun awọn adanwo igboya.",
+   "sqr": "Aisisuuru ati gbigbe lojiji le fa ijamba tabi fifọ. Fun agbara ni ita ailewu.",
+   "tri": "O ṣe ni iyara ati ni ipilẹṣẹ, pẹlu awọn ifasilẹ ti o dara.",
+   "opp": "Awọn miiran ru iṣọtẹ rẹ. Yiyan akoko rẹ jẹ ki o ni ominira laisi ibajẹ."
+  },
+  "Mars-Neptune": {
+   "cnj": "Wakọ rẹ jẹ atilẹyin nipasẹ awọn apẹrẹ, botilẹjẹpe agbara le jẹ aiṣedeede.",
+   "sxt": "O fi igbese ni iṣẹ oju inu ati aanu.",
+   "sqr": "Idarudapọ le tuka akitiyan tabi tọju ibinu. Jẹ kedere nipa ohun ti o fẹ.",
+   "tri": "O ṣe pẹlu ifamọ ati oore-ọfẹ, ni iṣẹ ọna, iwosan tabi idi kan.",
+   "opp": "Awọn miiran le ṣi ọ lọna tabi mu ọ ṣan. Otitọ taara ṣe aabo agbara rẹ."
+  },
+  "Mars-Pluto": {
+   "cnj": "O ni formidable willpower ati stamina. Lo o ni mimọ.",
+   "sxt": "O lepa awọn ifọkansi pẹlu idojukọ, ipa ilana.",
+   "sqr": "Ijakadi agbara le yipada kikan. Yago fun awọn abajade ti ipa.",
+   "tri": "Agbara nla n ṣan ni ibi ti o nilo, paapaa ni idaamu.",
+   "opp": "O pade awọn alatako ti o lagbara. Kiko lati fa sinu ijọba ntọju agbara rẹ."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Imugboroosi ati iṣọra ṣiṣẹ pọ nigbati o ba kọ ni sũru lori iran nla kan.",
+   "sxt": "Ireti gidi ṣe iranlọwọ fun ọ lati gbero ati dagba.",
+   "sqr": "O n yipada laarin ireti ati iyemeji. Akoko ati iwọntunwọnsi jẹ ẹkọ naa.",
+   "tri": "Iran ati ibawi ifọwọsowọpọ, favoring pípẹ aseyori.",
+   "opp": "Idagba ati aabo dabi ilodi si. Sonipa mejeeji ṣaaju ki o to pinnu."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Awọn ṣiṣi lojiji ati ifẹ ti ominira samisi iwọ ati awọn ti a bi nitosi rẹ.",
+   "sxt": "O ṣe itẹwọgba ilọsiwaju ati awọn iyanilẹnu orire.",
+   "sqr": "Gbigbe eewu ti ko ni isinmi le ru awọn ero inu. Jeki a ailewu ala.",
+   "tri": "Titun ero mu orire fi opin si.",
+   "opp": "O lodi si dogma lagbara. Ominira n dagba nigbati o ba pin pẹlu awọn omiiran."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "O ti wa ni bojumu ati ki o ẹmí ìmọ, pẹlu a oninurere oju inu.",
+   "sxt": "Aanu ati igbagbọ ni idakẹjẹ sọ aye rẹ gbooro.",
+   "sqr": "Awọn ireti nla le fa sinu iruju. Ṣe idanwo wọn rọra.",
+   "tri": "Awokose ati iṣeun rere, iṣẹ ọna atilẹyin ati igbesi aye ẹmi.",
+   "opp": "Ìgbàgbọ́ lè ju òtítọ́ lọ. Ìfòyemọ̀ ń dáàbò bo ìwà ọ̀làwọ́ rẹ."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "O ni okanjuwa nla ati agbara lati yipada.",
+   "sxt": "O lo ipa daradara ati dagba nipasẹ ikẹkọ jinlẹ.",
+   "sqr": "Ifẹ fun agbara tabi idaniloju le bori. Ṣe pẹlu ẹri-ọkan.",
+   "tri": "O tun ṣe ati ṣaṣeyọri nipasẹ ipinnu ati iran.",
+   "opp": "Awọn ija ti igbagbọ ati agbara ṣe idanwo fun ọ. Ṣiṣii ntọju agbara rẹ dun."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Iwọ ati ẹgbẹ ọjọ-ori rẹ ṣiṣẹ lati baamu tuntun sinu awọn ẹya pipẹ.",
+   "sxt": "O le ṣe atunṣe ni sũru ati ni iṣe.",
+   "sqr": "Atijọ ati titun collide, mu ẹdọfu laarin aabo ati ominira.",
+   "tri": "Innovation ati ibawi atilẹyin kọọkan miiran.",
+   "opp": "Ibile ati iyipada koju ara wọn. Yan kini lati tọju ati kini lati tunse."
+  },
+  "Saturn-Neptune": {
+   "cnj": "O wa lati fun fọọmu si awọn apẹrẹ, nigbakan jijakadi pẹlu iyemeji.",
+   "sxt": "Aanu to wulo yi awọn ala pada si awọn abajade.",
+   "sqr": "Iberu ati iporuru le dapọ. Awọn igbesẹ nja kekere ṣe iranlọwọ.",
+   "tri": "Oju inu awọn ere be ati ìfaradà.",
+   "opp": "Otito ati awọn apẹrẹ fa yato si. Mejeeji yẹ ibi kan."
+  },
+  "Saturn-Pluto": {
+   "cnj": "O koju awọn igara lile pẹlu ifarada nla.",
+   "sxt": "Ipinnu tun ṣe ohun ti o nilo atunṣeto.",
+   "sqr": "Agbara eru ati awọn ọran iṣakoso ṣe idanwo iran rẹ. Resilience ni ebun.",
+   "tri": "Agbara ibawi gbe ọ nipasẹ iyipada nla.",
+   "opp": "O koju awọn ipa ti ko le yipada. Sùúrù àti ìwà títọ́ ré kọjá wọn."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Iran rẹ parapo kiikan pẹlu titun bojumu.",
+   "sxt": "Iran rẹ n wa awọn ọna asopọ tuntun laarin imọ-ẹrọ, oju inu ati aanu.",
+   "sqr": "Iran rẹ ni rilara ẹdọfu laarin iyipada lojiji ati awọn ala apapọ.",
+   "tri": "Iran rẹ daapọ atilẹba ati awokose ni irọrun.",
+   "opp": "Rẹ iran swings laarin Iyika ati dillusion."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Iran rẹ gbe agbara kan fun isọdọtun ipilẹṣẹ.",
+   "sxt": "Iran rẹ n mu iyipada wa nipasẹ isọdọtun ati itẹramọṣẹ.",
+   "sqr": "Iran rẹ n gbe nipasẹ rudurudu ati awọn ibeere fun ominira lati agbara atijọ.",
+   "tri": "Rẹ iran reshapes awujo pẹlu Creative igbekele.",
+   "opp": "Iran rẹ dojukọ awọn ifarakanra laarin iṣọtẹ ati agbara ti a fi idi mulẹ."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Iran rẹ faragba kan jin naficula ni akojọpọ bojumu.",
+   "sxt": "Iran rẹ laiyara yipada ti ẹmi ati oju inu ti o pin.",
+   "sqr": "Awọn iran rẹ jijakadi pẹlu ibanujẹ ati atunṣe awọn iye.",
+   "tri": "Iran rẹ ni iraye si irọrun si isọdọtun ti ẹmi ti o jinlẹ.",
+   "opp": "Iran rẹ ṣe iwọn awọn apẹrẹ lodi si awọn otitọ ti agbara."
+  }
+ }
+}
