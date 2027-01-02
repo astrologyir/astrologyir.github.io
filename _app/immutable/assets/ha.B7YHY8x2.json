@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Kuna saduwa da duniya gaba-gaba. Wasu suna ganin wani kai tsaye, mai sauri da kuma shirye don fara farawa, tun ma kafin ka ji cikakken shiri.",
+  "Kuna ci karo da natsuwa da kwanciyar hankali. Kuna ɗaukar lokacin ku, amince da abin da za ku iya taɓawa, kuma kuna da wahala ku kashe hanya.",
+  "Kuna zuwa a matsayin mai raye-raye da ban sha'awa. Kuna haɗi ta hanyar magana, lura da abubuwa da yawa lokaci guda, kuma ku daidaita da sauri zuwa sabon kamfani.",
+  "Kuna kusanci rayuwa a hankali da kallo. Kuna karanta yanayin daki da farko, kuma ku buɗe da zarar kun sami lafiya.",
+  "Kuna isowa tare da dumi da kasancewa. Mutane suna lura da ku, kuma kuna son saduwa da rayuwa cikin karimci kuma daga zuciya.",
+  "Kuna ci karo da tunani kuma daidai. Kuna kallon cikakkun bayanai, kuna son zama masu amfani, kuma kun fi son fahimta kafin ku yi aiki.",
+  "Kuna saduwa da wasu da alheri da adalci. Kuna neman ma'auni, kula da yadda abubuwa suka bayyana, kuma sau da yawa ganin bangarorin biyu.",
+  "Kun zo a matsayin mai tsanani da sirri. Kuna kallo a hankali, bayyana kaɗan da farko, kuma ku cika cikakku da zarar kun yanke shawara.",
+  "Kuna gaishe da rayuwa tare da fata da motsi. Kuna da alama a bayyane kuma mai gaskiya, kuma ana kusantar ku zuwa duk inda akwai ƙarin koyo.",
+  "Kuna gamu da gaske, mai iyawa da kamun kai. Kuna tsara matakanku kuma galibi kuna girma tare da shekaru.",
+  "Kuna da alama mai zaman kansa kuma ɗan sabon abu. Kuna abokantaka duk da haka kuna ɗan nesa, kuma kuna son yin abubuwa ta hanyar ku.",
+  "Kuna ci karo da taushi, buɗewa kuma mai wuyar tantancewa. Kuna ɗaukar abubuwan da ke kewaye da ku kuma ku daidaita kamar ruwa."
+ ],
+ "sign": {
+  "Sun": [
+   "Babban kanku mai ƙarfin hali ne kuma majagaba. Kuna jin daɗin rayuwa lokacin da kuka fara abubuwa, gasa, kuma kuyi aiki da ƙarfin hali.",
+   "Jigon ku yana neman kwanciyar hankali da abu. Kuna ginawa da haƙuri, jin daɗin hankali, kuma ku kasance masu aminci ga abin da kuke ƙima.",
+   "Jigon ku yana rayuwa ta hanyar ra'ayoyi da musayar. Son sani yana motsa ku, kuma iri-iri yana sa ku farke da shagaltuwa.",
+   "Jigon ku ya samo asali ne a cikin kulawa da kasancewa. Kuna kare abin da ke naku kuma ana jagorance ku da ƙarfi ta hanyar ji da ƙwaƙwalwa.",
+   "Babban kan ku yana so ya ƙirƙira kuma ya haskaka. Dumi-dumi, girman kai da karimci sune tsakiyar wanda kai ne.",
+   "Babban kan ku yana inganta abin da ya taɓa. Kuna samun ma'ana cikin fasaha, aiki mai hankali da kasancewa mai amfani na gaske.",
+   "Babban kan ku yana neman jituwa da haɗin gwiwa. Kuna fahimtar kanku ta hanyar wasu kuma kuna kula da adalci da kyau.",
+   "Jikin ku ya yi zurfi. Kuna son gaskiya a ƙasa, ji da ƙarfi, kuma kuna iya sake gina kanku bayan rikici.",
+   "Jigon ku yana neman ma'ana. 'Yanci, koyo, tafiye-tafiye da imani na gaskiya suna sa ruhun ku girma.",
+   "Jigon ku yana da niyya babba kuma yana dawwama. Nauyi, horo da nasara na gaske suna ba ku fahimtar darajar.",
+   "Jigon ku yana mutunta 'yancin kai da amfanin gama gari. Kuna tunani gaba kuma kuyi tsayayya da matsi a cikin tsari.",
+   "Babban kanku mai tunani ne da tausayi. Kuna jin an haɗa shi da wani abu mafi girma kuma kuna buƙatar lokaci don yin mafarki da sabuntawa."
+  ],
+  "Moon": [
+   "Hankalin ku yana tashi da sauri kuma ya wuce da sauri. Kuna buƙatar aiki da 'yancin kai don jin daɗin zaman lafiya, da ƙin yin jira.",
+   "Kuna samun kwanciyar hankali a cikin kwanciyar hankali na yau da kullun, abinci mai kyau da abubuwan da kuka saba. Hankalin ku ya tsaya tsayin daka, kuma canji kwatsam yana tayar da ku.",
+   "Kuna aiwatar da ji ta hanyar magana da tunanin su. Iri-iri na kwantar da ku, yayin da gajiyar da ke sanya ku rashin natsuwa.",
+   "Wata yana mulkin wannan alamar, don haka ji yana zuwa ta halitta. Kuna buƙatar kusanci da gida mai aminci, kuma ku tuna yadda mutane suka bi ku.",
+   "Kuna buƙatar ganin ku kuma a yaba ku. Kuna ba da ƙauna sosai kuma kuna jin zafi lokacin da ba a lura da jin daɗin ku ba.",
+   "Kuna jin kwanciyar hankali lokacin da rayuwa ta kasance cikin tsari. Kuna nuna kulawa ta hanyar taimako mai amfani, da damuwa lokacin da abubuwa ba su ƙare ba.",
+   "Kuna buƙatar zaman lafiya da kamfani. Rikici yana tayar da ku, kuma kuna jin kwanciyar hankali lokacin da dangantaka ta kasance mai kyau da kuma kewaye.",
+   "Hankalin ku yana tafiya mai zurfi da sirri. Kuna buƙatar amana da cikakken gaskiya, kuma ba za ku manta da sauƙi ba.",
+   "Kuna buƙatar sarari, bege da wani abu don sa ido. Farin ciki shine mafakarku, kuma jin ƙanƙantar da kai yana ɓata muku rai.",
+   "Kuna ci gaba da sarrafawa kuma kuna jin lafiya lokacin da kuka cancanta. Barin wasu su kula da ku yana ɗaukar aiki.",
+   "Kuna komawa baya don fahimtar abin da kuke ji. Kuna buƙatar 'yanci da abota, kuma ku sami matsananciyar buƙatun motsin rai.",
+   "Kuna shawo kan yanayin da ke kewaye da ku. Tausayi yana zuwa cikin sauƙi, kuma kuna buƙatar shiru, kiɗa ko kaɗaici don sake samun kanku."
+  ],
+  "Mercury": [
+   "Kuna tunani da sauri kuma kuyi magana kai tsaye. Kuna fahimtar batun nan da nan, ku ji daɗin muhawara, kuma kuna iya tsalle zuwa ƙarshe.",
+   "Kuna tunani sannu a hankali. Ka fi son gaskiya mai amfani, da wuya ka canza tunaninka, kuma ka yi magana da tsayayyen murya.",
+   "Mercury yana mulkin wannan alamar: hankalin ku yana da sauri, mai hankali kuma mai dacewa. Kuna koya cikin sauƙi kuma kuna son kalmomi da haɗin gwiwa.",
+   "Kuna tunani tare da ƙwaƙwalwar ajiya da ji. Kuna ɗaukar sauti gwargwadon abun ciki, kuma ku yi magana a hankali lokacin da batun keɓaɓɓu ne.",
+   "Kuna bayyana ra'ayoyi tare da amincewa da launi. Kai mai ba da labari ne na halitta wanda ba ya son a kawar da ra'ayinka a gefe.",
+   "Mercury yana da ƙarfi a nan: kuna yin nazari, tsarawa kuma ku tace. Kuna lura da kurakurai wasu sun ɓace kuma suna darajar bayyananne, ainihin harshe.",
+   "Kuna auna tunani a hankali kuma ku yi magana ta hanyar diflomasiya. Kuna jin daɗin tattaunawa ta gaskiya, kodayake yanke shawara na iya ɗaukar ɗan lokaci.",
+   "Kuna tunani kamar mai bincike. Kuna yin tambayoyin bincike, ku fahimci abin da ba a faɗa ba, kuma ku ajiye ra'ayinku ga kanku.",
+   "Kuna tunani a cikin manyan hotuna. Kai mai gaskiya ne kuma mai sha'awa, falsafar soyayya, kuma kuna iya yin la'akari da ƙananan bayanai.",
+   "Kuna yin tunani a cikin tsari mai kyau, hanyar gaske. Kuna shirin gaba, kuyi magana da tattalin arziki, kuma kuna son ra'ayoyin da za'a iya aiwatar da su.",
+   "Kuna tunani a asali kuma da gaske. Sabbin tsare-tsare da ra'ayoyin da ba a saba gani ba suna jan hankalin ku, kuma kun yi tsayin daka kan yanke shawarar ku.",
+   "Kuna tunani a cikin hotuna da abubuwan gani. Hankali yana jagorantar ku fiye da dabaru, kuma waƙa ko kiɗa na iya faɗi mafi kyau."
+  ],
+  "Venus": [
+   "Kuna ƙauna tare da walƙiya da kai tsaye. Kuna jin daɗin bitar, faɗi abin da kuke so, kuma kuna buƙatar alaƙar da ke da rai.",
+   "Venus tana mulkin wannan alamar. Kuna son aminci da son rai, kuna daraja tsaro, kuma kuna jin daɗin kyawawan abubuwa masu kyau.",
+   "An jawo ku zuwa ga hikima da tattaunawa mai kyau. Kuna son haske da iri-iri a cikin soyayya, da abokin tarayya wanda ke sa ku sha'awar.",
+   "Kuna ƙauna mai taushi da kariya. Kuna nuna ƙauna ta hanyar reno kuma kuna buƙatar jin kwanciyar hankali.",
+   "Kuna son karimci kuma tare da wasan kwaikwayo. Kuna son aminci da sha'awa, kuma ku sa mutanen da kuke ƙauna su ji na musamman.",
+   "Kuna nuna ƙauna ta hanyar kulawa da taimako mai amfani. Kuna da tawali'u game da yadda kuke ji kuma ku zaɓi a hankali.",
+   "Venus tana mulkin wannan alamar. Abokin haɗin gwiwa, ladabi da kyau suna da mahimmanci a gare ku, kuma kuna aiki don daidaita dangantaka.",
+   "Kuna son duka ko babu. Zurfafa da aminci sun fi ta'aziyya, kuma kishi na iya zama ƙalubale.",
+   "Kuna son 'yanci da fata. Kasadar da aka raba tare da gaskiya suna jan hankalin ku, kuma mallaki yana sanya ku.",
+   "Kuna ƙauna da gaske kuma na dogon lokaci. Kuna nuna sadaukarwa ta hanyar dogaro, kuma ƙaunarku tana zurfafa da lokaci.",
+   "Kuna daraja abota a cikin soyayya. Kuna buƙatar ɗaki don zama kanku kuma ana jawo ku zuwa ga asali, mutane masu zaman kansu.",
+   "Kuna ƙauna tare da tausayi da tunani. Kuna gafartawa da sauri kuma kuna iya ganin manufa a cikin wani fiye da gaskiyar."
+  ],
+  "Mars": [
+   "Mars tana mulkin wannan alamar: tuƙin ku nan take kuma ba shi da tsoro. Ka fara fara aiki, ka yi gasa a fili kuma ka warke daga fushi da sauri.",
+   "Kuna aiki a hankali amma tare da juriya mai girma. Da zarar motsi yana da wuya a daina, kuma fushi yana karuwa tun kafin ya bayyana.",
+   "Ƙarfin ku yana shiga cikin kalmomi da ayyuka da yawa a lokaci ɗaya. Kuna jayayya da kyau kuma kuna buƙatar iri-iri don kasancewa da kwazo.",
+   "Kuna aiki daga ji kuma kuna kiyayewa sosai. Kuna iya tuntuɓar maƙasudi a gefe, kuma fushi na iya nunawa azaman jin daɗi.",
+   "Kuna aiki da fahariya da ƙarfin hali. Kuna ba da duk abin da kuke damu kuma kuna son a gane ƙoƙarin ku.",
+   "Kuna aiki da daidaito da tsayin daka. Kun fi son bayyananniyar hanya, kuma haushi na iya juya zuwa zargi.",
+   "Kuna aiki ta hanyar haɗin kai da shawarwari. Kuna ƙin buɗe ido, duk da haka za ku yi yaƙi da rashin adalci.",
+   "Ƙarfin ku yana da ƙarfi kuma yana mai da hankali. Kuna bin manufofin da dabaru kuma da wuya ku daina ko nuna hannun ku.",
+   "Ƙarfin ku yana bin imanin ku. Kuna yin ƙarfin hali da ƙwazo, kuma kuna iya ɗaukar fiye da yadda zaku iya gamawa.",
+   "Mars ya ɗaukaka a nan: buri yana da horo. Kuna aiki akai-akai zuwa ga maƙasudai masu nisa kuma kuna amfani da makamashi yadda ya kamata.",
+   "Kuna yaƙi don ra'ayoyi da ƙungiyoyi. Kuna aiki da kansa, wani lokacin tawaye, kuma kuna ƙi yin odar ku.",
+   "Motar ku tana bin ilhami da tashi da faɗuwa kamar igiyar ruwa. Kuna aiki da kyau ga wasu kuma kuna iya guje wa adawa kai tsaye."
+  ],
+  "Jupiter": [
+   "Kuna girma ta hanyar himma. Amincewa yana buɗe muku kofa lokacin da kuka kuskura ku fara, kodayake gaggawa na iya wuce gona da iri.",
+   "Kuna girma ta hanyar haƙuri da kyakkyawar kulawa. Abubuwan albarkatu suna ƙaru lokacin da kuke ginawa a hankali kuma ku raba su.",
+   "Kuna girma ta hanyar koyo da abokan hulɗa. Abubuwan da kuke so suna da fadi; zurfin yana zuwa lokacin da kuka zaɓi wasu kuma ku zauna tare da su.",
+   "An ɗaukaka Jupiter a nan. Karimci, kulawa da jin daɗin iyali suna kawo girma da kuma sa'a mai karewa.",
+   "Kuna girma ta hanyar amincewar ƙirƙira. Karimcin ku yana zaburar da wasu, musamman idan ba batun tafi ba.",
+   "Kuna girma ta hanyar fasaha da sabis. Ƙaramin, ingantaccen haɓakawa yana kawo muku fiye da manyan karimci.",
+   "Kuna girma ta hanyar haɗin gwiwa da adalci. Abokan kirki, diflomasiyya da fahimtar adalci sun bude hanyar ku.",
+   "Kuna girma ta cikin zurfi da ƙarfin hali. Kuna samun dama a cikin bincike, albarkatun da aka raba da lokutan canji.",
+   "Jupiter yana mulkin wannan alamar: bangaskiya, karatu da tafiya suna zuwa ta halitta, kuma kyakkyawan fata sau da yawa yana ɗaukan ku gaba.",
+   "Kuna girma ta hanyar horo. Nasara tana zuwa daga tsare-tsare na gaskiya da alhakin fiye da kwatsam.",
+   "Kuna girma ta hanyar al'umma da sababbin ra'ayoyi. Kuna da haƙuri da bege game da abin da mutane za su iya cimma tare.",
+   "Jupiter yana mulkin wannan alamar: tausayi da amincewa suna faɗaɗa rayuwar ku. Ayyukan ruhaniya ko fasaha suna ciyar da ku."
+  ],
+  "Saturn": [
+   "Darasinku shine kuyi aiki da hakuri. Tabbatar da kai na iya jin haɗari da farko kuma ya zama tsayayyen ƙarfin hali tare da aiki.",
+   "Darasinku ya shafi tsaro da daraja. Kuna aiki tuƙuru don kwanciyar hankali kuma ku koyi cewa kun fi abin da kuka mallaka.",
+   "Darasinku ya shafi tunani da magana. Shakka game da muryar ku na iya girma zuwa madaidaici, mai hankali.",
+   "Darasinku ya shafi jin lafiya. Ajiye na farko a kusa da motsin rai na iya girma zuwa ingantaccen kulawa ga wasu da kanku.",
+   "Darasi na ku ya shafi bayyana kai. Kuna iya jinkirin ɗaukar matakin, sannan ku sami iko na gaske ta hanyar ƙirƙira ta wata hanya.",
+   "Darasinku ya shafi kamala da aiki. Kulawar ku babban ƙarfi ne lokacin da kuka daina ɗaukar kowane aibi a matsayin gazawa.",
+   "An ɗaukaka Saturn a nan: kuna ɗaukar alƙawura da gaske kuma kuna iya zama masu gaskiya, haƙuri da dogaro a cikin haɗin gwiwa.",
+   "Darasinku ya shafi dogara da sarrafawa. Fuskantar tsoro kai tsaye yana ba ku juriya da zurfin da ba a saba gani ba.",
+   "Darasinku ya shafi imani. Kuna gwada ra'ayoyin kafin amincewa da su kuma ku gina falsafar da za ta iya ɗaukar nauyi.",
+   "Saturn yana mulkin wannan alamar: buri, tsari da haƙuri na halitta ne. Ka kiyayi ɗaukar komai shi kaɗai.",
+   "Saturn yana mulkin wannan alamar: kuna ba da tsari mai dorewa ga manufa. Kalubalen ku shine kasancewa da dumi yayin tsaye.",
+   "Darasinku ya shafi iyakoki. Ba da siffa ga mafarkai da faɗin a'a inda ake buƙata yana juya hankali zuwa ƙarfi."
+  ],
+  "Uranus": [
+   "Zamaninku ya karya sabon yanayi da gaba gaɗi, yana ba da ƙarfin halin ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗai da ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaikun ɗaiɗaiƙayi.",
+   "Zamaninku yana girgiza kuɗi, filaye da ƙimar abin duniya, suna neman sabbin hanyoyin da za su kasance cikin aminci.",
+   "Zamaninku yana sake haifar da yadda mutane ke sadarwa, tunani da motsi.",
+   "Zamaninku yana canza ra'ayoyin gida, iyali da kuma inda muke.",
+   "Zamaninku suna tawaye ta hanyar bayyana kansu, ƙirƙira da sabon nau'in jagoranci.",
+   "Zamaninku yana canza aiki, lafiya da fasaha ta hanyar sabbin abubuwa masu amfani.",
+   "Zamaninku ya sake tunanin haɗin gwiwa, adalci da ka'idojin zama tare.",
+   "Zamaninku yana ƙalubalanci haramun kuma suna neman canji mai sauƙi a ƙasa.",
+   "Zamaninku yana faɗaɗa hangen nesa, tambayar imani, ilimi da iyakoki.",
+   "Zamaninku yana haɓaka cibiyoyi kuma yana gina sabbin tsare-tsare.",
+   "Uranus yana gida a nan: tsararrakinku masu gwagwarmayar 'yanci, kimiyya, cibiyoyin sadarwa da canji na gama kai.",
+   "Zamaninku yana farkar da sabbin nau'ikan tunani, ruhi da tausayi."
+  ],
+  "Neptune": [
+   "Zamaninku na mafarkin jarumai da majagaba, kuma suna iya tsara aiki da son rai.",
+   "Ƙarnin ku yana ba da ra'ayi na yanayi, tsaro da kwanciyar hankali na kayan aiki, kuma yana tambayar abin da gaske yake da daraja.",
+   "Zamanku yana da sha'awa ta kalmomi, kafofin watsa labarai da ra'ayoyi, inda gaskiya da almara cikin sauƙi ke ruɗewa.",
+   "Ƙarnin ku sun tsara gida, ƙasar mahaifa da mallakarsu.",
+   "Zamaninku na yin mafarki ta hanyar fasaha, kyakyawa da soyayya.",
+   "Zamaninku na neman manufa a cikin lafiya, aiki da sabis, kuma yana iya yin shakka game da mafarkinsa.",
+   "Zamaninku na fatan samun zaman lafiya, soyayya da jituwa tsakanin mutane.",
+   "An ja zamaninku zuwa ga asiri da ƙarfi, da kuma narkar da tsofaffin haramtattun abubuwa.",
+   "Zamaninku na neman gaskiya a cikin addinai da al'adu tare da kyakkyawan manufa.",
+   "Zamaninku ya narkar da kuma sake tunanin iko, al'ada da tsarin al'umma.",
+   "Zamaninku na mafarkin haɗin kai na ɗan adam, fasahar da aka raba da daidaito.",
+   "Neptune yana gida a nan: tsararrakinku yana kula da tausayi, tunani da gaibu."
+  ],
+  "Pluto": [
+   "Zamaninku yana canza ma'anar ainihi da ƙarfin hali, sau da yawa ta hanyar tashin hankali.",
+   "An yi wa tsararrakinku alamar sauye-sauye masu zurfi a cikin dukiya, albarkatu da ƙasa.",
+   "An yi wa tsararrakinku alama da sauye-sauye masu ƙarfi a cikin bayanai da sadarwa.",
+   "An yi wa tsararrakinku alamar tashe-tashen hankula a cikin gida, ƙasa da tsaro.",
+   "An yi wa tsararrakinku alama da gwagwarmayar mulki, shugabanci da bayyana kai.",
+   "Zamaninku yana canza aiki, magani da yadda ake tsara rayuwar yau da kullun.",
+   "Zamaninku na sake fasalin aure, doka da daidaito tsakanin mutane.",
+   "Pluto yana gida a nan: tsararrakinku suna fuskantar iko, tabo da rikici gaba-gaba, kuma suna neman sabuntawa.",
+   "Zamaninku yana canza imani, addini da isa ga duniyar duniya.",
+   "Zamaninku yana rushewa da sake gina gwamnatoci, tattalin arziki da cibiyoyi.",
+   "Zamaninku yana canza al'umma ta hanyar fasaha, cibiyoyin sadarwa da ikon gama kai.",
+   "An yi wa tsararrakinku alama ta hanyar rushe tsoffin iyakoki da neman ma'ana."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Ana nuna ainihin ku. Kuna son rayuwa bisa ga sharuɗɗan ku, kuma kasancewar ku da kuzarin ku suna tsara yadda wasu suke ganin ku.",
+   "Kuna samun kanku ta hanyar abin da kuke samu da ginawa. Kimar kai da albarkatu jigogi ne na tsakiya.",
+   "Kuna haskaka ta hanyar koyo, magana da rubutu. 'Yan'uwa, makwabta da musayar yau da kullun suna da mahimmanci ga tunanin ku.",
+   "Gida, iyali da tushen su ne tsakiya. Kuna iya yin ginin ku mafi mahimmanci nesa da ganin jama'a.",
+   "Kuna buƙatar ƙirƙirar ku ji daɗi. Wasa, soyayya, yara da bayyana kai suna kawo ku rayuwa.",
+   "Kuna samun manufa a cikin aiki, fasaha da sabis. Lafiya da ayyukan yau da kullun sun cancanci kulawa ta gaske.",
+   "Kuna gano kanku ta hanyar haɗin gwiwa. Wasu masu mahimmanci, abokan hulɗa na kud da kud da abokan hamayya suna tsara hanyar ku sosai.",
+   "An jawo ku zuwa ga abin da aka raba da ɓoye. Rikici, kusanci da albarkatun wasu na iya canza ku.",
+   "Kuna neman sararin sama sama. Nazari, tafiye-tafiye, imani da koyarwa suna ba da jagorancin rayuwar ku.",
+   "Sana'a da matsayin jama'a suna da mahimmanci. Kuna son cimma wani abu a bayyane kuma ku ɗauki alhakin.",
+   "Kuna shiga cikin naku tsakanin abokai da ƙungiyoyi, kuna aiki don bege fiye da kanku.",
+   "Kuna buƙatar kadaici don sabunta kanku. Yawancin ƙarfin ku yana aiki a hankali, a bayan fage."
+  ],
+  "Moon": [
+   "Jikan ku yana nunawa akan fuskar ku. Kuna amsawa kuma masu canzawa, kuma mutane suna jin yanayin ku lokaci guda.",
+   "Tsaro abin tausayi ne da abin duniya. Samun kuɗin shiga na iya haɓaka da faɗuwa, kuma mallakar abubuwa na iya ƙarfafa ku.",
+   "Hankalin ku ya canza ta hanyar ji. Kuna son gajerun tafiye-tafiye, kusanci da dangi, da yin magana akai-akai.",
+   "Watan yana gida a nan. Iyali, gida da ƙwaƙwalwar ajiya sune anka, kuma kuna buƙatar wurin keɓantacce na ku.",
+   "Ƙauyen ku na neman mafita mai ƙirƙira. Soyayya, yara da wasa suna taɓa ku sosai.",
+   "Halin ku da lafiyar ku suna da alaƙa da ayyukan yau da kullun. Kuna son kula da wasu ta hanyoyi masu amfani.",
+   "Kuna buƙatar kusancin tunani cikin haɗin gwiwa, kuma ƙila ku duba ga wasu don kammala yadda kuke ji.",
+   "Kuna jin abubuwa sosai. Zumunci, asara da haɗin kai na kuɗi suna haifar da ɗabi'a mai ƙarfi da zurfafa tunani.",
+   "Zuciyarka tana son nesa da ma'ana. Wasu al'adu, bangaskiya ko karatu na iya jin kamar gida.",
+   "Jikin ku yana da alaƙa da aikinku da mutuncinku. Kuna iya yin hidima ga jama'a ko canza alkibla fiye da sau ɗaya.",
+   "Abokai suna jin kamar iyali. Fatan ku yana canzawa tare da yanayin ku, kuma kasancewa cikin ƙungiya yana goyan bayan ku.",
+   "Rayuwar cikin ku mai wadata ce kuma mai sirri. Kuna buƙatar ja da baya, kuma kuna iya fahimtar abubuwa kafin ku iya bayyana su."
+  ],
+  "Mercury": [
+   "Kai mai magana ne, mai faɗakarwa kuma mai saurin koyo. Mutane da farko suna lura da tunanin ku da yadda kuke magana.",
+   "Hankalin ku ya juya zuwa kuɗi da ƙimar aiki. Kuna iya samun kuɗi ta hanyar kalmomi, kasuwanci ko sani.",
+   "Mercury yana gida a nan. Rubutu, koyo da tattaunawa suna zuwa cikin sauƙi, kuma kuna sha'awar abubuwan da ke kewaye da ku.",
+   "Gida wurin zance da karatu ne. Tarihin iyali yana sha'awar ku, kuma kuna iya aiki daga gida.",
+   "Kuna tunani cikin wasa da kirkira. Wasanni, labarai da koyar da matasa zasu iya dacewa da ku.",
+   "Kuna da hankali don hanya da daki-daki. Bincike yana taimaka wa aikinku, kodayake kuna iya jin haushi akan ƙananan abubuwa.",
+   "Kuna neman abokin tarayya da zaku iya magana dashi. Tattaunawa, kwangiloli da ba da shawara ƙasa ce ta halitta.",
+   "Kuna son sanin abin da ke ɓoye. Bincike, ilimin halin dan Adam da sarrafa kuɗin da aka raba sun dace da tunanin ku.",
+   "Kuna son manyan tambayoyi, harsuna da tafiya. Nazari da bugu na iya daidaita rayuwar ku.",
+   "Sadarwa wani bangare ne na aikin ku. Wataƙila a san ku da abin da kuke faɗa ko rubutawa.",
+   "Kuna musayar ra'ayoyi a cikin ƙungiyoyi da cibiyoyin sadarwa, tare da abokai iri-iri da tsare-tsare na gaba.",
+   "Kuna tunani a hankali kuma a ciki. Rubutu a cikin sirri yana taimakawa, kuma ba koyaushe kuke faɗi abin da kuka sani ba."
+  ],
+  "Venus": [
+   "Kuna da tsari mai dacewa kuma ku kula da yadda kuke gabatar da kanku. Laya yana buɗe muku kofa.",
+   "Kuna jin daɗin ta'aziyya da kyawawan abubuwa, kuma kuna iya samun ta hanyar dandano, fasaha ko kyakkyawar alaƙa.",
+   "Kuna magana cikin daɗi kuma ku kiyaye zaman lafiya tsakanin 'yan'uwa da maƙwabta. Kalmomi da gajerun tafiye-tafiye suna kawo jin daɗi.",
+   "Kuna sanya gida mai kyau da jituwa. Ƙaunar cikin iyali tana riƙe ku.",
+   "Ƙauna, fasaha da jin daɗi suna bunƙasa a nan. Kuna jin daɗin soyayya, kerawa da lokaci tare da yara.",
+   "Kuna son wurin aiki mai daɗi da kyakkyawar alaƙa da abokan aiki. Kula da daidaito a cikin lafiya da halaye.",
+   "Haɗin kai babban tushen farin ciki ne. Kuna jawo hankalin abokan hulɗa kuma kuna darajar adalci a cikin sadaukarwa.",
+   "Zumunci yana da zurfi da ɗaure. Abokan hulɗa ko albarkatun da aka raba na iya kawo fa'ida.",
+   "Ana jawo ku zuwa ƙasashen waje da kyawawan ƙasashen waje. Ƙauna na iya zuwa ta hanyar karatu ko tafiya.",
+   "Ana girmama ku sosai a cikin jama'a. Art, kyakkyawa ko diflomasiya na iya taimakawa aikin ku.",
+   "Abokai suna da dumi kuma suna da yawa. Ƙungiyoyi suna kawo ƙauna da goyan baya ga fatan ku.",
+   "Ƙaunar ku na sirri ne. Kuna ƙauna cikin nutsuwa, jin daɗin zaman kaɗaici, kuma kuna iya bayarwa ba tare da an gan ku ba."
+  ],
+  "Mars": [
+   "Kuna da kuzari, kai tsaye da gasa. Kuna yin aiki da sauri, kuma wasu na iya ganin ku mai ƙarfi ne.",
+   "Kuna aiki tuƙuru don kuɗi kuma kuna iya kashe su da sauri. Kuna kare abin da ke naku.",
+   "Kuna magana da karfi kuma kuyi tunani a aikace. Muhawara mai rai, ko jayayya, tare da dangi yana yiwuwa.",
+   "Yawancin ƙarfin ku yana shiga gida da iyali, inda jayayya ko manyan gyare-gyare na iya tasowa.",
+   "Kuna jefa kanku cikin wasanni, halitta da soyayya. Kuna son yin kasada don abin da ke faranta muku rai.",
+   "Kai ma'aikaci ne marar gajiyawa wanda ke son a yi abubuwa. Kula da damuwa da haɗari masu gaggawa.",
+   "Dangantaka suna da sha'awa kuma wani lokacin fada. An jawo ku zuwa ga abokan tarayya masu ƙarfi da share husuma.",
+   "Kuna da sha'awa mai ƙarfi da jijiya a cikin rikice-rikice. Kuɗin da aka raba da kusanci na iya zama fagen fama.",
+   "Kuna gwagwarmaya don imaninku kuma kuna neman kasada mai nisa daga gida.",
+   "Kuna da kishi kuma kuna shirye don yin takara don matsayi. Kuna so ku jagoranci aikin ku.",
+   "Kuna ƙarfafa ƙungiyoyi kuma ku ci gaba da fatan ku, kodayake kishiya tsakanin abokai na iya tashi.",
+   "Fushinku da fitar da aikin daga gani. Nemo wuraren buɗe ido yana kare kuzarin ku da kwanciyar hankali."
+  ],
+  "Jupiter": [
+   "Kuna saduwa da rayuwa tare da kyakkyawan fata da kuma karimci. Kuna iya bayyana girma fiye da rayuwa kuma kuna iya fadadawa.",
+   "Dama don samun kudin shiga da haɓaka suna da kyau a nan, muddin kashe kuɗi ba ya faɗaɗa da sauri.",
+   "Hankalin ku yana da faɗi da fara'a. Kuna amfana ta hanyar koyo, rubutu, maƙwabta da ƴan'uwa.",
+   "Gida yana da karimci da maraba. Iyali ko dukiya na iya zama tushen tallafi.",
+   "Kuna ɗaukar farin ciki mai girma wajen ƙirƙira, wasa da ƙauna. Yara da masu sana'a na iya kawo sa'a mai kyau.",
+   "Aikin yana ba da haɓaka, kuma taimaka wa wasu yana yi muku hidima da kyau. Ka guji wuce gona da iri.",
+   "Haɗin gwiwa yana kawo girma da tallafi. Ana sha'awar ku ga abokai masu karimci ko masu hikima.",
+   "Kuna iya amfana ta hanyar abokan tarayya, gado ko bincike, kuma ku sami ma'ana a lokutan canji.",
+   "Jupiter yana gida a nan. Babban karatu, tafiya, doka da bangaskiya inganta rayuwar ku.",
+   "Nasara da sanin ya kamata. Amincinku yana taimaka muku tashi.",
+   "Abokai da cibiyoyin sadarwa suna kawo sa'a. Babban fatan samun magoya baya.",
+   "Kuna da kariya da imani shiru. Taimako yakan zo lokacin da kuke bayarwa ba tare da tsammanin dawowa ba."
+  ],
+  "Saturn": [
+   "Kun zo a matsayin keɓaɓɓe kuma mai alhakin. Amincewa yana girma yayin da kuke tabbatar da kanku.",
+   "Kuna ɗaukar kuɗi da mahimmanci kuma kuna iya jin tsoron rashi. Ajiye ajiyar haƙuri yana gina tsaro mai dorewa.",
+   "Kuna tunani a hankali kuma kuyi magana da hankali. Nazari na farko ko alakar 'yan'uwa na iya tambayar ku da yawa.",
+   "Rayuwar iyali ta iya ɗaukar ayyuka ko nesa. Kuna aiki don gina ƙaƙƙarfan gida na kanku.",
+   "Murna da bayyana kai ba za su zo da sauƙi ba. Kyakkyawan horo da ƙauna mai haƙuri suna kawo lada mai zurfi.",
+   "Kuna da hankali a wurin aiki. Tsayayyun halaye suna taimaka muku fiye da dogon sa'o'i.",
+   "Kuna kusanci alkawari a hankali. Dorewa, manyan haɗin gwiwa sun dace da ku kuma suna haɓaka tare da lokaci.",
+   "Kuna fuskantar batutuwa masu zurfi a hankali. Amincewa da wasu tare da kusanci da raba kuɗi shine darasi a hankali.",
+   "Kuna bincika imani sosai. Karatu mai mahimmanci zai iya ba ku iko na gaske.",
+   "Saturn yana da ƙarfi a nan. Sana'a tana neman dogon ƙoƙari kuma yana iya kawo nasara mai ɗorewa da alhakin.",
+   "Kuna zabar abokai a hankali. Masu aminci kaɗan sun fi taron jama'a muhimmanci.",
+   "Kuna iya ɗaukar damuwa ta ɓoye. Keɓantawa na gaskiya da goyan baya suna juya su zuwa ƙarfin shiru."
+  ],
+  "Uranus": [
+   "Kuna bayyana na asali kuma maras tabbas, kuma kuna buƙatar 'yanci don zama kanku.",
+   "Kudin shiga na iya canzawa ba zato ba tsammani. Kuna samun sababbin hanyoyin samun kuɗi da ƙimar yancin kai akan tsaro.",
+   "Hankalin ku yana aiki cikin walƙiya. Kuna da ra'ayoyin da ba na al'ada ba da labarai marasa tsammani daga waɗanda ke kusa.",
+   "Gida na iya canzawa sau da yawa ko yayi kama da wasu'. Kuna buƙatar 'yanci a cikin rayuwar iyali.",
+   "Ƙauna da kerawa suna da ban sha'awa kuma marasa al'ada. Kuna jin daɗin mamaki da asali.",
+   "Kuna buƙatar nau'i-nau'i da 'yancin kai a wurin aiki, kuma yana iya fifita sababbin hanyoyin kiwon lafiya.",
+   "Abokan tarayya suna buƙatar sarari kuma suna iya farawa ko canzawa ba zato ba tsammani.",
+   "Canje-canje kwatsam ya girgiza ku kuma ya 'yantar da ku. Kuna sha'awar abubuwan da aka haramta.",
+   "Kuna riƙe imani masu zaman kansu kuma ana jawo ku zuwa tafiye-tafiye marasa shiri da sabbin fannonin karatu.",
+   "Sana'ar ku na iya ɗaukar juyi masu ban mamaki. Ƙirƙiri ko aikin kai na iya dacewa da ku.",
+   "Kuna cikin kwanciyar hankali a cikin ƙungiyoyin ci gaba tare da abokai da ba a saba gani ba da kuma bege masu ƙarfin gaske.",
+   "Kuna da illolin kwatsam da ɗigon tawaye wanda ke aiki a ƙasa."
+  ],
+  "Neptune": [
+   "Kuna da alama mai laushi, mai ban tsoro ko ban sha'awa, kuma wasu na iya aiwatar da nasu hotunan a kan ku.",
+   "Kudi na iya jin rashin fahimta. Share asusun yana taimakawa, yayin da tunani zai iya zama tushen samun kudin shiga.",
+   "Kuna tunani cikin waka da fahimta. Kare rashin fahimta a musayar yau da kullun.",
+   "Gida da iyali suna da buri ko asiri. Kuna neman mafaka, mafaka mai aminci.",
+   "Kuna son soyayya kuma kuna ƙirƙira tare da tunani. Bincika manufa da gaskiya.",
+   "Kuna hidima da tausayi. Hankali yana kira ga hutawa da kulawa da hankali ga abin da kuke ɗauka.",
+   "Kuna neman abokiyar rai. Duba abokan haɗin gwiwa a fili da kuma ƙauna.",
+   "Kuna jin ɓoyayyun igiyoyin ruwa a cikin kusanci. Ci gaba da raba kudaden kuɗi a bayyane.",
+   "Neman ruhaniya, wurare masu nisa da wahayi suna jagorantar hangen nesa.",
+   "Kuna iya bin kira a cikin fasaha, kulawa ko bangaskiya, kodayake hanyar na iya zama kamar ba ta da tabbas a wasu lokuta.",
+   "Kuna raba manufa tare da abokai da ƙungiyoyi, kuma yakamata ku zaɓi dalilai tare da buɗe ido.",
+   "Neptune yana gida anan: mafarkai, tunani da kadaituwa suna haɗa ku da tushen ciki mai zurfi."
+  ],
+  "Pluto": [
+   "Kuna da ƙarfi, gaban shiga kuma sake ƙirƙira kanku fiye da sau ɗaya.",
+   "Kudi da daraja al'amura ne na tsanani. Kuna iya rasawa da sake ginawa, samun wadata.",
+   "Kalmominka da tunaninka sun yi zurfi. Ka bincika kuma ka lallashe.",
+   "Tarihin iyali yana da ƙarfi mai ƙarfi. Warkar da tushen ku yana canza rayuwar ku.",
+   "Ƙauna da ƙirƙira suna cin abinci duka. Halittu na iya sabunta ku.",
+   "Kuna aiki da ƙarfi sosai kuma kuna iya canza halayen ku na yau da kullun.",
+   "Dangantaka suna canza ku sosai. Dole ne a raba iko cikin adalci.",
+   "Pluto yana gida a nan. An gina ku don fuskantar rikici, asara da sabuntawa tare da ƙarfin da ba a saba ba.",
+   "Imaninku yana da sha'awa kuma ana iya canzawa ta karatu ko tafiya.",
+   "An kori ku don samun tasiri na gaske a cikin aikinku, kuma aikinku na iya sake haifuwa.",
+   "Kuna neman canji ta hanyar ƙungiyoyi, kuma abokantaka na iya zama mai tsanani.",
+   "Kuna riƙe iko mai zurfi, ɓoye. Kallon gaskiya ciki ya saki."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "So da ji suna aiki azaman ɗaya. Kuna san abin da kuke so kuma ku bi shi da zuciya ɗaya, kodayake kuna iya jinkirin ganin sauran ra'ayoyi.",
+   "sxt": "Manufar ku da buƙatunku suna tallafa wa juna, ba da sauƙi ga wasu da kuma daidaita yanayin kanku.",
+   "sqr": "Abin da kuke so da abin da kuke buƙata ja baya. Tashin hankali yana motsa ku don girma da kuma samar da wuri don duka biyun.",
+   "tri": "Kai da zuciya suna gudana tare. Kuna jin daɗi tare da kanku kuma kuna murmurewa daga koma baya.",
+   "opp": "Kuna jin tsaga tsakanin alkiblar ku da bukatun ku ko kusancin ku. Ma'auni yana zuwa ta hanyar ganin bangarorin biyu."
+  },
+  "Sun-Mercury": {
+   "cnj": "Tunanin ku da asalin ku sun haɗu sosai. Kuna magana da kanku tare da tabbas, kodayake komawa baya don nisa yana taimakawa."
+  },
+  "Sun-Venus": {
+   "cnj": "Dumi-dumi, fara'a da son kyau suna cikin wanda kuke. Kuna neman soyayya da jituwa."
+  },
+  "Sun-Mars": {
+   "cnj": "Kuna da kuzari da ƙarfin hali. Kuna aiwatar da yanke hukunci, kuma kuna buƙatar kantuna don kada ƙarfi ya zama rashin haƙuri.",
+   "sxt": "Nufin ku da tuƙin ku sun haɗa kai. Kuna amfani da dama a hankali kuma kuyi aiki da kyau tare da mutane masu aiki.",
+   "sqr": "Makamashi yana haɗuwa da juriya, yana haifar da gogayya da babban tuƙi. Hakuri yana mayar da husuma zuwa nasara.",
+   "tri": "Amincewa da aiki suna gudana ta dabi'a. Kuna da ƙarfin hali da jagora ba tare da tilastawa ba.",
+   "opp": "Wasu kuma suna ƙalubalantar nufin ku. Haɓaka kai tsaye amma adalci yana ba ku hidima fiye da riƙe baya ko kai hari."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Kuna da kyakkyawan fata, karimci kuma kuna sha'awar girma. Sa ido akan wuce gona da iri.",
+   "sxt": "Dama suna zuwa ta hanyar alheri da son sani lokacin da kuka isa gare su.",
+   "sqr": "Buri na iya wuce iyaka. Babban sha'awa yana aiki mafi kyau tare da ingantaccen tsari.",
+   "tri": "Imani a rayuwa yana zuwa cikin sauƙi, kuma sau da yawa yana jawo tallafi da sa'a.",
+   "opp": "Kuna iya yin alkawari da yawa ko yin karo akan imani. Daidaitawa da sauraro suna kawo girma."
+  },
+  "Sun-Saturn": {
+   "cnj": "Kuna da gaske kuma mai tarbiyyar kai. Shakkun kai na iya yin nauyi da wuri kuma ya girma cikin iko mai ƙarfi.",
+   "sxt": "Ladabi yana goyan bayan manufofin ku. Kuna ginawa a hankali kuma an amince da ku da alhakin.",
+   "sqr": "Kuna saduwa da cikas da zargi na ciki. Dagewa ta wurinsu yana haifar da ƙarfi na gaske.",
+   "tri": "Hakuri da manufa suna aiki tare. Dogayen ayyuka sun yi nasara kuma ana mutunta amincin ku.",
+   "opp": "Adadin hukuma ko ayyuka na iya zama kamar su toshe ku. Mallakar ayyukanku yana ba ku 'yanci."
+  },
+  "Sun-Uranus": {
+   "cnj": "Kai mai zaman kansa ne kuma na asali. Kuna buƙatar 'yanci kuma kuna iya canza hanya ba zato ba tsammani.",
+   "sxt": "Kuna maraba da canji da sabbin ra'ayoyin da ke bayyana ko wanene ku.",
+   "sqr": "Rashin kwanciyar hankali yana matsawa akan kowane iyaka. Zaɓi tawayen ku, kuma canji ya zama sabuntawa.",
+   "tri": "Asali yana gudana cikin sauƙi. Kuna daidaitawa da kyau kuma kuna ƙarfafa wasu su zama kansu.",
+   "opp": "Wasu na iya tayar da ku, ko ku su. Dangantaka na buƙatar duka kusanci da ɗaki."
+  },
+  "Sun-Neptune": {
+   "cnj": "Kai mai tunani ne kuma mai hankali, tare da kai wanda zai iya jin raɗaɗi. Bayyanannun manufofin kare kyaututtukan ku.",
+   "sxt": "Wahayi da tausayi suna samuwa ga aikin ku da alaƙar ku.",
+   "sqr": "Rudani ko manufa na iya gigice alkiblar ku. Ƙarfafa mafarkinku yana hana ku cizon yatsa.",
+   "tri": "Tunani da tausayawa suna gudana ta zahiri cikin fasaha, kulawa ko rayuwa ta ruhaniya.",
+   "opp": "Kuna iya tunanin wasu ko rasa kanku a cikinsu. Iyakoki na gaskiya suna taimaka muku gani a sarari."
+  },
+  "Sun-Pluto": {
+   "cnj": "Kuna da ƙarfi mai ƙarfi kuma kuna aiwatar da canje-canje masu zurfi. Ƙarfin da aka yi amfani da shi da sane yana sa ku ƙarfin sabuntawa.",
+   "sxt": "Kuna iya matsa ajiyar ajiya mai zurfi kuma ku kawo canji cikin nutsuwa, ingantacciyar hanya.",
+   "sqr": "Gwagwarmayar iko ta gwada ku. Yin watsi da sarrafawa inda zai yiwu yana kawo canji.",
+   "tri": "Zurfi da ƙarfi suna zuwa ta halitta. Kuna magance rikici tare da ƙuduri.",
+   "opp": "Haɗuwa da mutane masu ƙarfi suna bayyana ƙarfin ku. Haɗin kai yana aiki mafi kyau fiye da rinjaye."
+  },
+  "Moon-Mercury": {
+   "cnj": "Ji da tunani suna da alaƙa sosai. Kuna bayyana motsin rai a hankali kuma kuyi tunani tare da azanci.",
+   "sxt": "Kuna sadarwa da ji cikin sauƙi kuma kuna karanta sauran mutane da kyau.",
+   "sqr": "Kai da zuciya na iya rashin jituwa. Jijiyoyi da sauƙin damuwa lokacin da kuke suna abin da kuke ji.",
+   "tri": "Hankalin ku da ilhami suna aiki tare a hankali tare, tare da kyakkyawan ƙwaƙwalwar ajiya da hanya ta halitta tare da kalmomi.",
+   "opp": "Kuna karkata tsakanin tunani da ji. Tattaunawa da wasu yana taimaka muku sulhunta su."
+  },
+  "Moon-Venus": {
+   "cnj": "Kai mai ƙauna ne kuma mai alheri, kuma kuna buƙatar jituwa, ta'aziyya da kyau a kusa da ku.",
+   "sxt": "Alheri da fara'a suna zuwa cikin sauƙi kuma suna sa ku zama kamfani mai daɗi.",
+   "sqr": "Abin da ke kwantar da ku da wanda kuke so zai iya yin rikici. Kula da sha'awa lokacin da ji ba ya cika.",
+   "tri": "Dumi yana gudana a zahiri. Kuna bayarwa kuma kuna karɓar ƙauna cikin sauƙi.",
+   "opp": "Kuna neman kusanci duk da haka ku auna shi da jin daɗin ku. Tambaya ta gaskiya tana inganta alaƙa."
+  },
+  "Moon-Mars": {
+   "cnj": "Ji yana da sauri da ƙarfi. Kuna amsawa da ƙarfin hali da zafi, kuma motsi yana taimakawa sakin su.",
+   "sxt": "Kuna aiki da ilhami yadda ya kamata kuma ku tsaya ga na kusa da ku.",
+   "sqr": "Haushi da shakuwa na iya dagula rayuwar gida. Tashar makamashin kafin ya zube.",
+   "tri": "Hankali yana motsa aiki a hankali. Kai jarumi ne, kai tsaye kuma mai karewa.",
+   "opp": "Wasu kuma cikin sauƙin tsokanar ku. Mallakar fushin ku yana hana faɗa mara amfani."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Kai mai karimci ne, dumi da bege, tare da manyan motsin rai da babban zuciya.",
+   "sxt": "Hali mai fara'a, mai taimako yana jawo ni'ima da goyon baya.",
+   "sqr": "Ji na iya wuce gona da iri. Daidaitawa yana kiyaye karimci daga zama mai wuce gona da iri.",
+   "tri": "Amincewar motsin rai da kirki suna zuwa ta dabi'a, galibi tare da ma'anar kulawa.",
+   "opp": "Kuna iya bayarwa da yawa ko tsammanin da yawa. Abubuwan da aka auna suna kiyaye haɗin gwiwa lafiya."
+  },
+  "Moon-Saturn": {
+   "cnj": "An keɓe ku kuma kuna aiki tare da ji. Koyon karɓar kulawa yana sassauta tsohon kaɗaici.",
+   "sxt": "Tsayawa yana goyan bayan motsin zuciyar ku. Kuna dogara da aiki a ƙarƙashin matsin lamba.",
+   "sqr": "Ji ya haɗu da zargi ko nauyi. Tausasawa tare da kanku yana gina juriya mai dorewa.",
+   "tri": "Kai mai natsuwa ne, mai haƙuri da aminci, mai iya ɗaukar nauyi ba tare da ɓacin rai ba.",
+   "opp": "Kusanci yana iya jin kamar wajibi. Yarjejeniyoyi a bayyane, balagagge suna ba da damar zafi don girma."
+  },
+  "Moon-Uranus": {
+   "cnj": "Kuna buƙatar 'yanci na tunani da jin daɗi. Hanyoyi na iya canzawa a cikin walƙiya.",
+   "sxt": "Kuna jin daɗin sabon abu kuma kuna yin haɗin kai da ba a saba gani ba.",
+   "sqr": "Rashin natsuwa yana damun al'ada. Gina sarari don 'yanci cikin kusanci yana taimakawa.",
+   "tri": "Illolin ku na ƙirƙira ne kuma kuna ɗaukar canji a cikin tafiyarku.",
+   "opp": "Kuna zana mutane marasa tabbas ko kuna buƙatar nisa ba zato ba tsammani. Tsaro da 'yanci suna buƙatar daidaitawa."
+  },
+  "Moon-Neptune": {
+   "cnj": "Kuna da hankali sosai da tunani, sauƙin motsi kuma kuna buƙatar ja da baya cikin nutsuwa.",
+   "sxt": "Tausayi da tunani a hankali suna haɓaka alaƙar ku.",
+   "sqr": "Hanyoyi na iya zama mai hazo kuma iyakoki na bakin ciki. Hutu da bayyanannun hujjoji suna sa ku dage.",
+   "tri": "Tausayi da zuzzurfan tunani, fasaha mai gina jiki, kulawa da jin ruhi.",
+   "opp": "Kuna iya tunanin ko ku ceci wasu. Ganin mutane yadda suke yana kare zuciyarka."
+  },
+  "Moon-Pluto": {
+   "cnj": "Hankali yana da tsanani kuma duka ko babu. Kuna jin zurfi kuma kuna canzawa ta abin da kuke ji.",
+   "sxt": "Hankalin motsin rai yana taimaka muku tallafawa wasu ta hanyar canje-canje masu wahala.",
+   "sqr": "Tsoron hasara na iya kawo iko ko kishi. Amincewa na girma lokacin da aka fuskanci ji a fili.",
+   "tri": "Kuna da ƙarfin zuciya mai girma kuma kuna gani a ƙasa da sauƙi.",
+   "opp": "Rukunin makullai suna haifar da zurfafa tunani da gwagwarmayar iko. Gaskiya ba tare da kulawa ba yana warkar da su."
+  },
+  "Mercury-Venus": {
+   "cnj": "Kuna magana da rubutu da alheri. Dabara da kunnen fasaha suna canza tunanin ku.",
+   "sxt": "Kalmomi masu daɗi da ɗanɗano mai daɗi suna taimaka muku yin abokai da yarjejeniya."
+  },
+  "Mercury-Mars": {
+   "cnj": "Hankalin ku yana da kaifi kuma yana fama. Kuna yanke shawara da sauri kuma kuyi magana a hankali.",
+   "sxt": "Kuna juyar da ra'ayoyin zuwa aiki cikin sauri kuma ku yi jayayya da shari'a da kyau.",
+   "sqr": "Kalmomi na iya zama makamai. Tsayawa tayi kafin ta bata amsa tana ajiye husuma.",
+   "tri": "Tunani mai sauri da kuzari suna aiki tare, suna ba da fasaha mai amfani da ƙarfin hali cikin magana.",
+   "opp": "Muhawara tana jawo ku cikin. Sauraro yana sa gardamar ku ta yi ƙarfi sosai."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Kuna tunani babba kuma kuna jin daɗin koyo, koyarwa da tattaunawa akan ra'ayoyi.",
+   "sxt": "Hankali da kyakkyawan fata suna buɗe dama ta hanyar karatu da lambobin sadarwa.",
+   "sqr": "Sha'awa na iya fin gaskiya. Bincika cikakkun bayanai kafin yin alkawari.",
+   "tri": "Kuna haɗa faɗi da hankali mai kyau kuma ku bayyana kanku da karimci.",
+   "opp": "Ra'ayoyi na iya yin karo. Rike kallon ku a hankali yana faɗaɗa shi."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Tunanin ku mai tsanani ne, daidai kuma mai tsari ne, wani lokacin rashin kunya.",
+   "sxt": "Natsuwa da kyakkyawan tsari suna taimaka muku sanin batutuwa masu buƙata.",
+   "sqr": "Shakku na iya rage jinkirin magana ko koyo. Aiki yana gina gwaninta na gaske.",
+   "tri": "Kuna tunani a hankali da haƙuri, kuma maganarku ta tabbata.",
+   "opp": "Kuna saduwa da zargi ko ra'ayoyi masu adawa. Amsa da shaida yana ƙarfafa tunanin ku."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Kuna da hankali mai sauri, ƙirƙira mai yin tsalle a gaban wasu.",
+   "sxt": "Sabbin ra'ayoyi da fasaha suna zuwa gare ku da sauri.",
+   "sqr": "Tunaninku yayi tsere kuma kuna iya tsokanar aiki. Grounding yana taimaka wa ƙasa mai hankali.",
+   "tri": "Tunani na asali yana gudana tare da tsabta. Ka ga sababbin mafita.",
+   "opp": "Kuna jin daɗin ƙalubalantar ra'ayoyin da aka karɓa. Ku kasance a shirye don jin ɗayan ɓangaren."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Kuna tunani a cikin hotuna da fahimta. Tunani yana da wadata; duba gaskiyar lamarin.",
+   "sxt": "Kuna bayyana ji da ra'ayoyi masu hankali tare da azanci.",
+   "sqr": "Rashin kunya ko yaudarar kai na iya shiga ciki. Rubuta abubuwa a bayyane yana taimakawa.",
+   "tri": "Hankali da hankali suna yin haɗin kai, suna fifita waƙoƙi, kiɗa da fahimta.",
+   "opp": "Za a iya yin kuskure ko a fahimce ku. Yi tambayoyi bayyanannu."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Hankalin ku ya tono tushen. Kuna da lallashi kuma mai wuyar yaudara.",
+   "sxt": "Kuna da hazaka don bincike da faɗin abin da ke da mahimmanci.",
+   "sqr": "Tunani na iya zama m ko jayayya. Bari wasu tambayoyi su huta.",
+   "tri": "Kuna fahimtar dalilai masu ɓoye cikin sauƙi kuma kuyi magana da ƙarfi.",
+   "opp": "Gwagwarmayar ikon magana na iya tasowa. Gaskiyar magana ba tare da matsi ba yana samun nasara."
+  },
+  "Venus-Mars": {
+   "cnj": "Jan hankali da sha'awa sun haɗu. Kuna da sha'awa, maganadisu da ƙirƙira.",
+   "sxt": "Ƙaunar ƙauna da himma suna haɗuwa da daɗi, suna taimakawa ƙauna da fasaha.",
+   "sqr": "Abin da kuke so da abin da kuke bi zai iya yin karo, yana kawo zafi da tashin hankali ga soyayya.",
+   "tri": "Sha'awa da tausayi suna gudana tare da fara'a na halitta.",
+   "opp": "Ƙarfin jan hankali ga wasu yana zuwa tare da gogayya. Bayarwa da ɗauka yana kiyaye sha'awar lafiya."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Kai mai karimci ne, mai son jama'a da son jin daɗi da kyau.",
+   "sxt": "Abota yana kawo dama mai daɗi da kuma kyakkyawan kamfani.",
+   "sqr": "Rashin hankali ko almubazzaranci na iya gwada ku. Ji daɗin ma'auni.",
+   "tri": "Alheri da sa'a a cikin dangantaka suna zuwa cikin sauƙi.",
+   "opp": "Kuna iya tsammanin babban abu daga ƙauna. Godiya ya daidaita shi."
+  },
+  "Venus-Saturn": {
+   "cnj": "Kuna ƙauna a hankali da aminci, kuma kuna iya jin tsoron ƙi kafin amincewa.",
+   "sxt": "Aminci da kyakkyawar fahimta suna sa dangantaka da kuɗi suna dawwama.",
+   "sqr": "Ƙauna na iya jin takurawa ko rashin amsawa. Kimar kai shine aikin anan.",
+   "tri": "Ƙaunar ku tana da tsayi kuma tana zurfafa cikin lokaci. Kuna tsara abubuwa da kyau.",
+   "opp": "Wajibi da soyayya suna jawo juna. Babban sadaukarwa yana sulhunta su."
+  },
+  "Venus-Uranus": {
+   "cnj": "An jawo ku zuwa ga sabon abu kuma kuna buƙatar 'yanci cikin ƙauna.",
+   "sxt": "Abota mai ban sha'awa da sabon ɗanɗanon fasaha suna haɓaka rayuwar ku.",
+   "sqr": "Abubuwan jan hankali na iya zama kwatsam da rashin kwanciyar hankali. 'Yancin da aka tattauna a fili yana dadewa.",
+   "tri": "Kuna ƙauna a buɗe, hanyar asali wacce ke ba wa wasu damar numfashi.",
+   "opp": "Kusanci da 'yancin kai suna canzawa. Tsarin gaskiya ya dace da ku."
+  },
+  "Venus-Neptune": {
+   "cnj": "Kuna son gaskiya kuma kuna da ingantaccen tunani, mafarki.",
+   "sxt": "Tausayi da ƙwarewar fasaha suna zuwa da sauri.",
+   "sqr": "Haushi ko rashin jin daɗi na iya biyo bayan tunanin soyayya. Duba kafin ka ba da kanka.",
+   "tri": "Ƙauna mai tausayi da ƙwaƙƙwaran ƙirƙira suna gudana cikin sauƙi.",
+   "opp": "Kuna iya ganin abokin tarayya abin da kuke son gani. Tsaratarwa tana kare ibadar ku."
+  },
+  "Venus-Pluto": {
+   "cnj": "Ƙauna tana da ƙarfi kuma tana canzawa. Kuna son zurfin zurfin.",
+   "sxt": "Kuna samar da aminci, manyan shaidu kuma kuna da ɗanɗanar maganadisu.",
+   "sqr": "Kishi ko tilastawa na iya shiga soyayya. Sakin sarrafawa yana dawo da shi.",
+   "tri": "Zurfafa ji da aminci suna gudana ta halitta, tare da ƙarfin ƙirƙira mai ƙarfi.",
+   "opp": "Dangantaka suna kawo gwagwarmayar iko da sabuntawa. Daidaito yana da mahimmanci."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Kuna yin ƙarfin hali kuma akan babban sikeli. Nufin sha'awar ku kuma yana ci gaba da yawa.",
+   "sxt": "Kuna amfani da damar da kuzari da lokaci mai kyau.",
+   "sqr": "Yawan wuce gona da iri da daukar kasada suna jaraba ku. Ka daidaita burinka.",
+   "tri": "Amintaccen aiki yana saduwa da sa'a. Kai mai kasuwanci ne kuma mai adalci.",
+   "opp": "Kuna iya yin karo akan ƙa'idodi. Wasanni da gasar gaskiya suna amfani da kuzari sosai."
+  },
+  "Mars-Saturn": {
+   "cnj": "Driver ya hadu da kamewa. Kuna iya yin aiki da sauri da sauri kuma ku yi aiki da sauri da sauri.",
+   "sxt": "Kuna aiwatar da ƙoƙari cikin tsari kuma ku gama abin da kuka fara.",
+   "sqr": "Ji yayi kamar tuƙi da birki. Tsayawa taki yana juyar da takaici zuwa gwaninta.",
+   "tri": "Ƙarfafawa da haƙuri suna haɗuwa, manufa don ayyuka masu wuyar gaske, dogayen ayyuka.",
+   "opp": "Kuna saduwa da adawa ko hukuma gaba-gaba. Tsayawa, natsuwa natsuwa yana aiki mafi kyau."
+  },
+  "Mars-Uranus": {
+   "cnj": "Ƙarfin ku na fashewa ne kuma mai zaman kansa. A kula da gaggawa.",
+   "sxt": "Kuna yin ƙirƙira kuma kuna jin daɗin gwaje-gwaje masu ƙarfin hali.",
+   "sqr": "Rashin haƙuri da motsi kwatsam na iya haifar da haɗari ko karya. Bada makamashin mashin lafiya.",
+   "tri": "Kuna yin aiki da sauri da asali, tare da kyawawan ra'ayoyi.",
+   "opp": "Wasu kuma suna tada maka tawaye. Zaɓin lokacinku yana ba ku kyauta ba tare da lalacewa ba."
+  },
+  "Mars-Neptune": {
+   "cnj": "Tushen ku yana da wahayi ta hanyar manufa, kodayake makamashi na iya zama m.",
+   "sxt": "Kuna sanya aiki a hidimar tunani da tausayi.",
+   "sqr": "Rudani na iya warwatsa ƙoƙari ko ɓoye fushi. Bayyana abin da kuke so.",
+   "tri": "Kuna aiki da hankali da alheri, a cikin fasaha, warkarwa ko dalili.",
+   "opp": "Wasu na iya ɓatar da ku ko zubar da ku. Gaskiya kai tsaye yana kare karfin ku."
+  },
+  "Mars-Pluto": {
+   "cnj": "Kuna da ƙarfi da ƙarfin hali. Yi amfani da shi a hankali.",
+   "sxt": "Kuna bin manufofin tare da mai da hankali, dabarun dabarun.",
+   "sqr": "Gwajin wutar lantarki na iya zama mai zafi. Guji sakamakon tilastawa.",
+   "tri": "Ƙarfin ƙarfi yana gudana a inda ake buƙata, musamman a cikin rikici.",
+   "opp": "Kuna saduwa da abokan adawa masu karfi. Ƙin a jawo ku cikin mulki yana kiyaye ikon ku."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Faɗawa da taka tsantsan suna aiki tare lokacin da kuke haɓaka haƙuri akan babban hangen nesa.",
+   "sxt": "Kyakkyawan kyakkyawan fata yana taimaka muku tsarawa da girma.",
+   "sqr": "Kuna karkata tsakanin bege da shakka. Lokaci da daidaituwa shine darasi.",
+   "tri": "Hangen nesa da horo suna haɗin gwiwa, suna ba da nasara mai dorewa.",
+   "opp": "Ci gaba da tsaro kamar suna adawa. Auna duka biyu kafin yanke shawara."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Buɗewar kwatsam da ƙaunar 'yanci suna nuna ku da waɗanda aka haifa kusa da ku.",
+   "sxt": "Kuna maraba da ci gaba da abubuwan ban mamaki.",
+   "sqr": "Rashin kwanciyar hankali na iya tayar da tsare-tsare. Rike gefen tsaro.",
+   "tri": "Sabbin ra'ayoyi suna kawo sa'a hutu.",
+   "opp": "Kuna tsayayya da akida da karfi. 'Yanci na girma idan aka raba su da wasu."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Kai mai tunani ne kuma mai buɗaɗɗen ruhi, tare da hasashe mai karimci.",
+   "sxt": "Tausayi da imani a natse suna faɗaɗa duniyar ku.",
+   "sqr": "Babban bege na iya shiga cikin rudu. Gwada su a hankali.",
+   "tri": "Wahayi da kirki yana gudana, tallafawa fasaha da rayuwa ta ruhaniya.",
+   "opp": "Imani na iya wuce gaskiya. Hankali yana kare karimcin ku."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Kuna da babban buri da ikon canzawa.",
+   "sxt": "Kuna amfani da tasiri da kyau kuma kuna girma ta hanyar zurfin nazari.",
+   "sqr": "Bukatar iko ko tabbas na iya wuce gona da iri. Yi aiki da lamiri.",
+   "tri": "Kuna sake haɓakawa kuma ku yi nasara ta hanyar ƙuduri da hangen nesa.",
+   "opp": "Rikici na imani da iko suna gwada ku. Buɗewa yana kiyaye ƙarfin ku."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Kai da rukunin shekarunku kuna aiki don dacewa da sabon zuwa tsari mai dorewa.",
+   "sxt": "Kuna iya yin gyara cikin haƙuri kuma a aikace.",
+   "sqr": "Tsoho da sabon karo, suna kawo tashin hankali tsakanin tsaro da yanci.",
+   "tri": "Bidi'a da tarbiyya suna goyon bayan juna.",
+   "opp": "Al'ada da canji suna fuskantar juna. Zaɓi abin da za a ajiye da abin da za a sabunta."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Kuna neman ba da tsari ga manufa, wani lokaci kuna kokawa da shakka.",
+   "sxt": "Tausayi na aiki yana juya mafarkai zuwa sakamako.",
+   "sqr": "Tsoro da rudani na iya haɗuwa. Ƙananan matakai na kankare suna taimakawa.",
+   "tri": "Tunani yana samun tsari da juriya.",
+   "opp": "Gaskiya da manufa suna ja baya. Dukansu sun cancanci wuri."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Kuna fuskantar matsi masu wuya tare da juriya mai yawa.",
+   "sxt": "Ƙaddara yana sake gina abin da ke buƙatar sake ginawa.",
+   "sqr": "Matsaloli masu nauyi da iko suna gwada tsarar ku. Juriya shine kyauta.",
+   "tri": "Ƙarfin horo yana ɗaukar ku ta hanyar babban canji.",
+   "opp": "Kuna fuskantar runduna mara motsi. Hakuri da amana sun fi karfinsu."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Zamaninku ya haɗu da ƙirƙira tare da sabbin manufofi.",
+   "sxt": "Zamaninku ya sami sabbin alaƙa tsakanin fasaha, tunani da tausayi.",
+   "sqr": "Zamaninku yana jin tashin hankali tsakanin canji kwatsam da mafarkai na gamayya.",
+   "tri": "Zamaninku ya haɗu da asali da wahayi cikin sauƙi.",
+   "opp": "Zamaninku yana tafiya tsakanin juyin juya hali da rudani."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Zamaninku yana ɗaukar ƙarfi don sabuntawa mai tsauri.",
+   "sxt": "Zamaninku yana kawo canji ta hanyar kirkire-kirkire da dagewa.",
+   "sqr": "Zamaninku yana rayuwa ta cikin tashin hankali da buƙatun neman 'yanci daga tsohon iko.",
+   "tri": "Zamaninku yana sake fasalin al'umma tare da kwarin gwiwa.",
+   "opp": "Zamaninku na fuskantar husuma tsakanin tawaye da madafun iko."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Zamaninku yana fuskantar babban canji a cikin manufofin gamayya.",
+   "sxt": "Zamaninku a hankali yana canza ruhi da tunanin juna.",
+   "sqr": "Zamaninku na kokawa da rudani da sake fasalin dabi'u.",
+   "tri": "Zamaninku yana da sauƙi mai sauƙi zuwa sabuntawar ruhaniya mai zurfi.",
+   "opp": "Zamaninku yana auna manufa da gaskiyar iko."
+  }
+ }
+}

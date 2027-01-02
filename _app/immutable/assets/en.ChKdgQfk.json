@@ -1,0 +1,166 @@
+{
+  "intro": "This is what two ancient authors read in a birth chart. They wrote before modern medicine, and a chart cannot show an illness. Most charts meet several of these rules.",
+  "ptolemy": {
+    "title": "Ptolemy: the body",
+    "none": "Neither Saturn nor Mars stands on the horizon, square to it, or in the 6th place. His rule finds nothing here.",
+    "on": {
+      "asc": "{p} is on the rising degree.",
+      "desc": "{p} is on the setting degree.",
+      "mc": "{p} is at the midheaven, square to both ends of the horizon.",
+      "ic": "{p} is at the foot of the sky, square to both ends of the horizon.",
+      "sixth": "{p} is in the 6th place."
+    },
+    "kind": {
+      "injury": "It rises before the Sun: Ptolemy reads an injury, which hurts once and does not come back.",
+      "disease": "It sets after the Sun: Ptolemy reads a disease, which lasts or returns."
+    },
+    "bySign": "Parts by the sign",
+    "byPlanet": "Parts by the planet",
+    "brings": "He names",
+    "women": "For women also",
+    "mercury": "Mercury adds",
+    "extremities": "It is in the last degrees of its sign: the hands and feet, with gout.",
+    "strong": "The Sun or the Moon is at the horizon too, or they are joined or opposed. He counts the rule as stronger.",
+    "nature": {
+      "eatingSores": "The signs there belong to land animals or fishes: spreading sores, scales and fistulas.",
+      "fallingFits": "Gemini or Sagittarius is there: falling fits."
+    },
+    "skin": {
+      "whiteLeprosy": "The Moon in Aries: white patches on the skin.",
+      "lichens": "The Moon in Cancer: lichens on the skin.",
+      "leprosy": "The Moon in Libra: leprosy.",
+      "moles": "The Moon in Capricorn: moles and spots."
+    }
+  },
+  "figures": {
+    "title": "Ptolemy: special figures",
+    "none": "None of his special figures is in this chart.",
+    "oneEye": "The Moon is on the horizon, new or full: harm to one eye.",
+    "oneEyeCluster": "The Moon is with {star} and sees the Sun: harm to one eye.",
+    "bothEyes": "{p} stands by the lights at the horizon: harm to both eyes.",
+    "bothEyesMercury": "Mercury sees Mars: through sport or an attack.",
+    "childless": "Venus on the horizon, with Saturn, and Mars above or opposite her: no children, or miscarriages.",
+    "speech": "Saturn and Mercury are with the Sun on the horizon: trouble with speech.",
+    "speechEased": "Mars is with them, and loosens the tongue.",
+    "shape": "{p} is on an angle beside the lights, which are joined or opposed: a crooked back, lameness or palsy.",
+    "shapeBirth": "From birth.",
+    "shapeAccident": "Through an accident: {list}."
+  },
+  "cluster": {
+    "pleiades": "the Pleiades",
+    "praesepe": "the Beehive in Cancer",
+    "coma": "the cluster by the Lion's mane",
+    "sting": "the cluster at the Scorpion's sting",
+    "arrow": "the point of the Archer's arrow",
+    "urn": "the Water-bearer's jar"
+  },
+  "cause": {
+    "fire": "fire",
+    "wounds": "wounds",
+    "robbers": "robbers",
+    "fall": "a fall",
+    "collapse": "a falling building",
+    "shipwreck": "shipwreck",
+    "spasms": "spasms"
+  },
+  "cure": {
+    "title": "Can it be cured?",
+    "incurable": "Jupiter and Venus give no help, or stand below: Ptolemy calls it incurable.",
+    "moderate": "{list} stands above the harm: it is moderate and yields to treatment.",
+    "easily": "{list} stands above the harm and rises before the Sun: it is easily cured.",
+    "helped": "{list} sees the harm but does not stand above it: he gives no clear verdict.",
+    "means": {
+      "physicians": "Jupiter with Mercury: by good doctors and medicine.",
+      "wealth": "Jupiter: hidden or eased by wealth and rank.",
+      "divine": "Venus: by the gods and their oracles.",
+      "shown": "Saturn: the person shows the illness and complains of it.",
+      "gainFromShowing": "Saturn with Mercury: the person gains by showing it."
+    }
+  },
+  "mind": {
+    "title": "Ptolemy: the mind",
+    "none": "His figure for illness of the mind is not in this chart.",
+    "why": "The Moon and Mercury do not see each other, one of them does not see the rising sign, and {p} on an angle rules over them.",
+    "epilepsy": "He reads epilepsy.",
+    "insanity": "He reads madness.",
+    "possession": "He reads seizure by spirits, or water on the brain.",
+    "stronger": "The Moon's sign makes it stronger.",
+    "curable": "It is plain to see but can be cured.",
+    "curableMeans": {
+      "physicians": "Jupiter: by treatment, diet and medicine.",
+      "divine": "Venus: by oracles and the help of the gods."
+    },
+    "incurableHidden": "It cannot be cured, but stays hidden.",
+    "incurableOpen": "It cannot be cured and is plain to all."
+  },
+  "dorotheus": {
+    "title": "Dorotheus",
+    "sixth": "The 6th sign",
+    "sixthValue": "{sign}, whose lord {p} is in {sign2}",
+    "iron": "Mars rules it: cuts by iron, burns, or bites.",
+    "hidden": "Mars is hidden by the Sun: pain in the belly.",
+    "moist": "It is a moist sign and its lord is harmed: pain in the joints from cold and damp.",
+    "lot": "The lot of lasting illness",
+    "side": "Side of the body",
+    "right": "right",
+    "left": "left",
+    "fourth": "Planet that also speaks of illness",
+    "rulesTitle": "His figures in this chart",
+    "none": "None of the figures we could read in his text is in this chart.",
+    "brokenBody": "The Moon and the lot are in the 11th, Mars in the 2nd: a broken body and wasted joints.",
+    "fallsFromHeight": "The Moon and the lot are in the 11th, Saturn in the 2nd: a fall from a high place.",
+    "eyes": "The Sun and Moon are setting, with Saturn and Mars after them: a lasting illness of the eyes.",
+    "sightLost": "{p} is setting while Saturn and Mars are on angles: loss of sight.",
+    "noEscape": "The Moon is square to {list}: a lasting illness that no doctor removes.",
+    "madness": "{p} is on an angle and the Moon is setting: madness.",
+    "leavesSaturn": "The Moon is leaving Saturn: long pains in the belly and spleen, cold, and a cough.",
+    "leavesMars": "The Moon is leaving Mars: a pain of the blood in the belly, which doctors can help.",
+    "weakAndWasted": "The waning or hidden Moon is leaving {p} on an angle: weak, thin and sickly.",
+    "healthyThenIll": "The Moon goes from one good planet to another: healthy for half of life, then ill.",
+    "stronger": "Here it is stronger.",
+    "age": {
+      "beginning": "at the beginning of life",
+      "youth": "in youth, when it can be treated",
+      "middle": "in the middle of life",
+      "oldAge": "in old age"
+    },
+    "yearsTitle": "Years of life he names",
+    "yearsNone": "He names no years for this chart.",
+    "yearsEyes": "{p} years, afflicted by {list} (illness of the eyes): ages {n}",
+    "yearsFear": "Moon years, with the Moon between Saturn and Mars (feared, but escaped): ages {n}"
+  },
+  "ill": {
+    "coldBelly": "a cold belly",
+    "phlegm": "too much phlegm",
+    "rheumatism": "rheumatism",
+    "wasting": "thinness",
+    "weakness": "weakness",
+    "jaundice": "jaundice",
+    "dysentery": "dysentery",
+    "cough": "cough",
+    "obstruction": "blockage",
+    "colic": "colic",
+    "elephantiasis": "elephantiasis",
+    "womb": "illness of the womb",
+    "spittingBlood": "spitting blood",
+    "blackBile": "black bile",
+    "lungs": "illness of the lungs",
+    "sores": "sores",
+    "privateParts": "illness of the private parts",
+    "fistula": "fistula",
+    "piles": "piles",
+    "burningUlcers": "burning ulcers",
+    "miscarriage": "miscarriage",
+    "coldLasts": "lasting cold",
+    "chest": "the chest",
+    "throat": "the throat",
+    "stomach": "the stomach",
+    "dryness": "dryness",
+    "ulcers": "ulcers",
+    "abscesses": "abscesses",
+    "erysipelas": "erysipelas",
+    "skinEruptions": "rashes",
+    "insanity": "madness",
+    "epilepsy": "epilepsy"
+  }
+}

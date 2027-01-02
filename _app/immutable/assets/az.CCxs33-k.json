@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Dünya ilə baş-başa görüşürsən. Başqaları siz tam hazır hiss etməmişdən əvvəl birbaşa, sürətli və birinci getmək istəyən birini görürlər.",
+  "Sakit və sabit kimi qarşılaşırsınız. Siz vaxtınızı alır, toxuna bildiyiniz şeylərə güvənirsiniz və kursdan çıxmaq çətindir.",
+  "Canlı və maraqlı görünürsən. Danışıq vasitəsilə əlaqə saxlayırsınız, birdən çox şeyə diqqət yetirirsiniz və yeni şirkətə tez uyğunlaşırsınız.",
+  "Siz həyata yumşaq və diqqətli yanaşırsınız. Əvvəlcə otağın əhvalını oxuyursunuz və özünüzü təhlükəsiz hiss etdikdən sonra açılırsınız.",
+  "Siz isti və varlıqla gəlirsiniz. İnsanlar sizi görür və siz həyatla səxavətlə və ürəkdən görüşməyi sevirsiniz.",
+  "Düşüncəli və dəqiq görünürsən. Siz təfərrüatları izləyirsiniz, faydalı olmağı sevirsiniz və hərəkət etməzdən əvvəl başa düşməyə üstünlük verirsiniz.",
+  "Başqalarını lütf və ədalətlə qarşılayırsan. Siz balans axtarırsınız, hadisələrin necə göründüyünə fikir verirsiniz və tez-tez hər iki tərəfi görürsünüz.",
+  "Siz gərgin və özəl olaraq rastlaşırsınız. Diqqətlə izləyirsiniz, əvvəlcə çox az şey ortaya qoyursunuz və qərar verdikdən sonra tam öhdəlik götürürsünüz.",
+  "Siz həyatı optimizm və hərəkətlə qarşılayırsınız. Siz açıq və səmimi görünürsünüz və öyrənmək üçün daha çox olan hər yerə cəlb olunursunuz.",
+  "Ciddi, bacarıqlı və özünü idarə edən kimi qarşınıza çıxır. Siz addımlarınızı planlaşdırırsınız və yaşla tez-tez yüngülləşirsiniz.",
+  "Müstəqil və bir az qeyri-adi görünürsən. Siz mehribansınız, lakin bir qədər məsafə saxlayın və hər şeyi öz yolunuzda etməyi xoşlayırsınız.",
+  "Yumşaq, açıq və bərkidilməsi çətin kimi rastlaşırsınız. Ətrafınızdakı hissləri götürüb su kimi uyğunlaşırsınız."
+ ],
+ "sign": {
+  "Sun": [
+   "Əsas mənliyiniz cəsarətli və qabaqcıldır. Bir şeyə başladığınız zaman, yarışdığınızda və öz cəsarətinizlə hərəkət edəndə özünüzü ən canlı hiss edirsiniz.",
+   "Əsas mənliyiniz sabitlik və maddə axtarır. Səbirlə qurursan, hisslərdən həzz alırsan və dəyər verdiyin şeylərə sadiq qalırsan.",
+   "Əsas mənliyiniz fikir və mübadilə vasitəsilə yaşayır. Maraq sizi idarə edir, müxtəliflik isə sizi oyaq və məşğul saxlayır.",
+   "Əsas mənliyiniz qayğı və aidiyyətə əsaslanır. Siz özünüzə məxsus olanı qoruyursunuz və hiss və yaddaşla güclü şəkildə idarə olunursunuz.",
+   "Əsas mənliyiniz yaratmaq və parlamaq istəyir. İstilik, qürur və alicənablıq kim olduğunuzun mərkəzidir.",
+   "Əsas mənliyiniz toxunduğu şeyi təkmilləşdirir. Siz bacarıq, diqqətli iş və real istifadədə məna tapırsınız.",
+   "Əsas mənliyiniz harmoniya və tərəfdaşlıq axtarır. Başqaları vasitəsilə özünüzü başa düşürsünüz və ədalət və gözəlliyə əhəmiyyət verirsiniz.",
+   "Əsas mənliyiniz dərinə gedir. Siz səthin altında həqiqəti istəyirsiniz, güclü hiss edirsiniz və böhrandan sonra özünüzü yenidən qura bilərsiniz.",
+   "Əsas mənliyiniz məna axtarır. Azadlıq, öyrənmə, səyahət və dürüst inanc ruhunuzu yüksəldir.",
+   "Əsas mənliyiniz yüksək və davamlıdır. Məsuliyyət, nizam-intizam və real nailiyyət sizə dəyər hissi verir.",
+   "Əsas mənliyiniz müstəqilliyi və ümumi yaxşılığı qiymətləndirir. Siz qabaqcadan düşünürsünüz və bir qəlibə sıxışdırılmağa müqavimət göstərirsiniz.",
+   "Əsas mənliyiniz yaradıcı və mərhəmətlidir. Daha böyük bir şeyə bağlı hiss edirsiniz və xəyal etmək və bərpa etmək üçün vaxt lazımdır."
+  ],
+  "Moon": [
+   "Hissləriniz tez alovlanır və tez keçir. Özünüzü təhlükəsiz hiss etmək üçün hərəkətə və müstəqilliyə ehtiyacınız var və gözləməyə məcbur edilməkdən xoşlanmırsınız.",
+   "Sakit işlərdə, yaxşı yeməklərdə və tanış şeylərdə rahatlıq tapırsınız. Əhvalınız sabitdir və qəfil dəyişiklik sizi narahat edir.",
+   "Hissləri danışaraq və düşünərək emal edirsiniz. Müxtəliflik sizi sakitləşdirir, cansıxıcılıq isə sizi narahat edir.",
+   "Ay bu işarəni idarə edir, ona görə də hisslər təbii olaraq gəlir. Yaxınlığa və təhlükəsiz bir evə ehtiyacınız var və insanların sizə necə davrandığını xatırlayın.",
+   "Sizi görmək və təqdir etmək lazımdır. Siz təmtəraqla məhəbbət bəxş edirsiniz və istiliyiniz nəzərə çarpmayanda inciyirsiniz.",
+   "Həyat qaydasında olanda özünüzü sabit hiss edirsiniz. Praktik yardım vasitəsilə qayğı göstərirsiniz və işlər yarımçıq qalanda narahat olursunuz.",
+   "Sizə sülh və şirkət lazımdır. Münaqişə sizi narahat edir və münasibətlər ədalətli və ətraf xoş olanda özünüzü sakit hiss edirsiniz.",
+   "Duyğularınız dərin və gizlidir. Sizə etibar və tam dürüstlük lazımdır və siz asanlıqla unutmursunuz.",
+   "Sizə yer, ümid və səbirsizliklə gözlədiyiniz bir şey lazımdır. Şənlik sizin sığınacağınızdır və qapalılıq hissi sizi məyus edir.",
+   "Siz hisslərinizi nəzarət altında saxlayırsınız və bacarıqlı olduğunuz zaman özünüzü təhlükəsiz hiss edirsiniz. Başqalarının sizə baxmasına icazə vermək təcrübə tələb edir.",
+   "Nə hiss etdiyinizi başa düşmək üçün geri çəkilirsiniz. Azadlıq və dostluğa ehtiyacınız var və ağır emosional tələblər boşaldılır.",
+   "Ətrafınızdakı əhval-ruhiyyəni mənimsəyirsiniz. Şəfqət asanlıqla gəlir və özünüzü yenidən tapmaq üçün sizə sakitlik, musiqi və ya təklik lazımdır."
+  ],
+  "Mercury": [
+   "Tez düşünürsən və birbaşa danışırsan. Siz mətləbi dərhal dərk edirsiniz, mübahisədən həzz alırsınız və tələsik nəticə çıxara bilirsiniz.",
+   "Yavaş-yavaş və hərtərəfli düşünürsən. Siz praktiki faktlara üstünlük verirsiniz, nadir hallarda fikrinizi dəyişirsiniz və sabit səslə danışırsınız.",
+   "Merkuri bu işarəni idarə edir: ağlınız sürətli, hazırcavab və çox yönlüdür. Siz asanlıqla öyrənirsiniz və sözləri və əlaqələri sevirsiniz.",
+   "Yaddaş və hisslə düşünürsən. Məzmun qədər ton seçirsiniz və mövzu şəxsi olanda diqqətlə danışırsınız.",
+   "Fikirlərinizi inamla və rəngarəngliklə ifadə edirsiniz. Siz təbii nağılçısınız və baxışınızın kənara çəkilməsini sevmirsiniz.",
+   "Merkuri burada güclüdür: siz təhlil edirsiniz, çeşidləyir və təmizləyirsiniz. Başqalarının qaçırdığı səhvləri görürsən və aydın, dəqiq dilə dəyər verirsən.",
+   "Fikirləri diqqətlə çəkin və diplomatik danışırsınız. Siz ədalətli müzakirədən zövq alırsınız, baxmayaraq ki, qərar qəbul etmək bir qədər vaxt apara bilər.",
+   "Müstəntiq kimi düşünürsən. Siz araşdırıcı suallar verirsiniz, deyilənləri hiss edirsiniz və nəticələrinizi özünüzdə saxlayırsınız.",
+   "Böyük şəkillərdə düşünürsən. Siz səmimi və həvəslisiniz, fəlsəfəni sevirsiniz və xırda detalları gözdən qaçıra bilərsiniz.",
+   "Siz nizamlı, realist şəkildə düşünürsünüz. Siz qabaqcadan planlaşdırırsınız, qənaətlə danışırsınız və həyata keçirilə biləcək ideyaları bəyənirsiniz.",
+   "Siz orijinal və obyektiv düşünürsünüz. Yeni sistemlər və qeyri-adi ideyalar sizi cəlb edir və siz öz nəticələrinizdə möhkəm dayanırsınız.",
+   "Şəkillərdə və təəssüratlarda düşünürsən. İntuisiya sizi məntiqdən daha çox istiqamətləndirir və şeir və ya musiqi bunu ən yaxşı şəkildə deyə bilər."
+  ],
+  "Venus": [
+   "Siz qığılcım və birbaşalıqla sevirsiniz. Siz təqibdən zövq alırsınız, istədiyinizi söyləyirsiniz və canlı qalan bir əlaqəyə ehtiyacınız var.",
+   "Venera bu işarəni idarə edir. Siz sədaqətlə və həssaslıqla sevirsiniz, təhlükəsizliyi qiymətləndirirsiniz və gözəl, yaxşı hazırlanmış şeylərdən həzz alırsınız.",
+   "Ağıl və yaxşı söhbətə cəlb olunursunuz. Sevgidə yüngüllük və müxtəlifliyi və sizi maraqlandıran tərəfdaşı sevirsiniz.",
+   "Siz incə və qoruyucu şəkildə sevirsiniz. Siz tərbiyə etməklə sevginizi göstərirsiniz və emosional cəhətdən təhlükəsiz hiss etməlisiniz.",
+   "Səxavətlə və dramla sevirsən. Siz sədaqət və heyranlıq istəyirsiniz və sevdiyiniz insanları xüsusi hiss etdirin.",
+   "Diqqət və əməli yardım vasitəsilə sevginizi göstərirsiniz. Hisslərinizlə bağlı təvazökarsınız və diqqətlə seçin.",
+   "Venera bu işarəni idarə edir. Tərəfdaşlıq, nəzakət və gözəllik sizin üçün böyük əhəmiyyət kəsb edir və siz münasibətləri balanslı saxlamaq üçün çalışırsınız.",
+   "Ya hər şeyi sevirsən, ya da heç nəyi. Dərinlik və sədaqət rahatlıqdan daha vacibdir və qısqanclıq çətin ola bilər.",
+   "Sərbəst və ümidlə sevirsən. Ortaq macəra və dürüstlük sizi cəlb edir, sahiblənmək isə sizi dayandırır.",
+   "Siz ciddi və uzunmüddətli sevirsiniz. Etibarlılıqla sədaqət göstərirsiniz və sevginiz zamanla dərinləşir.",
+   "Sevgi içində dostluğu qiymətləndirirsiniz. Özünüz olmaq və orijinal, müstəqil insanlara cəlb olunmaq üçün yer lazımdır.",
+   "Siz şəfqət və təxəyyüllə sevirsiniz. Siz asanlıqla bağışlayırsınız və idealı reallıqdan daha çox insanda görə bilərsiniz."
+  ],
+  "Mars": [
+   "Mars bu işarəni idarə edir: sürücünüz dərhal və qorxmazdır. Əvvəlcə hərəkətə keçin, açıq rəqabət aparın və qəzəbdən tez sağalın.",
+   "Yavaş, lakin böyük dözümlülüklə hərəkət edirsiniz. Hərəkət etdikdən sonra dayanmaq çətindir və qəzəb görünməzdən çox əvvəl yaranır.",
+   "Enerjiniz sözlərə və bir çox layihələrə eyni anda gedir. Yaxşı mübahisə edirsiniz və motivasiyalı qalmaq üçün müxtəlifliyə ehtiyacınız var.",
+   "Hissdən hərəkət edirsən və şiddətlə qoruyursan. Məqsədlərə yan yana yaxınlaşa bilərsiniz və qəzəb əhval-ruhiyyə kimi görünə bilər.",
+   "Siz qürur və cəsarətlə hərəkət edirsiniz. Siz əhəmiyyət verdiyiniz şeyə hər şeyi verirsiniz və səyinizin tanınmasını istəyirsiniz.",
+   "Siz dəqiqlik və əzmlə işləyirsiniz. Siz aydın üsula üstünlük verirsiniz və qıcıqlanma tənqidə çevrilə bilər.",
+   "Siz əməkdaşlıq və danışıqlar yolu ilə hərəkət edirsiniz. Siz açıq münaqişəni sevmirsiniz, lakin ədalətsizliyə qarşı sərt mübarizə aparacaqsınız.",
+   "İradə gücünüz sıx və diqqətlidir. Məqsədləri strateji şəkildə həyata keçirirsiniz və nadir hallarda təslim olursunuz və ya əlinizi göstərirsiniz.",
+   "Enerjiniz inanclarınızı izləyir. Siz cəsarətlə və həvəslə hərəkət edirsiniz və başa çatdıra bilməyəcəyinizdən daha çox şey götürə bilərsiniz.",
+   "Mars burada ucadır: ambisiya nizam-intizamlıdır. Siz uzaq hədəflərə doğru davamlı işləyirsiniz və enerjidən səmərəli istifadə edirsiniz.",
+   "Siz ideyalar və qruplar uğrunda mübarizə aparırsınız. Müstəqil, bəzən üsyankar davranır və əmrlərə qarşı çıxırsan.",
+   "Hərəkətiniz ilhamı izləyir və bir gelgit kimi yüksəlir və enir. Başqaları üçün yaxşı davranırsınız və birbaşa qarşıdurmadan qaça bilərsiniz."
+  ],
+  "Jupiter": [
+   "Təşəbbüslə böyüyürsən. Başlamağa cəsarət etdiyiniz zaman güvən sizin üçün qapılar açır, baxmayaraq ki, tələskənlik həddən artıq çata bilər.",
+   "Səbir və yaxşı idarəçilik sayəsində böyüyürsən. Davamlı şəkildə qurduğunuz və paylaşdığınız zaman resurslar artır.",
+   "Siz öyrənmə və təmaslar vasitəsilə inkişaf edirsiniz. Maraqlarınız genişdir; bəzilərini seçib onlarla qaldıqda dərinlik gəlir.",
+   "Yupiter burada ucadır. Səxavət, qayğı və ailə hissi böyümə və qoruyucu bir şans gətirir.",
+   "Siz yaradıcı inamla inkişaf edirsiniz. Səxavətiniz başqalarını ruhlandırır, xüsusən də alqışlarla bağlı olmayanda.",
+   "Siz bacarıq və xidmət vasitəsilə inkişaf edirsiniz. Kiçik, diqqətli təkmilləşdirmələr sizə möhtəşəm jestlərdən daha çox şey gətirir.",
+   "Siz tərəfdaşlıq və ədalətlə böyüyəcəksiniz. Yaxşı müttəfiqlər, diplomatiya və ədalət hissi yolunuzu açır.",
+   "Dərinlik və cəsarətlə böyüyürsən. Tədqiqatda, paylaşılan mənbələrdə və dəyişiklik vaxtlarında fürsət tapırsınız.",
+   "Yupiter bu işarəni idarə edir: iman, təhsil və səyahət təbii olaraq gəlir və optimizm sizi çox vaxt irəli aparır.",
+   "Siz nizam-intizamla böyüyəcəksiniz. Uğur şansdan daha çox real planlar və məsuliyyətdən irəli gəlir.",
+   "Cəmiyyət və yeni ideyalar vasitəsilə böyüyürsən. Siz tolerantsınız və insanların birlikdə nəyə nail ola biləcəyinə ümidlisiniz.",
+   "Yupiter bu işarəni idarə edir: şəfqət və güvən həyatınızı genişləndirir. Mənəvi və ya bədii axtarışlar sizi qidalandırır."
+  ],
+  "Saturn": [
+   "Sizin dərsiniz səbirlə hərəkət etməkdir. Özünü təsdiq etmək əvvəlcə riskli ola bilər və təcrübə ilə sabit cəsarətə çevrilir.",
+   "Sizin dərsiniz təhlükəsizlik və dəyərlə bağlıdır. Sabitlik üçün çox çalışırsınız və sahib olduğunuzdan daha çox olduğunuzu öyrənirsiniz.",
+   "Dərsiniz düşünməyə və danışmağa aiddir. Səsinizlə bağlı şübhələr dəqiq, ciddi zəkaya çevrilə bilər.",
+   "Sizin dərsiniz özünü təhlükəsiz hiss etməyə aiddir. Emosiyalar ətrafında erkən ehtiyat, başqaları və özünüz üçün etibarlı qayğıya çevrilə bilər.",
+   "Sizin dərsiniz özünü ifadə etməyə aiddir. Siz səhnəyə çıxmaqda tərəddüd edə bilərsiniz, sonra hər halda yaradaraq həqiqi nüfuz qazana bilərsiniz.",
+   "Sizin dərsiniz kamilliyə və vəzifəyə aiddir. Hər bir qüsuru uğursuzluq kimi qəbul etməyi dayandırdığınız zaman qayğınız böyük bir gücdür.",
+   "Saturn burada ucadır: öhdəliklərə ciddi yanaşırsınız və tərəfdaşlıqda ədalətli, səbirli və etibarlı ola bilərsiniz.",
+   "Sizin dərsiniz etibar və nəzarətlə bağlıdır. Qorxularla üzləşmək sizə qeyri-adi dözümlülük və dərinlik verir.",
+   "Sizin dərsiniz inamla bağlıdır. İdeyalara etibar etməzdən əvvəl onları sınaqdan keçirirsiniz və ağırlığını daşıya biləcək bir fəlsəfə qurursunuz.",
+   "Saturn bu işarəni idarə edir: ambisiya, quruluş və səbr təbiidir. Hər şeyi tək daşımaqdan çəkinin.",
+   "Saturn bu işarəni idarə edir: siz ideallara qalıcı forma verirsiniz. Çətinliyiniz ayrı dayanarkən isti qalmaqdır.",
+   "Sizin dərsiniz sərhədlərə aiddir. Xəyallara forma vermək və lazım olan yerdə yox demək həssaslığı gücə çevirir."
+  ],
+  "Uranus": [
+   "Sizin nəsil cəsarətlə yeni zəmin yaradır, fərdi cəsarət və qəfil yeni başlanğıcları qiymətləndirir.",
+   "Sizin nəsil pul, torpaq və maddi dəyərləri silkələyir, təhlükəsiz qalmağın yeni yollarını axtarır.",
+   "Sizin nəsil insanların necə ünsiyyət qurduğunu, düşündüyünü və hərəkət etdiyini yenidən kəşf edir.",
+   "Sizin nəsil ev, ailə və aid olduğumuz yer haqqında fikirləri dəyişir.",
+   "Sizin nəsil özünüifadə, yaradıcılıq və yeni liderlik növləri vasitəsilə üsyan edir.",
+   "Sizin nəsil işinizi, sağlamlığınızı və texnikanı praktiki yeniliklər vasitəsilə dəyişdirir.",
+   "Sizin nəsil tərəfdaşlığı, ədaləti və birlikdə yaşamaq qaydalarını yenidən nəzərdən keçirir.",
+   "Sizin nəsil tabulara meydan oxuyur və səthin altında köklü dəyişikliklər axtarır.",
+   "Sizin nəsil üfüqləri genişləndirir, inancları, təhsili və sərhədləri şübhə altına alır.",
+   "Sizin nəsil institutları yüksəldir və yeni strukturlar qurur.",
+   "Uran burada evdədir: sizin nəsil azadlığı, elmi, şəbəkələri və kollektiv dəyişikliyi müdafiə edir.",
+   "Sizin nəsil yeni təxəyyül, mənəviyyat və mərhəmət formalarını oyadır."
+  ],
+  "Neptune": [
+   "Sizin nəsil qəhrəmanlar və pionerlər haqqında xəyallar qurur və hərəkətləri və fərdi iradələri ideallaşdıra bilir.",
+   "Sizin nəsil təbiəti, təhlükəsizliyi və maddi rahatlığı ideallaşdırır və həqiqətən nəyin dəyərli olduğunu soruşur.",
+   "Sizin nəsil sözlər, media və ideyalar tərəfindən sehrlənir, burada faktlar və uydurmalar asanlıqla bulanıqlaşır.",
+   "Sizin nəsil evi, vətəni, mənsubiyyəti ideallaşdırır.",
+   "Sizin nəsil sənət, qlamur və romantizm vasitəsilə xəyal edir.",
+   "Sizin nəsil sağlamlıq, iş və xidmətdə ideallar axtarır və öz arzularına şübhə ilə yanaşa bilər.",
+   "Sizin nəsil insanlar arasında sülh, sevgi və harmoniya arzulayır.",
+   "Sizin nəsil sirr və intensivliyə və köhnə tabuları aradan qaldırmağa cəlb olunur.",
+   "Sizin nəsil narahat olmayan idealizmlə inanclar və mədəniyyətlər arasında həqiqəti axtarır.",
+   "Sizin nəsil hakimiyyəti, ənənələri və cəmiyyətin strukturlarını məhv edir və yenidən təsəvvür edir.",
+   "Sizin nəsil bağlı insanlıq, ortaq texnologiya və bərabərlik arzusundadır.",
+   "Neptun burada öz evindədir: sizin nəsliniz mərhəmətə, təxəyyülə və görünməyənə həssasdır."
+  ],
+  "Pluto": [
+   "Sizin nəsil kimlik və cəsarətin mənasını tez-tez sarsıntılar vasitəsilə dəyişdirir.",
+   "Sizin nəsil sərvət, resurslar və yer üzündə dərin dəyişikliklərlə qeyd olunur.",
+   "Sizin nəsliniz informasiya və kommunikasiya sahəsində güclü dəyişikliklərlə qeyd olunur.",
+   "Sizin nəsil ev, millət və təhlükəsizlik ətrafında çaxnaşmalarla yadda qalıb.",
+   "Sizin nəsil güc, liderlik və özünüifadə uğrunda mübarizələrlə yadda qalıb.",
+   "Sizin nəsil işi, dərmanı və gündəlik həyatın təşkilini dəyişdirir.",
+   "Sizin nəsil evliliyi, qanunu və insanlar arasında güc balansını yenidən formalaşdırır.",
+   "Pluton burada evdədir: sizin nəsil güc, tabu və böhranla üz-üzə dayanır və yenilənmə axtarır.",
+   "Sizin nəsil inamı, dini və qlobal dünyanın əhatə dairəsini dəyişdirir.",
+   "Sizin nəsil hökumətləri, iqtisadiyyatları və institutları sökür və yenidən qurur.",
+   "Sizin nəsil texnologiya, şəbəkələr və kollektiv güc vasitəsilə cəmiyyəti dəyişdirir.",
+   "Sizin nəsil köhnə sərhədlərin aradan qaldırılması və məna axtarışı ilə əlamətdardır."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Şəxsiyyətiniz nümayiş olunur. Siz öz şərtlərinizlə yaşamaq istəyirsiniz və varlığınız və canlılığınız başqalarının sizi necə gördüyünü formalaşdırır.",
+   "Qazandığınız və qurduğunuz şeylər vasitəsilə özünüzü tapırsınız. Özünə dəyər və resurslar mərkəzi mövzulardır.",
+   "Öyrənmək, danışmaq və yazmaqla parlayırsınız. Qardaşlar, qonşular və gündəlik mübadilələr sizin mənliyiniz üçün vacibdir.",
+   "Ev, ailə və köklər mərkəzidir. Ən vacib binanızı ictimai baxışdan uzaqlaşdıra bilərsiniz.",
+   "Yaratmaq və zövq almaq lazımdır. Oyun, romantika, uşaqlar və özünü ifadə sizi həyata gətirir.",
+   "İşdə, bacarıqda və xidmətdə məqsəd tapırsınız. Sağlamlıq və gündəlik rejim real diqqətə layiqdir.",
+   "Tərəfdaşlıq vasitəsilə özünüzü kəşf edirsiniz. Əhəmiyyətli başqaları, yaxın müttəfiqlər və açıq rəqiblər yolunuzu güclü şəkildə formalaşdırır.",
+   "Paylaşılan və gizlədilən şeylər sizi cəlb edir. Böhranlar, yaxınlıq və başqalarının resursları sizi dəyişdirə bilər.",
+   "Daha geniş üfüq axtarırsınız. Təhsil, səyahət, inanc və öyrətmək həyatınızı istiqamətləndirir.",
+   "Karyera və ictimai mövqe çox vacibdir. Görünən bir şeyə nail olmaq və məsuliyyət götürmək istəyirsən.",
+   "Dostlar və qruplar arasında özünüzə gəlirsiniz, özünüzdən daha böyük ümidlər üçün çalışırsınız.",
+   "Özünüzü yeniləmək üçün təkliyə ehtiyacınız var. Gücünüzün çox hissəsi səssizcə, pərdə arxasında işləyir."
+  ],
+  "Moon": [
+   "Hissləriniz üzünüzdə görünür. Siz həssas və dəyişkənsiniz və insanlar sizin əhvalınızı dərhal hiss edirlər.",
+   "Təhlükəsizlik emosional və maddidir. Gəliriniz artıb azala bilər və əşyalara sahib olmaq sizi rahatlaşdıra bilər.",
+   "Beyniniz hisslərlə rənglənir. Qısa səyahətləri, qohumlarla yaxın təmasları və hər şeyi müzakirə etməyi xoşlayırsınız.",
+   "Ay burada evdədir. Ailə, ev və yaddaş sizin lövbərinizdir və sizin şəxsi yerə ehtiyacınız var.",
+   "Duyğularınız yaradıcı çıxış axtarır. Romantika, uşaqlar və oyun sizə dərindən toxunur.",
+   "Əhval-ruhiyyəniz və sağlamlığınız gündəlik iş rejimi ilə sıx bağlıdır. Praktik şəkildə başqalarının qayğısına qalmağı xoşlayırsan.",
+   "Tərəfdaşlıqda emosional yaxınlığa ehtiyacınız var və hisslərinizi tamamlamaq üçün başqalarına müraciət edə bilərsiniz.",
+   "Siz hər şeyi intensiv şəkildə hiss edirsiniz. Yaxınlıq, itki və paylaşılan maliyyə güclü reaksiyalar və dərin instinktlər yaradır.",
+   "Ürəyiniz məsafə və məna axtarır. Digər mədəniyyətlər, iman və ya təhsil özünü ev kimi hiss edə bilər.",
+   "Hissləriniz işinizə və nüfuzunuza bağlıdır. Siz ictimaiyyətə xidmət edə və ya bir dəfədən çox istiqamət dəyişə bilərsiniz.",
+   "Dostlar özlərini ailə kimi hiss edirlər. Ümidləriniz əhval-ruhiyyənizlə dəyişir və bir qrupa mənsub olmaq sizi dəstəkləyir.",
+   "Daxili həyatınız zəngin və özəldir. Geri çəkilməyə ehtiyacınız var və hər şeyi izah etməzdən əvvəl hiss edə bilərsiniz."
+  ],
+  "Mercury": [
+   "Siz danışan, ayıq və tez öyrənənsiniz. İnsanlar ilk növbədə zehninizə və danışıq tərzinizə diqqət yetirirlər.",
+   "Fikriniz pula və praktik dəyərə çevrilir. Sözlər, ticarət və ya nou-hau ilə qazana bilərsiniz.",
+   "Merkuri burada evdədir. Yazmaq, öyrənmək və söhbət etmək asanlıqla gəlir və siz ətrafınızla maraqlanırsınız.",
+   "Ev söhbət və dərs yeridir. Ailə tarixi sizi maraqlandırır və siz evdən işləyə bilərsiniz.",
+   "Siz oynaq və yaradıcı düşünürsünüz. Oyunlar, hekayələr və gənclərə öyrətmə sizə uyğun ola bilər.",
+   "Metod və təfərrüat üçün ağlınız var. Təhlil işinizə kömək edir, baxmayaraq ki, kiçik şeylərə görə narahat ola bilərsiniz.",
+   "Danışa biləcəyiniz bir tərəfdaş axtarırsınız. Danışıqlar, müqavilələr və məsləhətlər təbii zəmindir.",
+   "Nəyin gizləndiyini bilmək istəyirsən. Tədqiqat, psixologiya və paylaşılan pulun idarə edilməsi ağlınıza uyğun gəlir.",
+   "Böyük sualları, dilləri və səyahətləri sevirsiniz. Tədqiqat və nəşriyyat həyatınızı formalaşdıra bilər.",
+   "Ünsiyyət karyeranızın bir hissəsidir. Ola bilsin ki, siz dediklərinizlə və ya yazdıqlarınızla tanınırsınız.",
+   "Siz qruplarda və şəbəkələrdə, müxtəlif növ dostlarınızla və gələcək üçün planlarınızla fikir mübadiləsi aparırsınız.",
+   "Sakit və daxilən düşünürsən. Gizli yazmaq kömək edir və siz həmişə bildiyinizi demirsiniz."
+  ],
+  "Venus": [
+   "Rahat bir üslubunuz var və özünüzü necə təqdim etdiyinizə əhəmiyyət verirsiniz. Cazibədarlıq sizin üçün qapıları açır.",
+   "Siz rahatlıqdan və gözəl şeylərdən həzz alırsınız və zövq, sənət və ya yaxşı münasibətlər vasitəsilə qazana bilərsiniz.",
+   "Siz xoş danışırsınız, qardaşlar və qonşular arasında sülhü qoruyursunuz. Sözlər və qısa səfərlər zövq gətirir.",
+   "Siz evi gözəl və ahəngdar edirsiniz. Ailədəki sevgi sizi qoruyur.",
+   "Burada sevgi, sənət və zövq çiçəklənir. Romantikadan, yaradıcılıqdan və uşaqlarla vaxt keçirməkdən zövq alırsınız.",
+   "Xoş iş yerini və həmkarlarınızla yaxşı münasibətləri xoşlayırsınız. Sağlamlıq və vərdişlərdə tarazlığa diqqət yetirin.",
+   "Tərəfdaşlıq xoşbəxtliyin əsas mənbəyidir. Siz yoldaşları cəlb edirsiniz və öhdəlikdə ədaləti qiymətləndirirsiniz.",
+   "Yaxınlıq dərin və bağlayıcıdır. Tərəfdaşlar və ya paylaşılan resurslar fayda gətirə bilər.",
+   "Sizi əcnəbi və xaricdəki gözəllər cəlb edir. Sevgi təhsil və ya səyahət vasitəsilə gələ bilər.",
+   "Siz ictimaiyyət arasında yaxşı hesab olunursunuz. İncəsənət, gözəllik və ya diplomatiya karyeranıza kömək edə bilər.",
+   "Dostluqlar isti və çoxsaylıdır. Qruplar ümidləriniz üçün sevgi və dəstək gətirir.",
+   "Sevgiləriniz özəldir. Sakitcə sevirsən, təklikdən həzz alırsan və görünmədən verə bilərsən."
+  ],
+  "Mars": [
+   "Siz enerjili, birbaşa və rəqabətcilsiniz. Siz tez hərəkət edirsiniz və başqaları sizi güclü hesab edə bilər.",
+   "Pul üçün çox çalışırsınız və onu da eyni sürətlə xərcləyə bilərsiniz. Özün olanı müdafiə edirsən.",
+   "Siz güclə danışırsınız və hərəkətdə düşünürsünüz. Qohumlarla canlı mübahisələr və ya sürtüşmələr mümkündür.",
+   "Enerjinizin çoxu evə və ailəyə gedir, burada mübahisələr və ya böyük təmir işləri baş verə bilər.",
+   "Özünüzü idmana, yaradıcılığa və romantikaya atırsınız. Sizi həyəcanlandıran şeylər üçün risk etməyi xoşlayırsınız.",
+   "Siz işləri bitirməyi sevən yorulmaz işçisiniz. Gərginlik və tələsik qəzalara diqqət yetirin.",
+   "Münasibətlər ehtiraslı və bəzən döyüşkən olur. Güclü tərəfdaşlara və aydın mübahisələrə cəlb olunursunuz.",
+   "Böhranlarda güclü istəyiniz və əsəbiniz var. Ortaq pul və yaxınlıq döyüş meydanı ola bilər.",
+   "Siz öz inanclarınız üçün mübarizə aparır və evdən uzaqda macəra axtarırsınız.",
+   "Siz iddialısınız və mövqe uğrunda yarışmağa hazırsınız. Öz işinizə rəhbərlik etmək istəyirsiniz.",
+   "Dostlar arasında rəqabət alovlana bilsə də, qruplara enerji verir və ümidlərinizi fəal şəkildə həyata keçirirsiniz.",
+   "Qəzəbiniz və sürücülüyünüz gözdən qaçır. Açıq çıxışlar tapmaq enerjinizi və dincliyinizi qoruyur."
+  ],
+  "Jupiter": [
+   "Həyatı nikbinliklə və səxavətli şəkildə qarşılayırsınız. Siz həyatdan daha böyük görünə və genişlənməyə meylli ola bilərsiniz.",
+   "Gəlir və artım imkanları burada yaxşıdır, bir şərtlə ki, xərclər o qədər də sürətlə genişlənməsin.",
+   "Beyniniz geniş və şəndir. Öyrənmək, yazmaq, qonşular və qardaşlar vasitəsilə faydalanırsınız.",
+   "Ev səxavətli və qonaqpərvərdir. Ailə və ya əmlak dəstək mənbəyi ola bilər.",
+   "Yaratmaqdan, oynamaqdan və sevməkdən böyük həzz alırsan. Uşaqlar və təşəbbüslər uğurlar gətirə bilər.",
+   "İş artım təklif edir və başqalarına kömək etmək sizə yaxşı xidmət edir. Həddindən artıq hərəkətlərdən çəkinin.",
+   "Tərəfdaşlıqlar böyümə və dəstək gətirir. Səxavətli və ya müdrik yoldaşlara cəlb olunursunuz.",
+   "Siz tərəfdaşlar, miras və ya araşdırma vasitəsilə faydalana və dəyişiklik zamanı məna tapa bilərsiniz.",
+   "Yupiter burada evdədir. Ali təhsil, səyahət, hüquq və iman həyatınızı zənginləşdirir.",
+   "Uğur və tanınma üstünlük təşkil edir. Dürüstlüyünüz yüksəlməyə kömək edir.",
+   "Dostlar və şəbəkələr şans gətirir. Böyük ümidlər tərəfdar tapır.",
+   "Sənin sakit müdafiən və imanın var. Yardım çox vaxt geri dönüş gözləmədən verdiyiniz zaman gəlir."
+  ],
+  "Saturn": [
+   "Təmkinli və məsuliyyətli bir insansınız. Özünüzü özünüzə sübut etdikcə güvən artır.",
+   "Siz pula ciddi yanaşırsınız və çatışmazlıqdan qorxa bilərsiniz. Xəstə qənaəti davamlı təhlükəsizlik yaradır.",
+   "Diqqətlə düşünürsən və ehtiyatla danışırsan. Erkən təhsil və ya bacı-qardaş əlaqələri sizdən çox xahiş etmiş ola bilər.",
+   "Ailə həyatı vəzifələri və ya məsafə daşımış ola bilər. Özünüzə möhkəm bir ev tikmək üçün çalışırsınız.",
+   "Sevinc və özünü ifadə etmək asan gəlməyə bilər. Yaradıcı intizam və səbirli sevgi dərin mükafat gətirir.",
+   "Siz işdə vicdanlısınız. Davamlı vərdişlər sizə uzun saatlardan daha yaxşı xidmət edir.",
+   "Siz öhdəliyə ehtiyatla yanaşırsınız. Davamlı, yetkin tərəfdaşlıqlar sizə uyğun gəlir və zamanla yaxşılaşır.",
+   "Dərin məsələlərlə ayıqlıqla qarşılaşırsınız. Başqalarına yaxınlıq və paylaşılan pulla etibar etmək yavaş bir dərsdir.",
+   "İnancları tənqidi şəkildə araşdırırsınız. Ciddi təhsil sizə əsl nüfuz qazandıra bilər.",
+   "Saturn burada güclüdür. Karyera uzun səy tələb edir və davamlı nailiyyət və məsuliyyət gətirə bilər.",
+   "Dostları diqqətlə seçirsiniz. Bir neçə sadiq insan izdihamdan daha vacibdir.",
+   "Sizdə gizli narahatlıqlar ola bilər. Dürüst təklik və dəstək onları sakit gücə çevirir."
+  ],
+  "Uranus": [
+   "Siz orijinal və gözlənilməz görünürsünüz və özünüz olmaq üçün azadlığa ehtiyacınız var.",
+   "Gəlir birdən dəyişə bilər. Müstəqilliyi təhlükəsizlik üzərindən qazanmağın və dəyərləndirməyin qeyri-adi yollarını tapırsınız.",
+   "Beyniniz flaşlarla işləyir. Yaxınlıqdakılardan qeyri-ənənəvi ideyalarınız və gözlənilməz xəbərləriniz var.",
+   "Ev tez-tez dəyişə bilər və ya başqalarından fərqli görünə bilər. Ailə həyatında azadlıq lazımdır.",
+   "Sevgi və yaradıcılıq həyəcanlı və qeyri-ənənəvidir. Sürprizdən və orijinallıqdan zövq alırsınız.",
+   "İşdə müxtəlifliyə və müstəqilliyə ehtiyacınız var və sağlamlıqda yeni üsullara üstünlük verə bilərsiniz.",
+   "Tərəfdaşlıqlar yer tələb edir və birdən başlaya və ya dəyişə bilər.",
+   "Ani çevrilmələr sizi sarsıdır və azad edir. Siz tabu mövzuları ilə maraqlanırsınız.",
+   "Siz müstəqil inanclara sahibsiniz və planlaşdırılmamış səyahətlərə və yeni təhsil sahələrinə cəlb olunursunuz.",
+   "Karyeranızda təəccüblü dönüşlər ola bilər. Yenilik və ya fərdi məşğulluq sizə uyğun ola bilər.",
+   "Qeyri-adi dostlar və cəsarətli ümidlərlə mütərəqqi qruplarda rahatsınız.",
+   "Qəfil intuisiyalarınız və səthin altında işləyən üsyankar bir zolaqınız var."
+  ],
+  "Neptune": [
+   "Siz incə, çətin və ya cazibədar görünürsünüz və başqaları öz şəkillərini sizə təqdim edə bilər.",
+   "Pul qeyri-müəyyən ola bilər. Təxəyyül gəlir mənbəyi ola bilsə də, aydın hesablar kömək edir.",
+   "Siz poetik və intuitiv düşünürsünüz. Gündəlik mübadilədə anlaşılmazlıqlardan qoruyun.",
+   "Ev və ailə həsrət və ya sirr daşıyır. Sığınacaq, dinc sığınacaq axtarırsınız.",
+   "Romantik sevirsən və təxəyyüllə yaradırsan. İdealları reallıqla yoxlayın.",
+   "Siz şəfqətlə xidmət edirsiniz. Həssaslıq istirahət və qəbul etdiyiniz şeylərə diqqət yetirməyi tələb edir.",
+   "Bir ruh yoldaşı axtarırsınız. Tərəfdaşları aydın və məhəbbətlə görün.",
+   "Siz yaxınlıqda gizli cərəyanları hiss edirsiniz. Paylaşılan maliyyəni şəffaf saxlayın.",
+   "Ruhani axtarışlar, uzaq yerlər və ilham dünyagörüşünüzü istiqamətləndirir.",
+   "Sənət, qayğı və ya iman çağırışına əməl edə bilərsiniz, baxmayaraq ki, yol bəzən qeyri-müəyyən görünə bilər.",
+   "Siz ideallarınızı dostlarınız və qruplarınızla bölüşürsünüz və açıq gözlərlə səbəbləri seçməlisiniz.",
+   "Neptun burada evdədir: xəyallar, meditasiya və tənhalıq sizi dərin daxili mənbə ilə əlaqələndirir."
+  ],
+  "Pluto": [
+   "Güclü, nüfuz edən bir varlığınız var və özünüzü bir dəfədən çox yenidən kəşf edirsiniz.",
+   "Pul və dəyər intensivlik məsələsidir. İtirə və yenidən qura, bacarıq əldə edə bilərsiniz.",
+   "Sözləriniz və düşüncələriniz dərindən kəsildi. Siz araşdırıb inandırırsınız.",
+   "Ailə tarixi güclü qüvvələrə malikdir. Köklərinizi sağaltmaq həyatınızı dəyişir.",
+   "Sevgi və yaradıcılıq hər şeyi istehlak edir. Yaradılış sizi yeniləyə bilər.",
+   "Siz böyük intensivliklə işləyirsiniz və gündəlik vərdişlərinizi dəyişdirə bilərsiniz.",
+   "Münasibətlər sizi kökündən dəyişir. Hakimiyyət ədalətli şəkildə bölüşdürülməlidir.",
+   "Pluton burada evdədir. Siz böhran, itki və yenilənmə ilə qeyri-adi güclə üzləşmək üçün qurulmusunuz.",
+   "İnanclarınız ehtiraslıdır və təhsil və ya səyahətlə dəyişdirilə bilər.",
+   "Siz işinizdə real təsirə malik olmağa sövq edirsiniz və karyeranız yenidən doğula bilər.",
+   "Qruplar vasitəsilə dəyişiklik axtarırsınız və dostluqlar sıx ola bilər.",
+   "Siz dərin, gizli gücə sahibsiniz. Dürüstcə daxilə baxmaq onu azad edir."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "İradə və hiss bir kimi hərəkət edir. Siz nə istədiyinizi bilirsiniz və digər baxışları görməkdə ləng ola bilsəniz də, onu ürəkdən izləyirsiniz.",
+   "sxt": "Məqsədləriniz və ehtiyaclarınız bir-birinizi dəstəkləyir, başqaları ilə asan münasibət və sabit bir mənlik hissi verir.",
+   "sqr": "İstədiyiniz və ehtiyacınız olanı ayırın. Gərginlik sizi böyüməyə və hər ikisinə yer açmağa sövq edir.",
+   "tri": "Baş və ürək birlikdə axır. Özünüzü rahat hiss edirsiniz və uğursuzluqlardan yaxşı qurtulursunuz.",
+   "opp": "Öz istiqamətiniz və ehtiyaclarınız və ya yaxın əlaqələriniz arasında parçalanmış hiss edirsiniz. Balans hər iki tərəfi görməkdən keçir."
+  },
+  "Sun-Mercury": {
+   "cnj": "Düşüncəniz və şəxsiyyətiniz bir-biri ilə sıx bağlıdır. Məsafə üçün geri addım atmağınız kömək etsə də, özünüz üçün əminliklə danışırsınız."
+  },
+  "Sun-Venus": {
+   "cnj": "İstilik, cazibədarlıq və gözəllik sevgisi kim olduğunuzun bir hissəsidir. Siz sevgi və harmoniya axtarırsınız."
+  },
+  "Sun-Mars": {
+   "cnj": "Sizdə çoxlu enerji və cəsarət var. Siz qətiyyətlə hərəkət edirsiniz və güc səbirsizliyə çevrilməməsi üçün çıxışlara ehtiyacınız var.",
+   "sxt": "Sizin iradəniz və həvəsiniz əməkdaşlıq edir. Fürsətlərdən asanlıqla istifadə edirsiniz və aktiv insanlarla yaxşı işləyirsiniz.",
+   "sqr": "Enerji müqavimətlə qarşılaşır, sürtünmə və əla sürücü yaradır. Səbir mübahisələri nailiyyətə çevirir.",
+   "tri": "Güvən və hərəkət təbii olaraq axır. Məcbur etmədən dözümünüz və liderliyiniz var.",
+   "opp": "Başqaları sizin iradənizə meydan oxuyur. Birbaşa, lakin ədalətli qarşıdurma sizə geri çəkilmək və ya hücum etməkdən daha yaxşı xidmət edir."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Siz optimist, səxavətli və böyüməyə həvəslisiniz. Həddindən artıq və həddən artıq inamlılığa diqqət yetirin.",
+   "sxt": "Fürsətlər onlara çatdığınız zaman xoş niyyət və maraqla gəlir.",
+   "sqr": "Şöhrət həddini aşa bilər. Böyük həvəs ən yaxşı real planla işləyir.",
+   "tri": "Həyata iman asanlıqla gəlir və çox vaxt dəstək və şans gətirir.",
+   "opp": "Siz çox şey vəd edə və ya inanclar üzərində toqquşa bilərsiniz. Moderasiya və dinləmə böyüməyə səbəb olur."
+  },
+  "Sun-Saturn": {
+   "cnj": "Siz ciddi və intizamlısınız. Özünə şübhə erkən ağır ola bilər və möhkəm səlahiyyətə çevrilir.",
+   "sxt": "Nizam-intizam məqsədlərinizi dəstəkləyir. Siz davamlı şəkildə qurursunuz və məsuliyyətlə güvənirsiniz.",
+   "sqr": "Maneələr və daxili tənqidlərlə qarşılaşırsınız. Onların vasitəsilə əzmkarlıq əsl güc yaradır.",
+   "tri": "Səbir və məqsəd birlikdə işləyir. Uzun layihələr uğur qazanır və etibarlılığınıza hörmət edilir.",
+   "opp": "Səlahiyyətli şəxslər və ya vəzifələr sizə mane ola bilər. Məsuliyyətlərinizə sahib olmaq sizi azad edir."
+  },
+  "Sun-Uranus": {
+   "cnj": "Siz müstəqil və orijinalsınız. Sizə azadlıq lazımdır və birdən kursu dəyişə bilərsiniz.",
+   "sxt": "Kim olduğunuzu ifadə edən dəyişikliyi və təzə fikirləri alqışlayırsınız.",
+   "sqr": "Narahatlıq hər həddi aşar. Üsyanlarınızı seçin və dəyişiklik yenilənməyə çevrilir.",
+   "tri": "Orijinallıq asanlıqla axır. Yaxşı uyğunlaşırsınız və başqalarını özünüz olmağa ilhamlandırırsınız.",
+   "opp": "Başqaları sizi narahat edə bilər, ya da siz onları. Münasibətlər həm yaxınlıq, həm də otaq lazımdır."
+  },
+  "Sun-Neptune": {
+   "cnj": "Siz məsaməli hiss edə bilən bir mənliyə sahib olan xəyalpərəst və həssassınız. Aydın məqsədlər hədiyyələrinizi qoruyur.",
+   "sxt": "İlham və şəfqət işinizdə və münasibətlərinizdə asanlıqla mövcuddur.",
+   "sqr": "Çaşqınlıq və ya idealizm istiqamətinizi bulandıra bilər. Xəyallarınızı əsaslandırmaq sizi məyusluqdan qoruyar.",
+   "tri": "Təsəvvür və empatiya təbii olaraq sənətə, qayğıya və ya mənəvi həyata axır.",
+   "opp": "Başqalarını ideallaşdıra və ya onlarda özünüzü itirə bilərsiniz. Dürüst sərhədlər aydın görməyə kömək edir."
+  },
+  "Sun-Pluto": {
+   "cnj": "Güclü iradəyə sahibsiniz və dərin dəyişikliklərdən keçirsiniz. Şüurlu şəkildə istifadə edilən güc sizi yenilənmə üçün qüvvəyə çevirir.",
+   "sxt": "Siz dərin ehtiyatlara toxuna və sakit, effektiv şəkildə dəyişiklik edə bilərsiniz.",
+   "sqr": "Güc mübarizələri sizi sınayır. Mümkün olan yerdə nəzarəti buraxmaq transformasiya gətirir.",
+   "tri": "Dərinlik və güc təbii olaraq gəlir. Siz böhranı qətiyyətlə həll edirsiniz.",
+   "opp": "Güclü insanlarla görüşlər öz gücünüzü ortaya qoyur. Əməkdaşlıq hökmranlıqdan daha yaxşı xidmət edir."
+  },
+  "Moon-Mercury": {
+   "cnj": "Hiss və düşüncə bir-biri ilə sıx bağlıdır. Siz emosiyalarınızı asanlıqla ifadə edir və həssaslıqla düşünürsünüz.",
+   "sxt": "Hisslərinizi asanlıqla çatdırırsınız və digər insanları yaxşı oxuyursunuz.",
+   "sqr": "Baş və ürək razılaşmaya bilər. Hisslərinizi adlandırdığınız zaman əsəblər və narahatlıqlar rahatlaşır.",
+   "tri": "Ağlınız və instinktləriniz yaxşı yaddaş və sözlərlə təbii bir şəkildə birlikdə rəvan işləyir.",
+   "opp": "Düşüncə və hiss arasında yellənirsən. Başqaları ilə söhbət onları barışdırmağa kömək edir."
+  },
+  "Moon-Venus": {
+   "cnj": "Siz mehriban və lütfkarsınız və ətrafınızdakı harmoniya, rahatlıq və gözəlliyə ehtiyacınız var.",
+   "sxt": "Xeyirxahlıq və cazibədarlıq asanlıqla gəlir və sizi xoş bir şirkət edir.",
+   "sqr": "Sizi sakitləşdirən və sevdiyiniz şəxs arasında ziddiyyət yarana bilər. Hisslərin qarşılanmadığı zaman lütfkarlığa diqqət yetirin.",
+   "tri": "İstilik təbii şəkildə axır. Siz asanlıqla sevgi verir və qəbul edirsiniz.",
+   "opp": "Siz yaxınlıq axtarırsınız, lakin bunu öz rahatlığınızla müqayisə edin. Dürüst soruşmaq münasibətləri yaxşılaşdırır."
+  },
+  "Moon-Mars": {
+   "cnj": "Hisslər sürətli və güclüdür. Siz cəsarət və istiliklə reaksiya verirsiniz və hərəkət onları azad etməyə kömək edir.",
+   "sxt": "Siz instinktlə effektiv hərəkət edirsiniz və yaxınlarınız üçün ayağa qalxırsınız.",
+   "sqr": "Qıcıqlanma və impuls ev həyatını gərginləşdirə bilər. Enerjini dağılmadan əvvəl kanalizasiya edin.",
+   "tri": "Emosiya rəvan hərəkəti gücləndirir. Siz cəsarətli, birbaşa və qoruyucusunuz.",
+   "opp": "Başqaları sizin hisslərinizi asanlıqla təhrik edirlər. Qəzəbinizə sahib olmaq, lazımsız döyüşlərin qarşısını alır."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Siz səxavətli, isti və ümidlisiniz, böyük duyğulara və böyük bir ürəyə sahibsiniz.",
+   "sxt": "Şən, yardımçı təbiət xoş niyyət və dəstək çəkir.",
+   "sqr": "Hisslər həddindən artıq ola bilər. Təvazökarlıq səxavətin həddi aşmaqdan qoruyur.",
+   "tri": "Emosional güvən və mehribanlıq təbii olaraq, çox vaxt onlara baxılma hissi ilə gəlir.",
+   "opp": "Çox şey verə və ya çox şey gözləyə bilərsiniz. Ölçülmüş gözləntilər bağları sağlam saxlayır."
+  },
+  "Moon-Saturn": {
+   "cnj": "Hisslərə qarşı təmkinli və itaətkarsınız. Qayğı qəbul etməyi öyrənmək köhnə təkliyi yumşaldır.",
+   "sxt": "Sabitlik duyğularınızı dəstəkləyir. Siz təzyiq altında etibarlı və praktiksiniz.",
+   "sqr": "Hisslər özünütənqid və ya ağırlıqla qarşılaşır. Özünüzlə nəzakətli olmaq davamlı möhkəmlik yaradır.",
+   "tri": "Siz sakit, səbirli və sadiqsiniz, məsuliyyəti ruhdan düşmədən daşıya bilirsiniz.",
+   "opp": "Yaxınlıq öhdəlik kimi görünə bilər. Aydın, yetkin razılaşmalar istiliyin artmasına imkan verir."
+  },
+  "Moon-Uranus": {
+   "cnj": "Emosional azadlığa və həyəcana ehtiyacınız var. Əhval-ruhiyyə bir anda dəyişə bilər.",
+   "sxt": "Siz yenilikdən zövq alırsınız və qeyri-adi, canlı əlaqələr qurursunuz.",
+   "sqr": "Narahat hisslər rutini pozur. Sıx əlaqələrə azadlıq üçün yer yaratmaq kömək edir.",
+   "tri": "İnstinktləriniz ixtiraçıdır və addımlarınızda dəyişiklik edirsiniz.",
+   "opp": "Gözlənilməz insanları çəkirsiniz və ya qəfil məsafəyə ehtiyacınız olur. Təhlükəsizlik və azadlıq balanslı olmağı tələb edir."
+  },
+  "Moon-Neptune": {
+   "cnj": "Siz çox həssas və təxəyyül sahibisiniz, asanlıqla hərəkət edirsiniz və sakit bir geri çəkilməyə ehtiyacınız var.",
+   "sxt": "Empatiya və təxəyyül münasibətlərinizi yumşaq şəkildə zənginləşdirir.",
+   "sqr": "Əhval dumanlı və sərhədlər incə ola bilər. İstirahət və aydın faktlar sizi sabit saxlayır.",
+   "tri": "Şəfqət və intuisiya axını, qidalandırıcı sənət, qayğı və mənəvi hiss.",
+   "opp": "Başqalarını ideallaşdıra və ya xilas edə bilərsiniz. İnsanları olduğu kimi görmək ürəyinizi qoruyar."
+  },
+  "Moon-Pluto": {
+   "cnj": "Duyğular şiddətlidir və hamısı və ya heç nə. Siz dərindən hiss edirsiniz və hiss etdiklərinizlə çevrilirsiniz.",
+   "sxt": "Emosional fikir çətin dəyişikliklərlə başqalarını dəstəkləməyə kömək edir.",
+   "sqr": "İtirmək qorxusu nəzarət və ya qısqanclıq gətirə bilər. Hisslər açıq şəkildə qarşı-qarşıya gələndə güvən artır.",
+   "tri": "Böyük emosional gücə sahibsiniz və səthin altını asanlıqla görürsünüz.",
+   "opp": "Yaxın əlaqələr dərin hisslər və güc mübarizəsi yaradır. Nəzarətsiz dürüstlük onları sağaldır."
+  },
+  "Mercury-Venus": {
+   "cnj": "Lütflə danışır və yazırsan. Nəzakət və bədii qulaq düşüncənizi rəngləndirir.",
+   "sxt": "Xoş sözlər və xoş dad dostlar və razılaşmalar əldə etməyə kömək edir."
+  },
+  "Mercury-Mars": {
+   "cnj": "Fikriniz kəskin və döyüşkəndir. Tez qərar verirsən və açıq danışırsan.",
+   "sxt": "Siz ideyaları asanlıqla hərəkətə çevirirsiniz və iddianı yaxşı müzakirə edirsiniz.",
+   "sqr": "Sözlər silaha çevrilə bilər. Cavab verməzdən əvvəl fasilə vermək mübahisələri xilas edir.",
+   "tri": "Sürətli düşüncə və enerji birlikdə işləyir, nitqdə praktiki ixtiraçılıq və cəsarət verir.",
+   "opp": "Debat sizi özünə cəlb edir. Dinləmək arqumentlərinizi daha da gücləndirir."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Böyük düşünürsən və öyrənməkdən, öyrətməkdən və ideyaları müzakirə etməkdən həzz alırsan.",
+   "sxt": "Maraq və nikbinlik təhsil və təmaslar vasitəsilə şanslar açır.",
+   "sqr": "Həvəs faktları üstələyə bilər. Söz verməzdən əvvəl təfərrüatları yoxlayın.",
+   "tri": "Siz genişliyi yaxşı düşüncə ilə birləşdirirsiniz və özünüzü səxavətlə ifadə edirsiniz.",
+   "opp": "Rəylər toqquşa bilər. Baxışınızı yüngül saxlamaq onu genişləndirir."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Düşüncəniz ciddi, dəqiq və metodik, bəzən bədbindir.",
+   "sxt": "Konsentrasiya və yaxşı planlaşdırma tələb olunan mövzuları mənimsəməyə kömək edir.",
+   "sqr": "Şübhə nitqinizi və ya öyrənmənizi ləngidə bilər. Təcrübə real təcrübə yaradır.",
+   "tri": "Siz sağlam və səbirlə fikirləşirsiniz və sözünüzə etibar edilir.",
+   "opp": "Tənqid və ya əks fikirlərlə qarşılaşırsınız. Dəlillərlə cavab vermək zehninizi gücləndirir."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Başqalarını qabaqlayan sürətli, ixtiraçı ağlınız var.",
+   "sxt": "Təzə ideyalar və texnologiya sizə asanlıqla gəlir.",
+   "sqr": "Düşüncələriniz yarışır və təsir üçün təhrik edə bilərsiniz. Torpaqlama anlayışın yerləşməsinə kömək edir.",
+   "tri": "Orijinal düşüncə aydınlıqla axır. Yeni həllər görürsünüz.",
+   "opp": "Qəbul edilmiş baxışlara meydan oxumaqdan həzz alırsınız. Qarşı tərəfi eşitməyə hazır olun."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Şəkillərdə və intuisiyalarda düşünürsən. Təsəvvür zəngindir; faktları yoxlayın.",
+   "sxt": "İncə hissləri və fikirləri həssaslıqla ifadə edirsiniz.",
+   "sqr": "Qeyri-müəyyənlik və ya özünü aldatma içəri girə bilər. Hər şeyi açıq şəkildə yazmaq kömək edir.",
+   "tri": "İntuisiya və intellekt əməkdaşlıq edir, şeir, musiqi və idrakı üstün tutur.",
+   "opp": "Sizi aldada və ya səhv başa düşə bilərsiniz. Aydın suallar verin."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Beyniniz kökünə qədər qazılır. Siz inandırıcısınız və aldatmaq çətindir.",
+   "sxt": "Araşdırmaq və vacib olanı söyləmək qabiliyyətiniz var.",
+   "sqr": "Düşüncələr obsesif və ya mübahisələrə nəzarət edə bilər. Qoy bir neçə sual dayansın.",
+   "tri": "Gizli motivləri asanlıqla başa düşür və sakit güclə danışırsınız.",
+   "opp": "Şifahi güc mübarizəsi yarana bilər. Təzyiq olmadan deyilən həqiqət daha çox qalib gəlir."
+  },
+  "Venus-Mars": {
+   "cnj": "Cazibə və arzu birləşir. Siz ehtiraslı, maqnit və yaradıcısınız.",
+   "sxt": "Sevgi və təşəbbüs xoş bir şəkildə qarışır, sevgi və sənətə kömək edir.",
+   "sqr": "Sevdiyiniz və təqib etdiyiniz şey toqquşa bilər, romantikaya hərarət və gərginlik gətirir.",
+   "tri": "Arzu və incəlik təbii cazibə ilə birlikdə axır.",
+   "opp": "Başqalarına güclü cazibə sürtünmə ilə gəlir. Vermək və almaq ehtirası sağlam saxlayır."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Siz səxavətli, ünsiyyətcil və zövq və gözəlliyi sevənsiniz.",
+   "sxt": "Dostluq xoş fürsətlər və yaxşı şirkət gətirir.",
+   "sqr": "Təvazökarlıq və ya israfçılıq sizi şirnikləndirə bilər. Ölçülü həzz alın.",
+   "tri": "Münasibətlərdə lütf və xoşbəxtlik asanlıqla gəlir.",
+   "opp": "Sevgidən çox şey gözləyə bilərsiniz. Minnətdarlıq onu balanslaşdırır."
+  },
+  "Venus-Saturn": {
+   "cnj": "Siz ehtiyatla və sədaqətlə sevirsiniz və etibar etməzdən əvvəl rədd edilməkdən qorxa bilərsiniz.",
+   "sxt": "Sadiqlik və sağlam düşüncə münasibətləri və maliyyəni davamlı edir.",
+   "sqr": "Sevgi məhdud və ya qarşılıqsız hiss edə bilər. Özünə dəyər vermək burada işdir.",
+   "tri": "Sevgiləriniz sabitdir və zamanla dərinləşir. Hər şeyi yaxşı düzəldirsən.",
+   "opp": "Vəzifə və sevgi bir-birini çəkir. Yetkin öhdəlik onları barışdırır."
+  },
+  "Venus-Uranus": {
+   "cnj": "Siz qeyri-adi şeylərə cəlb olunursunuz və sevgidə azadlığa ehtiyacınız var.",
+   "sxt": "Maraqlı dostluqlar və təzə bədii zövq həyatınızı canlandırır.",
+   "sqr": "Attraksionlar qəfil və qeyri-sabit ola bilər. Açıq şəkildə müzakirə edilən azadlıq daha uzun sürür.",
+   "tri": "Başqalarının nəfəs almasına imkan verən açıq, orijinal bir şəkildə sevirsiniz.",
+   "opp": "Yaxınlıq və müstəqillik bir-birini əvəz edir. Dürüst bir tənzimləmə sizə uyğun gəlir."
+  },
+  "Venus-Neptune": {
+   "cnj": "Siz idealist şəkildə sevirsiniz və zərif, xəyalpərəst təsəvvürünüz var.",
+   "sxt": "Zəriflik və bədii həssaslıq asanlıqla gəlir.",
+   "sqr": "İllüziya və ya xəyal qırıqlığı romantik ideallaşdırmanın ardınca gələ bilər. Özünüzü təslim etməzdən əvvəl baxın.",
+   "tri": "Şəfqətli sevgi və yaradıcı ilham asanlıqla axır.",
+   "opp": "Siz görmək istədiyinizi bir tərəfdaşda görə bilərsiniz. Aydınlıq sədaqətinizi qoruyur."
+  },
+  "Venus-Pluto": {
+   "cnj": "Sevgi sıx və dəyişdiricidir. Siz ümumi dərinlik istəyirsiniz.",
+   "sxt": "Siz sadiq, dərin bağlar qurursunuz və maqnit zövqünüz var.",
+   "sqr": "Qısqanclıq və ya məcburiyyət sevgiyə girə bilər. İdarəetmənin buraxılması onu bərpa edir.",
+   "tri": "Dərin hiss və sədaqət təbii olaraq güclü yaradıcılıq gücü ilə axır.",
+   "opp": "Münasibətlər güc mübarizəsi və yenilənmə gətirir. Bərabərlik vacibdir."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Siz cəsarətlə və geniş miqyasda hərəkət edirsiniz. Həvəsinizi hədəfləyin və o, çox şeyə nail olur.",
+   "sxt": "Enerji və yaxşı vaxtla fürsətlərdən istifadə edirsiniz.",
+   "sqr": "Həddindən artıq işləmək və risk etmək sizi şirnikləndirir. Ambisiyalarınızı sürətləndirin.",
+   "tri": "Etibarlı hərəkət uğurlarla qarşılaşır. Siz təşəbbüskar və ədalətlisiniz.",
+   "opp": "Prinsiplər üzərində mübahisə edə bilərsiniz. İdman və dürüst rəqabət enerjidən yaxşı istifadə edir."
+  },
+  "Mars-Saturn": {
+   "cnj": "Sürücü təmkinlə qarşılaşır. Çox şeyə dözə və şiddətli nizam-intizamla işləyə bilərsiniz.",
+   "sxt": "Metodik səylər tətbiq edirsiniz və başladığınız işi bitirirsiniz.",
+   "sqr": "Əyləclə sürmək kimi hiss olunur. Davamlı sürətləndirmə məyusluğu ustalığa çevirir.",
+   "tri": "Cəsarət və səbir birləşir, çətin, uzun vəzifələr üçün idealdır.",
+   "opp": "Müxalifət və ya hakimiyyətlə üzbəüz qarşılaşırsınız. Möhkəm, sakit əzmkarlıq ən yaxşısına xidmət edir."
+  },
+  "Mars-Uranus": {
+   "cnj": "Enerjiniz partlayıcı və müstəqildir. Tələsik diqqətli olun.",
+   "sxt": "Siz ixtiraçılıqla hərəkət edirsiniz və cəsarətli təcrübələrdən həzz alırsınız.",
+   "sqr": "Səbirsizlik və qəfil hərəkətlər qəzalara və ya qırılmalara səbəb ola bilər. Enerjiyə təhlükəsiz çıxış verin.",
+   "tri": "Tez və orijinal, yaxşı reflekslərlə hərəkət edirsiniz.",
+   "opp": "Başqaları sizin üsyanınıza səbəb olur. Anı seçmək sizi zərər görmədən azad edir."
+  },
+  "Mars-Neptune": {
+   "cnj": "Enerji qeyri-bərabər ola bilsə də, sürücünüz ideallardan ilhamlanır.",
+   "sxt": "Fəaliyyəti təxəyyül və mərhəmətin xidmətinə qoyursunuz.",
+   "sqr": "Çaşqınlıq səyləri dağıta və ya qəzəbi gizlədə bilər. Nə istədiyinizi açıqlayın.",
+   "tri": "Sənətdə, şəfada və ya səbəbdə həssaslıq və lütf ilə hərəkət edirsən.",
+   "opp": "Başqaları sizi yoldan çıxara və ya işdən çıxara bilər. Birbaşa dürüstlük gücünüzü qoruyur."
+  },
+  "Mars-Pluto": {
+   "cnj": "Sizdə güclü iradə və dözüm var. Şüurlu şəkildə istifadə edin.",
+   "sxt": "Siz məqsədyönlü, strateji güclə hədəflərə çatırsınız.",
+   "sqr": "Hakimiyyət mübarizəsi şiddətli ola bilər. Nəticələri məcbur etməkdən çəkinin.",
+   "tri": "Böyük güc ehtiyac duyulan yerə axır, xüsusən də böhran zamanı.",
+   "opp": "Güclü rəqiblərlə qarşılaşırsınız. Hakimliyə cəlb edilməkdən imtina etmək gücünüzü saxlayır."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Geniş bir vizyon üzərində səbirlə qurduğunuz zaman genişlənmə və ehtiyatlılıq birlikdə işləyir.",
+   "sxt": "Həqiqi nikbinlik planlar qurmağa və inkişaf etməyə kömək edir.",
+   "sqr": "Ümid və şübhə arasında yellənirsən. Zamanlama və balans dərsidir.",
+   "tri": "Vizyon və nizam-intizam davamlı uğur qazanaraq əməkdaşlıq edir.",
+   "opp": "İnkişaf və təhlükəsizlik bir-birinə zidd görünür. Qərar verməzdən əvvəl hər ikisini çəkin."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Ani açılışlar və azadlıq eşqi sizi və yaxınlıqda doğulanları qeyd edir.",
+   "sxt": "Siz tərəqqi və uğurlu sürprizləri alqışlayırsınız.",
+   "sqr": "Narahat risk etmək planları alt-üst edə bilər. Təhlükəsizlik marjasını saxlayın.",
+   "tri": "Yeni ideyalar uğurlu fasilələr gətirir.",
+   "opp": "Doqmaya güclü müqavimət göstərirsiniz. Azadlıq başqaları ilə paylaşdıqca böyüyür."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Siz idealistsiniz və ruhən açıqsınız, səxavətli təxəyyülünüz var.",
+   "sxt": "Şəfqət və iman dünyanızı sakitcə genişləndirir.",
+   "sqr": "Böyük ümidlər illüziyaya çevrilə bilər. Onları yumşaq bir şəkildə sınayın.",
+   "tri": "İlham və xeyirxahlıq axır, sənəti və mənəvi həyatı dəstəkləyir.",
+   "opp": "İnanc reallığı üstələyə bilər. Fərasət səxavətinizi qoruyur."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Sizin böyük ambisiyalarınız və dəyişdirmək gücünüz var.",
+   "sxt": "Siz təsirdən yaxşı istifadə edirsiniz və dərindən öyrənərək inkişaf edirsiniz.",
+   "sqr": "Güc və ya əminlik istəyi həddindən artıq ola bilər. Vicdanla hərəkət edin.",
+   "tri": "Qətiyyət və vizyonla canlanır və uğur qazanırsınız.",
+   "opp": "İnanc və güc toqquşması sizi sınayır. Açıqlıq gücünüzü sağlam saxlayır."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Siz və yaş qrupunuz yeniləri davamlı strukturlara uyğunlaşdırmaq üçün çalışırsınız.",
+   "sxt": "Səbirlə və əməli şəkildə islahat edə bilərsiniz.",
+   "sqr": "Köhnə ilə yeni toqquşur, təhlükəsizlik və azadlıq arasında gərginlik yaradır.",
+   "tri": "Yenilik və nizam-intizam bir-birini dəstəkləyir.",
+   "opp": "Ənənə və dəyişiklik bir-biri ilə qarşılaşır. Nəyi saxlamaq və nəyi yeniləmək lazım olduğunu seçin."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Siz bəzən şübhə ilə mübarizə apararaq, ideallara forma verməyə çalışırsınız.",
+   "sxt": "Praktik şəfqət xəyalları nəticəyə çevirir.",
+   "sqr": "Qorxu və qarışıqlıq qarışa bilər. Kiçik konkret addımlar kömək edir.",
+   "tri": "Təsəvvür struktur və dözümlülük qazanır.",
+   "opp": "Reallıq və ideallar bir-birindən ayrılır. Hər ikisi bir yerə layiqdir."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Böyük dözümlülüklə ağır təzyiqlərlə qarşılaşırsınız.",
+   "sxt": "Qətiyyət yenidən qurulması lazım olanı yenidən qurur.",
+   "sqr": "Ağır güc və idarəetmə problemləri nəsilinizi sınaqdan keçirir. Dözümlülük hədiyyədir.",
+   "tri": "İntizamlı güc sizi böyük dəyişikliklərə aparır.",
+   "opp": "Siz hərəkətsiz qüvvələrlə qarşılaşırsınız. Səbir və dürüstlük onlardan üstündür."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Sizin nəsil ixtiraları yeni ideallarla birləşdirir.",
+   "sxt": "Sizin nəsil texnologiya, təxəyyül və şəfqət arasında təzə əlaqələr tapır.",
+   "sqr": "Sizin nəsil qəfil dəyişiklik və kollektiv arzular arasında gərginlik hiss edir.",
+   "tri": "Sizin nəsil orijinallığı və ilhamı asanlıqla birləşdirir.",
+   "opp": "Sizin nəsil inqilab və məyusluq arasında dəyişir."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Sizin nəsil köklü yeniləşmə üçün qüvvə daşıyır.",
+   "sxt": "Sizin nəsil yenilik və əzmkarlıqla dəyişiklik gətirir.",
+   "sqr": "Sizin nəsil sarsıntılar içərisində yaşayır və köhnə hakimiyyətdən azadlıq tələb edir.",
+   "tri": "Sizin nəsil yaradıcı inamla cəmiyyəti yenidən formalaşdırır.",
+   "opp": "Sizin nəsil üsyan və kök salmış güc arasında qarşıdurmalarla üzləşir."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Sizin nəsil kollektiv ideallarda dərin dəyişikliklərə məruz qalır.",
+   "sxt": "Sizin nəsil yavaş-yavaş mənəviyyatı və paylaşılan təxəyyülü dəyişdirir.",
+   "sqr": "Sizin nəsil xəyal qırıqlığı və dəyərlərin yenidən qurulması ilə mübarizə aparır.",
+   "tri": "Sizin nəslinizin dərin mənəvi yenilənməyə asan çıxışı var.",
+   "opp": "Sizin nəsil idealları hakimiyyətin reallıqları ilə müqayisə edir."
+  }
+ }
+}

@@ -1,0 +1,1 @@
+import{a as e,c as t,s as n}from"./B6z1BYad.js";function r(r,i,a){if(!r.sources)return``;let o=[];r.year!=null&&o.push(r.year<0?n({y:i.num(-r.year)}):t({y:i.num(r.year)}));let s=r.alternatives??[];return s.length&&o.push(e({dates:s.map(e=>i.hDayMonth(e.hm,e.hd)).join(a)})),o.join(` · `)}export{r as t};

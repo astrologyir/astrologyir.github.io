@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Ju e takoni botën ballë për ballë. Të tjerët shohin dikë të drejtpërdrejtë, të shpejtë dhe të gatshëm për të shkuar së pari, edhe para se të ndiheni plotësisht gati.",
+  "Ju duket si i qetë dhe i qëndrueshëm. Ju merrni kohën tuaj, i besoni asaj që mund të prekni dhe e keni të vështirë të largoheni nga kursi.",
+  "Ju dukeni si të gjallë dhe kurioz. Ju lidheni përmes bisedave, vini re shumë gjëra në të njëjtën kohë dhe përshtateni shpejt me kompaninë e re.",
+  "Ju i qaseni jetës me butësi dhe me kujdes. Fillimisht lexoni gjendjen shpirtërore të një dhome dhe hapeni sapo të ndiheni të sigurt.",
+  "Ju arrini me ngrohtësi dhe prani. Njerëzit ju vënë re dhe ju pëlqen ta takoni jetën bujarisht dhe nga zemra.",
+  "Ju duket si i zhytur në mendime dhe i saktë. Ju shikoni për detaje, ju pëlqen të jeni të dobishëm dhe preferoni të kuptoni përpara se të veproni.",
+  "Ju i takoni të tjerët me hir dhe drejtësi. Ju kërkoni ekuilibrin, keni parasysh se si duken gjërat dhe shpesh shihni të dyja anët.",
+  "Ju dukeni si intensive dhe private. Ju shikoni nga afër, zbuloni pak në fillim dhe angazhoheni plotësisht pasi të vendosni.",
+  "Jetën e përshëndetni me optimizëm dhe lëvizje. Dukesh i hapur dhe i sinqertë dhe tërhiqesh kudo ku ka më shumë për të mësuar.",
+  "Ju paraqiteni si serioz, i aftë dhe i vetëkontrolluar. Ju planifikoni hapat dhe shpesh bëheni më të lehtë me kalimin e moshës.",
+  "Dukeni të pavarur dhe pak të pazakontë. Jeni miqësor por mbani një distancë dhe ju pëlqen t'i bëni gjërat sipas mënyrës tuaj.",
+  "Ju duket si i butë, i hapur dhe i vështirë për t'u fiksuar. Ju kapni ndjenjat rreth jush dhe përshtateni si uji."
+ ],
+ "sign": {
+  "Sun": [
+   "Vetja juaj thelbësore është e guximshme dhe pioniere. Ju ndiheni më të gjallë kur filloni gjërat, konkurroni dhe veproni me guximin tuaj.",
+   "Vetja juaj thelbësore kërkon stabilitet dhe substancë. Ju ndërtoni me durim, shijoni shqisat dhe qëndroni besnikë ndaj asaj që vlerësoni.",
+   "Vetja juaj thelbësore jeton përmes ideve dhe shkëmbimeve. Kurioziteti ju shtyn dhe shumëllojshmëria ju mban zgjuar dhe të angazhuar.",
+   "Vetja juaj thelbësore është e rrënjosur në kujdesin dhe përkatësinë. Ju mbroni atë që është e juaja dhe udhëhiqeni fort nga ndjenja dhe kujtesa.",
+   "Vetja juaj thelbësore dëshiron të krijojë dhe të shkëlqejë. Ngrohtësia, krenaria dhe bujaria janë thelbësore për atë që jeni.",
+   "Vetja juaj thelbësore përmirëson atë që prek. Ju e gjeni kuptimin tek aftësia, puna e kujdesshme dhe përdorimi real.",
+   "Vetja juaj thelbësore kërkon harmoni dhe partneritet. Ju e kuptoni veten përmes të tjerëve dhe kujdeseni për drejtësinë dhe bukurinë.",
+   "Thelbi juaj shkon thellë. Ju dëshironi të vërtetën nën sipërfaqe, ndiheni fort dhe mund ta rindërtoni veten pas një krize.",
+   "Vetja juaj thelbësore kërkon kuptimin. Liria, mësimi, udhëtimi dhe besimi i ndershëm e mbajnë shpirtin tuaj në rritje.",
+   "Vetja juaj kryesore synon lart dhe zgjat. Përgjegjësia, disiplina dhe arritjet e vërteta ju japin një ndjenjë të vlerës.",
+   "Vetja juaj thelbësore vlerëson pavarësinë dhe të mirën e përbashkët. Ju mendoni përpara dhe rezistoni duke u shtrydhur në një kallëp.",
+   "Vetja juaj thelbësore është imagjinative dhe e dhembshur. Ju ndiheni të lidhur me diçka më të madhe dhe keni nevojë për kohë për të ëndërruar dhe rivendosur."
+  ],
+  "Moon": [
+   "Ndjenjat tuaja shpërthejnë shpejt dhe kalojnë shpejt. Ju keni nevojë për veprim dhe pavarësi për t'u ndjerë të sigurt dhe nuk ju pëlqen të prisni.",
+   "Ju e gjeni rehatinë në rutinat e qeta, ushqimin e mirë dhe gjërat e njohura. Humori juaj është i qëndrueshëm dhe ndryshimi i papritur ju shqetëson.",
+   "Ju i përpunoni ndjenjat duke folur dhe menduar për to. Shumëllojshmëria ju qetëson, ndërsa mërzia ju bën të shqetësuar.",
+   "Hëna e sundon këtë shenjë, ndaj ndjenja vjen natyrshëm. Keni nevojë për afërsi dhe një shtëpi të sigurt dhe mbani mend se si ju trajtuan njerëzit.",
+   "Duhet të shihesh dhe të vlerësohesh. Ju jepni dashuri me bollëk dhe ndiheni të lënduar kur ngrohtësia juaj kalon pa u vënë re.",
+   "Ju ndiheni të qetë kur jeta është në rregull. Ju tregoni kujdes me ndihmën praktike dhe shqetësoheni kur gjërat mbeten të papërfunduara.",
+   "Keni nevojë për paqe dhe shoqëri. Konflikti ju shqetëson dhe ndiheni të qetë kur marrëdhëniet janë të drejta dhe mjedisi i këndshëm.",
+   "Emocionet tuaja janë të thella dhe private. Keni nevojë për besim dhe ndershmëri të plotë dhe nuk harroni lehtë.",
+   "Keni nevojë për hapësirë, shpresë dhe diçka për të pritur. Gëzimi është streha juaj dhe ndjenja e kufizuar ju zhgënjen.",
+   "Ju mbani nën kontroll ndjenjat dhe ndiheni të sigurt kur jeni kompetent. Të lejosh të tjerët të kujdesen për ty kërkon praktikë.",
+   "Ju tërhiqeni për të kuptuar atë që ndjeni. Ju keni nevojë për liri dhe miqësi, dhe keni nevojë për kërkesa të rënda emocionale.",
+   "Ju thithni disponimin rreth jush. Dhembshuria vjen lehtësisht dhe keni nevojë për qetësi, muzikë ose vetmi për të gjetur përsëri veten."
+  ],
+  "Mercury": [
+   "Ju mendoni shpejt dhe flisni drejtpërdrejt. Ju e kuptoni pikën menjëherë, kënaqeni me debatin dhe mund të nxirrni përfundime të shpejta.",
+   "Ju mendoni ngadalë dhe tërësisht. Ju preferoni fakte praktike, rrallë ndryshoni mendje dhe flisni me një zë të qëndrueshëm.",
+   "Mërkuri sundon këtë shenjë: mendja juaj është e shpejtë, e zgjuar dhe e gjithanshme. Ju mësoni lehtë dhe i doni fjalët dhe lidhjet.",
+   "Ju mendoni me kujtesë dhe ndjenjë. Ju merrni tonin po aq sa edhe përmbajtjen dhe flisni me kujdes kur tema është personale.",
+   "Ju i shprehni idetë me besim dhe ngjyra. Ju jeni një tregimtar i natyrshëm që nuk ju pëlqen të anashkaloni pikëpamjen tuaj.",
+   "Mërkuri është i fortë këtu: ju analizoni, renditni dhe rafinoni. Ju vëreni gabime që u mungojnë të tjerëve dhe vlerësoni gjuhën e qartë dhe të saktë.",
+   "I peshoni me kujdes idetë dhe flisni në mënyrë diplomatike. Ju pëlqen diskutimi i drejtë, megjithëse vendimi mund të marrë pak kohë.",
+   "Ju mendoni si një hetues. Ju bëni pyetje hetuese, ndjeni atë që nuk është thënë dhe mbani konkluzionet tuaja për veten tuaj.",
+   "Ju mendoni në foto të mëdha. Ju jeni të sinqertë dhe entuziastë, e doni filozofinë dhe mund të kaloni në detajet e vogla.",
+   "Ju mendoni në mënyrë të rregullt, realiste. Ju planifikoni përpara, flisni me ekonomi dhe ju pëlqejnë idetë që mund të vihen në punë.",
+   "Ju mendoni origjinalisht dhe objektivisht. Sistemet e reja dhe idetë e pazakonta ju tërheqin, dhe ju qëndroni fort në përfundimet tuaja.",
+   "Ju mendoni në imazhe dhe përshtypje. Intuita ju drejton më shumë se logjika, dhe poezia ose muzika mund ta thonë më së miri."
+  ],
+  "Venus": [
+   "Ju dashuroni me shkëndijë dhe drejtpërdrejt. Ju pëlqeni ndjekja, thoni atë që dëshironi dhe keni nevojë për një marrëdhënie që të mbetet e gjallë.",
+   "Venusi sundon këtë shenjë. Ju dashuroni me besnikëri dhe sensualitet, vlerësoni sigurinë dhe shijoni gjërat e bukura dhe të bëra mirë.",
+   "Jeni të tërhequr nga zgjuarsia dhe biseda e mirë. Ju pëlqen lehtësia dhe shumëllojshmëria në dashuri dhe një partner që ju mban kurioz.",
+   "Ju dashuroni me butësi dhe në mënyrë mbrojtëse. Ju tregoni dashuri duke edukuar dhe keni nevojë të ndiheni të sigurt emocionalisht.",
+   "Ju dashuroni bujarisht dhe me dramë. Ju dëshironi besnikëri dhe admirim dhe bëni që njerëzit që doni të ndihen të veçantë.",
+   "Ju e tregoni dashurinë përmes vëmendjes dhe ndihmës praktike. Jeni modeste në lidhje me ndjenjat tuaja dhe zgjidhni me kujdes.",
+   "Venusi sundon këtë shenjë. Partneriteti, mirësjellja dhe bukuria kanë shumë rëndësi për ju, dhe ju punoni për të mbajtur marrëdhëniet të balancuara.",
+   "Ju doni gjithçka ose asgjë. Thellësia dhe besnikëria kanë më shumë rëndësi se rehatia, dhe xhelozia mund të jetë një sfidë.",
+   "Ju dashuroni lirisht dhe me shpresë. Aventura e përbashkët dhe ndershmëria ju tërheqin dhe posesiviteti ju largon.",
+   "Ju dashuroni seriozisht dhe për një kohë të gjatë. Ju tregoni përkushtim përmes besueshmërisë dhe dashuria juaj thellohet me kalimin e kohës.",
+   "Ju vlerësoni miqësinë brenda dashurisë. Ju duhet hapësirë ​​për të qenë vetvetja dhe tërhiqeni nga njerëz origjinalë dhe të pavarur.",
+   "Ju dashuroni me dhembshuri dhe imagjinatë. Ju falni me gatishmëri dhe mund të shihni idealin tek dikush më shumë se realitetin."
+  ],
+  "Mars": [
+   "Marsi sundon këtë shenjë: ngasja juaj është e menjëhershme dhe e patrembur. Veproni së pari, konkurroni hapur dhe shëroheni shpejt nga zemërimi.",
+   "Ju veproni ngadalë, por me qëndrueshmëri të madhe. Sapo lëvizni, është e vështirë të ndaleni dhe zemërimi rritet shumë përpara se të shfaqet.",
+   "Energjia juaj shkon në fjalë dhe shumë projekte njëherësh. Ju debatoni mirë dhe keni nevojë për shumëllojshmëri për të qëndruar të motivuar.",
+   "Ju veproni nga ndjenja dhe mbroni ashpër. Ju mund t'i afroheni objektivave anash dhe zemërimi mund të shfaqet si humor.",
+   "Ju veproni me krenari dhe guxim. Ju jepni gjithçka për atë që ju intereson dhe dëshironi që përpjekjet tuaja të njihen.",
+   "Ju punoni me saktësi dhe këmbëngulje. Ju preferoni një metodë të qartë dhe acarimi mund të kthehet në kritikë.",
+   "Ju veproni përmes bashkëpunimit dhe negociatave. Nuk ju pëlqen konflikti i hapur, por do të luftoni fort kundër padrejtësisë.",
+   "Vullneti juaj është intensiv dhe i fokusuar. Ju i ndiqni qëllimet në mënyrë strategjike dhe rrallë hiqni dorë ose tregoni dorën tuaj.",
+   "Energjia juaj ndjek bindjet tuaja. Ju veproni me guxim dhe entuziazëm dhe mund të merrni më shumë sesa mund të përfundoni.",
+   "Marsi lartësohet këtu: ambicia është e disiplinuar. Ju punoni në mënyrë të qëndrueshme drejt qëllimeve të largëta dhe përdorni energjinë me efikasitet.",
+   "Ju luftoni për ide dhe për grupe. Ju veproni në mënyrë të pavarur, ndonjëherë në mënyrë rebele dhe i rezistoni të urdhëruarit.",
+   "Nxitja juaj ndjek frymëzimin dhe ngrihet e bie si një valë. Ju veproni mirë për të tjerët dhe mund të shmangni konfrontimin e drejtpërdrejtë."
+  ],
+  "Jupiter": [
+   "Ju rriteni përmes iniciativës. Besimi ju hap dyert kur guxoni të filloni, ndonëse nxitimi mund të tejkalojë.",
+   "Ju rriteni përmes durimit dhe kujdestarisë së mirë. Burimet priren të rriten kur ndërtoni në mënyrë të qëndrueshme dhe i ndani ato.",
+   "Ju rriteni përmes mësimit dhe kontakteve. Interesat tuaja janë të gjera; thellësia vjen kur zgjidhni disa dhe qëndroni me to.",
+   "Jupiteri është i lartësuar këtu. Bujaria, kujdesi dhe ndjenja e familjes sjellin rritje dhe një lloj fati mbrojtës.",
+   "Ju rriteni përmes besimit krijues. Bujaria juaj frymëzon të tjerët, veçanërisht kur nuk bëhet fjalë për duartrokitje.",
+   "Ju rriteni përmes aftësive dhe shërbimit. Përmirësimet e vogla dhe të kujdesshme ju sjellin më shumë sesa gjeste madhështore.",
+   "Ju rriteni përmes partneritetit dhe drejtësisë. Aleatët e mirë, diplomacia dhe ndjenja e drejtësisë ju hapin rrugën.",
+   "Ju rriteni përmes thellësisë dhe guximit. Ju gjeni mundësi në kërkime, burime të përbashkëta dhe kohë ndryshimi.",
+   "Jupiteri sundon këtë shenjë: besimi, studimi dhe udhëtimi vijnë natyrshëm dhe optimizmi shpesh ju çon përpara.",
+   "Ju rriteni përmes disiplinës. Suksesi vjen nga planet realiste dhe përgjegjësia më shumë sesa nga rastësia.",
+   "Ju rriteni përmes komunitetit dhe ideve të reja. Jeni tolerantë dhe shpresëdhënës për atë që njerëzit mund të arrijnë së bashku.",
+   "Jupiteri sundon këtë shenjë: dhembshuria dhe besimi zgjerojnë jetën tuaj. Ndjekjet shpirtërore ose artistike ju ushqejnë."
+  ],
+  "Saturn": [
+   "Mësimi juaj është të veproni me durim. Vetë-pohimi mund të ndihet i rrezikshëm në fillim dhe bëhet guxim i qëndrueshëm me praktikë.",
+   "Mësimi juaj ka të bëjë me sigurinë dhe vlerën. Ju punoni shumë për stabilitet dhe mësoni se jeni më shumë se ajo që zotëroni.",
+   "Mësimi juaj ka të bëjë me të menduarit dhe të folurit. Dyshimi për zërin tuaj mund të rritet në inteligjencë të saktë dhe serioze.",
+   "Mësimi juaj ka të bëjë me ndjenjën e sigurt. Rezerva e hershme rreth emocioneve mund të rritet në kujdes të besueshëm për të tjerët dhe veten.",
+   "Mësimi juaj ka të bëjë me vetë-shprehjen. Ju mund të hezitoni të dilni në skenë, pastaj të fitoni autoritet të vërtetë duke krijuar gjithsesi.",
+   "Mësimi juaj ka të bëjë me përsosmërinë dhe detyrën. Kujdesi juaj është një forcë e madhe kur ndaloni së trajtuari çdo të metë si dështim.",
+   "Saturni është i lartësuar këtu: ju i merrni seriozisht angazhimet dhe mund të jeni të drejtë, të durueshëm dhe të besueshëm në partneritet.",
+   "Mësimi juaj ka të bëjë me besimin dhe kontrollin. Përballja drejtpërdrejt me frikën ju jep qëndrueshmëri dhe thellësi të pazakontë.",
+   "Mësimi juaj ka të bëjë me besimin. Ju testoni idetë përpara se t'u besoni dhe ndërtoni një filozofi që mund të mbajë peshë.",
+   "Saturni e sundon këtë shenjë: ambicia, struktura dhe durimi janë të natyrshme. Ruhuni që të mos mbani gjithçka vetëm.",
+   "Saturni sundon këtë shenjë: ju i jepni formë të qëndrueshme idealeve. Sfida juaj është të qëndroni të ngrohtë ndërsa qëndroni të ndarë.",
+   "Mësimi juaj ka të bëjë me kufijtë. T'i japësh formë ëndrrave dhe të thuash jo aty ku duhet, e kthen ndjeshmërinë në forcë."
+  ],
+  "Uranus": [
+   "Brezi juaj hap rrugën e re me guxim, duke vlerësuar guximin individual dhe fillimet e reja të papritura.",
+   "Brezi juaj tund paratë, tokën dhe vlerat materiale, duke kërkuar mënyra të reja për të qëndruar të sigurt.",
+   "Brezi juaj rishpik se si njerëzit komunikojnë, mendojnë dhe lëvizin.",
+   "Brezi juaj ndryshon idetë për shtëpinë, familjen dhe vendin ku bëjmë pjesë.",
+   "Brezi juaj rebelohet përmes vetë-shprehjes, kreativitetit dhe llojeve të reja të udhëheqjes.",
+   "Brezi juaj transformon punën, shëndetin dhe teknikën përmes inovacionit praktik.",
+   "Brezi juaj rimendon partneritetin, drejtësinë dhe rregullat e të jetuarit së bashku.",
+   "Brezi juaj sfidon tabutë dhe kërkon ndryshim rrënjësor nën sipërfaqe.",
+   "Brezi juaj zgjeron horizontet, vë në dyshim besimet, arsimin dhe kufijtë.",
+   "Brezi juaj përmbys institucionet dhe ndërton struktura të reja.",
+   "Urani është në shtëpi këtu: brezi juaj kampionon lirinë, shkencën, rrjetet dhe ndryshimin kolektiv.",
+   "Brezi juaj zgjon forma të reja imagjinate, shpirtërore dhe dhembshurie."
+  ],
+  "Neptune": [
+   "Brezi juaj ëndërron për heronj dhe pionierë dhe mund të idealizojë veprimin dhe vullnetin individual.",
+   "Brezi juaj idealizon natyrën, sigurinë dhe rehatinë materiale dhe vë në dyshim atë që është me të vërtetë me vlerë.",
+   "Brezi juaj është i magjepsur nga fjalët, mediat dhe idetë, ku faktet dhe trillimet mjegullohen lehtësisht.",
+   "Brezi juaj idealizon shtëpinë, atdheun dhe përkatësinë.",
+   "Brezi juaj ëndërron përmes artit, magjepsjes dhe romancës.",
+   "Brezi juaj kërkon ideale në shëndet, punë dhe shërbim, dhe mund të jetë skeptik për ëndrrat e veta.",
+   "Brezi juaj dëshiron paqen, dashurinë dhe harmoninë mes njerëzve.",
+   "Brezi juaj tërhiqet nga misteri dhe intensiteti, dhe nga shpërbërja e tabuve të vjetra.",
+   "Brezi juaj kërkon të vërtetën nëpër besime dhe kultura me idealizëm të shqetësuar.",
+   "Brezi juaj shpërbë dhe riimagjinon autoritetin, traditën dhe strukturat e shoqërisë.",
+   "Brezi juaj ëndërron një njerëzim të lidhur, teknologji të përbashkët dhe barazi.",
+   "Neptuni është në shtëpi këtu: brezi juaj është i ndjeshëm ndaj dhembshurisë, imagjinatës dhe të padukshmes."
+  ],
+  "Pluto": [
+   "Brezi juaj transformon kuptimin e identitetit dhe guximit, shpesh përmes trazirave.",
+   "Brezi juaj është shënuar nga ndryshime të thella në pasuri, burime dhe tokë.",
+   "Brezi juaj karakterizohet nga ndryshime të fuqishme në informacion dhe komunikim.",
+   "Brezi juaj është shënuar nga trazira rreth shtëpisë, kombit dhe sigurisë.",
+   "Brezi juaj karakterizohet nga beteja për pushtet, udhëheqje dhe vetë-shprehje.",
+   "Brezi juaj transformon punën, mjekësinë dhe mënyrën e organizimit të jetës së përditshme.",
+   "Brezi juaj riformëson martesën, ligjin dhe ekuilibrin e fuqisë mes njerëzve.",
+   "Plutoni është në shtëpi këtu: brezi juaj përballet me pushtetin, tabutë dhe krizën kokë më kokë dhe kërkon rinovim.",
+   "Brezi juaj transformon besimin, fenë dhe shtrirjen e një bote globale.",
+   "Brezi juaj çmonton dhe rindërton qeveritë, ekonomitë dhe institucionet.",
+   "Brezi juaj transformon shoqërinë përmes teknologjisë, rrjeteve dhe fuqisë kolektive.",
+   "Brezi juaj karakterizohet nga shpërbërja e kufijve të vjetër dhe një kërkim për kuptim."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Identiteti juaj është në shfaqje. Ju dëshironi të jetoni sipas kushteve tuaja, dhe prania dhe vitaliteti juaj formojnë mënyrën se si ju shohin të tjerët.",
+   "Ju e gjeni veten përmes asaj që fitoni dhe ndërtoni. Vetëvlerësimi dhe burimet janë tema kryesore.",
+   "Ju shkëlqeni përmes të mësuarit, të folurit dhe të shkruarit. Vëllezërit e motrat, fqinjët dhe shkëmbimi i përditshëm kanë rëndësi për ndjenjën tuaj të vetvetes.",
+   "Shtëpia, familja dhe rrënjët janë qendrore. Ju mund ta bëni ndërtesën tuaj më të rëndësishme larg pamjes së publikut.",
+   "Ju duhet të krijoni dhe të shijoni. Loja, romanca, fëmijët dhe vetë-shprehja ju sjellin në jetë.",
+   "Ju gjeni qëllimin në punë, aftësi dhe shërbim. Shëndeti dhe rutina e përditshme meritojnë vëmendje të vërtetë.",
+   "Ju e zbuloni veten përmes partneritetit. Të tjerë të rëndësishëm, aleatë të ngushtë dhe rivalë të hapur formojnë fort rrugën tuaj.",
+   "Ju tërhiqeni nga ajo që ndahet dhe fshihet. Krizat, intimiteti dhe burimet e të tjerëve mund t'ju transformojnë.",
+   "Ju kërkoni një horizont më të gjerë. Studimi, udhëtimi, besimi dhe mësimdhënia i japin drejtim jetës suaj.",
+   "Karriera dhe pozita publike kanë një rëndësi të madhe. Ju dëshironi të arrini diçka të dukshme dhe të merrni përgjegjësi.",
+   "Ju hyni në veten tuaj midis miqve dhe grupeve, duke punuar për shpresa më të mëdha se ju.",
+   "Ju duhet vetmia për të rinovuar veten. Pjesa më e madhe e forcës suaj funksionon në heshtje, prapa skenave."
+  ],
+  "Moon": [
+   "Ndjenjat tuaja shfaqen në fytyrën tuaj. Jeni të përgjegjshëm dhe të ndryshueshëm, dhe njerëzit e kuptojnë disponimin tuaj menjëherë.",
+   "Siguria është emocionale dhe materiale. Të ardhurat tuaja mund të rriten dhe bien, dhe zotërimi i gjërave mund t'ju ngushëllojë.",
+   "Mendja juaj është e ngjyrosur nga ndjenja. Ju pëlqejnë udhëtimet e shkurtra, kontaktet e ngushta me të afërmit dhe bisedat.",
+   "Hëna është në shtëpi këtu. Familja, shtëpia dhe kujtesa janë spiranca juaj dhe keni nevojë për një vend privat.",
+   "Emocionet tuaja kërkojnë dalje krijuese. Romanca, fëmijët dhe loja ju prekin thellë.",
+   "Humori dhe shëndeti juaj janë të lidhura ngushtë me rutinën e përditshme. Ju pëlqen të kujdeseni për të tjerët në mënyra praktike.",
+   "Ju keni nevojë për afërsi emocionale në partneritet dhe mund të kërkoni nga të tjerët për të plotësuar atë që ndiheni.",
+   "Ju i ndjeni gjërat intensivisht. Intimiteti, humbja dhe financat e përbashkëta nxisin reagime të forta dhe instinkte të thella.",
+   "Zemra juaj dëshiron largësinë dhe kuptimin. Kulturat e tjera, besimi ose studimi mund të ndjehen si në shtëpi.",
+   "Ndjenjat tuaja janë të lidhura me punën dhe reputacionin tuaj. Ju mund t'i shërbeni publikut ose të ndryshoni drejtimin më shumë se një herë.",
+   "Miqtë ndihen si familje. Shpresat tuaja ndryshojnë me disponimin tuaj dhe pjesëmarrja në një grup ju mbështet.",
+   "Jeta juaj e brendshme është e pasur dhe private. Ju duhet të tërhiqeni dhe mund t'i ndjeni gjërat përpara se t'i shpjegoni ato."
+  ],
+  "Mercury": [
+   "Jeni llafazan, vigjilent dhe i shpejtë për të mësuar. Njerëzit së pari vënë re mendjen tuaj dhe mënyrën tuaj të të folurit.",
+   "Mendja juaj kthehet tek paraja dhe vlera praktike. Ju mund të fitoni përmes fjalëve, tregtisë ose njohurive.",
+   "Mërkuri është në shtëpi këtu. Shkrimi, mësimi dhe biseda vijnë lehtësisht, dhe ju qëndroni kurioz për rrethinën tuaj.",
+   "Shtëpia është një vend diskutimi dhe studimi. Historia familjare ju intereson dhe mund të punoni nga shtëpia.",
+   "Ju mendoni me lojëra dhe në mënyrë krijuese. Lojërat, tregimet dhe mësimi i të rinjve mund t'ju përshtaten.",
+   "Ju keni një mendje për metodën dhe detajet. Analiza ndihmon punën tuaj, megjithëse mund të shqetësoheni për gjëra të vogla.",
+   "Ju kërkoni një partner me të cilin mund të flisni. Negociatat, kontratat dhe këshillimi janë terren i natyrshëm.",
+   "Ju dëshironi të dini se çfarë fshihet. Hulumtimi, psikologjia dhe menaxhimi i parave të përbashkëta i përshtaten mendjes suaj.",
+   "Ju pëlqejnë pyetjet e mëdha, gjuhët dhe udhëtimet. Studimi dhe publikimi mund të formësojnë jetën tuaj.",
+   "Komunikimi është pjesë e karrierës suaj. Ju mund të njiheni për atë që thoni ose shkruani.",
+   "Ju shkëmbeni ide në grupe dhe rrjete, me miq të shumë llojeve dhe plane për të ardhmen.",
+   "Ju mendoni në heshtje dhe përbrenda. Të shkruash privatisht të ndihmon dhe jo gjithmonë thua atë që di."
+  ],
+  "Venus": [
+   "Ju keni një mënyrë të këndshme dhe kujdeseni se si e prezantoni veten. Bukuria ju hap dyert.",
+   "Ju shijoni rehatinë dhe gjërat e bukura dhe mund të fitoni me shije, art ose marrëdhënie të mira.",
+   "Ju flisni këndshëm dhe ruani paqen mes vëllezërve e motrave dhe fqinjëve. Fjalët dhe udhëtimet e shkurtra sjellin kënaqësi.",
+   "Ju e bëni shtëpinë të bukur dhe harmonike. Dashuria brenda familjes ju mban.",
+   "Dashuria, arti dhe kënaqësia lulëzojnë këtu. Ju pëlqen romanca, kreativiteti dhe koha me fëmijët.",
+   "Ju pëlqen një vend pune i këndshëm dhe marrëdhënie të mira me kolegët. Kujdesuni për ekuilibrin në shëndet dhe zakone.",
+   "Partneriteti është burimi kryesor i lumturisë. Ju tërheqni shokët dhe vlerësoni drejtësinë në përkushtim.",
+   "Intimiteti është i thellë dhe i detyrueshëm. Partnerët ose burimet e përbashkëta mund të sjellin përfitime.",
+   "Ju tërheq e huaja dhe e bukura jashtë vendit. Dashuria mund të vijë përmes studimit ose udhëtimit.",
+   "Jeni të vlerësuar mirë në publik. Arti, bukuria ose diplomacia mund të ndihmojnë karrierën tuaj.",
+   "Miqësitë janë të ngrohta dhe të shumta. Grupet sjellin dashuri dhe mbështetje për shpresat tuaja.",
+   "Dashuritë tuaja janë private. Ju dashuroni në heshtje, shijoni vetminë dhe mund të jepni pa u parë."
+  ],
+  "Mars": [
+   "Jeni energjikë, të drejtpërdrejtë dhe konkurrues. Ju veproni shpejt dhe të tjerët mund t'ju shohin si të fortë.",
+   "Ju punoni shumë për para dhe mund t'i shpenzoni po aq shpejt. Ju mbroni atë që është e juaja.",
+   "Ju flisni me forcë dhe mendoni në veprim. Debate të gjalla, apo fërkime me të afërmit janë të mundshme.",
+   "Pjesa më e madhe e energjisë suaj shkon në shtëpi dhe familje, ku mund të lindin grindje ose rinovime të mëdha.",
+   "Ju hidheni në sport, krijim dhe romancë. Ju pëlqen të rrezikoni për atë që ju emocionon.",
+   "Ju jeni një punëtor i palodhur që i pëlqen t'i kryejë gjërat. Shikoni për tendosje dhe aksidente të nxituara.",
+   "Marrëdhëniet janë pasionante dhe ndonjëherë luftarake. Jeni të tërhequr nga partnerë të fortë dhe mosmarrëveshje të qarta.",
+   "Keni dëshirë dhe nerv të fortë në kriza. Paratë e përbashkëta dhe intimiteti mund të jenë terrene beteje.",
+   "Ju luftoni për bindjet tuaja dhe kërkoni aventura larg shtëpisë.",
+   "Jeni ambicioz dhe gati për të konkurruar për një pozicion. Ju dëshironi të udhëheqni punën tuaj.",
+   "Ju i jepni energji grupeve dhe i ndiqni në mënyrë aktive shpresat tuaja, megjithëse rivaliteti midis miqve mund të ndizet.",
+   "Zemërimi dhe largimi yt punojnë jashtë syve. Gjetja e prizave të hapura mbron energjinë dhe paqen tuaj."
+  ],
+  "Jupiter": [
+   "Ju e takoni jetën me optimizëm dhe një mënyrë bujare. Ju mund të dukeni më të mëdhenj se jeta dhe tentoni të zgjeroheni.",
+   "Mundësitë për të ardhura dhe rritje janë të mira këtu, me kusht që shpenzimet të mos zgjerohen po aq shpejt.",
+   "Mendja juaj është e gjerë dhe e gëzuar. Ju përfitoni nga mësimi, shkrimi, fqinjët dhe vëllezërit e motrat.",
+   "Shtëpia është bujare dhe mikpritëse. Familja ose prona mund të jetë një burim mbështetjeje.",
+   "Keni gëzim të madh kur krijoni, luani dhe dashuroni. Fëmijët dhe sipërmarrjet mund të sjellin fat të mirë.",
+   "Puna ka tendencë të ofrojë rritje dhe të ndihmosh të tjerët ju shërben mirë. Shmangni teprimin.",
+   "Partneritetet sjellin rritje dhe mbështetje. Ju tërhiqeni nga shokë bujarë ose të mençur.",
+   "Ju mund të përfitoni nëpërmjet partnerëve, trashëgimisë ose kërkimit dhe të gjeni kuptim në kohë ndryshimi.",
+   "Jupiteri është në shtëpi këtu. Studimi i lartë, udhëtimi, ligji dhe besimi pasurojnë jetën tuaj.",
+   "Suksesi dhe njohja janë të favorizuara. Integriteti juaj ju ndihmon të ngriheni.",
+   "Miqtë dhe rrjetet sjellin fat. Shpresat e mëdha gjejnë mbështetës.",
+   "Ju keni mbrojtje dhe besim të qetë. Ndihma vjen shpesh kur jepni pa pritur kthim."
+  ],
+  "Saturn": [
+   "Ju dukeni si të rezervuar dhe të përgjegjshëm. Vetëbesimi rritet ndërsa ia tregoni veten vetes.",
+   "Ju i merrni seriozisht paratë dhe mund të keni frikë nga mungesa. Kursimi i pacientit krijon siguri të qëndrueshme.",
+   "Ju mendoni me kujdes dhe flisni me kujdes. Studimi i hershëm ose lidhjet e vëllezërve dhe motrave mund të kenë kërkuar shumë prej jush.",
+   "Jeta familjare mund të ketë kryer detyra ose distancë. Ju punoni për të ndërtuar një shtëpi të fortë tuajën.",
+   "Gëzimi dhe vetë-shprehja mund të mos jenë të lehta. Disiplina krijuese dhe dashuria e durueshme sjellin shpërblim të thellë.",
+   "Jeni të ndërgjegjshëm në punë. Zakonet e qëndrueshme ju shërbejnë më mirë se orët e gjata.",
+   "Ju i afroheni angazhimit me kujdes. Partneritetet e qëndrueshme dhe të pjekura ju përshtaten dhe përmirësohen me kalimin e kohës.",
+   "Ju i përballoni çështjet e thella me maturi. Të besosh të tjerët me intimitetin dhe paratë e përbashkëta është një mësim i ngadaltë.",
+   "Ju i shqyrtoni besimet në mënyrë kritike. Studimi serioz mund t'ju fitojë autoritet të vërtetë.",
+   "Saturni është i fortë këtu. Karriera kërkon përpjekje të gjata dhe mund të sjellë arritje dhe përgjegjësi të qëndrueshme.",
+   "Ju zgjidhni miqtë me kujdes. Disa besnikë kanë më shumë rëndësi se një turmë.",
+   "Mund të keni shqetësime të fshehura. Vetmia dhe mbështetja e sinqertë i kthejnë ato në forcë të qetë."
+  ],
+  "Uranus": [
+   "Dukeni origjinal dhe i paparashikueshëm dhe keni nevojë për liri për të qenë vetvetja.",
+   "Të ardhurat mund të ndryshojnë papritur. Ju gjeni mënyra të pazakonta për të fituar dhe vlerësuar pavarësinë mbi sigurinë.",
+   "Mendja juaj funksionon me ndezje. Keni ide të pazakonta dhe lajme të papritura nga ata afër.",
+   "Shtëpia mund të ndryshojë shpesh ose të duket ndryshe nga të tjerët. Ju keni nevojë për liri në jetën familjare.",
+   "Dashuria dhe kreativiteti janë emocionuese dhe jokonvencionale. Ju pëlqen surpriza dhe origjinaliteti.",
+   "Keni nevojë për shumëllojshmëri dhe autonomi në punë dhe mund të favorizoni metoda të reja në shëndet.",
+   "Partneritetet kanë nevojë për hapësirë ​​dhe mund të fillojnë ose ndryshojnë papritur.",
+   "Transformimet e papritura ju tronditin dhe ju çlirojnë. Jeni kurioz për temat tabu.",
+   "Ju keni besime të pavarura dhe tërhiqeni nga udhëtime të paplanifikuara dhe fusha të reja studimi.",
+   "Karriera juaj mund të marrë kthesa befasuese. Inovacioni ose vetëpunësimi mund t'ju përshtatet.",
+   "Jeni të qetë në grupe progresive me miq të pazakontë dhe shpresa të guximshme.",
+   "Keni intuitë të papritura dhe një brez rebel që funksionon nën sipërfaqe."
+  ],
+  "Neptune": [
+   "Ju dukeni të butë, të pakapshëm ose magjepsës dhe të tjerët mund të projektojnë imazhet e tyre mbi ju.",
+   "Paratë mund të ndihen të paqarta. Llogaritë e pastra ndihmojnë, ndërsa imagjinata mund të jetë burim të ardhurash.",
+   "Ju mendoni në mënyrë poetike dhe intuitive. Ruhuni nga keqkuptimet në shkëmbimin e përditshëm.",
+   "Shtëpia dhe familja mbartin mall ose mister. Ju kërkoni një strehë paqësore.",
+   "Ju dashuroni romantikisht dhe krijoni me imagjinatë. Kontrolloni idealet kundrejt realitetit.",
+   "Ju shërbeni me dhembshuri. Ndjeshmëria kërkon pushim dhe vëmendje të kujdesshme ndaj asaj që merrni.",
+   "Ju kërkoni një shok shpirti. Shikoni partnerët në mënyrë të qartë dhe me dashuri.",
+   "Ju ndjeni rryma të fshehura në intimitet. Mbani transparente financat e përbashkëta.",
+   "Kërkimi shpirtëror, vendet e largëta dhe frymëzimi drejtojnë këndvështrimin tuaj.",
+   "Ju mund të ndiqni një thirrje në art, kujdes ose besim, megjithëse rruga mund të duket e paqartë ndonjëherë.",
+   "Ju ndani idealet me miqtë dhe grupet dhe duhet të zgjidhni shkaqet me sy hapur.",
+   "Neptuni është në shtëpi këtu: ëndrrat, meditimi dhe vetmia ju lidhin me një burim të thellë të brendshëm."
+  ],
+  "Pluto": [
+   "Ju keni një prani të fuqishme, depërtuese dhe rishpikni veten më shumë se një herë.",
+   "Paratë dhe vlera janë çështje intensiteti. Ju mund të humbni dhe të rindërtoni, duke fituar shkathtësi.",
+   "Fjalët dhe mendimet tuaja janë thellë. Ju hetoni dhe bindni.",
+   "Historia familjare mban forca të fuqishme. Shërimi i rrënjëve tuaja ndryshon jetën tuaj.",
+   "Dashuria dhe kreativiteti janë gjithëpërfshirëse. Krijimi mund t'ju rinovojë.",
+   "Ju punoni me intensitet të madh dhe mund të transformoni zakonet tuaja të përditshme.",
+   "Marrëdhëniet ju ndryshojnë thellësisht. Pushteti duhet të ndahet në mënyrë të drejtë.",
+   "Plutoni është në shtëpi këtu. Ju jeni ndërtuar për të përballuar krizën, humbjen dhe rinovimin me forcë të pazakontë.",
+   "Besimet tuaja janë pasionante dhe mund të transformohen nga studimi ose udhëtimi.",
+   "Jeni të shtyrë të keni ndikim të vërtetë në punën tuaj dhe karriera juaj mund të rilindë.",
+   "Ju kërkoni ndryshim përmes grupeve dhe miqësitë mund të jenë intensive.",
+   "Ju mbani fuqi të thellë, të fshehur. Të shikosh sinqerisht nga brenda e çliron atë."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Vullneti dhe ndjenja veprojnë si një. Ju e dini se çfarë dëshironi dhe e ndiqni atë me gjithë zemër, megjithëse mund të jeni të ngadaltë për të parë pikëpamje të tjera.",
+   "sxt": "Qëllimet dhe nevojat tuaja mbështesin njëri-tjetrin, duke dhënë një raport të lehtë me të tjerët dhe një ndjenjë të qetë për veten.",
+   "sqr": "Ajo që ju dëshironi dhe ajo që ju nevojitet, tërhiqeni. Tensioni ju shtyn të rriteni dhe të lini vend për të dy.",
+   "tri": "Koka dhe zemra rrjedhin së bashku. Ju ndiheni të qetë me veten dhe shëroheni mirë nga pengesat.",
+   "opp": "Ju ndiheni të ndarë midis drejtimit tuaj dhe nevojave tuaja ose lidhjeve të ngushta. Bilanci vjen duke parë të dyja palët."
+  },
+  "Sun-Mercury": {
+   "cnj": "Mendimi dhe identiteti juaj janë shkrirë ngushtë. Ju flisni për veten tuaj me bindje, ndonëse të largoheni për largësi ndihmon."
+  },
+  "Sun-Venus": {
+   "cnj": "Ngrohtësia, sharmi dhe dashuria për të bukurën janë pjesë e asaj që jeni. Ju kërkoni dashuri dhe harmoni."
+  },
+  "Sun-Mars": {
+   "cnj": "Keni shumë energji dhe guxim. Ju veproni me vendosmëri dhe keni nevojë për dalje në mënyrë që forca të mos bëhet padurim.",
+   "sxt": "Vullneti dhe dëshira juaj bashkëpunojnë. I shfrytëzoni me lehtësi mundësitë dhe punoni mirë me njerëz aktivë.",
+   "sqr": "Energjia takohet me rezistencën, duke prodhuar fërkime dhe lëvizje të madhe. Durimi i kthen grindjet në arritje.",
+   "tri": "Vetëbesimi dhe veprimi rrjedhin natyrshëm. Ju keni qëndrueshmëri dhe udhëheqni pa u detyruar.",
+   "opp": "Të tjerët sfidojnë vullnetin tuaj. Përballja e drejtpërdrejtë, por e drejtë, ju shërben më mirë sesa të përmbaheni apo të sulmoni."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Ju jeni optimistë, bujarë dhe të etur për t'u rritur. Mbani një sy në tepricat dhe besimin e tepërt.",
+   "sxt": "Mundësitë vijnë përmes vullnetit të mirë dhe kuriozitetit kur i arrini ato.",
+   "sqr": "Ambicia mund të kapërcejë kufijtë. Entuziazmi i madh funksionon më mirë me një plan realist.",
+   "tri": "Besimi në jetë vjen lehtë dhe shpesh tërheq mbështetje dhe fat të mirë.",
+   "opp": "Mund të premtoni shumë ose të përplaseni për besimet. Moderimi dhe dëgjimi sjellin rritje."
+  },
+  "Sun-Saturn": {
+   "cnj": "Jeni serioz dhe i vetëdisiplinuar. Dyshimi për veten mund të jetë i rëndë që herët dhe të maturohet në një autoritet të fortë.",
+   "sxt": "Disiplina mbështet qëllimet tuaja. Ju ndërtoni në mënyrë të qëndrueshme dhe ju besohet me përgjegjësi.",
+   "sqr": "Ju takoni pengesa dhe kritika të brendshme. Këmbëngulja përmes tyre krijon forcë të vërtetë.",
+   "tri": "Durimi dhe qëllimi punojnë së bashku. Projektet e gjata kanë sukses dhe besueshmëria juaj respektohet.",
+   "opp": "Shifrat ose detyrat e autoritetit mund të duket se ju bllokojnë. Zotërimi i përgjegjësive tuaja ju bën të lirë."
+  },
+  "Sun-Uranus": {
+   "cnj": "Jeni të pavarur dhe origjinal. Keni nevojë për liri dhe mund të ndryshoni kursin papritur.",
+   "sxt": "Ju mirëpresin ndryshimin dhe idetë e reja që shprehin atë që jeni.",
+   "sqr": "Shqetësimi shtyn çdo kufi. Zgjidhni rebelimet tuaja dhe ndryshimi bëhet rinovim.",
+   "tri": "Origjinaliteti rrjedh lehtësisht. Ju përshtateni mirë dhe frymëzoni të tjerët të jenë vetvetja.",
+   "opp": "Të tjerët mund t'ju shqetësojnë, ose ju ata. Marrëdhëniet kanë nevojë edhe për afërsi edhe për hapësirë."
+  },
+  "Sun-Neptune": {
+   "cnj": "Jeni imagjinativ dhe të ndjeshëm, me një vetvete që mund të ndihet poroz. Qëllimet e qarta mbrojnë dhuratat tuaja.",
+   "sxt": "Frymëzimi dhe dhembshuria janë lehtësisht të disponueshme për punën dhe marrëdhëniet tuaja.",
+   "sqr": "Konfuzioni ose idealizmi mund të turbullojnë drejtimin tuaj. Bazuar në ëndrrat tuaja ju mban nga zhgënjimi.",
+   "tri": "Imagjinata dhe ndjeshmëria rrjedhin natyrshëm në art, kujdes ose jetën shpirtërore.",
+   "opp": "Ju mund të idealizoni të tjerët ose të humbni veten në to. Kufijtë e ndershëm ju ndihmojnë të shihni qartë."
+  },
+  "Sun-Pluto": {
+   "cnj": "Keni vullnet intensiv dhe kaloni nëpër ndryshime të thella. Fuqia e përdorur me vetëdije ju bën një forcë përtëritjeje.",
+   "sxt": "Ju mund të përdorni rezerva të thella dhe të sillni ndryshime në një mënyrë të qetë dhe efektive.",
+   "sqr": "Luftimet për pushtet ju testojnë. Heqja dorë nga kontrolli aty ku është e mundur sjell transformim.",
+   "tri": "Thellësia dhe forca vijnë natyrshëm. Ju e trajtoni krizën me vendosmëri.",
+   "opp": "Takimet me njerëz të fuqishëm zbulojnë forcën tuaj. Bashkëpunimi shërben më mirë se dominimi."
+  },
+  "Moon-Mercury": {
+   "cnj": "Ndjenja dhe mendimi janë të lidhura ngushtë. Ju i shprehni me lehtësi emocionet dhe mendoni me ndjeshmëri.",
+   "sxt": "Ju i komunikoni ndjenjat me lehtësi dhe i lexoni mirë njerëzit e tjerë.",
+   "sqr": "Koka dhe zemra mund të mos pajtohen. Nervat dhe shqetësimet lehtësohen kur përmendni atë që ndjeni.",
+   "tri": "Mendja dhe instinktet tuaja punojnë pa probleme së bashku, me një kujtesë të mirë dhe një mënyrë të natyrshme me fjalët.",
+   "opp": "Ju lëvizni midis arsyetimit dhe ndjenjës. Biseda me të tjerët ju ndihmon t'i pajtoni ata."
+  },
+  "Moon-Venus": {
+   "cnj": "Ju jeni të dashur dhe të hirshëm dhe keni nevojë për harmoni, rehati dhe bukuri rreth jush.",
+   "sxt": "Mirësia dhe sharmi vijnë lehtësisht dhe ju bëjnë shoqëri të këndshme.",
+   "sqr": "Ajo që ju qetëson ju dhe kë doni mund të konfliktohet. Shikoni për kënaqësi kur ndjenjat janë të paplotësuara.",
+   "tri": "Ngrohtësia rrjedh natyrshëm. Ju jepni dhe merrni dashuri me lehtësi.",
+   "opp": "Ju kërkoni afërsinë, por e peshoni atë kundrejt rehatisë suaj. Kërkimi i sinqertë përmirëson marrëdhëniet."
+  },
+  "Moon-Mars": {
+   "cnj": "Ndjenjat janë të shpejta dhe të forta. Ju reagoni me guxim dhe nxehtësi, dhe lëvizja ndihmon në çlirimin e tyre.",
+   "sxt": "Ju veproni sipas instinktit në mënyrë efektive dhe qëndroni në mbrojtje të atyre që janë afër jush.",
+   "sqr": "Irritimi dhe impulsi mund të tendosin jetën në shtëpi. Kanalizoni energjinë përpara se të derdhet.",
+   "tri": "Emocioni nxit veprimin pa probleme. Ju jeni të guximshëm, të drejtpërdrejtë dhe mbrojtës.",
+   "opp": "Të tjerët provokojnë lehtësisht ndjenjat tuaja. Zotërimi i zemërimit tuaj parandalon grindjet e panevojshme."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Jeni bujar, i ngrohtë dhe shpresëdhënës, me emocione të mëdha dhe një zemër të madhe.",
+   "sxt": "Një natyrë e gëzuar dhe e dobishme tërheq vullnetin e mirë dhe mbështetje.",
+   "sqr": "Ndjenjat mund të jenë të tepërta. Moderimi e pengon bujarinë të bëhet e tepruar.",
+   "tri": "Besimi emocional dhe mirësia vijnë natyrshëm, shpesh me një ndjenjë të kujdesit.",
+   "opp": "Mund të jepni shumë ose të prisni shumë. Pritjet e matura i mbajnë lidhjet të shëndetshme."
+  },
+  "Moon-Saturn": {
+   "cnj": "Ju jeni të rezervuar dhe të sjellshëm me ndjenjat. Të mësosh të pranosh kujdesin zbut vetminë e vjetër.",
+   "sxt": "Qëndrueshmëria mbështet emocionet tuaja. Jeni të besueshëm dhe praktik nën presion.",
+   "sqr": "Ndjenjat takohen me vetëkritikë ose rëndim. Butësia me veten ndërton qëndrueshmëri të qëndrueshme.",
+   "tri": "Jeni të qetë, të durueshëm dhe besnikë, të aftë të mbani përgjegjësi pa humbur zemrën.",
+   "opp": "Afërsia mund të duket si detyrim. Marrëveshjet e qarta dhe të pjekura lejojnë që ngrohtësia të rritet."
+  },
+  "Moon-Uranus": {
+   "cnj": "Keni nevojë për liri emocionale dhe eksitim. Gjendja shpirtërore mund të ndryshojë menjëherë.",
+   "sxt": "Ju kënaqeni me risinë dhe krijoni lidhje të pazakonta dhe të gjalla.",
+   "sqr": "Ndjenjat e shqetësuara prishin rutinën. Ndërtimi i hapësirës për liri në lidhje të ngushta ndihmon.",
+   "tri": "Instinktet tuaja janë krijuese dhe ju bëni ndryshime në hapat tuaj.",
+   "opp": "Ju vizatoni njerëz të paparashikueshëm ose keni nevojë për distancë papritmas. Siguria dhe liria kërkojnë të jenë të balancuara."
+  },
+  "Moon-Neptune": {
+   "cnj": "Jeni thellësisht të ndjeshëm dhe imagjinativ, lëvizni lehtë dhe keni nevojë për një pushim të qetë.",
+   "sxt": "Empatia dhe imagjinata pasurojnë butësisht marrëdhëniet tuaja.",
+   "sqr": "Gjendja shpirtërore mund të jetë me mjegull dhe kufijtë e hollë. Pushimi dhe faktet e qarta ju mbajnë të qëndrueshëm.",
+   "tri": "Dhembshuria dhe intuita rrjedhin, arti ushqyes, kujdesi dhe ndjenja shpirtërore.",
+   "opp": "Ju mund të idealizoni ose shpëtoni të tjerët. Të shohësh njerëzit ashtu siç janë mbron zemrën tënde."
+  },
+  "Moon-Pluto": {
+   "cnj": "Emocionet janë intensive dhe gjithçka ose asgjë. Ju ndiheni thellë dhe transformoheni nga ajo që ndjeni.",
+   "sxt": "Depërtimi emocional ju ndihmon të mbështesni të tjerët përmes ndryshimeve të vështira.",
+   "sqr": "Frika nga humbja mund të sjellë kontroll ose xhelozi. Besimi rritet kur ndjenjat përballen hapur.",
+   "tri": "Ju keni forcë të madhe emocionale dhe shihni me lehtësi nën sipërfaqe.",
+   "opp": "Lidhjet e ngushta nxisin ndjenja të thella dhe luftëra për pushtet. Ndershmëria pa kontroll i shëron."
+  },
+  "Mercury-Venus": {
+   "cnj": "Ju flisni dhe shkruani me hir. Takti dhe një vesh artistik ngjyrosin të menduarit tuaj.",
+   "sxt": "Fjalët e këndshme dhe shija e mirë ju ndihmojnë të bëni miq dhe marrëveshje."
+  },
+  "Mercury-Mars": {
+   "cnj": "Mendja juaj është e mprehtë dhe luftarake. Ju vendosni shpejt dhe flisni troç.",
+   "sxt": "Ju i ktheni idetë në veprim me lehtësi dhe e argumentoni mirë një rast.",
+   "sqr": "Fjalët mund të bëhen armë. Pushimi para se të përgjigjeni i kursen grindjet.",
+   "tri": "Mendimi i shpejtë dhe energjia punojnë së bashku, duke dhënë zgjuarsi praktike dhe guxim në të folur.",
+   "opp": "Debati ju tërheq brenda. Dëgjimi i bën argumentet tuaja shumë më të forta."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Ju mendoni shumë dhe kënaqeni duke mësuar, mësuar dhe diskutuar ide.",
+   "sxt": "Kurioziteti dhe optimizmi hapin shanse përmes studimit dhe kontakteve.",
+   "sqr": "Entuziazmi mund t'i tejkalojë faktet. Kontrolloni detajet përpara se të premtoni.",
+   "tri": "Ju kombinoni gjerësinë me sensin e mirë dhe shpreheni me bujari.",
+   "opp": "Opinionet mund të përplasen. Mbajtja e lehtë e pamjes tuaj e zgjeron atë."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Mendimi juaj është serioz, i saktë dhe metodik, ndonjëherë pesimist.",
+   "sxt": "Përqendrimi dhe planifikimi i mirë ju ndihmojnë të zotëroni lëndë të vështira.",
+   "sqr": "Dyshimi mund të ngadalësojë të folurit ose të mësuarit tuaj. Praktika ndërton ekspertizë të vërtetë.",
+   "tri": "Ju arsyetoni mirë dhe me durim, dhe fjala juaj është e besuar.",
+   "opp": "Ju takoni kritika ose pikëpamje të kundërta. Përgjigja me prova ju forcon mendjen."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Ju keni një mendje të shpejtë dhe krijuese që kalon përpara të tjerëve.",
+   "sxt": "Idetë dhe teknologjia e freskët ju vijnë menjëherë.",
+   "sqr": "Mendimet tuaja garojnë dhe mund të provokoni për efekt. Tokëzimi ndihmon në uljen e depërtimit.",
+   "tri": "Mendimi origjinal rrjedh me qartësi. Ju shikoni zgjidhje të reja.",
+   "opp": "Ju kënaqeni duke sfiduar pikëpamjet e pranuara. Bëhuni gati të dëgjoni palën tjetër."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Ju mendoni në imazhe dhe intuitë. Imagjinata është e pasur; kontrolloni faktet.",
+   "sxt": "Ju shprehni ndjenjat dhe idetë delikate me ndjeshmëri.",
+   "sqr": "Paqartësia ose vetë-mashtrimi mund të depërtojnë. Shkrimi i qartë i gjërave ndihmon.",
+   "tri": "Intuita dhe intelekti bashkëpunojnë, duke favorizuar poezinë, muzikën dhe mprehtësinë.",
+   "opp": "Mund të mashtroheni ose të keqkuptoheni. Bëni pyetje të qarta."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Mendja juaj gërmon deri në rrënjë. Jeni bindës dhe vështirë të mashtroni.",
+   "sxt": "Ju keni një talent për kërkime dhe për të thënë atë që ka rëndësi.",
+   "sqr": "Mendimet mund të bëhen obsesive ose argumentet kontrolluese. Lërini disa pyetje të pushojnë.",
+   "tri": "Ju i kuptoni lehtësisht motivet e fshehura dhe flisni me forcë të qetë.",
+   "opp": "Mund të lindin luftime verbale për pushtet. E vërteta e thënë pa presion fiton më shumë."
+  },
+  "Venus-Mars": {
+   "cnj": "Tërheqja dhe dëshira janë shkrirë. Jeni të pasionuar, magnetikë dhe krijues.",
+   "sxt": "Dashuria dhe iniciativa përzihen këndshëm, duke ndihmuar dashurinë dhe artin.",
+   "sqr": "Ajo që doni dhe ajo që ndiqni mund të përplasen, duke sjellë nxehtësi dhe tension në romancë.",
+   "tri": "Dëshira dhe butësia rrjedhin së bashku me sharmin natyral.",
+   "opp": "Tërheqja e fortë ndaj të tjerëve vjen me fërkime. Dhënia dhe marrja e mban pasionin të shëndetshëm."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Jeni bujarë, të shoqërueshëm dhe të dhënë pas kënaqësisë dhe bukurisë.",
+   "sxt": "Miqësia sjell mundësi të këndshme dhe shoqëri të mirë.",
+   "sqr": "Kënaqja ose ekstravaganca mund t'ju tundojnë. Shijojeni në masë.",
+   "tri": "Hiri dhe fati i mirë në marrëdhënie vijnë lehtësisht.",
+   "opp": "Ju mund të prisni shumë nga dashuria. Mirënjohja e balancon atë."
+  },
+  "Venus-Saturn": {
+   "cnj": "Ju dashuroni me kujdes dhe besnikëri dhe mund të keni frikë nga refuzimi përpara se të besoni.",
+   "sxt": "Besnikëria dhe sensi i mirë i bëjnë marrëdhëniet dhe financat të qëndrueshme.",
+   "sqr": "Dashuria mund të ndihet e kufizuar ose e pandërgjegjshme. Vetëvlerësimi është puna këtu.",
+   "tri": "Dashuritë tuaja janë të qëndrueshme dhe thellohen me kalimin e kohës. Ju i përpunoni gjërat mirë.",
+   "opp": "Detyra dhe dashuria tërhiqen kundër njëri-tjetrit. Angazhimi i pjekur i pajton ata."
+  },
+  "Venus-Uranus": {
+   "cnj": "Jeni të tërhequr nga e pazakonta dhe keni nevojë për liri në dashuri.",
+   "sxt": "Miqësitë emocionuese dhe shija e freskët artistike e gjallërojnë jetën tuaj.",
+   "sqr": "Tërheqjet mund të jenë të papritura dhe të paqëndrueshme. Liria e diskutuar hapur zgjat më shumë.",
+   "tri": "Ju dashuroni në një mënyrë të hapur, origjinale që i lejon të tjerët të marrin frymë.",
+   "opp": "Afërsia dhe pavarësia alternojnë. Ju përshtatet një marrëveshje e ndershme."
+  },
+  "Venus-Neptune": {
+   "cnj": "Ju dashuroni në mënyrë idealiste dhe keni një imagjinatë të rafinuar dhe ëndërrimtare.",
+   "sxt": "Butësia dhe ndjeshmëria artistike vijnë menjëherë.",
+   "sqr": "Iluzioni ose zhgënjimi mund të pasojnë idealizimin romantik. Shikoni përpara se të jepni veten.",
+   "tri": "Dashuria e dhembshur dhe frymëzimi krijues rrjedhin lehtësisht.",
+   "opp": "Ju mund të shihni te një partner atë që dëshironi të shihni. Qartësia mbron përkushtimin tuaj."
+  },
+  "Venus-Pluto": {
+   "cnj": "Dashuria është intensive dhe transformuese. Ju dëshironi thellësi totale.",
+   "sxt": "Ju krijoni lidhje besnike, të thella dhe keni një shije magnetike.",
+   "sqr": "Xhelozia ose detyrimi mund të hyjnë në dashuri. Lëshimi i kontrollit e rikthen atë.",
+   "tri": "Ndjenja e thellë dhe besnikëria rrjedhin natyrshëm, me fuqi të fortë krijuese.",
+   "opp": "Marrëdhëniet sjellin luftë për pushtet dhe rinovim. Barazia është thelbësore."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Ju veproni me guxim dhe në shkallë të gjerë. Synoni entuziazmin tuaj dhe arrin shumë.",
+   "sxt": "Ju i shfrytëzoni mundësitë me energji dhe kohë të mirë.",
+   "sqr": "Tejkalimi dhe marrja e rrezikut ju tundon. Rritni ambiciet tuaja.",
+   "tri": "Veprimi i sigurt takohet me fat të mirë. Ju jeni iniciativë dhe të drejtë.",
+   "opp": "Mund të përplaseni për parimet. Sporti dhe konkurrenca e ndershme e përdorin mirë energjinë."
+  },
+  "Mars-Saturn": {
+   "cnj": "Ngasja takohet me kufizimin. Ju mund të duroni shumë dhe të punoni me disiplinë të ashpër.",
+   "sxt": "Ju aplikoni përpjekje në mënyrë metodike dhe përfundoni atë që keni filluar.",
+   "sqr": "Ndjehet sikur ngasni me frena. Ritmi i qëndrueshëm e kthen zhgënjimin në zotërim.",
+   "tri": "Guximi dhe durimi kombinohen, ideale për detyra të vështira dhe të gjata.",
+   "opp": "Ju takoni opozitën ose autoritetin ballë për ballë. Këmbëngulja e vendosur dhe e qetë shërben më së miri."
+  },
+  "Mars-Uranus": {
+   "cnj": "Energjia juaj është shpërthyese dhe e pavarur. Kujdes me nxitim.",
+   "sxt": "Ju veproni në mënyrë krijuese dhe kënaqeni me eksperimente të guximshme.",
+   "sqr": "Padurimi dhe lëvizjet e papritura mund të shkaktojnë aksidente ose thyerje. Jepini energjisë një dalje të sigurt.",
+   "tri": "Veproni shpejt dhe origjinalisht, me reflekse të mira.",
+   "opp": "Të tjerët provokojnë rebelimin tuaj. Zgjedhja e momentit tuaj ju mban të lirë pa dëmtime."
+  },
+  "Mars-Neptune": {
+   "cnj": "Nxitja juaj frymëzohet nga idealet, megjithëse energjia mund të jetë e pabarabartë.",
+   "sxt": "Ju e vendosni veprimin në shërbim të imagjinatës dhe dhembshurisë.",
+   "sqr": "Konfuzioni mund të shpërndajë përpjekjet ose të fshehë zemërimin. Jini të qartë për atë që dëshironi.",
+   "tri": "Ju veproni me ndjeshmëri dhe hir, në art, shërim ose një shkak.",
+   "opp": "Të tjerët mund t'ju mashtrojnë ose t'ju lodhin. Ndershmëria e drejtpërdrejtë mbron forcën tuaj."
+  },
+  "Mars-Pluto": {
+   "cnj": "Ju keni vullnet dhe qëndrueshmëri të jashtëzakonshme. Përdoreni atë me vetëdije.",
+   "sxt": "Ju i ndiqni qëllimet me forcë të fokusuar dhe strategjike.",
+   "sqr": "Luftimet për pushtet mund të bëhen të ashpra. Shmangni imponimin e rezultateve.",
+   "tri": "Forca e madhe rrjedh aty ku është e nevojshme, veçanërisht në një krizë.",
+   "opp": "Ju takoni kundërshtarë të fortë. Refuzimi për t'u tërhequr në dominim e mban fuqinë tuaj."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Zgjerimi dhe kujdesi punojnë së bashku kur ndërtoni me durim një vizion të madh.",
+   "sxt": "Optimizmi realist ju ndihmon të planifikoni dhe të rriteni.",
+   "sqr": "Ju lëvizni mes shpresës dhe dyshimit. Koha dhe ekuilibri janë mësimi.",
+   "tri": "Vizioni dhe disiplina bashkëpunojnë, duke favorizuar suksesin e qëndrueshëm.",
+   "opp": "Rritja dhe siguria duken të kundërta. Peshojini të dyja përpara se të vendosni."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Hapjet e papritura dhe dashuria për lirinë ju shënojnë ju dhe të lindurit pranë jush.",
+   "sxt": "Ju mirëpresim përparimin dhe surprizat me fat.",
+   "sqr": "Marrja e pasigurt e rrezikut mund të prishë planet. Mbani një diferencë sigurie.",
+   "tri": "Idetë e reja sjellin pushime me fat.",
+   "opp": "Ju i rezistoni fort dogmës. Liria rritet kur ndahet me të tjerët."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Jeni idealist dhe shpirtërisht i hapur, me një imagjinatë bujare.",
+   "sxt": "Dhembshuria dhe besimi në heshtje zgjerojnë botën tuaj.",
+   "sqr": "Shpresat e mëdha mund të fryhen në iluzion. Provoni ato me butësi.",
+   "tri": "Frymëzimi dhe mirësia rrjedhin, duke mbështetur artin dhe jetën shpirtërore.",
+   "opp": "Besimi mund ta kalojë realitetin. Aftësia dalluese mbron bujarinë tuaj."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Ju keni ambicie të mëdha dhe fuqi për t'u transformuar.",
+   "sxt": "Ju përdorni mirë ndikimin dhe rriteni përmes studimit të thellë.",
+   "sqr": "Dëshira për fuqi ose siguri mund të jetë e tepruar. Vepro me ndërgjegje.",
+   "tri": "Ju rigjeneroheni dhe keni sukses përmes vendosmërisë dhe vizionit.",
+   "opp": "Përplasjet e besimit dhe fuqisë ju testojnë. Hapja e mban tingullin tuaj të forcës."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Ju dhe grupmosha juaj punoni për ta përshtatur të renë në struktura të qëndrueshme.",
+   "sxt": "Ju mund të reformoheni me durim dhe praktik.",
+   "sqr": "E vjetra dhe e reja përplasen, duke sjellë tension mes sigurisë dhe lirisë.",
+   "tri": "Inovacioni dhe disiplina mbështesin njëra-tjetrën.",
+   "opp": "Tradita dhe ndryshimi përballen me njëra-tjetrën. Zgjidhni çfarë të mbani dhe çfarë të rinovoni."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Ju kërkoni t'i jepni formë idealeve, ndonjëherë duke luftuar me dyshimin.",
+   "sxt": "Dhembshuria praktike i kthen ëndrrat në rezultate.",
+   "sqr": "Frika dhe konfuzioni mund të përzihen. Hapat e vegjël konkretë ndihmojnë.",
+   "tri": "Imagjinata fiton strukturë dhe qëndrueshmëri.",
+   "opp": "Realiteti dhe idealet ndahen. Të dy meritojnë një vend."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Ju përballeni me presione të forta me qëndrueshmëri të madhe.",
+   "sxt": "Vendosmëria rindërton atë që ka nevojë për rindërtim.",
+   "sqr": "Problemet e rënda të fuqisë dhe kontrollit testojnë gjeneratën tuaj. Rezistenca është dhurata.",
+   "tri": "Forca e disiplinuar ju çon nëpër ndryshime të mëdha.",
+   "opp": "Ju përballeni me forca të palëvizshme. Durimi dhe integriteti u zgjasin atyre."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Brezi juaj ndërthur shpikjen me idealet e reja.",
+   "sxt": "Brezi juaj gjen lidhje të reja midis teknologjisë, imagjinatës dhe dhembshurisë.",
+   "sqr": "Brezi juaj ndjen tension midis ndryshimit të papritur dhe ëndrrave kolektive.",
+   "tri": "Brezi juaj kombinon lehtësisht origjinalitetin dhe frymëzimin.",
+   "opp": "Brezi juaj luhatet mes revolucionit dhe zhgënjimit."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Brezi juaj mbart një forcë për rinovim radikal.",
+   "sxt": "Brezi juaj sjell ndryshim përmes inovacionit dhe këmbënguljes.",
+   "sqr": "Brezi juaj jeton nëpër trazira dhe kërkon liri nga pushteti i vjetër.",
+   "tri": "Brezi juaj riformëson shoqërinë me besim krijues.",
+   "opp": "Brezi juaj përballet me konfrontime midis rebelimit dhe pushtetit të rrënjosur."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Brezi juaj pëson një ndryshim të thellë në idealet kolektive.",
+   "sxt": "Brezi juaj ngadalë transformon spiritualitetin dhe imagjinatën e përbashkët.",
+   "sqr": "Brezi juaj lufton me zhgënjimin dhe ribërjen e vlerave.",
+   "tri": "Brezi juaj ka një qasje të lehtë në rinovimin e thellë shpirtëror.",
+   "opp": "Brezi juaj i peshon idealet kundrejt realiteteve të pushtetit."
+  }
+ }
+}

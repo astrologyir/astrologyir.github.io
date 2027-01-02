@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Dünýä bilen tanyşarsyňyz. Beýlekiler gönüden-göni, çalt we ilki gitmäge taýyn birini görýärler, hatda özüňizi doly taýýar duýmankaňyz.",
+  "Siz asuda we durnukly gabat gelýärsiňiz. Wagtyňyzy alýarsyňyz, degip boljak zadyňyza ynanýarsyňyz we ýoldan çykmak kyn.",
+  "Janly we bilesigeliji ýaly gabat gelýärsiňiz. Gepleşik arkaly birigýärsiňiz, birbada köp zady görýärsiňiz we täze kompaniýa çalt uýgunlaşýarsyňyz.",
+  "Durmuşa ýumşak we seresaplylyk bilen çemeleşýärsiňiz. Ilki bilen otagyň keýpini okaýarsyňyz we özüňizi arkaýyn duýansoň açarsyňyz.",
+  "Siz ýylylyk we barlyk bilen gelýärsiňiz. Adamlar size üns berýärler, durmuş bilen sahy we çyn ýürekden duşuşmagy halaýarsyňyz.",
+  "Pikirli we takyk ýaly gabat gelýärsiňiz. Jikme-jikliklere seredýärsiňiz, peýdaly bolmagy halaýarsyňyz we hereket etmezden ozal düşünmegi makul bilýärsiňiz.",
+  "Başgalar bilen merhemet we adalatlylyk bilen duşuşýarsyňyz. Deňagramlylygy gözleýärsiňiz, zatlaryň nähili görünýändigine üns berýärsiňiz we köplenç iki tarapyny hem görýärsiňiz.",
+  "Gaty we şahsy ýaly duşýarsyňyz. Closelyakyndan syn edýärsiňiz, başda az zatlary açýarsyňyz we karar bereniňizden soň doly ýerine ýetirýärsiňiz.",
+  "Durmuşy optimizm we hereket bilen garşylaýarsyňyz. Açyk we aç-açan ýaly görünýärsiňiz we öwrenmeli köp zat bar bolsa özüne çekýärsiňiz.",
+  "Çynlakaý, başarnykly we öz-özüňi dolandyrýan ýaly gabat gelýärsiň. Stepsdimleriňizi meýilleşdirýärsiňiz we köplenç ýaş bilen ýeňilleşýärsiňiz.",
+  "Garaşsyz we birneme adaty däl ýaly görünýärsiňiz. Siz dostlukly, ýöne biraz aralyk saklaň we zatlary özüňiz etmegi halaýarsyňyz.",
+  "Softumşak, açyk we gysmak gaty kyn. Daş-töweregiňizdäki duýgulary alýarsyňyz we suw ýaly uýgunlaşýarsyňyz."
+ ],
+ "sign": {
+  "Sun": [
+   "Esasy özüňiz batyrgaý we öňdebaryjy. Bir zady başlanyňyzda, ýaryşanyňyzda we öz batyrlygyňyz bilen hereket edeniňizde özüňizi iň janly duýýarsyňyz.",
+   "Esasy özüňiz durnuklylygy we mazmuny gözleýär. Sabyr bilen gurýarsyňyz, duýgulardan lezzet alýarsyňyz we gymmatly zatlaryňyza wepaly bolarsyňyz.",
+   "Esasy özüňiz pikir we alyş-çalyş arkaly ýaşaýar. Bilesigelijilik sizi herekete getirýär we dürlilik sizi hüşgär we meşgul edýär.",
+   "Esasy özüňiz alada we degişlilikden gözbaş alýar. Özüňiziňki ýaly zatlary goraýarsyňyz we duýgy we ýat bilen güýçli ýol görkezýärsiňiz.",
+   "Esasy özüňiz döretmek we şöhle saçmak isleýär. Kimdigiňiz üçin ýylylyk, buýsanç we jomartlyk möhümdir.",
+   "Esasy özüňiz degen zady gowulaşdyrýar. Ussatlykda, seresaply işlemekde we hakyky peýdalanmakda many tapýarsyňyz.",
+   "Esasy özüňiz sazlaşyk we hyzmatdaşlygy gözleýär. Özüňizi başgalaryň üsti bilen düşünýärsiňiz we adalatlylyk we gözellik hakda alada edýärsiňiz.",
+   "Esasy özüňiz çuňlaşýar. Hakykatyň ýeriň aşagynda bolmagyny isleýärsiňiz, güýçli duýuň we krizisden soň özüňizi täzeden gurup bilersiňiz.",
+   "Esasy özüňiz many gözleýär. Erkinlik, okuw, syýahat we dogruçyl ynam ruhuňyzy ösdürýär.",
+   "Esasy özüňiz ýokary maksat edinýär we dowam edýär. Jogapkärçilik, tertip-düzgün we hakyky üstünlik size gymmatlyk duýgusyny berýär.",
+   "Esasy özüňiz garaşsyzlyga we umumy ýagşylyga baha berýär. Öňde pikir edýärsiňiz we galybyň gysylmagyna garşy durýarsyňyz.",
+   "Esasy özüňiz hyýaly we rehimli. Özüňizi has ulurak bir zat bilen baglanyşdyrýarsyňyz we arzuw etmek we dikeltmek üçin wagt gerek."
+  ],
+  "Moon": [
+   "Duýgularyňyz çalt ýanýar we çalt geçýär. Özüňizi howpsuz duýmak üçin hereket we garaşsyzlyk gerek, garaşmagyňy halamaýarsyňyz.",
+   "Calmuwaş tertiplerde, gowy iýmitlerde we tanyş zatlarda rahatlyk tapýarsyňyz. Keýpiňiz durnukly, duýdansyz üýtgeşiklik sizi biynjalyk edýär.",
+   "Duýgulary gürleşip, pikirlenip işleýärsiňiz. Dürli görnüş sizi rahatlandyrýar, içgysgynçlyk sizi rahatlandyrýar.",
+   "Aý bu alamaty dolandyrýar, şonuň üçin duýgy tebigy bolýar. Size ýakynlyk we ygtybarly jaý gerek we adamlaryň size nähili garandygyny ýadyňyzdan çykarmaň.",
+   "Sizi görmek we gadyrlamak gerek. Siz mähir-muhabbeti berýärsiňiz we ýylylygyňyz duýulmasa, özüňizi agyrdýarsyňyz.",
+   "Durmuş tertipli bolanda özüňi rahat duýýarsyň. Amaly kömek arkaly aladany görkezýärsiňiz we zatlar gutarylmasa alada edýärsiňiz.",
+   "Size parahatçylyk we ýoldaşlyk gerek. Dawa-jenjel sizi biynjalyk edýär we gatnaşyklar adalatly we daş-töweregi ýakymly bolanda özüňizi rahat duýýarsyňyz.",
+   "Duýgularyňyz çuňňur we şahsy hereket edýär. Size ynam we doly dogruçyllyk gerek, aňsatlyk bilen ýatdan çykarmaň.",
+   "Size giňişlik, umyt we sabyrsyzlyk bilen garaşýan bir zat gerek. Şadyýanlyk siziň gaçybatalgyňyzdyr we çäkli duýmak sizi biynjalyk edýär.",
+   "Duýgulary gözegçilikde saklaýarsyňyz we başarnykly bolanyňyzda özüňizi howpsuz duýarsyňyz. Başgalaryň size seretmegine rugsat bermek.",
+   "Duýýanlaryňyza düşünmek üçin yza gaýdýarsyňyz. Size erkinlik we dostluk gerek, agyr emosional talaplaryň azalýandygyny görüň.",
+   "Daş-töweregiňizdäki keýpleri siňdirýärsiňiz. Rehimdarlyk aňsatlyk bilen gelýär we özüňizi täzeden tapmak üçin asuda, aýdym-saz ýa-da ýalňyzlyk gerek."
+  ],
+  "Mercury": [
+   "Çalt pikirlenýärsiňiz we göni gürleýärsiňiz. Bu meselä birbada düşünýärsiňiz, jedellerden lezzet alýarsyňyz we netijä gelip bilersiňiz.",
+   "Siz haýal we düýpli pikirlenýärsiňiz. Amaly faktlary has gowy görýärsiňiz, pikiriňizi seýrek üýtgedýärsiňiz we yzygiderli ses bilen gürleýärsiňiz.",
+   "Merkuri bu alamaty dolandyrýar: aňyňyz çalt, akylly we köp taraply. Siz aňsatlyk bilen öwrenýärsiňiz we sözleri we baglanyşyklary gowy görýärsiňiz.",
+   "Memoryat we duýgy bilen pikir edýärsiňiz. Mazmuny ýaly äheň alýarsyňyz we mowzuk şahsy bolanda üns bilen gürleýärsiňiz.",
+   "Pikirleri ynam we reňk bilen beýan edýärsiňiz. Tebigy hekaýatçy, pikiriňi bir gapdala goýmagy halamaýarsyň.",
+   "Merkuri bu ýerde güýçlidir: analiz edýärsiňiz, tertipleýärsiňiz we arassalaýarsyňyz. Başgalaryň sypdyrýan ýalňyşlyklaryny görýärsiňiz we düşnükli, takyk dile baha berýärsiňiz.",
+   "Pikirleri üns bilen ölçäp, diplomatik gürleýärsiňiz. Adalatly diskussiýadan lezzet alýarsyňyz, ýöne karar bermek biraz wagt alyp biler.",
+   "Sülçi ýaly pikir edýärsiňiz. Derňew soraglaryny berýärsiňiz, aýdylmaýan zady duýýarsyňyz we netijeleriňizi özüňizde saklaýarsyňyz.",
+   "Uly suratlarda pikir edýärsiňiz. Siz aç-açan we joşgunly, filosofiýany gowy görýärsiňiz we ownuk-uşak zatlara göz aýlap bilersiňiz.",
+   "Siz tertipli, real görnüşde pikir edýärsiňiz. Öňünden meýilleşdirýärsiňiz, ykdysadyýet bilen gürleşýärsiňiz we işe girizip boljak pikirleri halaýarsyňyz.",
+   "Aslynda we obýektiw pikir edýärsiňiz. Täze ulgamlar we üýtgeşik pikirler sizi özüne çekýär we öz netijeleriňize berk ýapyşýarsyňyz.",
+   "Suratlarda we täsirlerde pikir edýärsiňiz. Duýgurlyk mantykdan has köp ýol görkezýär we poeziýa ýa-da saz iň gowusy aýdyp biler."
+  ],
+  "Venus": [
+   "Uçgun we gönüden-göni söýýärsiňiz. Kowalamakdan lezzet alýarsyňyz, islän zadyňyzy aýdýarsyňyz we diri galjak gatnaşyk gerek.",
+   "Wenera bu alamaty dolandyrýar. Siz wepaly we duýgur söýýärsiňiz, howpsuzlyga baha berýärsiňiz we owadan, gowy zatlardan lezzet alýarsyňyz.",
+   "Akyldar we gowy söhbetdeşlige çekilýärsiň. Söýgide ýeňilligi we dürlüligi, sizi gyzyklandyrýan hyzmatdaşyňyzy halaýarsyňyz.",
+   "Siz mylaýym we goragly söýýärsiňiz. Terbiýe bermek arkaly mähir görkezýärsiňiz we emosional taýdan howpsuz duýmalysyňyz.",
+   "Sahy we drama bilen söýýärsiňiz. Wepalylyk we haýran galmak isleýärsiňiz we söýýän adamlaryňyzy aýratyn duýýarsyňyz.",
+   "Söýgini üns we amaly kömek arkaly görkezýärsiňiz. Duýgularyňyza sada we ünsli saýlaň.",
+   "Wenera bu alamaty dolandyrýar. Hyzmatdaşlyk, sypaýçylyk we gözellik siziň üçin möhümdir we gatnaşyklary deňagramly saklamak üçin işleýärsiňiz.",
+   "Hemmesini ýa-da hiç zady söýmeýärsiň. Çuňluk we wepalylyk rahatlykdan has möhümdir, gabanjaňlyk kyn bolup biler.",
+   "Erkin we umytly söýýärsiňiz. Paýlaşylan başdan geçirmeler we dogruçyllyk sizi özüne çekýär we eýeçilik sizi daşlaşdyrýar.",
+   "Çynlakaý we uzak möhletli söýýärsiňiz. Ynamdarlygyň üsti bilen wepalylygy görkezýärsiňiz we wagtyň geçmegi bilen mähiriňiz çuňlaşýar.",
+   "Söýginiň içinde dostluga baha berýärsiň. Özüňiz bolmak we özboluşly, garaşsyz adamlara çekmek üçin ýer gerek.",
+   "Rehim-şepagat we hyýal bilen söýýärsiňiz. Siz aňsatlyk bilen bagyşlaýarsyňyz we idealy hakykatdan has köp görüp bilersiňiz."
+  ],
+  "Mars": [
+   "Mars bu alamaty dolandyrýar: sürüjiňiz derrew we gorkusyz. Ilki bilen hereket edýärsiň, aç-açan ýaryşýarsyň we gahardan çalt gutularsyň.",
+   "Siz haýal hereket edýärsiňiz, ýöne uly çydamlylyk bilen. Göçüreniňizden soň durmak kyn, gahar görkezilmezden has öň gurulýar.",
+   "Energiýaňyz birbada sözlere we köp taslamalara girýär. Gowy jedel edýärsiňiz we höwesli bolmak üçin dürli-dürlilik gerek.",
+   "Duýmakdan goraýarsyňyz we gazaply goraýarsyňyz. Maksatlara bir gapdala ýakynlaşyp bilersiňiz, gahar keýpiňi görkezip biler.",
+   "Siz buýsanç we batyrlyk bilen hereket edýärsiňiz. Özüňizi gyzyklandyrýan zatlaryňyza berýärsiňiz we tagallalaryňyzyň ykrar edilmegini isleýärsiňiz.",
+   "Takyklyk we tutanýerlilik bilen işleýärsiňiz. Açyk usuly saýlaýarsyňyz we gaharlanma tankytlara öwrülip biler.",
+   "Hyzmatdaşlyk we gepleşikler arkaly hereket edýärsiňiz. Açyk konflikti halamaýarsyňyz, ýöne adalatsyzlyga garşy göreşersiňiz.",
+   "Islegiňiz güýçli we gönükdirilen. Strategiki maksatlara ymtylýarsyňyz we seýrek ýagdaýda eliňizi görkezýärsiňiz.",
+   "Güýjüňiz ynanjyňyza eýerýär. Siz batyrgaý we joşgunly hereket edýärsiňiz we gutaryp biläýjek zadyňyzy alyp bilersiňiz.",
+   "Mars bu ýerde beýgeldi: ambisiýa tertipli. Uzakdaky maksatlara yzygiderli işleýärsiňiz we energiýany tygşytly ulanýarsyňyz.",
+   "Pikirler we toparlar üçin göreşýärsiňiz. Özbaşdak hereket edýärsiňiz, käwagt pitneçi bolýarsyňyz we buýruk berilmegine garşy bolýarsyňyz.",
+   "Sürüjiňiz ylhamdan ugur alýar we tolkun ýaly ýokary galýar we ýykylýar. Başgalar üçin gowy hereket edýärsiňiz we göni gapma-garşylykdan gaça durup bilersiňiz."
+  ],
+  "Jupiter": [
+   "Inisiatiwa bilen ösýärsiňiz. Ynam, başlamaga het edeniňizde gapylary açýar, howlukmaçlyk artyp biler.",
+   "Sabyr we gowy dolandyryş arkaly ösýärsiňiz. Durnukly gurup, paýlaşanyňyzda çeşmeler köpelýär.",
+   "Öwrenmek we aragatnaşyk arkaly ösýärsiňiz. Siziň gyzyklanmalaryňyz giň; käbirini saýlap, olar bilen bile bolanyňyzda çuňluk gelýär.",
+   "Upupiter bu ýerde beýikdir. Sahylyk, ideg we maşgala duýgusy ösüşi we goraýjy şowlulygy getirýär.",
+   "Döredijilik ynamy bilen ösýärsiňiz. Sahylygyňyz beýlekileri ruhlandyrýar, esasanam el çarpyşmalar hakda däl.",
+   "Ussatlyk we hyzmat arkaly ösýärsiňiz. Kiçijik, seresaply gowulaşmalar size uly yşaratlardan has köp zat getirýär.",
+   "Hyzmatdaşlyk we adalatlylyk arkaly ösýärsiňiz. Gowy ýaranlar, diplomatiýa we adalat duýgusy ýoluňyzy açýar.",
+   "Çuňluk we batyrlyk bilen ösýärsiňiz. Gözleglerde, umumy çeşmelerde we üýtgeşmelerde pursat taparsyňyz.",
+   "Signupiter bu alamaty düzgünleşdirýär: iman, okuw we syýahat tebigy ýagdaýda ýüze çykýar we optimizm köplenç sizi öňe sürýär.",
+   "Düzgün-nyzam arkaly ösýärsiňiz. Üstünlik, tötänleýin meýilnamalardan we jogapkärçilikden gelýär.",
+   "Jemgyýet we täze pikirler arkaly ösýärsiňiz. Adamlaryň bilelikde gazanyp biljek zatlaryna çydamly we umytly.",
+   "Signupiter bu alamaty dolandyrýar: rehimdarlyk we ynam durmuşyňyzy giňeldýär. Ruhy ýa-da çeperçilik işleri sizi iýmitlendirýär."
+  ],
+  "Saturn": [
+   "Sapagyňyz sabyr bilen hereket etmekdir. Özüňi tassyklamak başda töwekgelçilikli bolup biler we tejribe bilen durnukly batyrgaý bolup biler.",
+   "Sapagyňyz howpsuzlyga we gymmata degişlidir. Durnuklylyk üçin köp işleýärsiňiz we özüňizden has köpdügiňizi öwrenýärsiňiz.",
+   "Sapagyňyz pikirlenmek we gürlemek bilen baglanyşykly. Sesiňize şübhe, takyk, çynlakaý akyl ýetip biler.",
+   "Sapagyňyz özüňizi howpsuz duýmak bilen baglanyşyklydyr. Duýgularyň töwereginde irki ätiýaçlyk başgalara we özüňe ygtybarly ideg edip biler.",
+   "Sapagyňyz öz-özüňi görkezmek bilen baglanyşykly. Sahna çykmakdan çekinip bilersiňiz, soňam her niçigem bolsa hakyky abraý gazanyp bilersiňiz.",
+   "Sapagyňyz kämillige we borjuňyza degişlidir. Her kemçilige şowsuzlyk hökmünde garamagy bes edeniňizde, siziň aladanyňyz uly güýçdir.",
+   "Saturn bu ýerde beýgelýär: borçnamalara çynlakaý çemeleşýärsiňiz we hyzmatdaşlykda adalatly, sabyrly we ygtybarly bolup bilersiňiz.",
+   "Sapagyňyz ynam we gözegçilik bilen baglanyşykly. Gorkular bilen ýüzbe-ýüz bolmak size adaty bolmadyk çydamlylyk we çuňluk berýär.",
+   "Sapagyňyz ynam bilen baglanyşykly. Pikirleri ynanmazdan ozal synap görýärsiňiz we agram göterip biljek pelsepe döredýärsiňiz.",
+   "Saturn bu alamaty dolandyrýar: yhlas, gurluş we sabyr tebigydyr. Hemme zady ýeke götermekden saklan.",
+   "Saturn bu alamaty dolandyrýar: ideallara dowamly görnüş berýärsiňiz. Kynçylyk, aýry duranyňyzda ýyly bolmak.",
+   "Sapagyňyz serhetlere degişlidir. Düýşlere şekil bermek we gerek ýerinde ýok diýmek duýgurlygy güýçlige öwürýär."
+  ],
+  "Uranus": [
+   "Siziň nesliňiz aýratyn batyrgaýlyk we duýdansyz täze başlangyçlara baha berip, batyrgaýlyk bilen täze ýer açýar.",
+   "Nesiliňiz howpsuz bolmagyň täze ýollaryny gözläp, pul, ýer we maddy gymmatlyklary sarsdyrýar.",
+   "Siziň nesliňiz adamlaryň nädip aragatnaşyk saklaýandyklaryny, pikirlenýändiklerini we hereketlerini täzeden açýar.",
+   "Siziň nesliňiz öý, maşgala we biziň nirededigimiz baradaky pikirleri üýtgedýär.",
+   "Siziň nesliňiz özüni görkezmek, döredijilik we täze ýolbaşçylyk görnüşleri bilen gozgalaň edýär.",
+   "Siziň nesliňiz amaly täzelik arkaly işi, saglygy we tehnikany üýtgedýär.",
+   "Siziň nesliňiz hyzmatdaşlygy, adalaty we bilelikde ýaşamagyň düzgünlerini täzeden gözden geçirýär.",
+   "Siziň nesliňiz gadagançylyga garşy çykýar we ýeriň aşagynda düýpgöter üýtgeşiklik gözleýär.",
+   "Siziň nesliňiz gözýetimleri giňeldýär, ynançlary, bilimi we serhetleri sorag edýär.",
+   "Siziň nesliňiz edaralary ösdürýär we täze gurluşlar gurýar.",
+   "Uran bu ýerde öýde: siziň nesliňiz erkinligi, ylym, torlar we köpçülikleýin üýtgemeleri goldaýar.",
+   "Siziň nesliňiz hyýalyň, ruhubelentligiň we rehimdarlygyň täze görnüşlerini oýarýar."
+  ],
+  "Neptune": [
+   "Siziň nesliňiz gahrymanlary we pionerleri arzuw edýär we hereketi we şahsy erkini ideallaşdyryp biler.",
+   "Siziň nesliňiz tebigaty, howpsuzlygy we maddy rahatlygy ideallaşdyrýar we hakykatdanam gymmatly zady sorag edýär.",
+   "Siziň nesliňiz hakykat we fantastika aňsatlyk bilen bulaşýan sözler, metbugat we pikirler bilen jadylanýar.",
+   "Siziň nesliňiz öýi, watany we degişliligi ideallaşdyrýar.",
+   "Siziň nesliňiz sungat, jadylaýyş we romantika arkaly arzuw edýär.",
+   "Siziň nesliňiz saglyk, iş we hyzmat ugurlarynda ideallary gözleýär we öz arzuwlaryna şübheli bolup biler.",
+   "Siziň nesliňiz adamlaryň arasynda parahatçylygy, söýgini we ylalaşygy isleýär.",
+   "Siziň nesliňiz syr we ýitilik, köne gadaganlyklary ýok etmek üçin özüne çekýär.",
+   "Siziň nesliňiz dyngysyz idealizm bilen ynançlarda we medeniýetlerde hakykaty gözleýär.",
+   "Siziň nesliňiz abraýy, däp-dessurlary we jemgyýetiň gurluşlaryny dargadýar we täzeden gözden geçirýär.",
+   "Siziň nesliňiz birleşdirilen adamzat, umumy tehnologiýa we deňlik arzuw edýär.",
+   "Neptun bu ýerde öýde: siziň nesliňiz rehimdarlyga, hyýallara we görünmeýänlere duýgur."
+  ],
+  "Pluto": [
+   "Siziň nesliňiz köplenç tolgunyşyklar arkaly şahsyýetiň we edermenligiň manysyny üýtgedýär.",
+   "Siziň nesliňiz baýlygyň, baýlygyň we ýeriň çuňňur üýtgemegi bilen tapawutlanýar.",
+   "Siziň nesliňiz maglumat we aragatnaşykda güýçli üýtgeşmeler bilen tapawutlanýar.",
+   "Siziň nesliňiz öý, millet we howpsuzlyk töweregindäki tolgunyşyklar bilen tapawutlanýar.",
+   "Siziň nesliňiz güýç, liderlik we özüňi görkezmek ugrundaky göreşler bilen tapawutlanýar.",
+   "Siziň nesliňiz işi, lukmançylygy we gündelik durmuşyň tertibini üýtgedýär.",
+   "Siziň nesliňiz nikany, kanuny we adamlaryň arasyndaky güýç deňagramlylygyny üýtgedýär.",
+   "Pluton bu ýerde öýde: siziň nesliňiz güýç, gadagançylyk we krizis bilen ýüzbe-ýüz bolup, täzelenmäge synanyşýar.",
+   "Siziň nesliňiz ynamy, dini we dünýä derejesine ýetmegi üýtgedýär.",
+   "Siziň nesliňiz hökümetleri, ykdysadyýetleri we edaralary sökýär we täzeden gurýar.",
+   "Siziň nesliňiz tehnologiýa, torlar we köpçülikleýin güýç arkaly jemgyýeti üýtgedýär.",
+   "Siziň nesliňiz köne serhetleriň dargamagy we many gözlemek bilen tapawutlanýar."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Şahsyýetiňiz görkezilýär. Öz şertleriňiz bilen ýaşamak isleýärsiňiz we siziň barlygyňyz we ýaşaýşyňyz beýlekileriň sizi nähili görýändigini görkezýär.",
+   "Gazanan we gurýan zatlaryňyz bilen özüňizi tapýarsyňyz. Özüňe baha bermek we çeşmeler merkezi mowzuklar.",
+   "Öwrenmek, gürlemek we ýazmak arkaly şöhle saçýarsyňyz. Doganlar, goňşular we gündelik alyş-çalyş, özüňizi duýmak üçin möhümdir.",
+   "Öý, maşgala we kökler merkezi. Iň möhüm binany köpçüligiň öňünde uzakda edip bilersiňiz.",
+   "Döretmeli we lezzet almaly. Oýun, romantika, çagalar we özüňi görkezmek seni janlandyrýar.",
+   "Işde, ussatlykda we hyzmatda maksat tapýarsyňyz. Saglyk we gündelik işler hakyky ünsi çekmelidir.",
+   "Hyzmatdaşlyk arkaly özüňizi açarsyňyz. Möhüm beýlekiler, ýakyn ýaranlar we açyk garşydaşlar ýoluňyzy berk düzýär.",
+   "Paýlaşylýan we gizlenýän zatlara çekilýärsiň. Krizisler, ýakynlyk we başgalaryň çeşmeleri sizi üýtgedip biler.",
+   "Has giň gözýetim gözleýärsiňiz. Okuw, syýahat, ynanç we öwretmek durmuşyňyza ugrukdyrýar.",
+   "Hünär we jemgyýetçilik ýagdaýy gaty möhümdir. Görünýän bir zada ýetmek we jogapkärçilik çekmek isleýärsiňiz.",
+   "Dostlaryňyzyň we toparlaryňyzyň arasynda özüňizden has uly umytlar üçin işleýärsiňiz.",
+   "Özüňizi täzelemek üçin ýalňyzlyk gerek. Güýçüňiziň köpüsi sahnanyň aňyrsynda asuda işleýär."
+  ],
+  "Moon": [
+   "Duýgularyňyz ýüzüňizde görünýär. Siz jogap berýärsiňiz we üýtgeýärsiňiz, adamlar birbada keýpiňizi duýýarlar.",
+   "Howpsuzlyk duýgy we maddydyr. Girdejiňiz ýokarlanyp we düşüp biler we zatlara eýe bolmak size teselli berip biler.",
+   "Siziň aňyňyz duýgy bilen reňklenýär. Gysga syýahatlary, garyndaşlaryňyz bilen ýakyn aragatnaşyk saklamagy we gürleşmegi halaýarsyňyz.",
+   "Aý bu ýerde öýde. Maşgala, öý we ýat labyryňyzdyr we size şahsy ýer gerek.",
+   "Duýgularyňyz döredijilik çeşmesini gözleýär. Romantika, çagalar we oýun size çuňňur täsir edýär.",
+   "Keýpiňiz we saglygyňyz gündelik iş bilen berk baglanyşykly. Başgalar hakda amaly usulda alada etmegi halaýarsyňyz.",
+   "Hyzmatdaşlykda emosional ýakynlyk gerek we özüňizi nähili duýýandygyňyzy tamamlamak üçin başgalara ýüz tutup bilersiňiz.",
+   "Siz zatlary gaty duýýarsyňyz. Imakynlyk, ýitgi we umumy maliýe güýçli reaksiýalary we çuňňur instinktleri döredýär.",
+   "Distanceüregiňiz uzaklygy we manyny isleýär. Beýleki medeniýetler, iman ýa-da okuw özlerini öý ýaly duýup biler.",
+   "Duýgularyňyz işiňiz we abraýyňyz bilen baglanyşykly. Halk köpçüligine hyzmat edip ýa-da ugruny bir gezekden köp üýtgedip bilersiňiz.",
+   "Dostlar özlerini maşgala ýaly duýýarlar. Umytlaryňyz keýpiňiz bilen üýtgeýär we bir topara girmek sizi goldaýar.",
+   "Içki durmuşyňyz baý we şahsy. Yza çekilmeli, zatlary düşündirmezden ozal duýup bilersiňiz."
+  ],
+  "Mercury": [
+   "Siz gürleşýärsiňiz, hüşgär we çalt öwrenýärsiňiz. Adamlar ilki bilen aňyňyza we gürleýşiňize üns berýärler.",
+   "Siziň aňyňyz pul we amaly gymmata öwrülýär. Söz, söwda ýa-da nou-hau arkaly gazanyp bilersiňiz.",
+   "Merkuri bu ýerde öýde. Itingazmak, öwrenmek we söhbetdeşlik aňsat bolýar we daş-töweregiňiz bilen gyzyklanýarsyňyz.",
+   "Öý gürleşmek we öwrenmek üçin ýerdir. Maşgala taryhy sizi gyzyklandyrýar we öýde işläp bilersiňiz.",
+   "Oýun we döredijilikli pikir edýärsiňiz. Oýunlar, hekaýalar we ýaşlara öwretmek size laýyk bolup biler.",
+   "Usul we jikme-jiklik üçin pikiriňiz bar. Derňew işiňize kömek edýär, ýogsa ownuk zatlardan gorkup bilersiňiz.",
+   "Gepleşip boljak hyzmatdaş gözleýärsiňiz. Gepleşikler, şertnamalar we maslahat bermek tebigy esas.",
+   "Nämäniň gizlenendigini bilmek isleýärsiňiz. Gözleg, psihologiýa we paýlaşylan pullary dolandyrmak aňyňyza laýyk gelýär.",
+   "Uly soraglary, dilleri we syýahaty gowy görýärsiňiz. Okuw we neşir etmek durmuşyňyzy emele getirip biler.",
+   "Aragatnaşyk, karýeraňyzyň bir bölegidir. Aýdýan ýa-da ýazýan zatlaryňyz bilen tanalmagyňyz mümkin.",
+   "Köp dürli dostlar we gelejek üçin meýilnamalar bilen toparlarda we torlarda pikir alyşýarsyňyz.",
+   "Arkaýyn we içerde pikir edýärsiňiz. Şahsy görnüşde ýazmak kömek edýär, bilýänleriňizi hemişe aýtmaýarsyňyz."
+  ],
+  "Venus": [
+   "Sizde oňaýly bir usul bar we özüňizi nähili görkezýändigiňize üns beriň. Jady, size gapylary açýar.",
+   "Rahatlykdan we owadan zatlardan lezzet alýarsyňyz we tagam, sungat ýa-da gowy gatnaşyklar arkaly gazanyp bilersiňiz.",
+   "Siz ýakymly gürleýärsiňiz we doganlaryň we goňşularyň arasynda parahatçylygy saklaýarsyňyz. Sözler we gysga syýahatlar lezzet getirýär.",
+   "Öýüňizi owadan we sazlaşykly edýärsiňiz. Maşgaladaky mähir size goldaw berýär.",
+   "Bu ýerde söýgi, sungat we lezzet gülläp ösýär. Çagalar bilen romantikadan, döredijilikden we wagtdan lezzet alýarsyňyz.",
+   "Siz ýakymly iş ýerini we kärdeşleriňiz bilen gowy gatnaşyklary halaýarsyňyz. Saglyk we endiklerdäki deňagramlylyga serediň.",
+   "Hyzmatdaşlyk bagtyň esasy çeşmesidir. Companoldaşlary özüne çekýärsiňiz we wepalylykda adalatlylyga baha berýärsiňiz.",
+   "Imakynlyk çuňňur we hökmanydyr. Hyzmatdaşlar ýa-da umumy çeşmeler peýda getirip bilerler.",
+   "Daşary ýurtly we owadan daşary ýurtlylary özüne çekýärsiňiz. Söýgi okuw ýa-da syýahat arkaly bolup biler.",
+   "Sizi köpçülikde gowy görýärler. Sungat, gözellik ýa-da diplomatiýa karýeraňyza kömek edip biler.",
+   "Dostluk mähirli we köp. Toparlar umytlaryňyza mähir we goldaw berýär.",
+   "Siziň söýgiňiz şahsy. Arkaýyn söýýärsiňiz, ýalňyzlykdan lezzet alýarsyňyz we görünmän berip bilersiňiz."
+  ],
+  "Mars": [
+   "Siz gujurly, göni we bäsdeş. Çalt hereket edýärsiňiz, beýlekiler sizi güýçli görüp bilerler.",
+   "Pul üçin köp işleýärsiňiz we ony çalt sarp edip bilersiňiz. Seniňki bolan zady goraýarsyň.",
+   "Siz güýç bilen gürleýärsiňiz we hereketde pikir edýärsiňiz. Garyndaşlar bilen gyzgalaňly jedeller ýa-da dawa-jenjeller bolup biler.",
+   "Güýjüňiziň köp bölegi dawa ýa-da uly abatlaýyş işleriniň bolup biljek öýüne we maşgalasyna gidýär.",
+   "Özüňizi sporta, döredijilige we romantika taşlaýarsyňyz. Sizi tolgundyrýan zat üçin töwekgelçilik etmegi halaýarsyňyz.",
+   "Işleri bitirmegi halaýan ýadawsyz işçi. Dartgynly we gyssagly hadysalara tomaşa ediň.",
+   "Gatnaşyklar hyjuwly we käwagt çekeleşikli. Güýçli hyzmatdaşlara we aç-açan jedellere çekilýärsiňiz.",
+   "Krizislerde güýçli islegiňiz we nerwiňiz bar. Paýlaşylan pul we ýakynlyk söweş meýdany bolup biler.",
+   "Ynançlaryňyz üçin göreşýärsiňiz we öýden uzakda başdan geçirmeleri gözleýärsiňiz.",
+   "Siz hyjuwly we wezipe üçin bäsleşmäge taýyn. Öz işiňe ýolbaşçylyk etmek isleýärsiň.",
+   "Toparlary güýçlendirýärsiňiz we dostlaryňyzyň arasyndaky bäsdeşlik güýçlenip bilýän bolsa-da, umytlaryňyzy işjeň dowam etdirýärsiňiz.",
+   "Gaharyňyza we sürüňize gözüňiz ýetmeýär. Açyk söwda nokatlaryny tapmak, energiýaňyzy we rahatlygyňyzy goraýar."
+  ],
+  "Jupiter": [
+   "Durmuşy optimizm we sahylyk bilen garşylaýarsyňyz. Durmuşdan has uly görünip, giňelmäge meýilli bolup bilersiňiz.",
+   "Girdeji we ösüş üçin mümkinçilikler bu ýerde gowy, eger çykdajylar çalt giňelmese.",
+   "Siziň pikiriňiz giň we şadyýan. Öwrenmek, ýazmak, goňşular we doganlar arkaly peýda görýärsiňiz.",
+   "Öý sahy we myhmansöýer. Maşgala ýa-da emläk goldaw çeşmesi bolup biler.",
+   "Döretmekde, oýnamakda we söýmekde uly şatlyk alýarsyňyz. Çagalar we kärhanalar üstünlik getirip bilerler.",
+   "Iş köplenç ösüşi teklip edýär we başgalara kömek etmek size gowy hyzmat edýär. Artykmaç saklaň.",
+   "Hyzmatdaşlyk ösüşi we goldawy getirýär. Sahy ýa-da akylly ýoldaşlara çekilýärsiňiz.",
+   "Hyzmatdaşlar, miras ýa-da gözlegler arkaly peýdalanyp, üýtgeýän döwürlerde many tapyp bilersiňiz.",
+   "Upupiter şu ýerde. Studyokary okuw, syýahat, kanun we iman durmuşyňyzy baýlaşdyrýar.",
+   "Üstünlik we ykrar etmek makul bilner. Bütewiligiňiz ýokarlanmaga kömek edýär.",
+   "Dostlar we torlar şowlulyk getirýär. Uly umytlar goldawçy tapar.",
+   "Sizde asuda gorag we iman bar. Kömek köplenç garaşman garaşanyňyzda gelýär."
+  ],
+  "Saturn": [
+   "Goragly we jogapkärli bolýarsyňyz. Özüňizi subut edeniňizde ynam artýar.",
+   "Puluňyza çynlakaý seredýärsiňiz we ýetmezçilikden gorkup bilersiňiz. Sabyr tygşytlamak dowamly howpsuzlygy döredýär.",
+   "Seresaplylyk bilen pikirlenýärsiňiz we seresaplylyk bilen gürleýärsiňiz. Irki okuw ýa-da doganlyk gatnaşyklary sizden köp zady soran bolmagy mümkin.",
+   "Maşgala durmuşy wezipeleri ýa-da uzaklygy ýerine ýetiren bolmagy mümkin. Özüňiziň berk jaýyňyzy gurmak üçin işleýärsiňiz.",
+   "Şatlyk we özüňi görkezmek aňsat bolup bilmez. Döredijilik tertibi we sabyrly söýgi çuňňur sogap getirýär.",
+   "Işiňizde ynsaplysyňyz. Dowamly endikler size uzak sagatdan has gowy hyzmat edýär.",
+   "Ygrarlylyga seresaplylyk bilen çemeleşýärsiňiz. Dowamly, kämillik hyzmatdaşlygy size laýyk gelýär we wagtyň geçmegi bilen gowulaşýar.",
+   "Çuňňur meseleler bilen çynlakaý ýüzbe-ýüz bolýarsyňyz. Başgalara ýakynlyk we paýlaşylan pul bilen ynanmak haýal sapakdyr.",
+   "Ynançlary tankydy gözden geçirýärsiňiz. Çynlakaý öwrenişmek size hakyky abraý gazanyp biler.",
+   "Saturn bu ýerde güýçlidir. Hünär uzak zähmet talap edýär we dowamly üstünlik we jogapkärçilik getirip biler.",
+   "Dostlary üns bilen saýlaýarsyňyz. Birnäçe wepaly adamlar märekeden has möhümdir.",
+   "Gizlin aladalary göterip bilersiňiz. Dogruçyl ýalňyzlyk we goldaw olary asuda güýje öwürýär."
+  ],
+  "Uranus": [
+   "Asyl we öňünden aýdyp bolmajak ýaly görünýärsiňiz we özüňiz bolmak üçin erkinlige mätäç.",
+   "Girdejiler birden üýtgäp biler. Howpsuzlykdan garaşsyzlyk gazanmagyň we baha bermegiň adaty bolmadyk usullaryny tapýarsyňyz.",
+   "Siziň aňyňyz ýalpyldawuk işleýär. Sizde adaty bolmadyk pikirler we ýakynlardan garaşylmadyk habarlar bar.",
+   "Öý köplenç üýtgäp biler ýa-da beýlekilerden tapawutlylykda görünip biler '. Maşgala durmuşynda erkinlik gerek.",
+   "Söýgi we döredijilik tolgundyryjy we adaty däl. Siz geň galdyryjylykdan we özboluşlylykdan lezzet alýarsyňyz.",
+   "Işiňizde dürli-dürli we özbaşdaklyk gerek we saglyk üçin täze usullary goldap bilersiňiz.",
+   "Hyzmatdaşlyk giňişlige mätäç we birden başlap ýa-da üýtgäp biler.",
+   "Birdenkä üýtgeşmeler sizi sarsdyrýar we azat edýär. Gadagan edilen temalar bilen gyzyklanýarsyňyz.",
+   "Garaşsyz ynançlary saklaýarsyňyz we meýilleşdirilmedik syýahatlara we täze okuw ugurlaryna çekilýärsiňiz.",
+   "Siziň karýeraňyz geň galdyryjy öwrümleri alyp biler. Täzelik ýa-da özbaşdak işlemek size laýyk bolup biler.",
+   "Adaty bolmadyk dostlar we batyrgaý umytlar bilen progressiw toparlarda rahat.",
+   "Birdenkä duýgurlyk we ýeriň aşagynda işleýän pitneçi zolak bar."
+  ],
+  "Neptune": [
+   "Siz mylaýym, düşnüksiz ýa-da jadylaýjy ýaly görünýärsiňiz we beýlekiler öz suratlaryny size hödürläp bilerler.",
+   "Pul düşnüksiz bolup biler. Arassa hasaplar kömek edýär, hyýal bolsa girdeji çeşmesi bolup biler.",
+   "Siz şahyrana we içgin pikir edýärsiňiz. Gündelik alyş-çalyşda düşünişmezliklerden goraň.",
+   "Öýde we maşgalada höwes ýa-da syr bar. Başpena, asuda gaçybatalga gözleýärsiňiz.",
+   "Siz romantik söýýärsiňiz we hyýal bilen döredýärsiňiz. Ideallary hakykata garşy barlaň.",
+   "Siz rehimdarlyk bilen hyzmat edýärsiňiz. Duýgurlyk dynç almagy we kabul edýän zatlaryňyza üns bermegi talap edýär.",
+   "Kalbyňy gözleýärsiň. Hyzmatdaşlary aç-açan we söýgi bilen görüň.",
+   "Gizlin akymlary ýakynlykda duýýarsyňyz. Paýlaşylan maliýe serişdelerini aç-açan saklaň.",
+   "Ruhy gözlemek, uzak ýerler we ylham dünýägaraýşyňyza ýol görkezýär.",
+   "Kämahal ýol düşnüksiz ýaly bolup görünse-de, sungatda, idegde ýa-da imanda çagyryşa eýerip bilersiňiz.",
+   "Dostlaryňyz we toparlaryňyz bilen ideallary paýlaşýarsyňyz we açyk göz bilen sebäpleri saýlamaly.",
+   "Neptun bu ýerde öýde: düýşler, oýlanmak we ýalňyzlyk sizi çuňňur içki çeşme bilen baglanyşdyrýar."
+  ],
+  "Pluto": [
+   "Güýçli, aralaşýan barlygyňyz bar we özüňizi bir gezekden güýçlendiriň.",
+   "Pul we gymmatlyk intensiwlik meselesidir. Zehinlilik gazanyp, ýitirip we täzeden gurup bilersiňiz.",
+   "Sözleriňiz we pikirleriňiz çuňlaşdy. Derňeýärsiň we ynandyrýarsyň.",
+   "Maşgala taryhy güýçli güýçlere eýe. Kökleriňizi bejermek durmuşyňyzy üýtgedýär.",
+   "Söýgi we döredijilik hemme zady talap edýär. Crearadylma sizi täzeläp biler.",
+   "Uly güýç bilen işleýärsiňiz we gündelik endikleriňizi üýtgedip bilersiňiz.",
+   "Gatnaşyklar sizi düýpgöter üýtgedýär. Güýç adalatly paýlaşylmalydyr.",
+   "Pluto şu ýerde. Adaty bolmadyk güýç bilen krizise, ​​ýitgilere we täzelenişe garşy guruldyňyz.",
+   "Ynançlaryňyz hyjuwly we okuw ýa-da syýahat arkaly üýtgedilip bilner.",
+   "Işiňizde hakyky täsire eýe bolarsyňyz we karýeraňyz täzeden döräp biler.",
+   "Toparlar arkaly üýtgeşiklik gözleýärsiňiz we dostluk güýçli bolup biler.",
+   "Çuň, gizlin güýç saklaýarsyňyz. Içine dogruçyl seretmek ony boşadýar."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Isleg we duýgy bir ýaly hereket eder. Näme isleýändigiňizi bilýärsiňiz we tüýs ýürekden yzarlaň, başga pikirleri görmäge haýal bolup bilersiňiz.",
+   "sxt": "Maksatlaryňyz we zerurlyklaryňyz birek-birege goldaw bermek, başgalar bilen aňsat gatnaşyk gurmak we özüňizi rahat duýmak.",
+   "sqr": "Näme isleýän bolsaňyz we nämä gerek bolsa, şony aýryň. Dartgynlyk sizi ösmäge we ikisine-de ýer bermäge iterýär.",
+   "tri": "Kelle we ýürek bilelikde akýar. Özüňizi rahat duýýarsyňyz we kynçylyklardan gutulýarsyňyz.",
+   "opp": "Öz ugruňyz bilen zerurlyklaryňyzyň ýa-da ýakyn gatnaşyklaryňyzyň arasynda ýyrtylan ýaly duýýarsyňyz. Deňagramlylyk iki tarapy hem görmek arkaly ýüze çykýar."
+  },
+  "Sun-Mercury": {
+   "cnj": "Pikiriňiz we şahsyýetiňiz ýakyndan birleşdirildi. Aralykdan yza çekilmek kömek etse-de, özüň üçin ynam bilen gürleýärsiň."
+  },
+  "Sun-Venus": {
+   "cnj": "Armylylyk, özüne çekiji we gözellige bolan söýgi kimdigiňiziň bir bölegidir. Mähir we sazlaşyk gözleýärsiňiz."
+  },
+  "Sun-Mars": {
+   "cnj": "Sizde güýç we batyrlyk köp. Aýgytly hereket edýärsiňiz, güýç sabyrsyzlyk üçin söwda nokatlaryna mätäç.",
+   "sxt": "Islegiňiz we hereketiňiz hyzmatdaşlyk edýär. Mümkinçiliklerden peýdalanýarsyňyz we işjeň adamlar bilen gowy işleýärsiňiz.",
+   "sqr": "Energiýa garşylyga laýyk gelýär, sürtülme we ajaýyp hereketlendiriji öndürýär. Sabyr dawalary üstünlige öwürýär.",
+   "tri": "Ynam we hereket tebigy ýagdaýda akýar. Zor etmän çydamly we gurşunly.",
+   "opp": "Beýlekiler bolsa seniň islegiňe garşy çykýarlar. Göni, ýöne adalatly gapma-garşylyk saklamakdan ýa-da hüjüm etmekden has gowy hyzmat edýär."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Siz optimist, sahy we ösmek isleýärsiňiz. Artykmaç we aşa ynamly boluň.",
+   "sxt": "Mümkinçilikler, olara ýeteniňizde hoşniýetlilik we bilesigelijilik bilen ýüze çykýar.",
+   "sqr": "Ambisiýa çäklerden çykyp biler. Uly höwes real meýilnama bilen iň oňat işleýär.",
+   "tri": "Durmuşa bolan ynam aňsatlyk bilen gelýär we köplenç goldawy we bagty özüne çekýär.",
+   "opp": "Köp zat wada berip ýa-da ynançlaryň üstünde gapma-garşy bolup bilersiňiz. Orta we diňlemek ösüşi getirýär."
+  },
+  "Sun-Saturn": {
+   "cnj": "Siz çynlakaý we özüňizi tertipli edýärsiňiz. Özüňe şübhelenmek ir agyr bolup, berk ygtyýara ýetip biler.",
+   "sxt": "Düzgün-nyzam maksatlaryňyzy goldaýar. Siz yzygiderli gurýarsyňyz we jogapkärçilige ynanýarsyňyz.",
+   "sqr": "Päsgelçiliklere we içki tankytlara duş gelýärsiňiz. Olaryň üsti bilen tutanýerlilik hakyky güýç döredýär.",
+   "tri": "Sabyr we maksat bilelikde işleýär. Uzyn taslamalar üstünlik gazanýar we ygtybarlylygyňyz hormatlanýar.",
+   "opp": "Häkimiýet sanlary ýa-da borçlary size päsgel berýän ýaly bolup biler. Jogapkärçiligiňize eýe bolmak sizi azat edýär."
+  },
+  "Sun-Uranus": {
+   "cnj": "Siz garaşsyz we asyl Size erkinlik gerek we birden ugruňyzy üýtgedip bilersiňiz.",
+   "sxt": "Kimdigiňizi görkezýän üýtgeşmeleri we täze pikirleri gutlaýarsyňyz.",
+   "sqr": "Aladasyzlyk her çäkden çykýar. Gozgalaňlaryňyzy saýlaň we üýtgeşiklik täzelenýär.",
+   "tri": "Özboluşlylygy aňsatlyk bilen akýar. Gowy uýgunlaşýarsyňyz we başgalary özleri bolmaga ruhlandyrýarsyňyz.",
+   "opp": "Beýlekiler sizi ýa-da sizi biynjalyk edip biler. Gatnaşyklar hem ýakynlyga, hem otaga mätäç."
+  },
+  "Sun-Neptune": {
+   "cnj": "Özüňizi gözenekli duýup bilýän hyýaly we duýgur. Arassa maksatlar sowgatlaryňyzy goramagy maksat edinýär.",
+   "sxt": "Ylham we rehimdarlyk işiňize we gatnaşyklaryňyza aňsat bolýar.",
+   "sqr": "Bulaşyklyk ýa-da idealizm ugruňy bulaşdyryp biler. Arzuwlaryňyzyň düýbüni tutmak sizi lapykeçlikden saklaýar.",
+   "tri": "Göz öňüne getiriş we duýgudaşlyk tebigy ýagdaýda sungata, ideg ýa-da ruhy durmuşa akýar.",
+   "opp": "Başgalary ideallaşdyryp ýa-da olarda özüňizi ýitirip bilersiňiz. Dogruçyl serhetler aýdyň görmäge kömek edýär."
+  },
+  "Sun-Pluto": {
+   "cnj": "Güýçli erkiňiz bar we çuňňur üýtgeşmeleri başdan geçirýärsiňiz. Düşünjeli ulanylýan güýç sizi täzelenmek üçin güýç edýär.",
+   "sxt": "Çuň ätiýaçlyklary tapyp, asuda, täsirli görnüşde üýtgeşiklik girizip bilersiňiz.",
+   "sqr": "Güýç göreşleri sizi synap görýär. Mümkin boldugyça gözegçiligi goýbermek özgerişlik getirýär.",
+   "tri": "Çuňluk we güýç tebigy bolýar. Krizisi çözýärsiňiz.",
+   "opp": "Güýçli adamlar bilen bolan duşuşyklar öz güýjüňizi açýar. Hyzmatdaşlyk agalykdan has gowy hyzmat edýär."
+  },
+  "Moon-Mercury": {
+   "cnj": "Duýmak we pikirlenmek biri-biri bilen baglanyşyklydyr. Duýgulary aňsatlyk bilen beýan edýärsiňiz we duýgurlyk bilen pikir edýärsiňiz.",
+   "sxt": "Duýgulary aňsatlyk bilen habarlaşýarsyňyz we beýleki adamlary gowy okaýarsyňyz.",
+   "sqr": "Kelle we ýürek ylalaşmazlygy mümkin. Duýýan zadyňyzy aýdanyňyzda nerwler we aladalar ýeňilleşýär.",
+   "tri": "Siziň aňyňyz we instinktleriňiz gowy ýat we sözler bilen tebigy usul bilen bilelikde işleýär.",
+   "opp": "Pikir we duýgynyň arasynda siňýärsiň. Başgalar bilen söhbetdeşlik olary ýaraşdyrmaga kömek edýär."
+  },
+  "Moon-Venus": {
+   "cnj": "Siz mähirli we mylaýym, daş-töweregiňizde sazlaşyk, rahatlyk we gözellik gerek.",
+   "sxt": "Hoşniýetlilik we jadylylyk aňsatlyk bilen gelýär we sizi ýakymly edýär.",
+   "sqr": "Sizi köşeşdirýän we söýýän zadyňyz gapma-garşy bolup biler. Duýgular gabat gelmeýän wagty indulgensiýa gözegçilik ediň.",
+   "tri": "Armylylyk tebigy akýar. Siz aňsatlyk bilen mähir berýärsiňiz we alýarsyňyz.",
+   "opp": "Closeakynlygy gözleýärsiňiz, ýöne öz rahatlygyňyz bilen deňeşdiriň. Dogruçyl soramak gatnaşyklary gowulaşdyrýar."
+  },
+  "Moon-Mars": {
+   "cnj": "Duýgular çalt we güýçli. Batyrlyk we yssy bilen reaksiýa berýärsiňiz we hereket olary boşatmaga kömek edýär.",
+   "sxt": "Instinkt bilen täsirli hereket edýärsiňiz we ýakynlaryňyza goldaw berýärsiňiz.",
+   "sqr": "Gaharlanma we hyjuw öý durmuşyny kynlaşdyryp biler. Energiýa dökülmänkä kanal beriň.",
+   "tri": "Duýgy rahat hereket edýär. Siz batyr, gönüden-göni we goragçysyňyz.",
+   "opp": "Beýlekiler siziň duýgularyňyzy aňsatlyk bilen öjükdirýärler. Gaharyňyza eýe bolmak, gereksiz söweşleriň öňüni alýar."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Uly duýgular we uly ýürek bilen sahy, mylaýym we umytly.",
+   "sxt": "Şadyýan, peýdaly tebigat hoşniýetliligi we goldawy özüne çekýär.",
+   "sqr": "Duýgular artykmaç bolup biler. Ortaça sahylyk artykmaç bolmakdan saklaýar.",
+   "tri": "Duýgy ynamy we hoşniýetlilik, köplenç ideg etmek duýgusy bilen tebigy bolýar.",
+   "opp": "Kän berip bilersiňiz ýa-da köp zada garaşyp bilersiňiz. Ölçelenen umytlar baglanyşyklary sagdyn saklaýar."
+  },
+  "Moon-Saturn": {
+   "cnj": "Duýgular bilen ätiýaçly we edepli. Aladany kabul etmegi öwrenmek köne ýalňyzlygy ýumşadýar.",
+   "sxt": "Duruş duýgularyňyzy goldaýar. Siz basyş astynda ygtybarly we amaly.",
+   "sqr": "Duýgular öz-özüňi tankytlamaga ýa-da agyrlyga laýyk gelýär. Özüňiz bilen mylaýymlyk dowamly çydamlylygy döredýär.",
+   "tri": "Siz asuda, sabyrly we wepaly, ýüregiňizi ýitirmän jogapkärçiligi göterip bilýärsiňiz.",
+   "opp": "Osenakynlyk borjy ýaly duýup biler. Açyk, kämillik şertnamalary ýylylygyň ösmegine mümkinçilik berýär."
+  },
+  "Moon-Uranus": {
+   "cnj": "Size emosional erkinlik we tolgunma gerek. Keýpler çalt üýtgäp biler.",
+   "sxt": "Täzelikden lezzet alýarsyňyz we üýtgeşik, janly baglanyşyk edýärsiňiz.",
+   "sqr": "Aladasyz duýgular adaty bozýar. Erkinlik üçin ýakyn gatnaşyklar gurmak kömek edýär.",
+   "tri": "Siziň instinktleriňiz oýlap tapyjy we ädimiňizi üýtgedýärsiňiz.",
+   "opp": "Öňünden aýdyp bolmajak adamlary çekýärsiňiz ýa-da birden aralyk gerek. Howpsuzlyk we erkinlik deňagramly bolmagyny soraýar."
+  },
+  "Moon-Neptune": {
+   "cnj": "Siz çuňňur duýgur we hyýaly, aňsatlyk bilen hereket edýärsiňiz we asuda yza çekilmäge mätäç.",
+   "sxt": "Duýgudaşlyk we hyýal gatnaşyklaryňyzy ýuwaşlyk bilen baýlaşdyrýar.",
+   "sqr": "Keýpler dumanly bolup, araçäkleri inçe bolup biler. Dynç alyň we anyk faktlar sizi durnukly saklaýar.",
+   "tri": "Rehimdarlyk we duýgurlyk akymy, iýmitlendiriji sungat, ideg we ruhy duýgy.",
+   "opp": "Başgalary ideallaşdyryp ýa-da halas edip bilersiňiz. Adamlary goramak ýüregiňizi goraýar."
+  },
+  "Moon-Pluto": {
+   "cnj": "Duýgular güýçli we hemmesi ýa-da hiç zat. Çuňňur duýýarsyňyz we duýýan zatlaryňyz bilen üýtgeýärsiňiz.",
+   "sxt": "Duýgy düşünjesi kyn üýtgeşmeler arkaly başgalara goldaw bermäge kömek edýär.",
+   "sqr": "Lossitgilerden gorkmak gözegçilik ýa-da gabanjaňlyk getirip biler. Duýgular aç-açan ýüzbe-ýüz bolanda ynam ösýär.",
+   "tri": "Sizde uly duýgy güýji bar we ýeriň aşagynda aňsatlyk bilen görýärsiňiz.",
+   "opp": "Closeakyn baglanyşyklar çuňňur duýgulary we güýç göreşini oýandyrýar. Dolandyryşsyz dogruçyllyk olary bejerýär."
+  },
+  "Mercury-Venus": {
+   "cnj": "Siz merhemet bilen gürleýärsiňiz we ýazýarsyňyz. Sypaýy we çeper gulak pikirleriňizi reňkleýär.",
+   "sxt": "Asantakymly sözler we ýakymly tagam dostlaşmaga we ylalaşyk gazanmaga kömek edýär."
+  },
+  "Mercury-Mars": {
+   "cnj": "Siziň aňyňyz ýiti we çekeleşikli. Çalt karar berersiň we gödek gürlärsiň.",
+   "sxt": "Pikirleri aňsatlyk bilen herekete öwürýärsiňiz we gowy jedel edýärsiňiz.",
+   "sqr": "Söz ýarag bolup biler. Jogap bermezden ozal dynmak dawalary tygşytlaýar.",
+   "tri": "Çalt pikirlenmek we güýç bilelikde işleýär, sözleýişde amaly ugurtapyjylyk we batyrlyk berýär.",
+   "opp": "Jedel sizi özüne çekýär. Diňlemek argumentleriňizi hasam güýçlendirýär."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Uly pikir edýärsiňiz we pikirleri öwrenmekden, öwretmekden we pikir alyşmakdan lezzet alýarsyňyz.",
+   "sxt": "Bilesigelijilik we optimizm okuw we aragatnaşyk arkaly mümkinçilikleri açýar.",
+   "sqr": "Höwes faktlardan has ýokary bolup biler. Wada bermezden ozal jikme-jiklikleri barlaň.",
+   "tri": "Giňligi gowy many bilen birleşdirýärsiňiz we sahylyk bilen beýan edýärsiňiz.",
+   "opp": "Pikirler gapma-garşy bolup biler. Görüşiňizi ýeňil tutmak ony giňeldýär."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Siziň pikiriňiz çynlakaý, takyk we metodiki, käwagt pessimist.",
+   "sxt": "Konsentrasiýa we gowy meýilnamalaşdyrmak talap edilýän dersleri özleşdirmäge kömek edýär.",
+   "sqr": "Şübhe sözüňizi ýa-da öwrenişiňizi haýalladyp biler. Amaly hakyky tejribe döredýär.",
+   "tri": "Siz berk we sabyrly pikir edýärsiňiz we sözüňize ynanýarsyňyz.",
+   "opp": "Tankyt ýa-da garşy pikirlere duş gelýärsiňiz. Subutnamalar bilen jogap bermek pikiriňizi güýçlendirýär."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Sizde beýlekilerden öňe geçýän çalt, oýlap tapyjy pikir bar.",
+   "sxt": "Täze pikirler we tehnologiýa size aňsatlyk bilen gelýär.",
+   "sqr": "Pikirleriňiz ýarylýar we täsir edip bilersiňiz. Zemin düşünje ýerlerine kömek edýär.",
+   "tri": "Asyl pikirleniş aýdyňlyk bilen akýar. Täze çözgütleri görýärsiňiz.",
+   "opp": "Çylşyrymly kabul edilen pikirlerden lezzet alýarsyňyz. Beýleki tarapyny eşitmäge taýyn boluň."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Suratlarda we duýgurlykda pikir edýärsiňiz. Göz öňüne getiriş baý; faktlary barlaň.",
+   "sxt": "Siz inçe duýgulary we pikirleri duýgurlyk bilen beýan edýärsiňiz.",
+   "sqr": "Düşnüksizlik ýa-da özüni aldamak içeri girip biler. Thingsazgylary aç-açan ýazmak kömek edýär.",
+   "tri": "Duýgurlyk we akyl hyzmatdaşlyk edýär, poeziýa, aýdym-saz we düşünjäni goldaýar.",
+   "opp": "Aldanmagyňyz ýa-da düşünmezligiňiz mümkin. Açyk soraglar beriň."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Siziň aňyňyz kök urýar. Ynandyryjy we aldamak kyn.",
+   "sxt": "Gözleg we möhüm zady aýtmak üçin zehiniňiz bar.",
+   "sqr": "Pikirler obsesif ýa-da gözegçilik ediji argumentlere öwrülip biler. Käbir soraglar dynç alsyn.",
+   "tri": "Gizlin niýetlere aňsatlyk bilen düşünýärsiňiz we ýuwaş güýç bilen gürleýärsiňiz.",
+   "opp": "Dildar güýç göreşleri ýüze çykyp biler. Basyşsyz aýdylýan hakykat has köp ýeňiş gazanýar."
+  },
+  "Venus-Mars": {
+   "cnj": "Özüne çekmek we isleg birleşdirildi. Siz hyjuwly, magnitli we döredijilikli.",
+   "sxt": "Söýgi we başlangyç ýakymly garyşýar, söýgä we sungata kömek edýär.",
+   "sqr": "Halaýan zadyňyz we kowalap ýören zadyňyz gapma-garşy bolup, romantika ýylylyk we dartgynlylyk getirip biler.",
+   "tri": "Isleg we näziklik tebigy jady bilen bilelikde akýar.",
+   "opp": "Başgalara güýçli çekmek sürtülme bilen gelýär. Beriň we alyň, hyjuwy sagdyn saklaýar."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Siz jomart, ýakymly we lezzeti we gözelligi halaýarsyňyz.",
+   "sxt": "Dostluk ýakymly mümkinçilikler we gowy aragatnaşyk getirýär.",
+   "sqr": "Indulgensiýa ýa-da isripsizlik sizi synap biler. Ölçegden lezzet alyň.",
+   "tri": "Gatnaşyklarda merhemet we şowlulyk aňsat bolýar.",
+   "opp": "Söýgiden köp zada garaşyp bilersiňiz. Minnetdarlyk ony deňleşdirýär."
+  },
+  "Venus-Saturn": {
+   "cnj": "Seresaplylyk we wepalylyk bilen söýýärsiňiz we ynanmazdan ozal ret edilmeginden gorkup bilersiňiz.",
+   "sxt": "Wepalylyk we gowy düşünje gatnaşyklary we maliýe ýagdaýyny berk edýär.",
+   "sqr": "Söýgi çäklendirilen ýa-da jogapkärçiliksiz duýulýar. Özüňe baha bermek bu ýerdäki iş.",
+   "tri": "Söýgiňiz yzygiderli we wagtyň geçmegi bilen çuňlaşýar. Siz zatlary gowy ýasaýarsyňyz.",
+   "opp": "Borç we mähir biri-birine garşy çekýär. Atureetişen ygrarlylyk olary ýaraşdyrýar."
+  },
+  "Venus-Uranus": {
+   "cnj": "Adaty bolmadyk zatlara çekilýärsiňiz we söýgide erkinlige mätäç.",
+   "sxt": "Tolgundyryjy dostluk we täze çeper tagam durmuşyňyzy janlandyrýar.",
+   "sqr": "Dynç alyş ýerleri duýdansyz we durnuksyz bolup biler. Aç-açan ara alnyp maslahatlaşylan azatlyk has uzaga çekýär.",
+   "tri": "Başgalaryň dem almagyna mümkinçilik berýän açyk, özboluşly görnüşde söýýärsiňiz.",
+   "opp": "Osakynlyk we garaşsyzlyk gezekleşýär. Dogruçyl tertip size laýyk gelýär."
+  },
+  "Venus-Neptune": {
+   "cnj": "Siz idealistik söýýärsiňiz we inçe, düýşli hyýalyňyz bar.",
+   "sxt": "Inumşaklyk we çeper duýgurlyk aňsatlyk bilen gelýär.",
+   "sqr": "Aldaw ýa-da lapykeçlik romantiki idealizasiýa eýerip biler. Özüňizi bermezden ozal serediň.",
+   "tri": "Mähirli söýgi we döredijilik ylhamy aňsatlyk bilen akýar.",
+   "opp": "Hyzmatdaşda görmek isleýän zadyňyzy görüp bilersiňiz. Aýdyňlyk wepalylygyňyzy goraýar."
+  },
+  "Venus-Pluto": {
+   "cnj": "Söýgi güýçli we üýtgeýär. Jemi çuňlugy isleýärsiňiz.",
+   "sxt": "Wepaly, çuňňur baglanyşyklary emele getirýärsiňiz we magnit tagamly bolýarsyňyz.",
+   "sqr": "Gabanjaňlyk ýa-da mejburlyk söýgä girip biler. Dolandyryşyň boşadylmagy ony dikeldýär.",
+   "tri": "Çuňňur duýgy we wepalylyk güýçli döredijilik güýji bilen tebigy ýagdaýda akýar.",
+   "opp": "Gatnaşyklar güýç göreşlerini we täzelenmeleri getirýär. Deňlik möhümdir."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Siz batyrgaý we uly göwrümde hereket edýärsiňiz. Höwesjeňligiňizi maksat ediniň we köp zatlara ýetýär.",
+   "sxt": "Mümkinçilikleri energiýa we wagt bilen ulanýarsyňyz.",
+   "sqr": "Artykmaçlyk we töwekgelçilik etmek sizi azdyrýar. Ambisiýalaryňyza ýetiň.",
+   "tri": "Ynamly hereket şowlulyga laýyk gelýär. Siz telekeçi we adalatly.",
+   "opp": "Principlesörelgeleriň üstünde gapma-garşy bolup bilersiňiz. Sport we dogruçyl bäsdeşlik energiýany gowy ulanýar."
+  },
+  "Mars-Saturn": {
+   "cnj": "Sürüji çäklendirmä laýyk gelýär. Köp zada çydap, ýiti tertip-düzgün bilen işläp bilersiňiz.",
+   "sxt": "Zähmeti usulyýet bilen ulanýarsyňyz we başlaýan zadyňyzy tamamlaýarsyňyz.",
+   "sqr": "Tormoz bilen sürmek ýaly duýulýar. Dowamly ädim lapykeçligi ussatlyga öwürýär.",
+   "tri": "Batyrlyk we sabyr birleşýär, kyn, uzyn işler üçin ideal.",
+   "opp": "Oppozisiýa ýa-da häkimiýet bilen ýüzbe-ýüz duşuşýarsyňyz. Berk, asuda tutanýerlilik iň gowy hyzmat edýär."
+  },
+  "Mars-Uranus": {
+   "cnj": "Energiýaňyz partlaýjy we garaşsyz. Gyssagly seresap boluň.",
+   "sxt": "Siz oýlap tapyş bilen hereket edýärsiňiz we batyrgaý synaglardan lezzet alýarsyňyz.",
+   "sqr": "Sabyrsyzlyk we duýdansyz hereketler betbagtçylyga ýa-da arakesmä sebäp bolup biler. Energiýa ygtybarly rozetka beriň.",
+   "tri": "Gowy refleksler bilen çalt we başda hereket edýärsiňiz.",
+   "opp": "Beýlekiler siziň gozgalaňyňyzy öjükdirýärler. Wagtyňyzy saýlamak sizi zyýansyz azat edýär."
+  },
+  "Mars-Neptune": {
+   "cnj": "Energiýa deň däl bolsa-da, sürüjiňiz ideallardan ylham alýar.",
+   "sxt": "Siz hyýalyň we rehimdarlygyň hyzmatynda hereket edýärsiňiz.",
+   "sqr": "Bulaşyklyk tagallalary dargadyp ýa-da gahary gizläp biler. Isleýän zadyňyza aýdyň boluň.",
+   "tri": "Sungatda, bejerişde ýa-da bir sebäpde duýgurlyk we merhemet bilen hereket edýärsiňiz.",
+   "opp": "Beýlekiler sizi azaşdyryp ýa-da suwdan çykaryp bilerler. Göni dogruçyllyk güýjüňizi goraýar."
+  },
+  "Mars-Pluto": {
+   "cnj": "Sizde güýçli erk we çydamlylyk bar. Ony aňsatlyk bilen ulanyň.",
+   "sxt": "Maksatlary gönükdirilen, strategiki güýç bilen amala aşyrýarsyňyz.",
+   "sqr": "Güýç göreşleri gazaply bolup biler. Netijeleri mejbur etmekden gaça duruň.",
+   "tri": "Esasanam krizisde zerur ýer uly güýç akýar.",
+   "opp": "Güýçli garşydaşlar bilen duşuşýarsyňyz. Häkimiýetden çekilmek güýjüňizi saklaýar."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Uly görüşe sabyr bilen guranyňyzda giňeltmek we seresaplyk bilelikde işleýär.",
+   "sxt": "Hakyky optimizm meýilnamalaşdyrmaga we ösmäge kömek edýär.",
+   "sqr": "Umyt bilen şübhe arasynda siňýärsiň. Wagt we deňagramlylyk sapakdyr.",
+   "tri": "Görüş we tertip-düzgün hyzmatdaşlygy dowam etdirýär, dowamly üstünlige goldaw berýär.",
+   "opp": "Ösüş we howpsuzlyk garşy çykýan ýaly. Karar bermezden ozal ikisini hem ölçäň."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Birden açylmak we erkinlige bolan söýgi sizi we ýakynlaryňyzda doglanlary alamatlandyrýar.",
+   "sxt": "Ösüşi we şowly garaşylmadyk zatlary garşylaýarsyňyz.",
+   "sqr": "Arkaýyn töwekgelçilik etmek meýilnamalary bozup biler. Howpsuzlyk çägini saklaň.",
+   "tri": "Täze pikirler bagtly arakesmeler getirýär.",
+   "opp": "Dogma berk garşy çykýarsyňyz. Erkinlik beýlekiler bilen paýlaşylanda ösýär."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Siz idealist we ruhy taýdan açyk, sahy hyýal bilen.",
+   "sxt": "Rehimdarlyk we iman dünýäňizi ýuwaşlyk bilen giňeldýär.",
+   "sqr": "Uly umytlar illýuziýa siňip biler. Olary ýuwaşlyk bilen barlaň.",
+   "tri": "Ylham we hoşniýetlilik akymy, sungaty we ruhy durmuşy goldaýar.",
+   "opp": "Ynam hakykatdan ýokary bolup biler. Zehin siziň sahylygyňyzy goraýar."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Uly islegiňiz we üýtgetmek güýjüňiz bar.",
+   "sxt": "Täsirini gowy ulanýarsyňyz we çuňňur öwrenmek arkaly ösýärsiňiz.",
+   "sqr": "Häkimiýet ýa-da ynam islegi aşa artyp biler. Wy consciencedan bilen hereket ediň.",
+   "tri": "Karar we gözýetim arkaly täzeden döreýärsiňiz we üstünlik gazanýarsyňyz.",
+   "opp": "Ynam we güýç çaknyşyklary sizi synap görýär. Açyklyk güýjüňizi saklaýar."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Siz we ýaş toparyňyz täzesini dowamly gurluşlara laýyklaşdyrmak üçin işleýärsiňiz.",
+   "sxt": "Sabyrly we iş ýüzünde reforma edip bilersiňiz.",
+   "sqr": "Köne we täze çaknyşyk, howpsuzlyk bilen erkinligiň arasynda dartgynlyk döredýär.",
+   "tri": "Innowasiýa we tertip-düzgün birek-biregi goldaýar.",
+   "opp": "Däp-dessurlar we üýtgeşiklikler biri-birine garşy gelýär. Nämäni saklamalydygyny we nämäni täzelemelidigini saýlaň."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Käte şübhe bilen göreşip, ideallara görnüş bermäge çalyşýarsyňyz.",
+   "sxt": "Amaly rehimdarlyk düýşleri netijä öwürýär.",
+   "sqr": "Gorky we bulaşyklyk garyşyp biler. Kiçijik anyk ädimler kömek edýär.",
+   "tri": "Göz öňüne getiriş gurluşy we çydamlylygy gazanýar.",
+   "opp": "Hakykat we ideallar biri-birinden aýrylýar. Ikisi-de bir ýere mynasyp."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Uly çydamlylyk bilen gaty basyşlara duçar bolýarsyňyz.",
+   "sxt": "Aýgytlylyk täzeden gurulmaly zatlary täzeden gurýar.",
+   "sqr": "Agyr güýç we gözegçilik meselesi siziň nesliňizi synap görýär. Çydamlylyk sowgatdyr.",
+   "tri": "Düzgün-nyzamly güýç sizi uly üýtgeşmelerden geçirýär.",
+   "opp": "Göçme güýçler bilen garşylaşýarsyňyz. Sabyr we dogruçyllyk olary ýok edýär."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Siziň nesliňiz oýlap tapyşy täze ideallar bilen garyşdyrýar.",
+   "sxt": "Siziň nesliňiz tehnologiýa, hyýal we rehimdarlygyň arasynda täze baglanyşyk tapýar.",
+   "sqr": "Nesiliňiz duýdansyz üýtgeşiklik bilen köpçülikleýin arzuwlaryň arasynda dartgynlylygy duýýar.",
+   "tri": "Siziň nesliňiz özboluşlylygy we ylhamy aňsatlyk bilen birleşdirýär.",
+   "opp": "Siziň nesliňiz ynkylap bilen göwnüçökgünligiň arasynda üýtgeýär."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Siziň nesliňiz düýpgöter täzelenmek üçin güýç göterýär.",
+   "sxt": "Siziň nesliňiz täzelik we tutanýerlilik arkaly üýtgeşiklik getirýär.",
+   "sqr": "Siziň nesliňiz tolgunyşyklarda ýaşaýar we köne güýçden azatlyk talap edýär.",
+   "tri": "Siziň nesliňiz jemgyýeti döredijilik ynamy bilen üýtgedýär.",
+   "opp": "Siziň nesliňiz gozgalaň bilen berkidilen güýç arasynda gapma-garşylyklar bilen ýüzbe-ýüz bolýar."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Siziň nesliňiz köpçülikleýin ideallarda çuňňur özgerişleri başdan geçirýär.",
+   "sxt": "Siziň nesliňiz ruhy we umumy hyýallary ýuwaş-ýuwaşdan üýtgedýär.",
+   "sqr": "Siziň nesliňiz göwnüçökgünlik we gymmatlyklary üýtgetmek bilen göreşýär.",
+   "tri": "Siziň nesliňiz çuňňur ruhy täzelenişe aňsat girýär.",
+   "opp": "Siziň nesliňiz ideallara güýç hakykatlaryna baha berýär."
+  }
+ }
+}

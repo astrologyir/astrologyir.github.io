@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Anda bertemu dunia secara langsung. Yang lain melihat seseorang yang lugas, cepat, dan bersedia menjadi yang pertama, bahkan sebelum Anda merasa benar-benar siap.",
+  "Anda tampil tenang dan mantap. Anda meluangkan waktu, memercayai apa yang dapat Anda sentuh, dan sulit untuk keluar jalur.",
+  "Anda tampil sebagai orang yang bersemangat dan penuh rasa ingin tahu. Anda terhubung melalui pembicaraan, memperhatikan banyak hal sekaligus, dan beradaptasi dengan cepat dengan perusahaan baru.",
+  "Anda mendekati kehidupan dengan lembut dan hati-hati. Anda membaca suasana ruangan terlebih dahulu, dan membuka diri setelah Anda merasa aman.",
+  "Anda tiba dengan kehangatan dan kehadiran. Orang-orang memperhatikan Anda, dan Anda senang menghadapi kehidupan dengan murah hati dan dari hati.",
+  "Anda terlihat bijaksana dan teliti. Anda memperhatikan detail, ingin berguna, dan lebih memilih untuk memahami sebelum bertindak.",
+  "Anda bertemu orang lain dengan anggun dan adil. Anda mencari keseimbangan, memikirkan bagaimana segala sesuatunya tampak, dan sering kali melihat kedua sisi.",
+  "Anda tampil sebagai orang yang intens dan tertutup. Anda memperhatikan dengan cermat, mengungkapkan sedikit pada awalnya, dan berkomitmen penuh setelah Anda memutuskan.",
+  "Anda menyambut kehidupan dengan optimisme dan gerakan. Anda tampak terbuka dan jujur, dan Anda tertarik pada tempat yang bisa dipelajari lebih banyak.",
+  "Anda tampil sebagai orang yang serius, cakap, dan mampu mengendalikan diri. Anda merencanakan langkah Anda dan sering kali bertambah ringan seiring bertambahnya usia.",
+  "Anda tampak mandiri dan sedikit tidak biasa. Anda ramah namun menjaga jarak, dan suka melakukan sesuatu dengan cara Anda sendiri.",
+  "Anda terlihat lembut, terbuka, dan sulit dijabarkan. Anda menangkap perasaan di sekitar Anda dan beradaptasi seperti air."
+ ],
+ "sign": {
+  "Sun": [
+   "Diri inti Anda berani dan memelopori. Anda merasa paling hidup ketika Anda memulai sesuatu, berkompetisi, dan bertindak berdasarkan keberanian Anda sendiri.",
+   "Diri inti Anda mencari stabilitas dan substansi. Anda membangun dengan sabar, menikmati perasaan, dan tetap setia pada apa yang Anda hargai.",
+   "Diri inti Anda hidup melalui ide dan pertukaran. Rasa ingin tahu mendorong Anda, dan variasi membuat Anda tetap terjaga dan terlibat.",
+   "Diri inti Anda berakar pada kepedulian dan rasa memiliki. Anda melindungi apa yang menjadi milik Anda dan sangat dibimbing oleh perasaan dan ingatan.",
+   "Diri inti Anda ingin berkreasi dan bersinar. Kehangatan, kebanggaan, dan kemurahan hati adalah inti dari siapa Anda.",
+   "Diri inti Anda meningkatkan apa yang disentuhnya. Anda menemukan makna dalam keterampilan, kerja hati-hati, dan kegunaan nyata.",
+   "Diri inti Anda mencari harmoni dan kemitraan. Anda memahami diri sendiri melalui orang lain dan peduli terhadap keadilan dan keindahan.",
+   "Diri inti Anda semakin dalam. Anda menginginkan kebenaran yang tersembunyi, merasa kuat, dan dapat membangun kembali diri Anda sendiri setelah krisis.",
+   "Inti diri Anda mencari makna. Kebebasan, pembelajaran, perjalanan, dan keyakinan yang jujur ​​membuat semangat Anda terus bertumbuh.",
+   "Diri inti Anda memiliki tujuan yang tinggi dan bertahan lama. Tanggung jawab, disiplin, dan pencapaian nyata memberi Anda rasa berharga.",
+   "Inti diri Anda menghargai kemandirian dan kebaikan bersama. Anda berpikir ke depan dan menolak untuk dimasukkan ke dalam cetakan.",
+   "Inti diri Anda adalah imajinatif dan penuh kasih sayang. Anda merasa terhubung dengan sesuatu yang lebih besar dan membutuhkan waktu untuk bermimpi dan memulihkan diri."
+  ],
+  "Moon": [
+   "Perasaan Anda berkobar dengan cepat dan berlalu dengan cepat. Anda memerlukan tindakan dan kemandirian untuk merasa aman, dan tidak suka dibuat menunggu.",
+   "Anda menemukan kenyamanan dalam rutinitas yang tenang, makanan enak, dan hal-hal yang akrab. Suasana hati Anda stabil, dan perubahan mendadak membuat Anda gelisah.",
+   "Anda memproses perasaan dengan membicarakan dan memikirkannya secara matang. Variasi menenangkan Anda, sementara kebosanan membuat Anda gelisah.",
+   "Bulan mengatur tanda ini, jadi perasaan muncul secara alami. Anda membutuhkan kedekatan dan rumah yang aman, dan ingat bagaimana orang memperlakukan Anda.",
+   "Anda perlu dilihat dan dihargai. Anda memberikan kasih sayang secara berlebihan dan merasa terluka ketika kehangatan Anda tidak diperhatikan.",
+   "Anda merasa tenang ketika hidup baik-baik saja. Anda menunjukkan kepedulian melalui bantuan praktis, dan khawatir ketika ada hal yang belum selesai.",
+   "Anda membutuhkan kedamaian dan kebersamaan. Konflik meresahkan Anda, dan Anda merasa tenang ketika hubungan berjalan adil dan lingkungan menyenangkan.",
+   "Emosi Anda sangat dalam dan pribadi. Anda membutuhkan kepercayaan dan kejujuran penuh, dan Anda tidak mudah lupa.",
+   "Anda membutuhkan ruang, harapan, dan sesuatu yang dinanti-nantikan. Keceriaan adalah perlindungan Anda, dan perasaan terkekang membuat Anda frustrasi.",
+   "Anda mengendalikan perasaan dan merasa aman jika Anda kompeten. Membiarkan orang lain menjaga Anda membutuhkan latihan.",
+   "Anda melangkah mundur untuk memahami apa yang Anda rasakan. Anda membutuhkan kebebasan dan persahabatan, dan merasa tuntutan emosional yang berat sangat menguras tenaga.",
+   "Anda menyerap suasana hati di sekitar Anda. Rasa welas asih datang dengan mudah, dan Anda memerlukan ketenangan, musik, atau kesendirian untuk menemukan diri Anda kembali."
+  ],
+  "Mercury": [
+   "Anda berpikir cepat dan berbicara langsung. Anda langsung memahami maksudnya, menikmati perdebatan, dan dapat langsung mengambil kesimpulan.",
+   "Anda berpikir perlahan dan menyeluruh. Anda lebih menyukai fakta praktis, jarang berubah pikiran, dan berbicara dengan suara mantap.",
+   "Merkurius mengatur tanda ini: pikiran Anda cepat, cerdas, dan serbaguna. Anda belajar dengan mudah dan menyukai kata-kata dan koneksi.",
+   "Anda berpikir dengan ingatan dan perasaan. Anda memahami nada dan isi, dan berbicara dengan hati-hati jika topiknya bersifat pribadi.",
+   "Anda mengekspresikan ide dengan percaya diri dan penuh warna. Anda adalah pendongeng alami yang tidak suka pandangan Anda dikesampingkan.",
+   "Merkuri kuat di sini: Anda menganalisis, menyortir, dan menyempurnakan. Anda memperhatikan kesalahan yang diabaikan orang lain dan menghargai bahasa yang jelas dan tepat.",
+   "Anda mempertimbangkan ide dengan hati-hati dan berbicara secara diplomatis. Anda menikmati diskusi yang adil, meskipun pengambilan keputusan membutuhkan waktu cukup lama.",
+   "Anda berpikir seperti seorang penyelidik. Anda mengajukan pertanyaan-pertanyaan yang menyelidik, merasakan apa yang tidak terucapkan, dan menyimpan kesimpulan Anda sendiri.",
+   "Anda berpikir dalam gambaran besar. Anda jujur ​​dan antusias, menyukai filosofi, dan mungkin mengabaikan detail-detail kecil.",
+   "Anda berpikir dengan cara yang teratur dan realistis. Anda membuat rencana ke depan, berbicara dengan hemat, dan menyukai ide-ide yang dapat diwujudkan.",
+   "Anda berpikir secara orisinal dan obyektif. Sistem baru dan ide-ide yang tidak biasa menarik perhatian Anda, dan Anda berpegang teguh pada kesimpulan Anda sendiri.",
+   "Anda berpikir dalam gambaran dan kesan. Intuisi memandu Anda lebih dari sekadar logika, dan puisi atau musik mungkin bisa menjelaskannya dengan baik."
+  ],
+  "Venus": [
+   "Anda mencintai dengan semangat dan keterusterangan. Anda menikmati pengejaran, mengatakan apa yang Anda inginkan, dan membutuhkan hubungan yang tetap hidup.",
+   "Venus mengatur tanda ini. Anda mencintai dengan setia dan sensual, menghargai keamanan, dan menikmati hal-hal indah yang dibuat dengan baik.",
+   "Anda tertarik pada kecerdasan dan percakapan yang baik. Anda menyukai cinta yang ringan dan bervariasi, serta pasangan yang membuat Anda penasaran.",
+   "Anda mencintai dengan lembut dan protektif. Anda menunjukkan kasih sayang dengan mengasuh dan perlu merasa aman secara emosional.",
+   "Anda mencintai dengan murah hati dan dengan drama. Anda menginginkan kesetiaan dan kekaguman, dan membuat orang yang Anda cintai merasa istimewa.",
+   "Anda menunjukkan cinta melalui perhatian dan bantuan praktis. Anda rendah hati tentang perasaan Anda dan memilih dengan hati-hati.",
+   "Venus mengatur tanda ini. Kemitraan, kesopanan, dan kecantikan sangat berarti bagi Anda, dan Anda berupaya menjaga keseimbangan hubungan.",
+   "Anda menyukai semuanya atau tidak sama sekali. Kedalaman dan kesetiaan lebih penting daripada kenyamanan, dan kecemburuan bisa menjadi sebuah tantangan.",
+   "Anda mencintai dengan bebas dan penuh harapan. Petualangan bersama dan kejujuran menarik perhatian Anda, sedangkan sikap posesif membuat Anda enggan.",
+   "Anda mencintai dengan serius dan untuk jangka panjang. Anda menunjukkan pengabdian melalui keandalan, dan kasih sayang Anda semakin dalam seiring berjalannya waktu.",
+   "Anda menghargai persahabatan dalam cinta. Anda membutuhkan ruang untuk menjadi diri sendiri dan tertarik pada orang-orang yang orisinal dan mandiri.",
+   "Anda mencintai dengan kasih sayang dan imajinasi. Anda mudah memaafkan dan mungkin melihat cita-cita seseorang lebih dari kenyataan."
+  ],
+  "Mars": [
+   "Mars mengatur tanda ini: dorongan Anda bersifat langsung dan tanpa rasa takut. Anda bertindak terlebih dahulu, berkompetisi secara terbuka, dan segera pulih dari amarah.",
+   "Anda bertindak perlahan tetapi dengan daya tahan yang besar. Sekali bergerak Anda sulit untuk berhenti, dan kemarahan menumpuk jauh sebelum hal itu terlihat.",
+   "Energi Anda digunakan untuk kata-kata dan banyak proyek sekaligus. Anda berdebat dengan baik dan membutuhkan variasi agar tetap termotivasi.",
+   "Anda bertindak berdasarkan perasaan dan melindungi dengan ganas. Anda mungkin mendekati tujuan dengan cara yang menyimpang, dan kemarahan dapat terlihat sebagai kemurungan.",
+   "Anda bertindak dengan bangga dan berani. Anda memberikan segalanya untuk apa yang Anda pedulikan dan ingin usaha Anda diakui.",
+   "Anda bekerja dengan presisi dan ketekunan. Anda lebih menyukai metode yang jelas, dan kejengkelan bisa berubah menjadi kritik.",
+   "Anda bertindak melalui kerja sama dan negosiasi. Anda tidak menyukai konflik terbuka, namun akan berjuang keras melawan ketidakadilan.",
+   "Tekad Anda kuat dan fokus. Anda mengejar tujuan secara strategis dan jarang menyerah atau menunjukkan kekuatan Anda.",
+   "Energi Anda mengikuti keyakinan Anda. Anda bertindak dengan berani dan antusias, dan mungkin melakukan lebih dari yang bisa Anda selesaikan.",
+   "Mars diagungkan di sini: ambisi didisiplinkan. Anda bekerja terus-menerus menuju tujuan yang jauh dan menggunakan energi secara efisien.",
+   "Anda berjuang untuk ide dan kelompok. Anda bertindak mandiri, terkadang memberontak, dan menolak diperintah.",
+   "Dorongan Anda mengikuti inspirasi dan naik dan turun seperti air pasang. Anda bertindak baik untuk orang lain dan mungkin menghindari konfrontasi langsung."
+  ],
+  "Jupiter": [
+   "Anda tumbuh melalui inisiatif. Keyakinan membuka pintu bagi Anda ketika Anda berani memulai, meskipun tergesa-gesa bisa melampaui batas.",
+   "Anda tumbuh melalui kesabaran dan pengelolaan yang baik. Sumber daya cenderung meningkat ketika Anda terus membangun dan membagikannya.",
+   "Anda tumbuh melalui pembelajaran dan kontak. Minat Anda luas; kedalaman datang ketika Anda memilih beberapa dan tetap bersamanya.",
+   "Jupiter diagungkan di sini. Kemurahan hati, perhatian dan rasa kekeluargaan membawa pertumbuhan dan semacam keberuntungan yang melindungi.",
+   "Anda tumbuh melalui kepercayaan diri yang kreatif. Kemurahan hati Anda menginspirasi orang lain, terutama jika ini bukan soal tepuk tangan.",
+   "Anda tumbuh melalui keterampilan dan pelayanan. Perbaikan kecil dan hati-hati memberi Anda lebih dari sekadar tindakan besar.",
+   "Anda tumbuh melalui kemitraan dan keadilan. Sekutu yang baik, diplomasi dan rasa keadilan membuka jalan Anda.",
+   "Anda tumbuh melalui kedalaman dan keberanian. Anda menemukan peluang dalam penelitian, sumber daya bersama, dan masa perubahan.",
+   "Jupiter mengatur tanda ini: keyakinan, studi, dan perjalanan datang secara alami, dan optimisme sering kali membawa Anda maju.",
+   "Anda tumbuh melalui disiplin. Kesuksesan datang dari rencana yang realistis dan tanggung jawab, bukan dari kebetulan.",
+   "Anda tumbuh melalui komunitas dan ide-ide baru. Anda toleran dan penuh harapan tentang apa yang bisa dicapai orang lain bersama-sama.",
+   "Jupiter mengatur tanda ini: kasih sayang dan kepercayaan memperluas hidup Anda. Pengejaran spiritual atau artistik menyehatkan Anda."
+  ],
+  "Saturn": [
+   "Pelajaran Anda adalah bertindak dengan sabar. Penegasan diri mungkin terasa berisiko pada awalnya dan menjadi keberanian yang mantap jika dilatih.",
+   "Pelajaran Anda menyangkut keamanan dan nilai. Anda bekerja keras untuk stabilitas dan belajar bahwa Anda lebih dari apa yang Anda miliki.",
+   "Pelajaran Anda menyangkut berpikir dan berbicara. Keraguan terhadap suara Anda bisa berkembang menjadi kecerdasan yang tepat dan serius.",
+   "Pelajaran Anda menyangkut perasaan aman. Kewaspadaan awal terhadap emosi dapat berkembang menjadi kepedulian yang dapat diandalkan terhadap orang lain dan diri Anda sendiri.",
+   "Pelajaran Anda berkaitan dengan ekspresi diri. Anda mungkin ragu untuk naik panggung, lalu mendapatkan otoritas nyata dengan tetap berkreasi.",
+   "Pelajaran Anda menyangkut kesempurnaan dan tugas. Kepedulian Anda adalah kekuatan besar ketika Anda berhenti menganggap setiap kekurangan sebagai kegagalan.",
+   "Saturnus diagungkan di sini: Anda mengambil komitmen dengan serius dan bisa bersikap adil, sabar, dan dapat diandalkan dalam kemitraan.",
+   "Pelajaran Anda menyangkut kepercayaan dan kendali. Menghadapi ketakutan secara langsung memberi Anda ketahanan dan kedalaman yang tidak biasa.",
+   "Pelajaran Anda berkaitan dengan keyakinan. Anda menguji ide sebelum memercayainya dan membangun filosofi yang dapat memberikan bobot.",
+   "Saturnus mengatur tanda ini: ambisi, struktur, dan kesabaran adalah hal yang alami. Berhati-hatilah agar tidak membawa semuanya sendirian.",
+   "Saturnus mengatur tanda ini: Anda memberikan bentuk abadi pada cita-cita. Tantangan Anda adalah tetap hangat sambil berdiri terpisah.",
+   "Pelajaran Anda menyangkut batasan. Mewujudkan mimpi dan mengatakan tidak jika diperlukan mengubah kepekaan menjadi kekuatan."
+  ],
+  "Uranus": [
+   "Generasi Anda membuat terobosan baru dengan berani, menghargai keberanian individu dan permulaan baru yang tiba-tiba.",
+   "Generasi Anda mengguncang nilai uang, tanah, dan materi, mencari cara baru untuk tetap aman.",
+   "Generasi Anda menemukan kembali cara orang berkomunikasi, berpikir, dan bergerak.",
+   "Generasi Anda mengubah gagasan tentang rumah, keluarga, dan di mana kita seharusnya berada.",
+   "Generasi Anda memberontak melalui ekspresi diri, kreativitas, dan kepemimpinan jenis baru.",
+   "Generasi Anda mengubah pekerjaan, kesehatan, dan teknik melalui inovasi praktis.",
+   "Generasi Anda memikirkan kembali kemitraan, keadilan, dan aturan hidup bersama.",
+   "Generasi Anda menantang hal-hal tabu dan mencari perubahan radikal di balik permukaan.",
+   "Generasi Anda memperluas wawasan, mempertanyakan keyakinan, pendidikan, dan batasan.",
+   "Generasi Anda menjungkirbalikkan institusi dan membangun struktur baru.",
+   "Uranus betah di sini: generasi Anda memperjuangkan kebebasan, sains, jaringan, dan perubahan kolektif.",
+   "Generasi Anda membangkitkan bentuk-bentuk imajinasi, spiritualitas, dan kasih sayang yang baru."
+  ],
+  "Neptune": [
+   "Generasi Anda memimpikan pahlawan dan pionir, serta dapat mengidealkan tindakan dan kemauan individu.",
+   "Generasi Anda mengidealkan alam, keamanan, dan kenyamanan materi, serta mempertanyakan apa yang benar-benar berharga.",
+   "Generasi Anda terpesona oleh kata-kata, media, dan gagasan, di mana fakta dan fiksi mudah kabur.",
+   "Generasi Anda mengidealkan rumah, tanah air, dan kepemilikan.",
+   "Generasi Anda bermimpi melalui seni, glamor, dan romansa.",
+   "Generasi Anda mencari cita-cita dalam bidang kesehatan, pekerjaan dan pelayanan, dan bisa jadi skeptis terhadap impian mereka sendiri.",
+   "Generasi Anda merindukan perdamaian, cinta dan keharmonisan antar manusia.",
+   "Generasi Anda tertarik pada misteri dan intensitas, serta menghilangkan tabu lama.",
+   "Generasi Anda mencari kebenaran lintas agama dan budaya dengan idealisme yang tiada henti.",
+   "Generasi Anda membubarkan dan memikirkan kembali otoritas, tradisi, dan struktur masyarakat.",
+   "Generasi Anda memimpikan kemanusiaan yang terhubung, teknologi bersama, dan kesetaraan.",
+   "Neptunus betah di sini: generasi Anda peka terhadap kasih sayang, imajinasi, dan hal-hal yang tidak terlihat."
+  ],
+  "Pluto": [
+   "Generasi Anda mengubah makna identitas dan keberanian, sering kali melalui pergolakan.",
+   "Generasi Anda ditandai dengan perubahan besar dalam kekayaan, sumber daya, dan bumi.",
+   "Generasi Anda ditandai dengan perubahan besar dalam informasi dan komunikasi.",
+   "Generasi Anda ditandai dengan pergolakan dalam negeri, bangsa, dan keamanan.",
+   "Generasi Anda ditandai dengan perebutan kekuasaan, kepemimpinan, dan ekspresi diri.",
+   "Generasi Anda mengubah pekerjaan, pengobatan, dan cara kehidupan sehari-hari diatur.",
+   "Generasi Anda membentuk kembali pernikahan, hukum, dan keseimbangan kekuasaan antar manusia.",
+   "Pluto betah di sini: generasi Anda menghadapi kekuasaan, tabu, dan krisis secara langsung, serta mencari pembaruan.",
+   "Generasi Anda mengubah keyakinan, agama, dan jangkauan dunia global.",
+   "Generasi Anda membongkar dan membangun kembali pemerintahan, perekonomian dan institusi.",
+   "Generasi Anda mengubah masyarakat melalui teknologi, jaringan, dan kekuatan kolektif.",
+   "Generasi Anda ditandai dengan hilangnya batasan lama dan pencarian makna."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Identitas Anda terlihat. Anda ingin hidup sesuai keinginan Anda sendiri, dan kehadiran serta vitalitas Anda membentuk cara orang lain memandang Anda.",
+   "Anda menemukan diri Anda sendiri melalui apa yang Anda peroleh dan bangun. Harga diri dan sumber daya adalah tema sentral.",
+   "Anda bersinar melalui pembelajaran, berbicara, dan menulis. Saudara kandung, tetangga, dan pertukaran sehari-hari penting bagi perasaan Anda.",
+   "Rumah, keluarga, dan akar adalah pusatnya. Anda dapat melakukan bangunan terpenting Anda jauh dari pandangan publik.",
+   "Anda perlu berkreasi dan menikmati. Permainan, romansa, anak-anak, dan ekspresi diri menghidupkan Anda.",
+   "Anda menemukan tujuan dalam pekerjaan, keterampilan, dan pelayanan. Kesehatan dan rutinitas sehari-hari patut mendapat perhatian nyata.",
+   "Anda menemukan diri Anda sendiri melalui kemitraan. Orang-orang terdekat, sekutu dekat, dan pesaing terbuka akan sangat menentukan jalan Anda.",
+   "Anda tertarik pada apa yang dibagikan dan disembunyikan. Krisis, keintiman, dan sumber daya orang lain dapat mengubah Anda.",
+   "Anda mencari cakrawala yang lebih luas. Belajar, bepergian, berkeyakinan, dan mengajar memberikan arah hidup Anda.",
+   "Karier dan kedudukan publik sangat penting. Anda ingin mencapai sesuatu yang terlihat dan mengambil tanggung jawab.",
+   "Anda menjadi milik Anda sendiri di antara teman-teman dan kelompok, bekerja untuk harapan yang lebih besar dari diri Anda sendiri.",
+   "Anda membutuhkan kesendirian untuk memperbarui diri. Sebagian besar kekuatan Anda bekerja secara diam-diam, di belakang layar."
+  ],
+  "Moon": [
+   "Perasaan Anda terlihat di wajah Anda. Anda responsif dan mudah berubah, dan orang-orang langsung merasakan suasana hati Anda.",
+   "Keamanan bersifat emosional dan material. Penghasilan Anda mungkin naik dan turun, dan memiliki sesuatu dapat membuat Anda nyaman.",
+   "Pikiran Anda diwarnai oleh perasaan. Anda menyukai perjalanan singkat, kontak dekat dengan kerabat, dan membicarakan banyak hal.",
+   "Bulan ada di rumah di sini. Keluarga, rumah, dan kenangan adalah jangkar Anda, dan Anda memerlukan tempat pribadi sendiri.",
+   "Emosi Anda mencari jalan keluar yang kreatif. Romansa, anak-anak, dan permainan sangat menyentuh Anda.",
+   "Suasana hati dan kesehatan Anda terkait erat dengan rutinitas sehari-hari. Anda suka merawat orang lain dengan cara yang praktis.",
+   "Anda membutuhkan kedekatan emosional dalam kemitraan, dan mungkin mengharapkan orang lain untuk melengkapi perasaan Anda.",
+   "Anda merasakan banyak hal secara intens. Keintiman, kehilangan, dan keuangan bersama menimbulkan reaksi yang kuat dan naluri yang dalam.",
+   "Hatimu merindukan jarak dan makna. Budaya, keyakinan, atau studi lain bisa terasa seperti rumah sendiri.",
+   "Perasaan Anda terkait dengan pekerjaan dan reputasi Anda. Anda boleh melayani masyarakat atau mengubah arah lebih dari satu kali.",
+   "Teman terasa seperti keluarga. Harapan Anda berubah seiring suasana hati Anda, dan menjadi bagian dari suatu kelompok mendukung Anda.",
+   "Kehidupan batin Anda kaya dan pribadi. Anda perlu mundur, dan mungkin merasakan sesuatu sebelum Anda bisa menjelaskannya."
+  ],
+  "Mercury": [
+   "Anda banyak bicara, waspada dan cepat belajar. Orang-orang pertama-tama memperhatikan pikiran dan cara Anda berbicara.",
+   "Pikiran Anda beralih ke uang dan nilai praktis. Anda dapat memperoleh penghasilan melalui kata-kata, perdagangan, atau pengetahuan.",
+   "Merkuri ada di rumahnya di sini. Menulis, belajar, dan percakapan menjadi mudah, dan Anda tetap penasaran dengan lingkungan sekitar.",
+   "Rumah adalah tempat ngobrol dan belajar. Riwayat keluarga menarik minat Anda, dan Anda dapat bekerja dari rumah.",
+   "Anda berpikir dengan cara yang menyenangkan dan kreatif. Permainan, cerita, dan pengajaran kepada kaum muda cocok untuk Anda.",
+   "Anda memikirkan metode dan detail. Analisis membantu pekerjaan Anda, meskipun Anda mungkin khawatir karena hal-hal kecil.",
+   "Anda mencari pasangan yang dapat Anda ajak bicara. Negosiasi, kontrak, dan pemberian nasihat adalah hal yang wajar.",
+   "Anda ingin tahu apa yang tersembunyi. Penelitian, psikologi, dan pengelolaan uang bersama sesuai dengan pikiran Anda.",
+   "Anda menyukai pertanyaan besar, bahasa, dan perjalanan. Belajar dan menerbitkan dapat membentuk hidup Anda.",
+   "Komunikasi adalah bagian dari karier Anda. Anda mungkin dikenal karena apa yang Anda katakan atau tulis.",
+   "Anda bertukar ide dalam kelompok dan jaringan, dengan berbagai macam teman dan rencana untuk masa depan.",
+   "Anda berpikir dengan tenang dan dalam hati. Menulis secara pribadi membantu, dan Anda tidak selalu mengatakan apa yang Anda ketahui."
+  ],
+  "Venus": [
+   "Anda memiliki sikap yang menyenangkan dan peduli dengan cara Anda menampilkan diri. Pesona membuka pintu untuk Anda.",
+   "Anda menikmati kenyamanan dan hal-hal indah, dan dapat memperoleh penghasilan melalui selera, seni, atau hubungan baik.",
+   "Anda berbicara dengan ramah dan menjaga perdamaian di antara saudara dan tetangga. Kata-kata dan perjalanan singkat mendatangkan kesenangan.",
+   "Anda membuat rumah menjadi indah dan harmonis. Kasih sayang dalam keluarga menopang Anda.",
+   "Cinta, seni, dan kesenangan tumbuh subur di sini. Anda menikmati romansa, kreativitas, dan waktu bersama anak-anak.",
+   "Anda menyukai tempat kerja yang menyenangkan dan hubungan baik dengan rekan kerja. Jaga keseimbangan dalam kesehatan dan kebiasaan.",
+   "Kemitraan adalah sumber utama kebahagiaan. Anda menarik teman dan menghargai keadilan dalam komitmen.",
+   "Keintiman itu dalam dan mengikat. Mitra atau sumber daya bersama dapat membawa manfaat.",
+   "Anda tertarik pada hal-hal asing dan keindahan di luar negeri. Cinta bisa datang melalui studi atau perjalanan.",
+   "Anda dihormati di depan umum. Seni, kecantikan, atau diplomasi dapat membantu karier Anda.",
+   "Persahabatan itu hangat dan banyak. Kelompok membawa kasih sayang dan dukungan untuk harapan Anda.",
+   "Kasih sayang Anda bersifat pribadi. Anda mencintai dengan tenang, menikmati kesendirian, dan mungkin memberi tanpa terlihat."
+  ],
+  "Mars": [
+   "Anda energik, lugas, dan kompetitif. Anda bertindak cepat, dan orang lain mungkin melihat Anda sebagai orang yang kuat.",
+   "Anda bekerja keras demi uang dan mungkin membelanjakannya dengan cepat. Anda mempertahankan apa yang menjadi milik Anda.",
+   "Anda berbicara dengan kekuatan dan berpikir dalam tindakan. Perdebatan atau perselisihan yang sengit dengan kerabat mungkin saja terjadi.",
+   "Sebagian besar energi Anda tercurah ke rumah dan keluarga, tempat pertengkaran atau renovasi besar-besaran bisa timbul.",
+   "Anda menceburkan diri ke dalam olahraga, kreasi, dan romansa. Anda suka mengambil risiko untuk hal-hal yang membuat Anda bersemangat.",
+   "Anda adalah pekerja tak kenal lelah yang suka menyelesaikan sesuatu. Waspadai ketegangan dan kecelakaan yang tergesa-gesa.",
+   "Hubungan penuh gairah dan terkadang agresif. Anda tertarik pada mitra yang kuat dan perselisihan yang jelas.",
+   "Anda memiliki keinginan dan keberanian yang kuat dalam krisis. Berbagi uang dan keintiman bisa menjadi medan pertempuran.",
+   "Anda memperjuangkan keyakinan Anda dan mencari petualangan jauh dari rumah.",
+   "Anda ambisius dan siap bersaing untuk mendapatkan posisi. Anda ingin memimpin pekerjaan Anda sendiri.",
+   "Anda memberi energi pada kelompok dan mengejar harapan Anda secara aktif, meskipun persaingan antar teman bisa saja berkobar.",
+   "Kemarahan dan dorongan Anda tidak terlihat. Menemukan outlet terbuka melindungi energi dan kedamaian Anda."
+  ],
+  "Jupiter": [
+   "Anda menghadapi kehidupan dengan optimisme dan sikap murah hati. Anda mungkin tampak lebih besar dari kehidupan dan cenderung berkembang.",
+   "Peluang untuk memperoleh pendapatan dan pertumbuhan cukup baik di sini, asalkan belanja tidak meningkat dengan cepat.",
+   "Pikiranmu luas dan ceria. Anda mendapat manfaat melalui pembelajaran, menulis, tetangga dan saudara kandung.",
+   "Rumah murah hati dan ramah. Keluarga atau harta benda dapat menjadi sumber dukungan.",
+   "Anda sangat gembira dalam mencipta, bermain, dan mencintai. Anak-anak dan usaha mungkin membawa keberuntungan.",
+   "Pekerjaan cenderung menawarkan pertumbuhan, dan membantu orang lain akan bermanfaat bagi Anda. Hindari melakukannya secara berlebihan.",
+   "Kemitraan membawa pertumbuhan dan dukungan. Anda tertarik pada teman yang murah hati dan bijaksana.",
+   "Anda bisa mendapatkan keuntungan melalui mitra, warisan atau penelitian, dan menemukan makna di saat perubahan.",
+   "Jupiter betah di sini. Studi yang lebih tinggi, perjalanan, hukum dan iman memperkaya hidup Anda.",
+   "Kesuksesan dan pengakuan lebih diutamakan. Integritas Anda membantu Anda bangkit.",
+   "Teman dan jaringan membawa keberuntungan. Harapan besar menemukan pendukung.",
+   "Anda memiliki perlindungan dan keyakinan yang tenang. Bantuan sering kali datang ketika Anda memberi tanpa mengharapkan imbalan."
+  ],
+  "Saturn": [
+   "Anda tampil sebagai orang yang pendiam dan bertanggung jawab. Kepercayaan diri tumbuh saat Anda membuktikan diri kepada diri sendiri.",
+   "Anda menganggap serius uang dan mungkin takut kekurangan. Penghematan pasien membangun keamanan yang langgeng.",
+   "Anda berpikir dengan hati-hati dan berbicara dengan hati-hati. Studi awal atau ikatan saudara mungkin menuntut banyak hal dari Anda.",
+   "Kehidupan keluarga mungkin membawa tugas atau jarak. Anda bekerja untuk membangun rumah Anda sendiri yang kokoh.",
+   "Kegembiraan dan ekspresi diri mungkin tidak datang begitu saja. Disiplin yang kreatif dan kasih yang sabar mendatangkan pahala yang dalam.",
+   "Anda teliti dalam bekerja. Kebiasaan tetap lebih bermanfaat bagi Anda daripada jam kerja yang panjang.",
+   "Anda mendekati komitmen dengan hati-hati. Kemitraan yang langgeng dan matang cocok untuk Anda dan meningkat seiring berjalannya waktu.",
+   "Anda menghadapi masalah yang mendalam dengan bijaksana. Mempercayai orang lain dengan keintiman dan berbagi uang adalah pelajaran yang lambat.",
+   "Anda memeriksa keyakinan secara kritis. Pembelajaran yang serius dapat memberi Anda otoritas yang nyata.",
+   "Saturnus kuat di sini. Karier membutuhkan usaha yang panjang dan dapat membawa pencapaian serta tanggung jawab yang langgeng.",
+   "Anda memilih teman dengan hati-hati. Beberapa orang yang setia lebih berarti daripada banyak orang.",
+   "Anda mungkin membawa kekhawatiran tersembunyi. Kesendirian dan dukungan yang jujur ​​mengubah mereka menjadi kekuatan yang tenang."
+  ],
+  "Uranus": [
+   "Anda tampil orisinal dan tidak dapat diprediksi, serta membutuhkan kebebasan untuk menjadi diri sendiri.",
+   "Pendapatan bisa berubah secara tiba-tiba. Anda menemukan cara yang tidak biasa untuk mendapatkan dan menghargai kemandirian dibandingkan keamanan.",
+   "Pikiran Anda bekerja dalam sekejap. Anda memiliki ide-ide yang tidak biasa dan berita tak terduga dari orang-orang terdekat.",
+   "Rumah mungkin sering berubah atau terlihat berbeda dari rumah orang lain. Anda membutuhkan kebebasan dalam kehidupan keluarga.",
+   "Cinta dan kreativitas itu mengasyikkan dan tidak konvensional. Anda menyukai kejutan dan orisinalitas.",
+   "Anda memerlukan variasi dan otonomi di tempat kerja, dan mungkin lebih menyukai metode baru di bidang kesehatan.",
+   "Kemitraan memerlukan ruang dan dapat dimulai atau berubah secara tiba-tiba.",
+   "Transformasi yang tiba-tiba mengguncang Anda dan membebaskan Anda. Anda penasaran dengan topik yang tabu.",
+   "Anda memegang keyakinan independen dan tertarik pada perjalanan yang tidak direncanakan dan bidang studi baru.",
+   "Karier Anda bisa mengalami perubahan yang mengejutkan. Inovasi atau wirausaha mungkin cocok untuk Anda.",
+   "Anda merasa nyaman berada dalam kelompok progresif dengan teman-teman yang tidak biasa dan harapan yang berani.",
+   "Anda memiliki intuisi yang tiba-tiba dan sifat memberontak yang muncul di bawah permukaan."
+  ],
+  "Neptune": [
+   "Anda tampak lembut, sulit dipahami, atau mempesona, dan orang lain mungkin memproyeksikan gambaran mereka sendiri kepada Anda.",
+   "Uang bisa terasa kabur. Rekening yang jelas membantu, sedangkan imajinasi dapat menjadi sumber pendapatan.",
+   "Anda berpikir secara puitis dan intuitif. Jagalah agar tidak terjadi kesalahpahaman dalam percakapan sehari-hari.",
+   "Rumah dan keluarga membawa kerinduan atau misteri. Anda mencari perlindungan, perlindungan yang damai.",
+   "Anda mencintai secara romantis dan berkreasi dengan imajinasi. Bandingkan cita-cita dengan kenyataan.",
+   "Anda melayani dengan belas kasih. Sensitivitas membutuhkan istirahat dan perhatian yang cermat terhadap apa yang Anda konsumsi.",
+   "Anda mencari pendamping jiwa. Lihat pasangan dengan jelas dan penuh kasih sayang.",
+   "Anda merasakan arus tersembunyi dalam keintiman. Jaga agar keuangan bersama tetap transparan.",
+   "Pencarian spiritual, tempat-tempat jauh dan inspirasi memandu pandangan Anda.",
+   "Anda mungkin mengikuti panggilan dalam bidang seni, kepedulian, atau keyakinan, meskipun jalannya terkadang tampak tidak jelas.",
+   "Anda berbagi cita-cita dengan teman dan kelompok, dan harus memilih tujuan dengan mata terbuka.",
+   "Neptunus betah di sini: mimpi, meditasi, dan kesendirian menghubungkan Anda dengan sumber batin yang dalam."
+  ],
+  "Pluto": [
+   "Anda memiliki kehadiran yang kuat dan menembus serta menemukan kembali diri Anda lebih dari sekali.",
+   "Uang dan nilai adalah masalah intensitas. Anda mungkin kalah dan membangun kembali, mendapatkan banyak akal.",
+   "Kata-kata dan pikiranmu sangat menusuk. Anda menyelidiki dan membujuk.",
+   "Sejarah keluarga mempunyai kekuatan yang kuat. Menyembuhkan akar Anda mengubah hidup Anda.",
+   "Cinta dan kreativitas menghabiskan banyak waktu. Penciptaan dapat memperbaharui Anda.",
+   "Anda bekerja dengan intensitas tinggi dan dapat mengubah kebiasaan sehari-hari Anda.",
+   "Hubungan mengubah Anda secara mendalam. Kekuasaan harus dibagi secara adil.",
+   "Pluto betah di sini. Anda dibangun untuk menghadapi krisis, kehilangan, dan pembaruan dengan kekuatan yang tidak biasa.",
+   "Keyakinan Anda sangat kuat dan dapat diubah dengan belajar atau bepergian.",
+   "Anda terdorong untuk memiliki pengaruh nyata dalam pekerjaan Anda, dan karier Anda mungkin akan terlahir kembali.",
+   "Anda mencari perubahan melalui kelompok, dan persahabatan bisa menjadi intens.",
+   "Anda memiliki kekuatan yang dalam dan tersembunyi. Melihat dengan jujur ​​ke dalam akan melepaskannya."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Kehendak dan perasaan bertindak sebagai satu kesatuan. Anda tahu apa yang Anda inginkan dan mengejarnya dengan sepenuh hati, meskipun Anda mungkin lambat dalam melihat pandangan lain.",
+   "sxt": "Tujuan dan kebutuhan Anda saling mendukung, memberikan hubungan yang mudah dengan orang lain dan perasaan tenang.",
+   "sqr": "Apa yang Anda inginkan dan apa yang Anda perlukan dipisahkan. Ketegangan mendorong Anda untuk tumbuh dan memberi ruang bagi keduanya.",
+   "tri": "Kepala dan hati mengalir bersamaan. Anda merasa nyaman dengan diri sendiri dan pulih dengan baik dari kemunduran.",
+   "opp": "Anda merasa terpecah antara arah Anda sendiri dan kebutuhan atau hubungan dekat Anda. Keseimbangan muncul dengan melihat kedua sisi."
+  },
+  "Sun-Mercury": {
+   "cnj": "Pemikiran dan identitas Anda menyatu erat. Anda berbicara sendiri dengan keyakinan, meskipun mundur untuk menjaga jarak bisa membantu."
+  },
+  "Sun-Venus": {
+   "cnj": "Kehangatan, pesona, dan kecintaan pada keindahan adalah bagian dari diri Anda. Anda mencari kasih sayang dan harmoni."
+  },
+  "Sun-Mars": {
+   "cnj": "Anda memiliki banyak energi dan keberanian. Anda bertindak tegas, dan membutuhkan pelampiasan agar kekerasan tidak menjadi ketidaksabaran.",
+   "sxt": "Keinginan dan dorongan Anda bekerja sama. Anda siap mengambil peluang dan bekerja dengan baik dengan orang-orang yang aktif.",
+   "sqr": "Energi bertemu dengan hambatan, menghasilkan gesekan dan dorongan yang hebat. Kesabaran mengubah pertengkaran menjadi prestasi.",
+   "tri": "Keyakinan dan tindakan mengalir secara alami. Anda memiliki stamina dan memimpin tanpa memaksa.",
+   "opp": "Yang lain menantang keinginan Anda. Konfrontasi langsung namun adil lebih bermanfaat bagi Anda daripada menahan diri atau menyerang."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Anda optimis, murah hati, dan bersemangat untuk berkembang. Waspadai kelebihan dan rasa percaya diri yang berlebihan.",
+   "sxt": "Peluang datang melalui niat baik dan rasa ingin tahu saat Anda meraihnya.",
+   "sqr": "Ambisi bisa melampaui batas. Antusiasme yang besar bekerja paling baik dengan rencana yang realistis.",
+   "tri": "Keyakinan dalam hidup datang dengan mudah, dan sering kali menarik dukungan dan nasib baik.",
+   "opp": "Anda mungkin menjanjikan banyak hal atau bertentangan dengan keyakinan. Moderasi dan mendengarkan membawa pertumbuhan."
+  },
+  "Sun-Saturn": {
+   "cnj": "Anda serius dan disiplin. Keraguan terhadap diri sendiri bisa menjadi berat sejak dini dan berkembang menjadi otoritas yang kuat.",
+   "sxt": "Disiplin mendukung tujuan Anda. Anda membangun dengan mantap dan dipercaya dengan tanggung jawab.",
+   "sqr": "Anda menemui rintangan dan kritik batin. Kegigihan melalui mereka membentuk kekuatan yang nyata.",
+   "tri": "Kesabaran dan tujuan bekerja sama. Proyek yang panjang berhasil dan keandalan Anda dihormati.",
+   "opp": "Figur otoritas atau tugas mungkin tampak menghalangi Anda. Memiliki tanggung jawab membuat Anda bebas."
+  },
+  "Sun-Uranus": {
+   "cnj": "Anda mandiri dan orisinal. Anda membutuhkan kebebasan dan mungkin berubah arah secara tiba-tiba.",
+   "sxt": "Anda menyambut perubahan dan ide-ide segar yang mengekspresikan siapa Anda.",
+   "sqr": "Kegelisahan mendorong setiap batasan. Pilihlah pemberontakan Anda, dan perubahan menjadi pembaruan.",
+   "tri": "Orisinalitas mengalir dengan mudah. Anda beradaptasi dengan baik dan menginspirasi orang lain untuk menjadi diri mereka sendiri.",
+   "opp": "Orang lain mungkin meresahkan Anda, atau Anda sendiri. Hubungan membutuhkan kedekatan dan ruang."
+  },
+  "Sun-Neptune": {
+   "cnj": "Anda imajinatif dan sensitif, dengan diri yang terasa keropos. Tujuan yang jelas melindungi hadiah Anda.",
+   "sxt": "Inspirasi dan kasih sayang tersedia untuk pekerjaan dan hubungan Anda.",
+   "sqr": "Kebingungan atau idealisme dapat mengaburkan arah Anda. Mendasarkan impian Anda menjauhkan Anda dari kekecewaan.",
+   "tri": "Imajinasi dan empati mengalir secara alami ke dalam seni, kepedulian, atau kehidupan spiritual.",
+   "opp": "Anda mungkin mengidealkan orang lain atau kehilangan diri Anda di dalamnya. Batasan yang jujur ​​membantu Anda melihat dengan jelas."
+  },
+  "Sun-Pluto": {
+   "cnj": "Anda memiliki kemauan yang kuat dan mengalami perubahan besar. Kekuatan yang digunakan secara sadar menjadikan Anda kekuatan untuk pembaharuan.",
+   "sxt": "Anda dapat memanfaatkan cadangan yang dalam dan melakukan perubahan dengan cara yang tenang dan efektif.",
+   "sqr": "Perebutan kekuasaan menguji Anda. Melepaskan kendali jika memungkinkan akan membawa transformasi.",
+   "tri": "Kedalaman dan kekuatan datang secara alami. Anda menangani krisis dengan tekad.",
+   "opp": "Pertemuan dengan orang-orang berkuasa mengungkapkan kekuatan Anda sendiri. Kerja sama lebih baik daripada dominasi."
+  },
+  "Moon-Mercury": {
+   "cnj": "Perasaan dan pikiran mempunyai hubungan yang sangat erat. Anda mudah mengekspresikan emosi dan berpikir dengan sensitif.",
+   "sxt": "Anda mengomunikasikan perasaan dengan mudah dan membaca orang lain dengan baik.",
+   "sqr": "Kepala dan hati mungkin berbeda pendapat. Kegugupan dan kekhawatiran mereda saat Anda menyebutkan apa yang Anda rasakan.",
+   "tri": "Pikiran dan naluri Anda bekerja sama dengan lancar, dengan ingatan yang baik dan cara kata-kata yang alami.",
+   "opp": "Anda berayun antara alasan dan perasaan. Percakapan dengan orang lain membantu Anda mendamaikan mereka."
+  },
+  "Moon-Venus": {
+   "cnj": "Anda penuh kasih sayang dan ramah, dan membutuhkan keharmonisan, kenyamanan dan keindahan di sekitar Anda.",
+   "sxt": "Kebaikan dan pesona datang dengan mudah dan menjadikan Anda teman yang menyenangkan.",
+   "sqr": "Apa yang menenangkan Anda dan siapa yang Anda cintai mungkin bertentangan. Perhatikan kesenangan saat perasaan tidak terpenuhi.",
+   "tri": "Kehangatan mengalir secara alami. Anda memberi dan menerima kasih sayang dengan mudah.",
+   "opp": "Anda mencari kedekatan namun mempertimbangkannya dengan kenyamanan Anda sendiri. Permintaan yang jujur ​​meningkatkan hubungan."
+  },
+  "Moon-Mars": {
+   "cnj": "Perasaan cepat dan kuat. Anda bereaksi dengan keberanian dan semangat, dan gerakan membantu melepaskannya.",
+   "sxt": "Anda bertindak berdasarkan naluri secara efektif dan membela orang-orang yang dekat dengan Anda.",
+   "sqr": "Iritasi dan dorongan hati dapat membebani kehidupan rumah tangga. Salurkan energi sebelum tumpah.",
+   "tri": "Emosi memicu tindakan dengan lancar. Anda berani, lugas, dan protektif.",
+   "opp": "Orang lain dengan mudah memancing perasaan Anda. Menahan amarah akan mencegah pertengkaran yang tidak perlu."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Anda murah hati, hangat dan penuh harapan, dengan emosi yang besar dan hati yang besar.",
+   "sxt": "Sifat ceria dan suka menolong menarik niat baik dan dukungan.",
+   "sqr": "Perasaan bisa berlebihan. Moderasi menjaga kemurahan hati agar tidak melampaui batas.",
+   "tri": "Keyakinan emosional dan kebaikan muncul secara alami, sering kali disertai rasa diperhatikan.",
+   "opp": "Anda mungkin memberi terlalu banyak atau berharap terlalu banyak. Ekspektasi yang terukur menjaga obligasi tetap sehat."
+  },
+  "Moon-Saturn": {
+   "cnj": "Anda pendiam dan patuh pada perasaan. Belajar menerima perhatian melembutkan kesepian lama.",
+   "sxt": "Kemantapan mendukung emosi Anda. Anda dapat diandalkan dan praktis di bawah tekanan.",
+   "sqr": "Perasaan bertemu dengan kritik diri atau beban. Kelembutan terhadap diri sendiri membangun ketahanan yang langgeng.",
+   "tri": "Anda tenang, sabar dan setia, mampu memikul tanggung jawab tanpa putus asa.",
+   "opp": "Kedekatan mungkin terasa seperti kewajiban. Kesepakatan yang jelas dan matang memungkinkan tumbuhnya kehangatan."
+  },
+  "Moon-Uranus": {
+   "cnj": "Anda membutuhkan kebebasan emosional dan kegembiraan. Suasana hati bisa berubah dalam sekejap.",
+   "sxt": "Anda menikmati hal-hal baru dan menjalin hubungan yang tidak biasa dan hidup.",
+   "sqr": "Perasaan gelisah mengganggu rutinitas. Membangun ruang untuk kebebasan dalam hubungan yang erat akan membantu.",
+   "tri": "Naluri Anda sangat inventif dan Anda mengambil perubahan dengan tenang.",
+   "opp": "Anda menarik orang-orang yang tidak terduga atau membutuhkan jarak secara tiba-tiba. Keamanan dan kebebasan meminta keseimbangan."
+  },
+  "Moon-Neptune": {
+   "cnj": "Anda sangat sensitif dan imajinatif, mudah tergerak dan membutuhkan ketenangan.",
+   "sxt": "Empati dan imajinasi dengan lembut memperkaya hubungan Anda.",
+   "sqr": "Suasana hati bisa berkabut dan batasannya tipis. Istirahat dan fakta yang jelas membuat Anda tetap stabil.",
+   "tri": "Aliran welas asih dan intuisi, seni yang bergizi, kepedulian dan perasaan spiritual.",
+   "opp": "Anda mungkin mengidealkan atau menyelamatkan orang lain. Melihat orang apa adanya melindungi hati Anda."
+  },
+  "Moon-Pluto": {
+   "cnj": "Emosi sangat kuat dan semuanya atau tidak sama sekali. Anda merasa sangat dalam dan diubah oleh apa yang Anda rasakan.",
+   "sxt": "Wawasan emosional membantu Anda mendukung orang lain melalui perubahan sulit.",
+   "sqr": "Ketakutan akan kehilangan bisa mendatangkan kendali atau kecemburuan. Kepercayaan tumbuh ketika perasaan dihadapi secara terbuka.",
+   "tri": "Anda memiliki kekuatan emosional yang besar dan melihat apa yang ada di balik permukaan dengan mudah.",
+   "opp": "Ikatan yang erat membangkitkan perasaan mendalam dan perebutan kekuasaan. Kejujuran tanpa kendali menyembuhkan mereka."
+  },
+  "Mercury-Venus": {
+   "cnj": "Anda berbicara dan menulis dengan anggun. Kebijaksanaan dan telinga artistik mewarnai pemikiran Anda.",
+   "sxt": "Kata-kata yang menyenangkan dan selera yang baik membantu Anda mendapatkan teman dan kesepakatan."
+  },
+  "Mercury-Mars": {
+   "cnj": "Pikiran Anda tajam dan agresif. Anda memutuskan dengan cepat dan berbicara terus terang.",
+   "sxt": "Anda dengan mudah mengubah ide menjadi tindakan dan memperdebatkan suatu kasus dengan baik.",
+   "sqr": "Kata-kata bisa menjadi senjata. Berhenti sejenak sebelum menjawab akan menyelamatkan pertengkaran.",
+   "tri": "Pemikiran cepat dan energi bekerja sama, memberikan kecerdikan praktis dan keberanian dalam berbicara.",
+   "opp": "Perdebatan menarik Anda. Mendengarkan membuat argumen Anda jauh lebih kuat."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Anda berpikir besar dan menikmati belajar, mengajar, dan mendiskusikan ide.",
+   "sxt": "Keingintahuan dan optimisme membuka peluang melalui studi dan kontak.",
+   "sqr": "Antusiasme bisa mengalahkan fakta. Periksa detailnya sebelum berjanji.",
+   "tri": "Anda menggabungkan keluasan dengan akal sehat dan mengekspresikan diri Anda dengan murah hati.",
+   "opp": "Pendapat mungkin bertentangan. Memegang pandangan Anda dengan ringan akan memperluasnya."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Pemikiran Anda serius, tepat dan metodis, terkadang pesimis.",
+   "sxt": "Konsentrasi dan perencanaan yang baik membantu Anda menguasai mata pelajaran yang menuntut.",
+   "sqr": "Keraguan dapat memperlambat kemampuan bicara atau pembelajaran Anda. Latihan membangun keahlian nyata.",
+   "tri": "Anda bernalar dengan bijaksana dan sabar, dan perkataan Anda dapat dipercaya.",
+   "opp": "Anda menemui kritik atau pandangan yang berlawanan. Menjawab dengan bukti memperkuat pikiran Anda."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Anda memiliki pikiran yang cepat dan inventif yang melampaui orang lain.",
+   "sxt": "Ide dan teknologi segar siap datang kepada Anda.",
+   "sqr": "Pikiran Anda berpacu dan Anda mungkin memancing efeknya. Grounding membantu wawasan mendarat.",
+   "tri": "Pemikiran orisinal mengalir dengan jernih. Anda melihat solusi baru.",
+   "opp": "Anda menikmati pandangan yang menantang dan diterima. Bersiaplah untuk mendengarkan pihak lain."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Anda berpikir dalam gambaran dan intuisi. Imajinasi itu kaya; periksa faktanya.",
+   "sxt": "Anda mengekspresikan perasaan dan gagasan halus dengan kepekaan.",
+   "sqr": "Ketidakjelasan atau penipuan diri sendiri bisa saja terjadi. Menuliskan segala sesuatunya dengan jelas akan membantu.",
+   "tri": "Intuisi dan kecerdasan bekerja sama, mendukung puisi, musik, dan wawasan.",
+   "opp": "Anda mungkin disesatkan atau disalahpahami. Ajukan pertanyaan yang jelas."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Pikiran Anda menggali sampai ke akar-akarnya. Anda persuasif dan sulit ditipu.",
+   "sxt": "Anda memiliki bakat untuk meneliti dan mengatakan hal-hal yang penting.",
+   "sqr": "Pikiran bisa menjadi obsesif atau argumen yang mengendalikan. Biarkan beberapa pertanyaan beristirahat.",
+   "tri": "Anda memahami motif tersembunyi dengan mudah dan berbicara dengan kekuatan yang tenang.",
+   "opp": "Perebutan kekuasaan secara verbal mungkin timbul. Kebenaran yang diungkapkan tanpa tekanan akan menghasilkan lebih banyak kemenangan."
+  },
+  "Venus-Mars": {
+   "cnj": "Ketertarikan dan keinginan menyatu. Anda penuh gairah, magnetis, dan kreatif.",
+   "sxt": "Kasih sayang dan inisiatif berpadu menyenangkan, membantu cinta dan seni.",
+   "sqr": "Apa yang Anda sukai dan apa yang Anda kejar mungkin berbenturan, menimbulkan panas dan ketegangan dalam percintaan.",
+   "tri": "Hasrat dan kelembutan mengalir bersamaan dengan pesona alam.",
+   "opp": "Ketertarikan yang kuat terhadap orang lain muncul seiring dengan gesekan. Memberi dan menerima menjaga gairah tetap sehat."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Anda murah hati, mudah bergaul dan menyukai kesenangan dan keindahan.",
+   "sxt": "Keramahan membawa peluang menyenangkan dan kebersamaan yang baik.",
+   "sqr": "Pemanjaan atau pemborosan dapat menggoda Anda. Nikmati secara terukur.",
+   "tri": "Anugerah dan nasib baik dalam hubungan datang dengan mudah.",
+   "opp": "Anda mungkin berharap banyak dari cinta. Rasa syukur menyeimbangkannya."
+  },
+  "Venus-Saturn": {
+   "cnj": "Anda mencintai dengan hati-hati dan setia, dan mungkin takut ditolak sebelum percaya.",
+   "sxt": "Kesetiaan dan akal sehat membuat hubungan dan keuangan awet.",
+   "sqr": "Cinta bisa terasa dibatasi atau tidak dibalas. Harga diri adalah pekerjaan di sini.",
+   "tri": "Kasih sayang Anda stabil dan semakin dalam seiring berjalannya waktu. Anda membuat sesuatu dengan baik.",
+   "opp": "Tugas dan kasih sayang saling tarik menarik. Komitmen yang matang mendamaikan mereka."
+  },
+  "Venus-Uranus": {
+   "cnj": "Anda tertarik pada hal-hal yang tidak biasa dan membutuhkan kebebasan dalam cinta.",
+   "sxt": "Persahabatan yang seru dan cita rasa seni yang segar meramaikan hidup Anda.",
+   "sqr": "Ketertarikan bisa terjadi secara tiba-tiba dan tidak stabil. Kebebasan yang dibicarakan secara terbuka bertahan lebih lama.",
+   "tri": "Anda mencintai dengan cara yang terbuka dan orisinal yang membuat orang lain bisa bernapas.",
+   "opp": "Kedekatan dan kemandirian silih berganti. Pengaturan yang jujur ​​cocok untuk Anda."
+  },
+  "Venus-Neptune": {
+   "cnj": "Anda mencintai secara idealis dan memiliki imajinasi yang halus dan melamun.",
+   "sxt": "Kelembutan dan kepekaan artistik muncul dengan mudah.",
+   "sqr": "Ilusi atau kekecewaan bisa muncul setelah idealisme romantis. Lihatlah sebelum Anda menyerahkan diri.",
+   "tri": "Cinta kasih sayang dan inspirasi kreatif mengalir dengan mudah.",
+   "opp": "Anda mungkin melihat pada pasangan apa yang ingin Anda lihat. Kejelasan melindungi pengabdian Anda."
+  },
+  "Venus-Pluto": {
+   "cnj": "Cinta itu intens dan mentransformasikan. Anda ingin kedalaman total.",
+   "sxt": "Anda membentuk ikatan yang setia dan mendalam serta memiliki selera yang menarik.",
+   "sqr": "Kecemburuan atau keterpaksaan bisa memasuki cinta. Melepaskan kendali akan memulihkannya.",
+   "tri": "Perasaan mendalam dan kesetiaan mengalir secara alami, dengan kekuatan kreatif yang kuat.",
+   "opp": "Hubungan membawa perebutan kekuasaan dan pembaruan. Kesetaraan sangatlah penting."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Anda bertindak dengan berani dan dalam skala besar. Arahkan antusiasme Anda dan itu akan menghasilkan banyak hal.",
+   "sxt": "Anda memanfaatkan peluang dengan energi dan waktu yang tepat.",
+   "sqr": "Penjangkauan berlebihan dan pengambilan risiko menggoda Anda. Pacu ambisi Anda.",
+   "tri": "Tindakan percaya diri bertemu dengan keberuntungan. Anda giat dan adil.",
+   "opp": "Anda mungkin berselisih soal prinsip. Olahraga dan kompetisi yang jujur ​​​​menggunakan energi dengan baik."
+  },
+  "Mars-Saturn": {
+   "cnj": "Drive bertemu dengan pengekangan. Anda dapat menanggung banyak beban dan bekerja dengan disiplin yang tinggi.",
+   "sxt": "Anda menerapkan upaya secara metodis dan menyelesaikan apa yang Anda mulai.",
+   "sqr": "Rasanya seperti berkendara dengan rem menyala. Kecepatan yang stabil mengubah frustrasi menjadi penguasaan.",
+   "tri": "Kombinasi keberanian dan kesabaran, ideal untuk tugas yang sulit dan panjang.",
+   "opp": "Anda menghadapi oposisi atau otoritas secara langsung. Kegigihan yang tegas dan tenang adalah yang terbaik."
+  },
+  "Mars-Uranus": {
+   "cnj": "Energi Anda eksplosif dan mandiri. Berhati-hatilah dengan tergesa-gesa.",
+   "sxt": "Anda bertindak kreatif dan menikmati eksperimen yang berani.",
+   "sqr": "Ketidaksabaran dan gerakan tiba-tiba dapat menyebabkan kecelakaan atau kerusakan. Berikan energi jalan keluar yang aman.",
+   "tri": "Anda bertindak cepat dan orisinal, dengan refleks yang baik.",
+   "opp": "Yang lain memprovokasi pemberontakan Anda. Memilih momen membuat Anda bebas tanpa kerusakan."
+  },
+  "Mars-Neptune": {
+   "cnj": "Dorongan Anda terinspirasi oleh cita-cita, meskipun energinya tidak merata.",
+   "sxt": "Anda menempatkan tindakan demi imajinasi dan kasih sayang.",
+   "sqr": "Kebingungan dapat melemahkan usaha atau menyembunyikan kemarahan. Perjelas apa yang Anda inginkan.",
+   "tri": "Anda bertindak dengan kepekaan dan keanggunan, dalam seni, penyembuhan, atau tujuan.",
+   "opp": "Orang lain mungkin menyesatkan atau menguras tenaga Anda. Kejujuran langsung melindungi kekuatan Anda."
+  },
+  "Mars-Pluto": {
+   "cnj": "Anda memiliki kemauan dan stamina yang kuat. Gunakan secara sadar.",
+   "sxt": "Anda mengejar tujuan dengan kekuatan yang terfokus dan strategis.",
+   "sqr": "Perebutan kekuasaan bisa berubah menjadi sengit. Hindari memaksakan hasil.",
+   "tri": "Kekuatan besar akan mengalir ketika dibutuhkan, terutama di saat krisis.",
+   "opp": "Anda bertemu lawan yang kuat. Menolak untuk ditarik ke dalam dominasi akan mempertahankan kekuatan Anda."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Ekspansi dan kehati-hatian bekerja sama ketika Anda dengan sabar membangun visi yang besar.",
+   "sxt": "Optimisme realistis membantu Anda membuat rencana dan berkembang.",
+   "sqr": "Anda berayun antara harapan dan keraguan. Waktu dan keseimbangan adalah pelajarannya.",
+   "tri": "Visi dan disiplin bekerja sama, mendukung kesuksesan yang langgeng.",
+   "opp": "Pertumbuhan dan keamanan tampaknya bertentangan. Timbang keduanya sebelum memutuskan."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Keterbukaan yang tiba-tiba dan cinta kebebasan menandai Anda dan orang-orang yang lahir di dekat Anda.",
+   "sxt": "Anda menyambut kemajuan dan kejutan keberuntungan.",
+   "sqr": "Pengambilan risiko yang gegabah dapat menggagalkan rencana. Pertahankan margin keamanan.",
+   "tri": "Ide-ide baru membawa keberuntungan.",
+   "opp": "Anda sangat menolak dogma. Kebebasan tumbuh ketika dibagikan dengan orang lain."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Anda idealis dan terbuka secara spiritual, dengan imajinasi yang luas.",
+   "sxt": "Belas kasih dan keyakinan secara diam-diam memperluas dunia Anda.",
+   "sqr": "Harapan besar bisa berubah menjadi ilusi. Uji dengan lembut.",
+   "tri": "Inspirasi dan kebaikan mengalir, menunjang seni dan kehidupan spiritual.",
+   "opp": "Keyakinan mungkin lebih cepat dari kenyataan. Ketajaman melindungi kemurahan hati Anda."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Anda memiliki ambisi besar dan kekuatan untuk bertransformasi.",
+   "sxt": "Anda menggunakan pengaruh dengan baik dan tumbuh melalui pembelajaran mendalam.",
+   "sqr": "Dorongan akan kekuasaan atau kepastian bisa melampaui batas. Bertindak dengan hati nurani.",
+   "tri": "Anda beregenerasi dan sukses melalui tekad dan visi.",
+   "opp": "Bentrokan keyakinan dan kekuasaan menguji Anda. Keterbukaan membuat kekuatan Anda tetap kuat."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Anda dan kelompok usia Anda berupaya menyesuaikan hal baru ke dalam struktur yang bertahan lama.",
+   "sxt": "Anda dapat melakukan reformasi dengan sabar dan praktis.",
+   "sqr": "Yang lama dan yang baru bertabrakan, menimbulkan ketegangan antara keamanan dan kebebasan.",
+   "tri": "Inovasi dan disiplin saling mendukung.",
+   "opp": "Tradisi dan perubahan saling berhadapan. Pilih apa yang akan disimpan dan apa yang akan diperbarui."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Anda berusaha memberikan bentuk pada cita-cita, terkadang bergulat dengan keraguan.",
+   "sxt": "Belas kasih praktis mengubah impian menjadi hasil.",
+   "sqr": "Ketakutan dan kebingungan bisa bercampur. Langkah-langkah kecil yang konkrit akan membantu.",
+   "tri": "Imajinasi memperoleh struktur dan daya tahan.",
+   "opp": "Realitas dan cita-cita terpisah. Keduanya layak mendapat tempat."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Anda menghadapi tekanan berat dengan daya tahan yang tinggi.",
+   "sxt": "Tekad membangun kembali apa yang perlu dibangun kembali.",
+   "sqr": "Masalah daya dan kontrol yang besar menguji generasi Anda. Ketahanan adalah anugerah.",
+   "tri": "Kekuatan disiplin membawa Anda melalui perubahan besar.",
+   "opp": "Anda menghadapi kekuatan yang tidak bisa digerakkan. Kesabaran dan integritas bertahan lebih lama dari mereka."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Generasi Anda memadukan penemuan dengan cita-cita baru.",
+   "sxt": "Generasi Anda menemukan hubungan baru antara teknologi, imajinasi, dan kasih sayang.",
+   "sqr": "Generasi Anda merasakan ketegangan antara perubahan mendadak dan impian kolektif.",
+   "tri": "Generasi Anda menggabungkan orisinalitas dan inspirasi dengan mudah.",
+   "opp": "Generasi Anda berada di antara revolusi dan kekecewaan."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Generasi Anda membawa kekuatan untuk pembaharuan radikal.",
+   "sxt": "Generasi Anda membawa perubahan melalui inovasi dan ketekunan.",
+   "sqr": "Generasi Anda hidup dalam pergolakan dan tuntutan kebebasan dari kekuasaan lama.",
+   "tri": "Generasi Anda membentuk kembali masyarakat dengan keyakinan kreatif.",
+   "opp": "Generasi Anda menghadapi konfrontasi antara pemberontakan dan kekuasaan yang mengakar."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Generasi Anda sedang mengalami perubahan besar dalam cita-cita kolektif.",
+   "sxt": "Generasi Anda perlahan-lahan mengubah spiritualitas dan imajinasi bersama.",
+   "sqr": "Generasi Anda bergulat dengan kekecewaan dan perubahan nilai-nilai.",
+   "tri": "Generasi Anda memiliki akses mudah terhadap pembaruan spiritual yang mendalam.",
+   "opp": "Generasi Anda mempertimbangkan cita-cita dengan realitas kekuasaan."
+  }
+ }
+}

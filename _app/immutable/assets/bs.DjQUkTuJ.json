@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Susrećete se sa svetom direktno. Drugi vide nekoga direktnog, brzog i voljnog da ide prvi, čak i prije nego što se osjećate potpuno spremni.",
+  "Činite se mirnim i postojanim. Odvajate si vremena, vjerujete u ono što možete dodirnuti i teško vas je odgurnuti od kursa.",
+  "Delujete kao živahni i radoznali. Povezujete se kroz razgovor, primjećujete mnogo stvari odjednom i brzo se prilagođavate novoj kompaniji.",
+  "Nežno i pažljivo pristupate životu. Prvo pročitate raspoloženje u sobi, a otvorite kada se osjećate sigurnim.",
+  "Dolazite sa toplinom i prisustvom. Ljudi vas primećuju, a vi volite da izlazite u susret životu velikodušno i od srca.",
+  "Izgledate kao promišljeni i precizni. Pazite na detalje, volite biti korisni i više volite razumjeti prije nego što preduzmete.",
+  "Susrećete druge sa milošću i poštenjem. Tražite ravnotežu, vodite računa o tome kako stvari izgledaju i često vidite obje strane.",
+  "Delujete kao intenzivni i privatni. Pažljivo posmatrate, u početku malo otkrivate i potpuno se posvetite kada odlučite.",
+  "Život dočekujete s optimizmom i pokretom. Djelujete otvoreno i iskreno, i privlači vas gdje god se može još naučiti.",
+  "Delujete kao ozbiljni, sposobni i samokontrolisani. Planirate svoje korake i često postajete lakši s godinama.",
+  "Delujete nezavisno i pomalo neobično. Druželjubivi ste, ali držite distancu i volite da radite stvari na svoj način.",
+  "Činite se mekim, otvorenim i teškim za prikovati. Pokupite osjećaje oko sebe i prilagodite se poput vode."
+ ],
+ "sign": {
+  "Sun": [
+   "Vaše osnovno ja je hrabro i pionirsko. Najživlje se osjećate kada započnete stvari, takmičite se i djelujete prema vlastitoj hrabrosti.",
+   "Vaše osnovno ja traži stabilnost i suštinu. Strpljivo gradite, uživate u čulima i ostajete odani onome što cijenite.",
+   "Vaše osnovno ja živi kroz ideje i razmjenu. Radoznalost vas pokreće, a raznolikost vas drži budnim i angažovanim.",
+   "Vaše osnovno ja je ukorijenjeno u brizi i pripadnosti. Vi štitite ono što je vaše i snažno vas vode osjećaj i pamćenje.",
+   "Vaše suštinsko ja želi da stvara i da blista. Toplina, ponos i velikodušnost su ključni za to ko ste.",
+   "Vaše osnovno ja poboljšava ono što dotiče. Smisao pronalazite u vještini, pažljivom radu i stvarnoj upotrebi.",
+   "Vaše osnovno ja traži harmoniju i partnerstvo. Razumijete sebe kroz druge i brinete o pravednosti i ljepoti.",
+   "Vaše suštinsko ja ide duboko. Želite istinu ispod površine, osjećate se snažno i možete se obnoviti nakon krize.",
+   "Vaše osnovno ja traži smisao. Sloboda, učenje, putovanja i iskreno vjerovanje održavaju rast vašeg duha.",
+   "Vaše osnovno ja cilja visoko i traje. Odgovornost, disciplina i stvarno postignuće daju vam osjećaj vrijednosti.",
+   "Vaše osnovno ja ceni nezavisnost i opšte dobro. Razmišljate unapred i opirete se da vas uguraju u kalup.",
+   "Vaše suštinsko ja je maštovito i saosećajno. Osjećate se povezanim s nečim većim i potrebno vam je vrijeme da sanjate i obnovite."
+  ],
+  "Moon": [
+   "Vaša osećanja brzo buknu i brzo prođu. Potrebna vam je akcija i nezavisnost da biste se osjećali sigurno, a ne volite da čekate.",
+   "Utjehu pronalazite u mirnim rutinama, dobroj hrani i poznatim stvarima. Raspoloženje vam je postojano, a nagle promjene vas uznemiruju.",
+   "Osećanja obrađujete razgovorom i promišljanjem o njima. Raznolikost vas smiruje, dok vas dosada čini nemirnim.",
+   "Mjesec vlada ovim znakom, tako da osjećaj dolazi prirodno. Potrebna vam je blizina i siguran dom i zapamtite kako su se ljudi ponašali prema vama.",
+   "Morate biti viđeni i cijenjeni. Raskošno pružate naklonost i osjećate se povrijeđeno kada vaša toplina prođe nezapaženo.",
+   "Osjećate se mirno kada je život u redu. Pokazujete brigu kroz praktičnu pomoć i brinete se kada stvari ostanu nedovršene.",
+   "Potrebni su vam mir i društvo. Konflikt vas uznemirava i osećate se smireno kada su odnosi pošteni, a okruženje prijatno.",
+   "Vaše emocije su duboke i privatne. Potrebno vam je povjerenje i potpuna iskrenost, a ne zaboravljate lako.",
+   "Potreban vam je prostor, nada i nešto čemu ćete se radovati. Vedrina je vaše utočište, a osjećaj zatvorenosti vas frustrira.",
+   "Držite osjećaje pod kontrolom i osjećate se sigurno kada ste kompetentni. Dopustiti drugima da se brinu o vama zahtijeva vježbu.",
+   "Odstupite da biste razumeli šta osećate. Potrebni su vam sloboda i prijateljstvo, a teške emocionalne zahtjeve iscrpljujete.",
+   "Upijate raspoloženja oko sebe. Saosećanje dolazi lako i potrebna vam je tišina, muzika ili samoća da biste ponovo pronašli sebe."
+  ],
+  "Mercury": [
+   "Razmišljate brzo i govorite direktno. Odmah shvatite poentu, uživate u debati i možete prebrzo donositi zaključke.",
+   "Razmišljate polako i temeljito. Više volite praktične činjenice, rijetko se predomislite i govorite mirnim glasom.",
+   "Merkur vlada ovim znakom: vaš um je brz, duhovit i svestran. Lako učite i volite riječi i veze.",
+   "Razmišljate pamćenjem i osjećajem. Pokupite ton koliko i sadržaj, i govorite pažljivo kada je tema lična.",
+   "Izražavate ideje sa samopouzdanjem i bojama. Vi ste prirodni pripovjedač koji ne voli da se vaš pogled odbacuje.",
+   "Merkur je ovdje jak: vi analizirate, sortirate i precizirate. Primjećujete greške koje drugima nedostaju i cijenite jasan, tačan jezik.",
+   "Pažljivo vagate ideje i govorite diplomatski. Uživate u poštenoj diskusiji, iako odluka može potrajati.",
+   "Razmišljaš kao istražitelj. Postavljate pronicljiva pitanja, osjetite ono što nije rečeno i svoje zaključke zadržavate za sebe.",
+   "Razmišljate u velikim slikama. Iskreni ste i entuzijastični, volite filozofiju i možete preći preko malih detalja.",
+   "Razmišljate na sređen, realističan način. Planirate unaprijed, govorite ekonomično i volite ideje koje se mogu provesti u djelo.",
+   "Razmišljate originalno i objektivno. Novi sistemi i neobične ideje vas privlače, a vi se čvrsto držite svojih zaključaka.",
+   "Razmišljate u slikama i utiscima. Intuicija vas vodi više od logike, a poezija ili muzika to mogu najbolje reći."
+  ],
+  "Venus": [
+   "Volite iskrom i direktnošću. Uživate u jurnjavi, govorite šta želite i potrebna vam je veza koja ostaje živa.",
+   "Venera vlada ovim znakom. Volite vjerno i senzualno, cijenite sigurnost i uživate u lijepim, dobro napravljenim stvarima.",
+   "Privlači vas duhovitost i dobar razgovor. Volite lakoću i raznolikost u ljubavi, i partnera koji vas drži radoznalim.",
+   "Volite nežno i zaštitnički. Pokazujete naklonost njegujući i potrebu da se osjećate emocionalno sigurni.",
+   "Volite velikodušno i dramatično. Želite lojalnost i divljenje i učinite da se ljudi koje volite osjećaju posebno.",
+   "Ljubav pokazujete kroz pažnju i praktičnu pomoć. Skromni ste u pogledu svojih osećanja i pažljivo birate.",
+   "Venera vlada ovim znakom. Partnerstvo, ljubaznost i ljepota su vam veoma važni, a vi radite na održavanju ravnoteže u odnosima.",
+   "Voliš sve ili ništa. Dubina i odanost važniji su od udobnosti, a ljubomora može biti izazov.",
+   "Volite slobodno i nadamo se. Zajednička avantura i iskrenost vas privlače, a posesivnost vas odvraća.",
+   "Volite ozbiljno i dugoročno. Odanost pokazujete kroz pouzdanost, a vaša naklonost se produbljuje s vremenom.",
+   "Vi cijenite prijateljstvo u ljubavi. Potreban vam je prostor da budete svoji i da vas privlače originalni, nezavisni ljudi.",
+   "Volite sa saosećanjem i maštom. Opraštate spremno i možda u nekom vidite ideal više od stvarnosti."
+  ],
+  "Mars": [
+   "Mars vlada ovim znakom: vaš nagon je trenutan i neustrašiv. Prvi djelujete, otvoreno se takmičite i brzo se oporavljate od ljutnje.",
+   "Delujete sporo, ali sa velikom izdržljivošću. Jednom kada se pokrenete teško vas je zaustaviti, a bijes se nagomilava mnogo prije nego što se pokaže.",
+   "Vaša energija prelazi u riječi i mnoge projekte odjednom. Dobro se raspravljate i potrebna vam je raznolikost da biste ostali motivirani.",
+   "Djelujete iz osjećaja i žestoko štitite. Ciljevima možete prići postrance, a ljutnja se može pokazati kao neraspoloženje.",
+   "Ponašate se s ponosom i hrabrošću. Dajete sve od sebe onome do čega vam je stalo i želite da vaš trud bude prepoznat.",
+   "Radite precizno i ​​uporno. Više volite jasnu metodu, a iritacija se može pretvoriti u kritiku.",
+   "Delujete kroz saradnju i pregovore. Ne volite otvorene sukobe, ali ćete se žestoko boriti protiv nepravednosti.",
+   "Vaša snaga volje je intenzivna i fokusirana. Strateški slijedite ciljeve i rijetko odustajete ili pokazujete svoju ruku.",
+   "Vaša energija prati vaša uvjerenja. Djelujete hrabro i entuzijastično i možete preuzeti više nego što možete završiti.",
+   "Mars je ovde uzvišen: ambicija je disciplinovana. Radite postojano prema udaljenim ciljevima i efikasno koristite energiju.",
+   "Borite se za ideje i grupe. Ponašate se nezavisno, ponekad buntovno, i opirete se da vam se naređuje.",
+   "Vaš nagon prati inspiraciju i raste i pada kao plima. Ponašate se dobro za druge i možete izbjeći direktnu konfrontaciju."
+  ],
+  "Jupiter": [
+   "Vi rastete kroz inicijativu. Samopouzdanje vam otvara vrata kada se usudite da počnete, iako žurba može prevazići.",
+   "Rastete kroz strpljenje i dobro upravljanje. Resursi se povećavaju kada ih stalno gradite i dijelite.",
+   "Vi rastete kroz učenje i kontakte. Vaša interesovanja su široka; dubina dolazi kada odaberete neke i ostanete s njima.",
+   "Jupiter je ovde egzaltiran. Velikodušnost, briga i osjećaj za porodicu donose rast i zaštitnu vrstu sreće.",
+   "Vi rastete kroz kreativno samopouzdanje. Vaša velikodušnost inspiriše druge, posebno kada se ne radi o aplauzu.",
+   "Vi rastete kroz vještine i usluge. Mala, pažljiva poboljšanja donose vam više od velikih gestova.",
+   "Vi rastete kroz partnerstvo i poštenje. Dobri saveznici, diplomatija i osjećaj za pravdu otvaraju vam put.",
+   "Rasteš kroz dubinu i hrabrost. Pronalazite priliku u istraživanju, zajedničkim resursima i vremenima promjena.",
+   "Jupiter vlada ovim znakom: vjera, učenje i putovanja dolaze prirodno, a optimizam vas često vodi naprijed.",
+   "Vi rastete kroz disciplinu. Uspjeh dolazi iz realnih planova i odgovornosti više nego iz slučajnosti.",
+   "Rastete kroz zajednicu i nove ideje. Tolerantni ste i nadamo se šta ljudi mogu postići zajedno.",
+   "Jupiter vlada ovim znakom: saosećanje i poverenje proširuju vaš život. Duhovne ili umjetničke potrage vas hrane."
+  ],
+  "Saturn": [
+   "Vaša lekcija je da postupate sa strpljenjem. Samopotvrđivanje se u početku može osjećati rizično, a s vježbom postaje stabilna hrabrost.",
+   "Vaša lekcija se tiče sigurnosti i vrijednosti. Naporno radite na stabilnosti i naučite da ste više od onoga što posjedujete.",
+   "Vaša lekcija se tiče razmišljanja i govora. Sumnja u vaš glas može sazreti u preciznu, ozbiljnu inteligenciju.",
+   "Vaša lekcija se tiče osjećaja sigurnosti. Rana rezerva oko emocija može prerasti u pouzdanu brigu o drugima i sebi.",
+   "Vaša lekcija se tiče samoizražavanja. Možda ćete oklijevati da izađete na scenu, a zatim steknete pravi autoritet stvarajući svejedno.",
+   "Vaša lekcija se tiče savršenstva i dužnosti. Vaša briga je velika snaga kada svaku manu prestanete tretirati kao neuspjeh.",
+   "Saturn je ovdje uzvišen: shvaćate obaveze ozbiljno i možete biti pošteni, strpljivi i pouzdani u partnerstvu.",
+   "Vaša lekcija se tiče povjerenja i kontrole. Direktno suočavanje sa strahovima daje vam neobičnu izdržljivost i dubinu.",
+   "Vaša lekcija se tiče vjerovanja. Testirate ideje prije nego im vjerujete i gradite filozofiju koja može podnijeti težinu.",
+   "Saturn vlada ovim znakom: ambicija, struktura i strpljenje su prirodni. Čuvajte se da ne nosite sve sami.",
+   "Saturn vlada ovim znakom: idealima dajete trajni oblik. Vaš izazov je da ostanete topli dok stojite odvojeno.",
+   "Vaša lekcija se tiče granica. Dati oblik snovima i reći ne gdje je potrebno pretvara osjetljivost u snagu."
+  ],
+  "Uranus": [
+   "Vaša generacija hrabro otvara nove terene, cijeneći individualnu hrabrost i iznenadne nove početke.",
+   "Vaša generacija trese novac, zemlju i materijalne vrijednosti, tražeći nove načine da ostanete sigurni.",
+   "Vaša generacija iznova osmišljava način na koji ljudi komuniciraju, razmišljaju i kreću se.",
+   "Vaša generacija mijenja ideje o domu, porodici i mjestu gdje mi pripadamo.",
+   "Vaša generacija se pobuni kroz samoizražavanje, kreativnost i nove vrste vodstva.",
+   "Vaša generacija transformiše rad, zdravlje i tehniku ​​kroz praktične inovacije.",
+   "Vaša generacija preispituje partnerstvo, pravdu i pravila zajedničkog života.",
+   "Vaša generacija izaziva tabue i traži radikalne promjene ispod površine.",
+   "Vaša generacija proširuje vidike, preispituje uvjerenja, obrazovanje i granice.",
+   "Vaša generacija ruši institucije i gradi nove strukture.",
+   "Uran je ovdje kod kuće: vaša generacija zagovara slobodu, nauku, mreže i kolektivne promjene.",
+   "Vaša generacija budi nove oblike mašte, duhovnosti i suosjećanja."
+  ],
+  "Neptune": [
+   "Vaša generacija sanja o herojima i pionirima i može idealizirati akciju i individualnu volju.",
+   "Vaša generacija idealizira prirodu, sigurnost i materijalnu udobnost i preispituje šta je zaista vrijedno.",
+   "Vaša generacija je očarana riječima, medijima i idejama, gdje se činjenice i fikcija lako zamagljuju.",
+   "Vaša generacija idealizira dom, domovinu i pripadnost.",
+   "Vaša generacija sanja kroz umjetnost, glamur i romantiku.",
+   "Vaša generacija traži ideale u zdravlju, poslu i službi i može biti skeptična prema vlastitim snovima.",
+   "Vaša generacija čezne za mirom, ljubavlju i harmonijom među ljudima.",
+   "Vašu generaciju privlače misterija i intenzitet, kao i razbijanje starih tabua.",
+   "Vaša generacija traži istinu u različitim vjerama i kulturama s nemirnim idealizmom.",
+   "Vaša generacija rastvara i ponovo zamišlja autoritet, tradiciju i strukture društva.",
+   "Vaša generacija sanja o povezanom čovječanstvu, zajedničkoj tehnologiji i jednakosti.",
+   "Neptun je ovdje kod kuće: vaša generacija je osjetljiva na samilost, maštu i nevidljivo."
+  ],
+  "Pluto": [
+   "Vaša generacija transformiše značenje identiteta i hrabrosti, često kroz preokret.",
+   "Vaša generacija je obilježena dubokim promjenama u bogatstvu, resursima i zemlji.",
+   "Vašu generaciju obilježavaju snažne promjene u informacijama i komunikaciji.",
+   "Vašu generaciju obilježavaju preokreti oko kuće, nacije i sigurnosti.",
+   "Vaša generacija je obilježena borbama oko moći, vodstva i samoizražavanja.",
+   "Vaša generacija transformiše posao, medicinu i način na koji je organizovan svakodnevni život.",
+   "Vaša generacija preoblikuje brak, zakon i odnos snaga među ljudima.",
+   "Pluton je ovdje kod kuće: vaša generacija se direktno suočava s moći, tabuom i krizom i traži obnovu.",
+   "Vaša generacija transformiše vjerovanje, religiju i doseg globalnog svijeta.",
+   "Vaša generacija demontira i ponovo gradi vlade, ekonomije i institucije.",
+   "Vaša generacija transformiše društvo kroz tehnologiju, mreže i kolektivnu moć.",
+   "Vaša generacija je obilježena rastvaranjem starih granica i potragom za smislom."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Vaš identitet je prikazan. Želite da živite po svojim uslovima, a vaše prisustvo i vitalnost oblikuju kako vas drugi vide.",
+   "Pronalazite sebe kroz ono što zaradite i izgradite. Sopstvena vrijednost i resursi su centralne teme.",
+   "Blistate kroz učenje, govor i pisanje. Braća i sestre, komšije i svakodnevna razmena važni su za vaš osećaj sebe.",
+   "Dom, porodica i korijeni su centralni. Svoju najvažniju zgradu možete raditi daleko od pogleda javnosti.",
+   "Morate stvarati i uživati. Igra, romansa, djeca i samoizražavanje vas oživljavaju.",
+   "Svrhu pronalazite u radu, vještini i službi. Zdravlje i dnevna rutina zaslužuju pravu pažnju.",
+   "Kroz partnerstvo otkrivate sebe. Značajni drugi, bliski saveznici i otvoreni rivali snažno oblikuju vaš put.",
+   "Privlači vas ono što je zajedničko i skriveno. Krize, intimnost i tuđi resursi mogu vas transformirati.",
+   "Tražite širi horizont. Učenje, putovanja, vjerovanje i poučavanje daju smjernice vašem životu.",
+   "Karijera i javni ugled su veoma važni. Želite postići nešto vidljivo i preuzeti odgovornost.",
+   "Dolazite do sebe među prijateljima i grupama, radeći za nade veće od vas samih.",
+   "Potrebna vam je samoća da biste se obnovili. Velik dio vaše snage radi tiho, iza kulisa."
+  ],
+  "Moon": [
+   "Vaša osećanja se vide na licu. Vi ste osjetljivi i promjenjivi, a ljudi odjednom osete vaše raspoloženje.",
+   "Sigurnost je emocionalna i materijalna. Vaš prihod može rasti i pasti, a posjedovanje stvari može vas utješiti.",
+   "Vaš um je obojen osjećajima. Volite kratka putovanja, bliski kontakt sa rođacima i razgovore.",
+   "Mjesec je ovdje kod kuće. Porodica, dom i sjećanje su vaše sidro i potrebno vam je privatno mjesto.",
+   "Vaše emocije traže kreativan izlaz. Romansa, djeca i igra vas duboko dotiču.",
+   "Vaše raspoloženje i zdravlje usko su povezani sa dnevnom rutinom. Volite da brinete o drugima na praktičan način.",
+   "Potrebna vam je emocionalna bliskost u partnerstvu i možete tražiti da drugi upotpune kako se osjećate.",
+   "Osjećate stvari intenzivno. Intimnost, gubitak i zajedničke finansije izazivaju snažne reakcije i duboke instinkte.",
+   "Vaše srce žudi za daljinom i smislom. Druge kulture, vjera ili učenje mogu se osjećati kao kod kuće.",
+   "Vaša osećanja su vezana za vaš rad i ugled. Možete služiti javnosti ili promijeniti smjer više puta.",
+   "Prijatelji se osjećaju kao porodica. Vaše nade se mijenjaju s vašim raspoloženjem, a pripadnost grupi vas podržava.",
+   "Vaš unutrašnji život je bogat i privatan. Potrebno vam je povlačenje i možda ćete osjetiti stvari prije nego što ih objasnite."
+  ],
+  "Mercury": [
+   "Pričljivi ste, budni i brzi za učenje. Ljudi prvo primjećuju vaš um i vaš način govora.",
+   "Vaš um se okreće novcu i praktičnoj vrijednosti. Možete zaraditi riječima, trgovinom ili znanjem.",
+   "Merkur je ovde kod kuće. Pisanje, učenje i razgovor dolaze lako, a vi ostajete znatiželjni o svom okruženju.",
+   "Dom je mjesto za razgovor i učenje. Porodična istorija vas zanima i možete raditi od kuće.",
+   "Razmišljate razigrano i kreativno. Igre, priče i podučavanje mladih mogu vam odgovarati.",
+   "Imate um za metodu i detalje. Analiza pomaže vašem radu, iako se možete brinuti zbog malih stvari.",
+   "Tražite partnera sa kojim možete razgovarati. Pregovori, ugovori i savjetovanje su prirodna osnova.",
+   "Želiš da znaš šta je skriveno. Istraživanje, psihologija i upravljanje zajedničkim novcem odgovaraju vašem umu.",
+   "Volite velika pitanja, jezike i putovanja. Studiranje i objavljivanje mogu oblikovati vaš život.",
+   "Komunikacija je dio vaše karijere. Možda ste poznati po onome što kažete ili pišete.",
+   "Razmjenjujete ideje u grupama i mrežama, sa prijateljima raznih vrsta i planovima za budućnost.",
+   "Ti razmišljaš tiho i u sebi. Pisanje nasamo pomaže, a ne kažeš uvijek ono što znaš."
+  ],
+  "Venus": [
+   "Imate prijatan način i brinete kako ćete se predstaviti. Šarm vam otvara vrata.",
+   "Uživate u udobnosti i lijepim stvarima, a možete zaraditi ukusom, umjetnošću ili dobrim odnosima.",
+   "Prijatno govorite i čuvate mir među braćom i sestrama i komšijama. Riječi i kratka putovanja donose zadovoljstvo.",
+   "Vi činite dom lijepim i skladnim. Naklonost unutar porodice vas održava.",
+   "Ljubav, umjetnost i zadovoljstvo ovdje cvjetaju. Uživate u romantici, kreativnosti i vremenu sa djecom.",
+   "Volite prijatno radno mesto i dobre odnose sa kolegama. Vodite računa o ravnoteži u zdravlju i navikama.",
+   "Partnerstvo je glavni izvor sreće. Privlačite saputnike i cijenite poštenje u predanosti.",
+   "Intimnost je duboka i obavezujuća. Partneri ili zajednički resursi mogu donijeti korist.",
+   "Privlači vas inostranstvo i lepo u inostranstvu. Ljubav može doći kroz učenje ili putovanja.",
+   "Dobro ste cijenjeni u javnosti. Umjetnost, ljepota ili diplomatija mogu vam pomoći u karijeri.",
+   "Prijateljstva su topla i brojna. Grupe donose naklonost i podršku vašim nadama.",
+   "Tvoje naklonosti su privatne. Volite tiho, uživate u samoći i možete davati a da vas ne vide."
+  ],
+  "Mars": [
+   "Vi ste energični, direktni i konkurentni. Delujete brzo i drugi vas mogu smatrati nasilnim.",
+   "Naporno radite za novac i možete ga potrošiti jednako brzo. Braniš ono što je tvoje.",
+   "Govorite snažno i razmišljate na delu. Moguće su živahne rasprave ili trvenja sa rođacima.",
+   "Velik dio vaše energije odlazi u dom i porodicu, gdje mogu nastati svađe ili velika renoviranja.",
+   "Bacate se sportom, kreacijom i romantikom. Volite da rizikujete zbog onoga što vas uzbuđuje.",
+   "Vi ste neumorni radnik koji voli da završi stvari. Pazite na naprezanje i hitne nezgode.",
+   "Veze su strastvene i ponekad borbene. Privlače vas jaki partneri i jasni sporovi.",
+   "Imate jaku želju i nerv u krizama. Zajednički novac i intimnost mogu biti bojno polje.",
+   "Borite se za svoja uvjerenja i tražite avanturu daleko od kuće.",
+   "Ambiciozni ste i spremni da se takmičite za poziciju. Želite sami voditi svoj posao.",
+   "Energizirate grupe i aktivno slijedite svoje nade, iako rivalstvo među prijateljima može rasplamsati.",
+   "Vaš bijes i tjeranje posla van vidokruga. Pronalaženje otvorenih utičnica štiti vašu energiju i mir."
+  ],
+  "Jupiter": [
+   "Susrećete život sa optimizmom i velikodušno. Možda izgledate veći od života i skloni ste širenju.",
+   "Mogućnosti za prihod i rast su ovdje dobre, pod uvjetom da se potrošnja ne širi jednako brzo.",
+   "Vaš um je širok i veseo. Dobijate kroz učenje, pisanje, komšije i braću i sestre.",
+   "Dom je velikodušan i gostoljubiv. Porodica ili imovina mogu biti izvor podrške.",
+   "Uživate u stvaranju, igri i ljubavi. Djeca i poduhvati mogu donijeti sreću.",
+   "Posao nudi rast, a pomaganje drugima dobro vam služi. Izbjegavajte pretjerivanje.",
+   "Partnerstva donose rast i podršku. Privlače vas velikodušni ili mudri saputnici.",
+   "Možete imati koristi kroz partnere, naslijeđe ili istraživanje i pronaći smisao u vremenima promjena.",
+   "Jupiter je ovdje kod kuće. Visoko obrazovanje, putovanja, pravo i vjera obogaćuju vaš život.",
+   "Uspjeh i priznanje su favorizirani. Vaš integritet vam pomaže da se uzdignete.",
+   "Prijatelji i mreže donose sreću. Velike nade nalaze pristalice.",
+   "Imate tihu zaštitu i vjeru. Pomoć često stiže kada dajete ne očekujući povrat."
+  ],
+  "Saturn": [
+   "Delujete kao rezervisani i odgovorni. Samopouzdanje raste kako se dokazujete sami sebi.",
+   "Novac shvatate ozbiljno i možete se plašiti nedostatka. Štednja pacijenata gradi trajnu sigurnost.",
+   "Pažljivo razmišljate i govorite oprezno. Rano učenje ili veze između braće i sestara možda su mnogo tražile od vas.",
+   "Porodični život je možda nosio obaveze ili distancu. Radite na izgradnji vlastite čvrste kuće.",
+   "Radost i samoizražavanje možda neće doći olako. Kreativna disciplina i strpljiva ljubav donose duboku nagradu.",
+   "Na poslu ste savjesni. Stalne navike služe vam bolje od dugih sati.",
+   "Obvezi pristupate oprezno. Odgovaraju vam trajna, zrela partnerstva koja se vremenom poboljšavaju.",
+   "Trezveno se suočavate sa dubokim stvarima. Povjeriti drugima intimnost i zajednički novac je spora lekcija.",
+   "Kritički ispitujete uvjerenja. Ozbiljnim učenjem možete steći pravi autoritet.",
+   "Saturn je ovde jak. Karijera zahtijeva dug trud i može donijeti trajna postignuća i odgovornost.",
+   "Prijatelje birate pažljivo. Nekoliko lojalnih je važnije od gomile.",
+   "Možete nositi skrivene brige. Iskrena samoća i podrška pretvaraju ih u tihu snagu."
+  ],
+  "Uranus": [
+   "Činite se originalnim i nepredvidivim i potrebna vam je sloboda da budete ono što jeste.",
+   "Prihodi se mogu naglo promijeniti. Pronalazite neobične načine da zaradite i cijenite nezavisnost iznad sigurnosti.",
+   "Vaš um radi u bljeskovima. Imate nekonvencionalne ideje i neočekivane vijesti od onih u blizini.",
+   "Dom se može često mijenjati ili izgledati drugačije. Potrebna vam je sloboda u porodičnom životu.",
+   "Ljubav i kreativnost su uzbudljivi i nekonvencionalni. Uživate u iznenađenju i originalnosti.",
+   "Potrebna vam je raznolikost i autonomija na poslu, a možda ćete favorizirati nove metode u zdravlju.",
+   "Partnerstvima je potreban prostor i mogu početi ili se iznenada promijeniti.",
+   "Iznenadne transformacije vas potresu i oslobađaju. Zanimaju vas tabu teme.",
+   "Imate nezavisna uvjerenja i privlače vas neplanirana putovanja i nova područja studija.",
+   "Vaša karijera može imati iznenađujuće preokrete. Možda vam odgovara inovativnost ili samozapošljavanje.",
+   "Lako ste u progresivnim grupama sa neobičnim prijateljima i smelim nadama.",
+   "Imate iznenadnu intuiciju i buntovnu crtu koja djeluje ispod površine."
+  ],
+  "Neptune": [
+   "Djelujete nježno, neuhvatljivo ili očaravajuće, a drugi mogu projicirati vlastite slike na vas.",
+   "Novac može biti nejasan. Čisti računi pomažu, dok mašta može biti izvor prihoda.",
+   "Razmišljate poetski i intuitivno. Čuvajte se nesporazuma u svakodnevnoj razmjeni.",
+   "Dom i porodica nose čežnju ili misteriju. Tražite zaklon, mirno utočište.",
+   "Volite romantično i stvarate maštom. Provjeravajte ideale u odnosu na stvarnost.",
+   "Služite sa saosećanjem. Osjećajnost zahtijeva odmor i pažljivu pažnju na ono što unosite.",
+   "Tražite saputnika duše. Vidite partnere jasno i s ljubavlju.",
+   "Osjetite skrivene struje u intimnosti. Neka zajedničke finansije budu transparentne.",
+   "Duhovno traženje, udaljena mjesta i inspiracija vode vaš pogled.",
+   "Možete slijediti poziv u umjetnosti, brizi ili vjeri, iako se put ponekad može činiti nejasnim.",
+   "Dijelite ideale sa prijateljima i grupama, a razloge bi trebali birati otvorenih očiju.",
+   "Neptun je ovdje kod kuće: snovi, meditacija i samoća povezuju vas s dubokim unutrašnjim izvorom."
+  ],
+  "Pluto": [
+   "Imate moćno, prodorno prisustvo i ponovo se osmišljavate više puta.",
+   "Novac i vrijednost su pitanje intenziteta. Možete izgubiti i ponovo izgraditi, steći snalažljivost.",
+   "Tvoje riječi i misao su duboko urezane. Vi istražujete i uvjeravate.",
+   "Porodična istorija ima moćne snage. Izlječenje vaših korijena mijenja vaš život.",
+   "Ljubav i kreativnost su sveobuhvatni. Kreacija vas može obnoviti.",
+   "Radite velikim intenzitetom i možete promijeniti svoje svakodnevne navike.",
+   "Veze vas duboko menjaju. Moć se mora deliti pravedno.",
+   "Pluton je ovdje kod kuće. Izgrađeni ste da se suočite s krizom, gubitkom i obnavljanjem neobičnom snagom.",
+   "Vaša uvjerenja su strastvena i mogu se promijeniti učenjem ili putovanjem.",
+   "Potaknuti ste da imate stvarni uticaj u svom poslu, a vaša karijera se može ponovo roditi.",
+   "Tražite promjenu kroz grupe, a prijateljstva mogu biti intenzivna.",
+   "Držite duboku, skrivenu moć. Iskreno gledanje unutra to oslobađa."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Volja i osjećaj djeluju kao jedno. Znate šta želite i svesrdno se trudite za tim, iako ćete možda biti spori da vidite druge stavove.",
+   "sxt": "Vaši ciljevi i potrebe podržavaju jedni druge, dajući lak odnos s drugima i staložen osjećaj sebe.",
+   "sqr": "Ono što želite i što vam treba rastavite. Napetost vas tjera da rastete i da napravite mjesta za oboje.",
+   "tri": "Glava i srce teku zajedno. Osjećate se opušteno sa sobom i dobro se oporavljate od neuspjeha.",
+   "opp": "Osjećate se rastrzano između vlastitog smjera i svojih potreba ili bliskih veza. Balans dolazi kroz sagledavanje obe strane."
+  },
+  "Sun-Mercury": {
+   "cnj": "Vaše razmišljanje i identitet su tijesno spojeni. Govorite u svoje ime sa uvjerenjem, iako odmak zbog udaljenosti pomaže."
+  },
+  "Sun-Venus": {
+   "cnj": "Toplina, šarm i ljubav prema lepoti su deo onoga što jeste. Tražite naklonost i harmoniju."
+  },
+  "Sun-Mars": {
+   "cnj": "Imate puno energije i hrabrosti. Djelujete odlučno i potrebni su vam oduševi kako sila ne bi postala nestrpljenje.",
+   "sxt": "Vaša volja i nagon sarađuju. Spremno koristite prilike i dobro radite sa aktivnim ljudima.",
+   "sqr": "Energija susreće otpor, stvarajući trenje i odličan pogon. Strpljenje pretvara svađe u postignuće.",
+   "tri": "Samopouzdanje i akcija teku prirodno. Imate izdržljivost i vodstvo bez prisiljavanja.",
+   "opp": "Drugi izazivaju vašu volju. Direktna, ali poštena konfrontacija vam služi bolje od zadržavanja ili napada."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Optimistični ste, velikodušni i željni rasta. Pazite na višak i pretjerano samopouzdanje.",
+   "sxt": "Prilike dolaze kroz dobru volju i radoznalost kada posegnete za njima.",
+   "sqr": "Ambicija može prevazići granice. Veliki entuzijazam najbolje funkcionira uz realističan plan.",
+   "tri": "Vjera u život dolazi lako, a često privlači podršku i sreću.",
+   "opp": "Možete obećati mnogo ili se sukobiti oko uvjerenja. Umjerenost i slušanje donose rast."
+  },
+  "Sun-Saturn": {
+   "cnj": "Ozbiljni ste i samodisciplinovani. Sumnja u sebe može biti teška rano i sazreti u čvrst autoritet.",
+   "sxt": "Disciplina podržava vaše ciljeve. Gradite postojano i povjerena vam je odgovornost.",
+   "sqr": "Susrećete se sa preprekama i unutrašnjom kritikom. Upornost kroz njih stvara pravu snagu.",
+   "tri": "Strpljenje i svrha rade zajedno. Dugi projekti su uspješni i vaša pouzdanost se poštuje.",
+   "opp": "Može se činiti da vas ovlasti ili dužnosti blokiraju. Posjedovanje svojih odgovornosti oslobađa vas."
+  },
+  "Sun-Uranus": {
+   "cnj": "Nezavisni ste i originalni. Potrebna vam je sloboda i možete iznenada promijeniti kurs.",
+   "sxt": "Pozdravljate promjene i svježe ideje koje izražavaju ono što jeste.",
+   "sqr": "Nemir gura svaku granicu. Odaberite svoje pobune i promjena postaje obnova.",
+   "tri": "Originalnost lako teče. Dobro se prilagođavate i inspirišete druge da budu svoji.",
+   "opp": "Drugi vas mogu uznemiriti, ili vi njih. Za odnose je potrebna i bliskost i prostor."
+  },
+  "Sun-Neptune": {
+   "cnj": "Vi ste maštoviti i osjetljivi, sa sopstvom koje se može osjećati porozno. Jasni ciljevi štite vaše poklone.",
+   "sxt": "Inspiracija i saosećanje su lako dostupni vašem poslu i odnosima.",
+   "sqr": "Zbunjenost ili idealizam mogu pomutiti vaš smjer. Uzemljenje vaših snova vas čuva od razočaranja.",
+   "tri": "Mašta i empatija prirodno se prelivaju u umjetnost, brigu ili duhovni život.",
+   "opp": "Možete idealizirati druge ili se izgubiti u njima. Iskrene granice vam pomažu da jasno vidite."
+  },
+  "Sun-Pluto": {
+   "cnj": "Imate intenzivnu snagu volje i prolazite kroz duboke promjene. Snaga koja se koristi svjesno čini vas snagom za obnovu.",
+   "sxt": "Možete iskoristiti duboke rezerve i donijeti promjene na tih, efikasan način.",
+   "sqr": "Borbe za moć testiraju vas. Otpuštanje kontrole gdje je to moguće donosi transformaciju.",
+   "tri": "Dubina i snaga dolaze prirodno. S krizom se nosite odlučno.",
+   "opp": "Susreti sa moćnim ljudima otkrivaju vašu vlastitu snagu. Saradnja služi bolje od dominacije."
+  },
+  "Moon-Mercury": {
+   "cnj": "Osjećaj i misao su usko povezani. Spremno izražavate emocije i razmišljate sa osjećajnošću.",
+   "sxt": "Sa lakoćom prenosite osjećaje i dobro čitate druge ljude.",
+   "sqr": "Glava i srce se možda ne slažu. Nervi i briga se smiruju kada navedete ono što osjećate.",
+   "tri": "Vaš um i instinkti neometano rade zajedno, uz dobro pamćenje i prirodan način nošenja riječi.",
+   "opp": "Ljuljate se između rasuđivanja i osjećaja. Razgovor s drugima pomaže vam da ih pomirite."
+  },
+  "Moon-Venus": {
+   "cnj": "Vi ste privrženi i milostivi i trebate harmoniju, udobnost i ljepotu oko sebe.",
+   "sxt": "Ljubaznost i šarm dolaze lako i čine vas prijatnim društvom.",
+   "sqr": "Ono što vas smiruje i koga volite može biti u sukobu. Pazite na popustljivost kada osjećaji nisu ispunjeni.",
+   "tri": "Toplina teče prirodno. Sa lakoćom dajete i primate naklonost.",
+   "opp": "Tražite bliskost, ali to odmjeravate prema vlastitoj udobnosti. Iskreno pitanje poboljšava odnose."
+  },
+  "Moon-Mars": {
+   "cnj": "Osećanja su brza i jaka. Reagujete hrabro i toplino, a pokret pomaže da ih se oslobodite.",
+   "sxt": "Efikasno djelujete prema instinktu i zauzimate se za one koji su vam bliski.",
+   "sqr": "Iritacija i impulsi mogu opteretiti život u kući. Usmjerite energiju prije nego što se prelije.",
+   "tri": "Emocije nesmetano podstiču akciju. Vi ste hrabri, direktni i zaštitnički nastrojeni.",
+   "opp": "Drugi lako izazovu vaša osećanja. Posjedovanje svog besa sprečava bespotrebne svađe."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Velikodušni ste, topli i puni nade, sa velikim emocijama i velikim srcem.",
+   "sxt": "Vesela, uslužna priroda privlači dobru volju i podršku.",
+   "sqr": "Osećanja mogu preterati. Umjerenost sprječava da velikodušnost postane pretjerana.",
+   "tri": "Emocionalno samopouzdanje i ljubaznost dolaze prirodno, često s osjećajem da se o vama brinu.",
+   "opp": "Možete dati previše ili očekivati ​​previše. Izmjerena očekivanja održavaju veze zdravim."
+  },
+  "Moon-Saturn": {
+   "cnj": "Rezervisani ste i poslušni prema osećanjima. Učenje prihvatanja brige ublažava staru usamljenost.",
+   "sxt": "Postojanost podržava vaše emocije. Pouzdani ste i praktični pod pritiskom.",
+   "sqr": "Osećanja nailaze na samokritičnost ili težinu. Nežnost prema sebi gradi trajnu otpornost.",
+   "tri": "Smireni ste, strpljivi i odani, sposobni ste da nosite odgovornost bez gubljenja duha.",
+   "opp": "Bliskost se može osjećati kao obaveza. Jasni, zreli dogovori omogućavaju da toplina raste."
+  },
+  "Moon-Uranus": {
+   "cnj": "Potrebna vam je emocionalna sloboda i uzbuđenje. Raspoloženja se mogu munjevito promijeniti.",
+   "sxt": "Uživate u novostima i stvarate neobične, živahne veze.",
+   "sqr": "Nemirni osjećaji remete rutinu. Izgradnja prostora za slobodu u bliske veze pomaže.",
+   "tri": "Vaši instinkti su inventivni i mijenjate se svojim korakom.",
+   "opp": "Privlačite nepredvidive ljude ili vam je iznenada potrebna distanca. Sigurnost i sloboda traže ravnotežu."
+  },
+  "Moon-Neptune": {
+   "cnj": "Duboko ste osjetljivi i maštoviti, lako se krećete i potrebno vam je tiho povlačenje.",
+   "sxt": "Empatija i mašta nežno obogaćuju vaše odnose.",
+   "sqr": "Raspoloženja mogu biti maglovita, a granice tanke. Odmor i jasne činjenice drže vas mirnim.",
+   "tri": "Saosjećanje i intuicija teku, njegujuća umjetnost, briga i duhovni osjećaj.",
+   "opp": "Možete idealizirati ili spasiti druge. Gledanje ljudi onakvima kakvi jesu štiti vaše srce."
+  },
+  "Moon-Pluto": {
+   "cnj": "Emocije su intenzivne i sve ili ništa. Osećate duboko i transformišete se onim što osećate.",
+   "sxt": "Emocionalni uvid pomaže vam da podržite druge kroz teške promjene.",
+   "sqr": "Strah od gubitka može donijeti kontrolu ili ljubomoru. Poverenje raste kada se sa osećanjima otvoreno suočimo.",
+   "tri": "Imate veliku emocionalnu snagu i sa lakoćom vidite ispod površine.",
+   "opp": "Bliske veze izazivaju duboka osećanja i borbu za moć. Iskrenost bez kontrole ih liječi."
+  },
+  "Mercury-Venus": {
+   "cnj": "Govoriš i pišeš sa ljupkošću. Takt i umjetničko uho boje vaše razmišljanje.",
+   "sxt": "Ugodne riječi i dobar ukus pomažu u sklapanju prijateljstava i dogovora."
+  },
+  "Mercury-Mars": {
+   "cnj": "Vaš um je oštar i borben. Brzo odlučujete i govorite otvoreno.",
+   "sxt": "Ideje lako pretvarate u akciju i dobro argumentirate slučaj.",
+   "sqr": "Riječi mogu postati oružje. Pauziranje prije odgovora štedi svađe.",
+   "tri": "Brzo razmišljanje i energija rade zajedno, dajući praktičnu genijalnost i hrabrost u govoru.",
+   "opp": "Debata vas uvlači. Slušanje čini vaše argumente daleko jačim."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Razmišljate veliko i uživate u učenju, podučavanju i raspravljanju o idejama.",
+   "sxt": "Radoznalost i optimizam otvaraju šanse kroz učenje i kontakte.",
+   "sqr": "Entuzijazam može nadmašiti činjenice. Provjerite detalje prije nego što obećate.",
+   "tri": "Kombinujete širinu sa dobrim razumom i velikodušno se izražavate.",
+   "opp": "Mišljenja se mogu sukobiti. Lagano držanje pogleda ga širi."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Vaše razmišljanje je ozbiljno, precizno i ​​metodično, ponekad pesimistično.",
+   "sxt": "Koncentracija i dobro planiranje pomažu vam da savladate zahtjevne predmete.",
+   "sqr": "Sumnja može usporiti vaš govor ili učenje. Praksa gradi pravu stručnost.",
+   "tri": "Razmišljate razumno i strpljivo, a vaša riječ se vjeruje.",
+   "opp": "Susrećete se sa kritikama ili suprotnim stavovima. Odgovaranje sa dokazima jača vaš um."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Imate brz, inventivan um koji skače ispred drugih.",
+   "sxt": "Svježe ideje i tehnologija vam lako dolaze.",
+   "sqr": "Vaše misli se utrkuju i možete izazvati efekat. Uzemljenje pomaže da se uvid spusti.",
+   "tri": "Originalno razmišljanje teče jasnoćom. Vidite nova rješenja.",
+   "opp": "Uživate u izazovnim prihvaćenim pogledima. Budite spremni da čujete drugu stranu."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Razmišljate u slikama i intuicijama. Mašta je bogata; provjerite činjenice.",
+   "sxt": "Izražavate suptilna osećanja i ideje sa osećajnošću.",
+   "sqr": "Neodređenost ili samoobmana se mogu uvući. Zapisivanje stvari jasno pomaže.",
+   "tri": "Intuicija i intelekt sarađuju, favorizujući poeziju, muziku i uvid.",
+   "opp": "Možda ste zavedeni ili pogrešno shvaćeni. Postavljajte jasna pitanja."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Vaš um kopa do korena. Uvjerljivi ste i teško ih je prevariti.",
+   "sxt": "Imate talenat za istraživanje i za iznošenje onoga što je važno.",
+   "sqr": "Misli mogu postati opsesivne ili kontrolirati argumente. Pustite neka pitanja.",
+   "tri": "Lako razumete skrivene motive i govorite tiho.",
+   "opp": "Može doći do verbalne borbe za moć. Istina bez pritiska pobjeđuje više."
+  },
+  "Venus-Mars": {
+   "cnj": "Privlačnost i želja su spojeni. Vi ste strastveni, magnetični i kreativni.",
+   "sxt": "Naklonost i inicijativa se ugodno spajaju, pomažući ljubav i umjetnost.",
+   "sqr": "Ono što volite i za čim jurite može se sukobiti, unoseći vrućinu i napetost u romansu.",
+   "tri": "Želja i nježnost teku zajedno s prirodnim šarmom.",
+   "opp": "Snažna privlačnost prema drugima dolazi sa trenjem. Dajte i uzmite, održavate strast zdravom."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Velikodušni ste, druželjubivi i volite zadovoljstvo i ljepotu.",
+   "sxt": "Ljubaznost donosi ugodne prilike i dobro društvo.",
+   "sqr": "Popustljivost ili ekstravagancija mogu vas dovesti u iskušenje. Uživajte u meri.",
+   "tri": "Milost i sreća u vezama dolaze lako.",
+   "opp": "Od ljubavi možete očekivati ​​mnogo. Zahvalnost to balansira."
+  },
+  "Venus-Saturn": {
+   "cnj": "Volite oprezno i ​​vjerno, i možete se bojati odbijanja prije nego što vjerujete.",
+   "sxt": "Odanost i razum čine odnose i finansije trajnim.",
+   "sqr": "Ljubav se može osjećati ograničeno ili neuzvraćeno. Samopoštovanje je ovdje posao.",
+   "tri": "Vaše naklonosti su postojane i produbljuju se s vremenom. Dobro izrađuješ stvari.",
+   "opp": "Dužnost i naklonost vuku jedno protiv drugog. Zrela posvećenost ih pomiruje."
+  },
+  "Venus-Uranus": {
+   "cnj": "Privlači vas neobično i potrebna vam je sloboda u ljubavi.",
+   "sxt": "Uzbudljiva prijateljstva i svjež umjetnički ukus oživljavaju vaš život.",
+   "sqr": "Atrakcije mogu biti iznenadne i nestabilne. Sloboda o kojoj se otvoreno govori traje duže.",
+   "tri": "Volite na otvoren, originalan način koji dozvoljava drugima da dišu.",
+   "opp": "Bliskost i nezavisnost se smenjuju. Odgovara vam pošten dogovor."
+  },
+  "Venus-Neptune": {
+   "cnj": "Volite idealistički i imate rafiniranu, sanjivu maštu.",
+   "sxt": "Nežnost i umjetnička osjetljivost dolaze lako.",
+   "sqr": "Iluzija ili razočaranje mogu pratiti romantično idealiziranje. Pogledaj prije nego što se predaš.",
+   "tri": "Saosećajna ljubav i kreativna inspiracija lako teku.",
+   "opp": "U partneru možete vidjeti ono što želite. Jasnoća štiti vašu odanost."
+  },
+  "Venus-Pluto": {
+   "cnj": "Ljubav je intenzivna i transformirajuća. Želite potpunu dubinu.",
+   "sxt": "Stvarate lojalne, duboke veze i imate magnetičan ukus.",
+   "sqr": "Ljubomora ili prisila mogu ući u ljubav. Oslobađanje kontrole ga vraća.",
+   "tri": "Duboki osjećaji i lojalnost teku prirodno, sa snažnom kreativnom snagom.",
+   "opp": "Odnosi donose borbu za moć i obnovu. Jednakost je neophodna."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Deluješ hrabro i široko. Usmjerite svoj entuzijazam i postići ćete mnogo.",
+   "sxt": "Iskoristite prilike sa energijom i dobrim tajmingom.",
+   "sqr": "Preterivanje i preuzimanje rizika vas dovode u iskušenje. Usporite svoje ambicije.",
+   "tri": "Samouvjerena akcija susreće sreću. Preduzetni ste i pošteni.",
+   "opp": "Možete se sukobiti oko principa. Sport i pošteno takmičenje dobro koriste energiju."
+  },
+  "Mars-Saturn": {
+   "cnj": "Vožnja susreće uzdržanost. Možete izdržati mnogo i raditi sa žestokom disciplinom.",
+   "sxt": "Metodično primjenjujete napor i završavate ono što ste započeli.",
+   "sqr": "Osećaj se kao da voziš sa povučenim kočnicama. Ujednačen tempo pretvara frustraciju u majstorstvo.",
+   "tri": "Kombinacija hrabrosti i strpljenja, idealna za teške, duge zadatke.",
+   "opp": "Susrećete se sa opozicijom ili autoritetom. Čvrsta, smirena upornost najbolje služi."
+  },
+  "Mars-Uranus": {
+   "cnj": "Vaša energija je eksplozivna i nezavisna. Budite oprezni sa žurbom.",
+   "sxt": "Ponašate se inventivno i uživate u hrabrim eksperimentima.",
+   "sqr": "Nestrpljenje i iznenadni pokreti mogu uzrokovati nezgode ili lomove. Dajte energiji siguran izlaz.",
+   "tri": "Delujete brzo i originalno, sa dobrim refleksima.",
+   "opp": "Drugi izazivaju tvoju pobunu. Odabirom svog trenutka ostajete slobodni bez oštećenja."
+  },
+  "Mars-Neptune": {
+   "cnj": "Vaš nagon je inspirisan idealima, iako energija može biti neujednačena.",
+   "sxt": "Stavljate akciju u službu mašte i saosjećanja.",
+   "sqr": "Zbunjenost može raspršiti napor ili sakriti ljutnju. Budite jasni šta želite.",
+   "tri": "Delujete sa osećajnošću i gracioznošću, u umetnosti, lečenju ili cilju.",
+   "opp": "Drugi vas mogu zavesti ili iscrpiti. Direktna iskrenost štiti vašu snagu."
+  },
+  "Mars-Pluto": {
+   "cnj": "Imate nevjerovatnu snagu volje i izdržljivost. Koristite ga svjesno.",
+   "sxt": "Ciljeve ostvarujete sa fokusiranom, strateškom snagom.",
+   "sqr": "Borbe za vlast mogu postati žestoke. Izbjegavajte forsiranje ishoda.",
+   "tri": "Velika snaga teče tamo gdje je potrebna, posebno u krizi.",
+   "opp": "Susrećete jake protivnike. Odbijanje da budete uvučeni u dominaciju čuva vašu moć."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Ekspanzija i oprez rade zajedno kada strpljivo gradite veliku viziju.",
+   "sxt": "Realan optimizam pomaže vam u planiranju i rastu.",
+   "sqr": "Ljuljate se između nade i sumnje. Tajming i balans su lekcija.",
+   "tri": "Vizija i disciplina sarađuju, favorizujući trajni uspeh.",
+   "opp": "Čini se da su rast i sigurnost suprotstavljeni. Odmjerite oba prije nego što odlučite."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Iznenadna otvaranja i ljubav prema slobodi obilježavaju vas i one rođene u vašoj blizini.",
+   "sxt": "Pozdravljate napredak i srećna iznenađenja.",
+   "sqr": "Nemirno preuzimanje rizika može poremetiti planove. Zadržite sigurnosnu marginu.",
+   "tri": "Nove ideje donose srećne pauze.",
+   "opp": "Snažno se opirete dogmi. Sloboda raste kada se dijeli s drugima."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Vi ste idealistički i duhovno otvoreni, sa velikodušnom maštom.",
+   "sxt": "Saosjećanje i vjera tiho proširuju vaš svijet.",
+   "sqr": "Velike nade se mogu naduvati u iluziju. Testirajte ih nježno.",
+   "tri": "Inspiracija i dobrota teku, podržavajući umjetnost i duhovni život.",
+   "opp": "Vjerovanje može nadmašiti stvarnost. Pronicljivost štiti vašu velikodušnost."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Imate veliku ambiciju i moć transformacije.",
+   "sxt": "Dobro koristite uticaj i rastete kroz duboko proučavanje.",
+   "sqr": "Poriv za moći ili sigurnošću može prevladati. Ponašajte se sa savešću.",
+   "tri": "Vi se regenerišete i uspijevate kroz odlučnost i viziju.",
+   "opp": "Sukobi vjerovanja i moći testiraju vas. Otvorenost održava zvuk vaše snage."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Vi i vaša starosna grupa radite na tome da uklopite novo u trajne strukture.",
+   "sxt": "Možete se reformisati strpljivo i praktično.",
+   "sqr": "Staro i novo se sudaraju, donoseći napetost između sigurnosti i slobode.",
+   "tri": "Inovacija i disciplina podržavaju jedni druge.",
+   "opp": "Tradicija i promjena se suočavaju. Odaberite šta ćete zadržati, a šta obnoviti."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Tražite da date formu idealima, ponekad se boreći sa sumnjom.",
+   "sxt": "Praktično saosećanje pretvara snove u rezultate.",
+   "sqr": "Strah i zbunjenost se mogu pomiješati. Mali konkretni koraci pomažu.",
+   "tri": "Mašta dobija strukturu i izdržljivost.",
+   "opp": "Stvarnost i ideali se razdvajaju. Obojica zaslužuju mjesto."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Suočavate se sa teškim pritiscima sa velikom izdržljivošću.",
+   "sxt": "Odlučnost obnavlja ono što je potrebno obnoviti.",
+   "sqr": "Problemi s velikom snagom i kontrolom testiraju vašu generaciju. Otpornost je dar.",
+   "tri": "Disciplinirana snaga vodi vas kroz velike promjene.",
+   "opp": "Suočavate se sa nepomičnim silama. Strpljenje i integritet ih nadmašuju."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Vaša generacija spaja izum s novim idealima.",
+   "sxt": "Vaša generacija pronalazi nove veze između tehnologije, mašte i suosjećanja.",
+   "sqr": "Vaša generacija osjeća napetost između nagle promjene i kolektivnih snova.",
+   "tri": "Vaša generacija lako kombinuje originalnost i inspiraciju.",
+   "opp": "Vaša generacija se kreće između revolucije i razočaranja."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Vaša generacija nosi snagu za radikalnu obnovu.",
+   "sxt": "Vaša generacija donosi promjene kroz inovacije i upornost.",
+   "sqr": "Vaša generacija živi kroz preokret i zahtjeve za slobodom od stare moći.",
+   "tri": "Vaša generacija preoblikuje društvo kreativnim samopouzdanjem.",
+   "opp": "Vaša generacija se suočava sa sukobima između pobune i ukorijenjene moći."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Vaša generacija prolazi kroz duboku promjenu u kolektivnim idealima.",
+   "sxt": "Vaša generacija polako transformiše duhovnost i zajedničku maštu.",
+   "sqr": "Vaša generacija se bori sa razočaranjem i preinakom vrijednosti.",
+   "tri": "Vaša generacija ima lak pristup dubokoj duhovnoj obnovi.",
+   "opp": "Vaša generacija odmerava ideale u odnosu na stvarnost moći."
+  }
+ }
+}

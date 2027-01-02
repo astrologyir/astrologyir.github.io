@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "You meet the world head-on. Others see someone direct, quick and willing to go first, even before you feel fully ready.",
+  "You come across as calm and steady. You take your time, trust what you can touch, and are hard to push off course.",
+  "You come across as lively and curious. You connect through talk, notice many things at once, and adapt quickly to new company.",
+  "You approach life gently and watchfully. You read the mood of a room first, and open up once you feel safe.",
+  "You arrive with warmth and presence. People notice you, and you like to meet life generously and from the heart.",
+  "You come across as thoughtful and precise. You watch for details, like to be useful, and prefer to understand before you act.",
+  "You meet others with grace and fairness. You look for balance, mind how things appear, and often see both sides.",
+  "You come across as intense and private. You watch closely, reveal little at first, and commit fully once you decide.",
+  "You greet life with optimism and movement. You seem open and frank, and you are drawn to wherever there is more to learn.",
+  "You come across as serious, capable and self-controlled. You plan your steps and often grow lighter with age.",
+  "You seem independent and a little unusual. You are friendly yet keep some distance, and like to do things your own way.",
+  "You come across as soft, open and hard to pin down. You pick up the feelings around you and adapt like water."
+ ],
+ "sign": {
+  "Sun": [
+   "Your core self is bold and pioneering. You feel most alive when you start things, compete, and act on your own courage.",
+   "Your core self seeks stability and substance. You build patiently, enjoy the senses, and stay loyal to what you value.",
+   "Your core self lives through ideas and exchange. Curiosity drives you, and variety keeps you awake and engaged.",
+   "Your core self is rooted in care and belonging. You protect what is yours and are guided strongly by feeling and memory.",
+   "Your core self wants to create and to shine. Warmth, pride and generosity are central to who you are.",
+   "Your core self improves what it touches. You find meaning in skill, careful work and being of real use.",
+   "Your core self seeks harmony and partnership. You understand yourself through others and care about fairness and beauty.",
+   "Your core self goes deep. You want truth below the surface, feel strongly, and can rebuild yourself after a crisis.",
+   "Your core self searches for meaning. Freedom, learning, travel and honest belief keep your spirit growing.",
+   "Your core self aims high and lasts. Responsibility, discipline and real achievement give you a sense of worth.",
+   "Your core self values independence and the common good. You think ahead and resist being squeezed into a mould.",
+   "Your core self is imaginative and compassionate. You feel connected to something larger and need time to dream and restore."
+  ],
+  "Moon": [
+   "Your feelings flare quickly and pass quickly. You need action and independence to feel safe, and dislike being made to wait.",
+   "You find comfort in calm routines, good food and familiar things. Your moods are steady, and sudden change unsettles you.",
+   "You process feelings by talking and thinking them through. Variety soothes you, while boredom makes you restless.",
+   "The Moon rules this sign, so feeling comes naturally. You need closeness and a safe home, and remember how people treated you.",
+   "You need to be seen and appreciated. You give affection lavishly and feel hurt when your warmth goes unnoticed.",
+   "You feel settled when life is in order. You show care through practical help, and worry when things are left unfinished.",
+   "You need peace and company. Conflict unsettles you, and you feel calm when relationships are fair and surroundings pleasant.",
+   "Your emotions run deep and private. You need trust and complete honesty, and you do not forget easily.",
+   "You need space, hope and something to look forward to. Cheerfulness is your refuge, and feeling confined frustrates you.",
+   "You keep feelings under control and feel safe when you are competent. Letting others look after you takes practice.",
+   "You step back to understand what you feel. You need freedom and friendship, and find heavy emotional demands draining.",
+   "You absorb the moods around you. Compassion comes easily, and you need quiet, music or solitude to find yourself again."
+  ],
+  "Mercury": [
+   "You think fast and speak directly. You grasp the point at once, enjoy debate, and can jump to conclusions.",
+   "You think slowly and thoroughly. You prefer practical facts, rarely change your mind, and speak with a steady voice.",
+   "Mercury rules this sign: your mind is quick, witty and versatile. You learn easily and love words and connections.",
+   "You think with memory and feeling. You pick up tone as much as content, and speak carefully when the subject is personal.",
+   "You express ideas with confidence and colour. You are a natural storyteller who dislikes having your view brushed aside.",
+   "Mercury is strong here: you analyse, sort and refine. You notice mistakes others miss and value clear, exact language.",
+   "You weigh ideas carefully and speak diplomatically. You enjoy fair discussion, though deciding can take a while.",
+   "You think like an investigator. You ask probing questions, sense what is unsaid, and keep your conclusions to yourself.",
+   "You think in big pictures. You are frank and enthusiastic, love philosophy, and may skim over the small details.",
+   "You think in an orderly, realistic way. You plan ahead, speak with economy, and like ideas that can be put to work.",
+   "You think originally and objectively. New systems and unusual ideas attract you, and you hold firmly to your own conclusions.",
+   "You think in images and impressions. Intuition guides you more than logic, and poetry or music may say it best."
+  ],
+  "Venus": [
+   "You love with spark and directness. You enjoy the chase, say what you want, and need a relationship that stays alive.",
+   "Venus rules this sign. You love faithfully and sensually, value security, and enjoy beautiful, well-made things.",
+   "You are drawn to wit and good conversation. You like lightness and variety in love, and a partner who keeps you curious.",
+   "You love tenderly and protectively. You show affection by nurturing and need to feel emotionally secure.",
+   "You love generously and with drama. You want loyalty and admiration, and make the people you love feel special.",
+   "You show love through attention and practical help. You are modest about your feelings and choose carefully.",
+   "Venus rules this sign. Partnership, courtesy and beauty matter greatly to you, and you work to keep relationships balanced.",
+   "You love all or nothing. Depth and loyalty matter more than comfort, and jealousy can be a challenge.",
+   "You love freely and hopefully. Shared adventure and honesty attract you, and possessiveness puts you off.",
+   "You love seriously and for the long term. You show devotion through reliability, and your affection deepens with time.",
+   "You value friendship within love. You need room to be yourself and are drawn to original, independent people.",
+   "You love with compassion and imagination. You forgive readily and may see the ideal in someone more than the reality."
+  ],
+  "Mars": [
+   "Mars rules this sign: your drive is immediate and fearless. You act first, compete openly and recover from anger quickly.",
+   "You act slowly but with great endurance. Once moving you are hard to stop, and anger builds long before it shows.",
+   "Your energy goes into words and many projects at once. You argue well and need variety to stay motivated.",
+   "You act from feeling and protect fiercely. You may approach goals sideways, and anger can show as moodiness.",
+   "You act with pride and courage. You give your all to what you care about and want your effort to be recognised.",
+   "You work with precision and persistence. You prefer a clear method, and irritation can turn into criticism.",
+   "You act through cooperation and negotiation. You dislike open conflict, yet will fight hard against unfairness.",
+   "Your willpower is intense and focused. You pursue goals strategically and rarely give up or show your hand.",
+   "Your energy follows your beliefs. You act boldly and enthusiastically, and may take on more than you can finish.",
+   "Mars is exalted here: ambition is disciplined. You work steadily towards distant goals and use energy efficiently.",
+   "You fight for ideas and for groups. You act independently, sometimes rebelliously, and resist being ordered about.",
+   "Your drive follows inspiration and rises and falls like a tide. You act well for others and may avoid direct confrontation."
+  ],
+  "Jupiter": [
+   "You grow through initiative. Confidence opens doors for you when you dare to begin, though haste can overreach.",
+   "You grow through patience and good stewardship. Resources tend to increase when you build steadily and share them.",
+   "You grow through learning and contacts. Your interests are wide; depth comes when you choose some and stay with them.",
+   "Jupiter is exalted here. Generosity, care and a sense of family bring growth and a protective kind of luck.",
+   "You grow through creative confidence. Your generosity inspires others, especially when it is not about applause.",
+   "You grow through skill and service. Small, careful improvements bring you more than grand gestures.",
+   "You grow through partnership and fairness. Good allies, diplomacy and a sense of justice open your way.",
+   "You grow through depth and courage. You find opportunity in research, shared resources and times of change.",
+   "Jupiter rules this sign: faith, study and travel come naturally, and optimism often carries you forward.",
+   "You grow through discipline. Success comes from realistic plans and responsibility more than from chance.",
+   "You grow through community and new ideas. You are tolerant and hopeful about what people can achieve together.",
+   "Jupiter rules this sign: compassion and trust widen your life. Spiritual or artistic pursuits nourish you."
+  ],
+  "Saturn": [
+   "Your lesson is to act with patience. Self-assertion may feel risky at first and becomes steady courage with practice.",
+   "Your lesson concerns security and worth. You work hard for stability and learn that you are more than what you own.",
+   "Your lesson concerns thinking and speaking. Doubt about your voice can mature into precise, serious intelligence.",
+   "Your lesson concerns feeling safe. Early reserve around emotions can grow into dependable care for others and yourself.",
+   "Your lesson concerns self-expression. You may hesitate to take the stage, then earn real authority by creating anyway.",
+   "Your lesson concerns perfection and duty. Your care is a great strength when you stop treating every flaw as failure.",
+   "Saturn is exalted here: you take commitments seriously and can be fair, patient and dependable in partnership.",
+   "Your lesson concerns trust and control. Facing fears directly gives you unusual endurance and depth.",
+   "Your lesson concerns belief. You test ideas before trusting them and build a philosophy that can bear weight.",
+   "Saturn rules this sign: ambition, structure and patience are natural. Guard against carrying everything alone.",
+   "Saturn rules this sign: you give lasting form to ideals. Your challenge is staying warm while standing apart.",
+   "Your lesson concerns boundaries. Giving shape to dreams and saying no where needed turns sensitivity into strength."
+  ],
+  "Uranus": [
+   "Your generation breaks new ground boldly, prizing individual courage and sudden fresh starts.",
+   "Your generation shakes up money, land and material values, looking for new ways to stay secure.",
+   "Your generation reinvents how people communicate, think and move about.",
+   "Your generation changes ideas of home, family and where we belong.",
+   "Your generation rebels through self-expression, creativity and new kinds of leadership.",
+   "Your generation transforms work, health and technique through practical innovation.",
+   "Your generation rethinks partnership, justice and the rules of living together.",
+   "Your generation challenges taboos and seeks radical change beneath the surface.",
+   "Your generation expands horizons, questioning beliefs, education and borders.",
+   "Your generation upends institutions and builds new structures.",
+   "Uranus is at home here: your generation champions freedom, science, networks and collective change.",
+   "Your generation awakens new forms of imagination, spirituality and compassion."
+  ],
+  "Neptune": [
+   "Your generation dreams of heroes and pioneers, and can idealise action and individual will.",
+   "Your generation idealises nature, security and material comfort, and questions what is truly of value.",
+   "Your generation is enchanted by words, media and ideas, where fact and fiction easily blur.",
+   "Your generation idealises home, homeland and belonging.",
+   "Your generation dreams through art, glamour and romance.",
+   "Your generation seeks ideals in health, work and service, and can be sceptical of its own dreams.",
+   "Your generation longs for peace, love and harmony between people.",
+   "Your generation is drawn to mystery and intensity, and to dissolving old taboos.",
+   "Your generation seeks truth across faiths and cultures with restless idealism.",
+   "Your generation dissolves and reimagines authority, tradition and the structures of society.",
+   "Your generation dreams of a connected humanity, shared technology and equality.",
+   "Neptune is at home here: your generation is sensitive to compassion, imagination and the unseen."
+  ],
+  "Pluto": [
+   "Your generation transforms the meaning of identity and courage, often through upheaval.",
+   "Your generation is marked by deep changes in wealth, resources and the earth.",
+   "Your generation is marked by powerful changes in information and communication.",
+   "Your generation is marked by upheaval around home, nation and security.",
+   "Your generation is marked by struggles over power, leadership and self-expression.",
+   "Your generation transforms work, medicine and the way daily life is organised.",
+   "Your generation reshapes marriage, law and the balance of power between people.",
+   "Pluto is at home here: your generation confronts power, taboo and crisis head-on, and seeks renewal.",
+   "Your generation transforms belief, religion and the reach of a global world.",
+   "Your generation dismantles and rebuilds governments, economies and institutions.",
+   "Your generation transforms society through technology, networks and collective power.",
+   "Your generation is marked by the dissolving of old boundaries and a search for meaning."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Your identity is on show. You want to live on your own terms, and your presence and vitality shape how others see you.",
+   "You find yourself through what you earn and build. Self-worth and resources are central themes.",
+   "You shine through learning, speaking and writing. Siblings, neighbours and daily exchange matter to your sense of self.",
+   "Home, family and roots are central. You may do your most important building away from public view.",
+   "You need to create and enjoy. Play, romance, children and self-expression bring you to life.",
+   "You find purpose in work, skill and service. Health and daily routine deserve real attention.",
+   "You discover yourself through partnership. Significant others, close allies and open rivals strongly shape your path.",
+   "You are drawn to what is shared and hidden. Crises, intimacy and others' resources can transform you.",
+   "You seek a wider horizon. Study, travel, belief and teaching give your life direction.",
+   "Career and public standing matter greatly. You want to achieve something visible and take responsibility.",
+   "You come into your own among friends and groups, working for hopes larger than yourself.",
+   "You need solitude to renew yourself. Much of your strength works quietly, behind the scenes."
+  ],
+  "Moon": [
+   "Your feelings show on your face. You are responsive and changeable, and people sense your moods at once.",
+   "Security is emotional and material. Your income may rise and fall, and owning things can comfort you.",
+   "Your mind is coloured by feeling. You like short journeys, close contact with relatives, and talking things over.",
+   "The Moon is at home here. Family, home and memory are your anchor, and you need a private place of your own.",
+   "Your emotions seek creative outlet. Romance, children and play touch you deeply.",
+   "Your mood and health are closely linked to daily routine. You like to care for others in practical ways.",
+   "You need emotional closeness in partnership, and may look to others to complete how you feel.",
+   "You feel things intensely. Intimacy, loss and shared finances stir strong reactions and deep instincts.",
+   "Your heart longs for distance and meaning. Other cultures, faith or study can feel like home.",
+   "Your feelings are tied to your work and reputation. You may serve the public or change direction more than once.",
+   "Friends feel like family. Your hopes shift with your moods, and belonging to a group supports you.",
+   "Your inner life is rich and private. You need retreat, and may sense things before you can explain them."
+  ],
+  "Mercury": [
+   "You are talkative, alert and quick to learn. People first notice your mind and your manner of speaking.",
+   "Your mind turns to money and practical value. You can earn through words, trade or know-how.",
+   "Mercury is at home here. Writing, learning and conversation come easily, and you stay curious about your surroundings.",
+   "Home is a place of talk and study. Family history interests you, and you may work from home.",
+   "You think playfully and creatively. Games, stories and teaching the young can suit you.",
+   "You have a mind for method and detail. Analysis helps your work, though you may fret over small things.",
+   "You seek a partner you can talk with. Negotiation, contracts and advising are natural ground.",
+   "You want to know what lies hidden. Research, psychology and managing shared money suit your mind.",
+   "You love big questions, languages and travel. Study and publishing can shape your life.",
+   "Communication is part of your career. You may be known for what you say or write.",
+   "You exchange ideas in groups and networks, with friends of many kinds and plans for the future.",
+   "You think quietly and inwardly. Writing in private helps, and you do not always say what you know."
+  ],
+  "Venus": [
+   "You have an agreeable manner and care how you present yourself. Charm opens doors for you.",
+   "You enjoy comfort and beautiful things, and can earn through taste, art or good relations.",
+   "You speak pleasantly and keep the peace among siblings and neighbours. Words and short trips bring pleasure.",
+   "You make home beautiful and harmonious. Affection within the family sustains you.",
+   "Love, art and pleasure flourish here. You enjoy romance, creativity and time with children.",
+   "You like a pleasant workplace and good relations with colleagues. Look after balance in health and habits.",
+   "Partnership is a major source of happiness. You attract companions and value fairness in commitment.",
+   "Intimacy is deep and binding. Partners or shared resources may bring benefit.",
+   "You are drawn to the foreign and the beautiful abroad. Love may come through study or travel.",
+   "You are well regarded in public. Art, beauty or diplomacy may help your career.",
+   "Friendships are warm and numerous. Groups bring affection and support for your hopes.",
+   "Your affections are private. You love quietly, enjoy solitude, and may give without being seen."
+  ],
+  "Mars": [
+   "You are energetic, direct and competitive. You act quickly, and others may see you as forceful.",
+   "You work hard for money and may spend it just as fast. You defend what is yours.",
+   "You speak with force and think in action. Lively debates, or friction, with relatives are possible.",
+   "Much of your energy goes into home and family, where quarrels or big renovations can arise.",
+   "You throw yourself into sport, creation and romance. You like to take risks for what excites you.",
+   "You are a tireless worker who likes to get things done. Watch for strain and hasty accidents.",
+   "Relationships are passionate and sometimes combative. You are drawn to strong partners and clear disputes.",
+   "You have strong desire and nerve in crises. Shared money and intimacy can be battlegrounds.",
+   "You fight for your beliefs and seek adventure far from home.",
+   "You are ambitious and ready to compete for position. You want to lead your own work.",
+   "You energise groups and pursue your hopes actively, though rivalry among friends can flare.",
+   "Your anger and drive work out of sight. Finding open outlets protects your energy and peace."
+  ],
+  "Jupiter": [
+   "You meet life with optimism and a generous manner. You may appear larger than life and tend to expand.",
+   "Opportunities for income and growth are good here, provided spending does not expand just as fast.",
+   "Your mind is broad and cheerful. You benefit through learning, writing, neighbours and siblings.",
+   "Home is generous and welcoming. Family or property can be a source of support.",
+   "You take great joy in creating, playing and loving. Children and ventures may bring good fortune.",
+   "Work tends to offer growth, and helping others serves you well. Avoid overdoing it.",
+   "Partnerships bring growth and support. You are drawn to generous or wise companions.",
+   "You may benefit through partners, inheritance or research, and find meaning in times of change.",
+   "Jupiter is at home here. Higher study, travel, law and faith enrich your life.",
+   "Success and recognition are favoured. Your integrity helps you rise.",
+   "Friends and networks bring luck. Large hopes find supporters.",
+   "You have quiet protection and faith. Help often arrives when you give without expecting return."
+  ],
+  "Saturn": [
+   "You come across as reserved and responsible. Confidence grows as you prove yourself to yourself.",
+   "You take money seriously and may fear lack. Patient saving builds lasting security.",
+   "You think carefully and speak with caution. Early study or sibling ties may have asked much of you.",
+   "Family life may have carried duties or distance. You work to build a solid home of your own.",
+   "Joy and self-expression may not come lightly. Creative discipline and patient love bring deep reward.",
+   "You are conscientious at work. Steady habits serve you better than long hours.",
+   "You approach commitment cautiously. Lasting, mature partnerships suit you and improve with time.",
+   "You face deep matters soberly. Trusting others with intimacy and shared money is a slow lesson.",
+   "You examine beliefs critically. Serious study can earn you real authority.",
+   "Saturn is strong here. Career asks for long effort and can bring lasting achievement and responsibility.",
+   "You choose friends carefully. A few loyal ones matter more than a crowd.",
+   "You may carry hidden worries. Honest solitude and support turn them into quiet strength."
+  ],
+  "Uranus": [
+   "You appear original and unpredictable, and need freedom to be yourself.",
+   "Income may change suddenly. You find unusual ways to earn and value independence over security.",
+   "Your mind works in flashes. You have unconventional ideas and unexpected news from those nearby.",
+   "Home may change often or look unlike others'. You need freedom within family life.",
+   "Love and creativity are exciting and unconventional. You enjoy surprise and originality.",
+   "You need variety and autonomy at work, and may favour new methods in health.",
+   "Partnerships need space and may begin or change suddenly.",
+   "Sudden transformations shake you and free you. You are curious about taboo subjects.",
+   "You hold independent beliefs and are drawn to unplanned journeys and new fields of study.",
+   "Your career can take surprising turns. Innovation or self-employment may suit you.",
+   "You are at ease in progressive groups with unusual friends and bold hopes.",
+   "You have sudden intuitions and a rebellious streak that works beneath the surface."
+  ],
+  "Neptune": [
+   "You seem gentle, elusive or enchanting, and others may project their own images onto you.",
+   "Money can feel vague. Clear accounts help, while imagination can be a source of income.",
+   "You think poetically and intuitively. Guard against misunderstandings in everyday exchange.",
+   "Home and family carry longing or mystery. You seek a sheltering, peaceful refuge.",
+   "You love romantically and create with imagination. Check ideals against reality.",
+   "You serve with compassion. Sensitivity calls for rest and careful attention to what you take in.",
+   "You seek a soul companion. See partners clearly as well as lovingly.",
+   "You sense hidden currents in intimacy. Keep shared finances transparent.",
+   "Spiritual seeking, distant places and inspiration guide your outlook.",
+   "You may follow a calling in art, care or faith, though the path can seem unclear at times.",
+   "You share ideals with friends and groups, and should choose causes with open eyes.",
+   "Neptune is at home here: dreams, meditation and solitude connect you with a deep inner source."
+  ],
+  "Pluto": [
+   "You have a powerful, penetrating presence and reinvent yourself more than once.",
+   "Money and worth are matters of intensity. You may lose and rebuild, gaining resourcefulness.",
+   "Your words and thought cut deep. You investigate and persuade.",
+   "Family history holds powerful forces. Healing your roots changes your life.",
+   "Love and creativity are all-consuming. Creation can renew you.",
+   "You work with great intensity and can transform your daily habits.",
+   "Relationships change you profoundly. Power must be shared fairly.",
+   "Pluto is at home here. You are built to face crisis, loss and renewal with unusual strength.",
+   "Your beliefs are passionate and can be transformed by study or travel.",
+   "You are driven to have real influence in your work, and your career may be reborn.",
+   "You seek change through groups, and friendships can be intense.",
+   "You hold deep, hidden power. Looking honestly inward releases it."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Will and feeling act as one. You know what you want and pursue it wholeheartedly, though you may be slow to see other views.",
+   "sxt": "Your aims and needs support each other, giving an easy rapport with others and a settled sense of self.",
+   "sqr": "What you want and what you need pull apart. The tension drives you to grow and to make room for both.",
+   "tri": "Head and heart flow together. You feel at ease with yourself and recover well from setbacks.",
+   "opp": "You feel torn between your own direction and your needs or close ties. Balance comes through seeing both sides."
+  },
+  "Sun-Mercury": {
+   "cnj": "Your thinking and identity are closely fused. You speak for yourself with conviction, though stepping back for distance helps."
+  },
+  "Sun-Venus": {
+   "cnj": "Warmth, charm and a love of beauty are part of who you are. You seek affection and harmony."
+  },
+  "Sun-Mars": {
+   "cnj": "You have plenty of energy and courage. You act decisively, and need outlets so force does not become impatience.",
+   "sxt": "Your will and drive cooperate. You take opportunities readily and work well with active people.",
+   "sqr": "Energy meets resistance, producing friction and great drive. Patience turns quarrels into achievement.",
+   "tri": "Confidence and action flow naturally. You have stamina and lead without forcing.",
+   "opp": "Others challenge your will. Direct but fair confrontation serves you better than holding back or attacking."
+  },
+  "Sun-Jupiter": {
+   "cnj": "You are optimistic, generous and eager to grow. Keep an eye on excess and overconfidence.",
+   "sxt": "Opportunities come through goodwill and curiosity when you reach for them.",
+   "sqr": "Ambition can outrun limits. Great enthusiasm works best with a realistic plan.",
+   "tri": "Faith in life comes easily, and it often attracts support and good fortune.",
+   "opp": "You may promise much or clash over beliefs. Moderation and listening bring growth."
+  },
+  "Sun-Saturn": {
+   "cnj": "You are serious and self-disciplined. Self-doubt can be heavy early on and matures into solid authority.",
+   "sxt": "Discipline supports your aims. You build steadily and are trusted with responsibility.",
+   "sqr": "You meet obstacles and inner criticism. Persistence through them forges real strength.",
+   "tri": "Patience and purpose work together. Long projects succeed and your reliability is respected.",
+   "opp": "Authority figures or duties may seem to block you. Owning your responsibilities sets you free."
+  },
+  "Sun-Uranus": {
+   "cnj": "You are independent and original. You need freedom and may change course suddenly.",
+   "sxt": "You welcome change and fresh ideas that express who you are.",
+   "sqr": "Restlessness pushes against every limit. Choose your rebellions, and change becomes renewal.",
+   "tri": "Originality flows easily. You adapt well and inspire others to be themselves.",
+   "opp": "Others may unsettle you, or you them. Relationships need both closeness and room."
+  },
+  "Sun-Neptune": {
+   "cnj": "You are imaginative and sensitive, with a self that can feel porous. Clear aims protect your gifts.",
+   "sxt": "Inspiration and compassion are readily available to your work and relationships.",
+   "sqr": "Confusion or idealism can cloud your direction. Grounding your dreams keeps you from disappointment.",
+   "tri": "Imagination and empathy flow naturally into art, care or spiritual life.",
+   "opp": "You may idealise others or lose yourself in them. Honest boundaries help you see clearly."
+  },
+  "Sun-Pluto": {
+   "cnj": "You have intense willpower and go through profound changes. Power used consciously makes you a force for renewal.",
+   "sxt": "You can tap deep reserves and bring about change in a quiet, effective way.",
+   "sqr": "Power struggles test you. Letting go of control where possible brings transformation.",
+   "tri": "Depth and strength come naturally. You handle crisis with resolve.",
+   "opp": "Encounters with powerful people reveal your own strength. Cooperation serves better than domination."
+  },
+  "Moon-Mercury": {
+   "cnj": "Feeling and thought are closely linked. You express emotions readily and think with sensitivity.",
+   "sxt": "You communicate feelings with ease and read other people well.",
+   "sqr": "Head and heart may disagree. Nerves and worry ease when you name what you feel.",
+   "tri": "Your mind and instincts work smoothly together, with a good memory and a natural way with words.",
+   "opp": "You swing between reasoning and feeling. Conversation with others helps you reconcile them."
+  },
+  "Moon-Venus": {
+   "cnj": "You are affectionate and gracious, and need harmony, comfort and beauty around you.",
+   "sxt": "Kindness and charm come easily and make you pleasant company.",
+   "sqr": "What soothes you and whom you love may conflict. Watch for indulgence when feelings are unmet.",
+   "tri": "Warmth flows naturally. You give and receive affection with ease.",
+   "opp": "You seek closeness yet weigh it against your own comfort. Honest asking improves relationships."
+  },
+  "Moon-Mars": {
+   "cnj": "Feelings are quick and strong. You react with courage and heat, and movement helps release them.",
+   "sxt": "You act on instinct effectively and stand up for those close to you.",
+   "sqr": "Irritation and impulse can strain home life. Channel the energy before it spills over.",
+   "tri": "Emotion fuels action smoothly. You are brave, direct and protective.",
+   "opp": "Others easily provoke your feelings. Owning your anger prevents needless fights."
+  },
+  "Moon-Jupiter": {
+   "cnj": "You are generous, warm and hopeful, with large emotions and a big heart.",
+   "sxt": "A cheerful, helpful nature draws goodwill and support.",
+   "sqr": "Feelings can run to excess. Moderation keeps generosity from becoming overreach.",
+   "tri": "Emotional confidence and kindness come naturally, often with a sense of being looked after.",
+   "opp": "You may give too much or expect too much. Measured expectations keep bonds healthy."
+  },
+  "Moon-Saturn": {
+   "cnj": "You are reserved and dutiful with feelings. Learning to accept care softens old loneliness.",
+   "sxt": "Steadiness supports your emotions. You are dependable and practical under pressure.",
+   "sqr": "Feelings meet self-criticism or heaviness. Gentleness with yourself builds lasting resilience.",
+   "tri": "You are calm, patient and loyal, able to carry responsibility without losing heart.",
+   "opp": "Closeness may feel like obligation. Clear, mature agreements allow warmth to grow."
+  },
+  "Moon-Uranus": {
+   "cnj": "You need emotional freedom and excitement. Moods can change in a flash.",
+   "sxt": "You enjoy novelty and make unusual, lively connections.",
+   "sqr": "Restless feelings disturb routine. Building space for freedom into close ties helps.",
+   "tri": "Your instincts are inventive and you take change in your stride.",
+   "opp": "You draw unpredictable people or need distance suddenly. Security and freedom ask to be balanced."
+  },
+  "Moon-Neptune": {
+   "cnj": "You are deeply sensitive and imaginative, easily moved and in need of quiet retreat.",
+   "sxt": "Empathy and imagination gently enrich your relationships.",
+   "sqr": "Moods can be foggy and boundaries thin. Rest and clear facts keep you steady.",
+   "tri": "Compassion and intuition flow, nourishing art, care and spiritual feeling.",
+   "opp": "You may idealise or rescue others. Seeing people as they are protects your heart."
+  },
+  "Moon-Pluto": {
+   "cnj": "Emotions are intense and all or nothing. You feel deeply and are transformed by what you feel.",
+   "sxt": "Emotional insight helps you support others through hard changes.",
+   "sqr": "Fear of loss can bring control or jealousy. Trust grows when feelings are faced openly.",
+   "tri": "You have great emotional strength and see beneath the surface with ease.",
+   "opp": "Close bonds stir deep feelings and power struggles. Honesty without control heals them."
+  },
+  "Mercury-Venus": {
+   "cnj": "You speak and write with grace. Tact and an artistic ear colour your thinking.",
+   "sxt": "Pleasant words and good taste help you make friends and agreements."
+  },
+  "Mercury-Mars": {
+   "cnj": "Your mind is sharp and combative. You decide quickly and speak bluntly.",
+   "sxt": "You turn ideas into action readily and argue a case well.",
+   "sqr": "Words can become weapons. Pausing before replying saves quarrels.",
+   "tri": "Quick thinking and energy work together, giving practical ingenuity and courage in speech.",
+   "opp": "Debate draws you in. Listening makes your arguments far stronger."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "You think big and enjoy learning, teaching and discussing ideas.",
+   "sxt": "Curiosity and optimism open chances through study and contacts.",
+   "sqr": "Enthusiasm can outrun the facts. Check details before promising.",
+   "tri": "You combine breadth with good sense and express yourself generously.",
+   "opp": "Opinions may clash. Holding your view lightly widens it."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Your thinking is serious, precise and methodical, sometimes pessimistic.",
+   "sxt": "Concentration and good planning help you master demanding subjects.",
+   "sqr": "Doubt may slow your speech or learning. Practice builds real expertise.",
+   "tri": "You reason soundly and patiently, and your word is trusted.",
+   "opp": "You meet criticism or opposing views. Answering with evidence strengthens your mind."
+  },
+  "Mercury-Uranus": {
+   "cnj": "You have a quick, inventive mind that leaps ahead of others.",
+   "sxt": "Fresh ideas and technology come readily to you.",
+   "sqr": "Your thoughts race and you may provoke for effect. Grounding helps the insight land.",
+   "tri": "Original thinking flows with clarity. You see new solutions.",
+   "opp": "You enjoy challenging accepted views. Be ready to hear the other side."
+  },
+  "Mercury-Neptune": {
+   "cnj": "You think in images and intuitions. Imagination is rich; check the facts.",
+   "sxt": "You express subtle feelings and ideas with sensitivity.",
+   "sqr": "Vagueness or self-deception can creep in. Writing things down plainly helps.",
+   "tri": "Intuition and intellect cooperate, favouring poetry, music and insight.",
+   "opp": "You may be misled or misunderstood. Ask clear questions."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Your mind digs to the root. You are persuasive and hard to deceive.",
+   "sxt": "You have a talent for research and for saying what matters.",
+   "sqr": "Thoughts can become obsessive or arguments controlling. Let some questions rest.",
+   "tri": "You understand hidden motives easily and speak with quiet force.",
+   "opp": "Verbal power struggles may arise. Truth told without pressure wins more."
+  },
+  "Venus-Mars": {
+   "cnj": "Attraction and desire are fused. You are passionate, magnetic and creative.",
+   "sxt": "Affection and initiative blend pleasantly, helping love and art.",
+   "sqr": "What you love and what you chase may clash, bringing heat and tension to romance.",
+   "tri": "Desire and tenderness flow together with natural charm.",
+   "opp": "Strong attraction to others comes with friction. Give and take keeps passion healthy."
+  },
+  "Venus-Jupiter": {
+   "cnj": "You are generous, sociable and fond of pleasure and beauty.",
+   "sxt": "Friendliness brings pleasant opportunities and good company.",
+   "sqr": "Indulgence or extravagance can tempt you. Enjoy in measure.",
+   "tri": "Grace and good fortune in relationships come easily.",
+   "opp": "You may expect a great deal from love. Gratitude balances it."
+  },
+  "Venus-Saturn": {
+   "cnj": "You love cautiously and faithfully, and may fear rejection before trusting.",
+   "sxt": "Loyalty and good sense make relationships and finances durable.",
+   "sqr": "Love can feel restricted or unreciprocated. Self-worth is the work here.",
+   "tri": "Your affections are steady and deepen with time. You craft things well.",
+   "opp": "Duty and affection pull against each other. Mature commitment reconciles them."
+  },
+  "Venus-Uranus": {
+   "cnj": "You are drawn to the unusual and need freedom in love.",
+   "sxt": "Exciting friendships and fresh artistic taste enliven your life.",
+   "sqr": "Attractions can be sudden and unstable. Freedom discussed openly lasts longer.",
+   "tri": "You love in an open, original way that lets others breathe.",
+   "opp": "Closeness and independence alternate. An honest arrangement suits you."
+  },
+  "Venus-Neptune": {
+   "cnj": "You love idealistically and have a refined, dreamy imagination.",
+   "sxt": "Tenderness and artistic sensitivity come readily.",
+   "sqr": "Illusion or disappointment can follow romantic idealising. Look before you give yourself away.",
+   "tri": "Compassionate love and creative inspiration flow easily.",
+   "opp": "You may see in a partner what you wish to see. Clarity protects your devotion."
+  },
+  "Venus-Pluto": {
+   "cnj": "Love is intense and transforming. You want total depth.",
+   "sxt": "You form loyal, profound bonds and have a magnetic taste.",
+   "sqr": "Jealousy or compulsion can enter love. Releasing control restores it.",
+   "tri": "Deep feeling and loyalty flow naturally, with strong creative power.",
+   "opp": "Relationships bring power struggles and renewal. Equality is essential."
+  },
+  "Mars-Jupiter": {
+   "cnj": "You act boldly and on a large scale. Aim your enthusiasm and it achieves much.",
+   "sxt": "You seize opportunities with energy and good timing.",
+   "sqr": "Overreaching and risk-taking tempt you. Pace your ambitions.",
+   "tri": "Confident action meets good luck. You are enterprising and fair.",
+   "opp": "You may clash over principles. Sport and honest competition use the energy well."
+  },
+  "Mars-Saturn": {
+   "cnj": "Drive meets restraint. You can endure a great deal and work with fierce discipline.",
+   "sxt": "You apply effort methodically and finish what you start.",
+   "sqr": "It feels like driving with the brakes on. Steady pacing turns frustration into mastery.",
+   "tri": "Courage and patience combine, ideal for hard, long tasks.",
+   "opp": "You meet opposition or authority head-on. Firm, calm persistence serves best."
+  },
+  "Mars-Uranus": {
+   "cnj": "Your energy is explosive and independent. Take care with haste.",
+   "sxt": "You act inventively and enjoy bold experiments.",
+   "sqr": "Impatience and sudden moves can cause accidents or breaks. Give the energy a safe outlet.",
+   "tri": "You act quickly and originally, with good reflexes.",
+   "opp": "Others provoke your rebellion. Choosing your moment keeps you free without damage."
+  },
+  "Mars-Neptune": {
+   "cnj": "Your drive is inspired by ideals, though energy can be uneven.",
+   "sxt": "You put action at the service of imagination and compassion.",
+   "sqr": "Confusion can scatter effort or hide anger. Be clear about what you want.",
+   "tri": "You act with sensitivity and grace, in art, healing or a cause.",
+   "opp": "Others may mislead or drain you. Direct honesty protects your strength."
+  },
+  "Mars-Pluto": {
+   "cnj": "You have formidable willpower and stamina. Use it consciously.",
+   "sxt": "You pursue aims with focused, strategic force.",
+   "sqr": "Power struggles can turn fierce. Avoid forcing outcomes.",
+   "tri": "Great strength flows where it is needed, especially in a crisis.",
+   "opp": "You meet strong opponents. Refusing to be drawn into domination keeps your power."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Expansion and caution work together when you build patiently on a large vision.",
+   "sxt": "Realistic optimism helps you plan and grow.",
+   "sqr": "You swing between hope and doubt. Timing and balance are the lesson.",
+   "tri": "Vision and discipline cooperate, favouring lasting success.",
+   "opp": "Growth and security seem opposed. Weigh both before deciding."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Sudden openings and a love of freedom mark you and those born near you.",
+   "sxt": "You welcome progress and lucky surprises.",
+   "sqr": "Restless risk-taking can upset plans. Keep a safety margin.",
+   "tri": "New ideas bring fortunate breaks.",
+   "opp": "You resist dogma strongly. Freedom grows when shared with others."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "You are idealistic and spiritually open, with a generous imagination.",
+   "sxt": "Compassion and faith quietly widen your world.",
+   "sqr": "Great hopes can inflate into illusion. Test them gently.",
+   "tri": "Inspiration and kindness flow, supporting art and spiritual life.",
+   "opp": "Belief may outrun reality. Discernment protects your generosity."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "You have large ambition and the power to transform.",
+   "sxt": "You use influence well and grow through deep study.",
+   "sqr": "The urge for power or certainty can overreach. Act with conscience.",
+   "tri": "You regenerate and succeed through resolve and vision.",
+   "opp": "Clashes of belief and power test you. Openness keeps your strength sound."
+  },
+  "Saturn-Uranus": {
+   "cnj": "You and your age group work to fit the new into lasting structures.",
+   "sxt": "You can reform patiently and practically.",
+   "sqr": "Old and new collide, bringing tension between security and freedom.",
+   "tri": "Innovation and discipline support each other.",
+   "opp": "Tradition and change confront each other. Choose what to keep and what to renew."
+  },
+  "Saturn-Neptune": {
+   "cnj": "You seek to give form to ideals, sometimes wrestling with doubt.",
+   "sxt": "Practical compassion turns dreams into results.",
+   "sqr": "Fear and confusion can mix. Small concrete steps help.",
+   "tri": "Imagination gains structure and endurance.",
+   "opp": "Reality and ideals pull apart. Both deserve a place."
+  },
+  "Saturn-Pluto": {
+   "cnj": "You face hard pressures with great endurance.",
+   "sxt": "Determination rebuilds what needs rebuilding.",
+   "sqr": "Heavy power and control issues test your generation. Resilience is the gift.",
+   "tri": "Disciplined strength carries you through major change.",
+   "opp": "You confront immovable forces. Patience and integrity outlast them."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Your generation blends invention with new ideals.",
+   "sxt": "Your generation finds fresh links between technology, imagination and compassion.",
+   "sqr": "Your generation feels tension between sudden change and collective dreams.",
+   "tri": "Your generation combines originality and inspiration easily.",
+   "opp": "Your generation swings between revolution and disillusion."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Your generation carries a force for radical renewal.",
+   "sxt": "Your generation brings change through innovation and persistence.",
+   "sqr": "Your generation lives through upheaval and demands for freedom from old power.",
+   "tri": "Your generation reshapes society with creative confidence.",
+   "opp": "Your generation faces confrontations between rebellion and entrenched power."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Your generation undergoes a deep shift in collective ideals.",
+   "sxt": "Your generation slowly transforms spirituality and shared imagination.",
+   "sqr": "Your generation wrestles with disillusion and the remaking of values.",
+   "tri": "Your generation has an easy access to deep spiritual renewal.",
+   "opp": "Your generation weighs ideals against the realities of power."
+  }
+ }
+}

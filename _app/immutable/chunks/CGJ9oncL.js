@@ -1,0 +1,1 @@
+function e(e){return e.topocentric&&(e.center??`topo`)===`topo`?`topo`:`geo`}var t=e=>e&&Number.isFinite(e.lat)&&Number.isFinite(e.lon)?{lat:e.lat,lon:e.lon,alt:e.alt??0}:null;function n(n,r,i,a,o){return{birthJd:r,birth:t(i),place:t(a??i),frame:e(n),precess:o??n.zodiac?.system===`sidereal`,zodiac:n.zodiac}}export{n as t};

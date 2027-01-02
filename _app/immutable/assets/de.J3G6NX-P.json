@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Du triffst die Welt direkt. Andere sehen jemanden, der direkt, schnell und bereit ist, den Anfang zu machen, noch bevor Sie sich vollständig bereit fühlen.",
+  "Sie wirken ruhig und gelassen. Sie nehmen sich Zeit, vertrauen dem, was Sie anfassen können, und lassen sich nur schwer vom Kurs abbringen.",
+  "Sie wirken lebendig und neugierig. Sie verbinden sich durch Gespräche, bemerken viele Dinge auf einmal und gewöhnen sich schnell an neue Gesellschaft.",
+  "Sie gehen sanft und wachsam an das Leben heran. Sie lesen zuerst die Stimmung in einem Raum und öffnen sich, sobald Sie sich sicher fühlen.",
+  "Sie kommen mit Wärme und Präsenz an. Die Leute nehmen Dich wahr und Du gehst dem Leben gerne großzügig und von Herzen entgegen.",
+  "Sie wirken nachdenklich und präzise. Sie achten auf Details, möchten nützlich sein und möchten lieber verstehen, bevor Sie handeln.",
+  "Sie begegnen anderen mit Anmut und Fairness. Sie suchen das Gleichgewicht, achten darauf, wie die Dinge aussehen, und sehen oft beide Seiten.",
+  "Sie wirken intensiv und privat. Sie beobachten genau, verraten zunächst wenig und geben sich voll und ganz ein, wenn Sie sich entschieden haben.",
+  "Sie begrüßen das Leben mit Optimismus und Bewegung. Sie wirken offen und offen und fühlen sich dorthin hingezogen, wo es mehr zu lernen gibt.",
+  "Sie wirken seriös, kompetent und selbstbeherrscht. Sie planen Ihre Schritte und werden mit zunehmendem Alter oft leichter.",
+  "Du wirkst unabhängig und etwas ungewöhnlich. Sie sind freundlich, halten aber dennoch Abstand und machen die Dinge gerne auf Ihre eigene Art und Weise.",
+  "Du wirkst weich, offen und schwer zu fassen. Du nimmst die Gefühle um dich herum auf und passt dich wie Wasser an."
+ ],
+ "sign": {
+  "Sun": [
+   "Ihr innerstes Selbst ist mutig und bahnbrechend. Am lebendigsten fühlt man sich, wenn man Dinge anfängt, an Wettkämpfen teilnimmt und aus eigenem Mut handelt.",
+   "Ihr Kernselbst strebt nach Stabilität und Substanz. Sie bauen geduldig, genießen die Sinne und bleiben dem treu, was Sie wertschätzen.",
+   "Dein innerstes Selbst lebt von Ideen und Austausch. Neugier treibt Sie an und Abwechslung hält Sie wach und engagiert.",
+   "Ihr innerstes Selbst ist in Fürsorge und Zugehörigkeit verwurzelt. Sie schützen, was Ihnen gehört, und lassen sich stark von Gefühl und Erinnerung leiten.",
+   "Dein innerstes Selbst möchte erschaffen und glänzen. Wärme, Stolz und Großzügigkeit sind für Sie von zentraler Bedeutung.",
+   "Ihr Kernselbst verbessert das, was es berührt. Sie finden einen Sinn in Geschicklichkeit, sorgfältiger Arbeit und echtem Nutzen.",
+   "Ihr innerstes Selbst strebt nach Harmonie und Partnerschaft. Sie verstehen sich selbst durch andere und legen Wert auf Fairness und Schönheit.",
+   "Dein Kernselbst geht tief. Sie wollen die Wahrheit unter der Oberfläche, haben ein starkes Gefühl und können sich nach einer Krise wieder aufbauen.",
+   "Dein Kernselbst sucht nach Sinn. Freiheit, Lernen, Reisen und ehrlicher Glaube lassen Ihren Geist wachsen.",
+   "Ihr innerstes Selbst hat hohe Ziele und bleibt bestehen. Verantwortung, Disziplin und echte Leistung geben Ihnen ein Gefühl von Wert.",
+   "Ihr innerstes Selbst schätzt Unabhängigkeit und das Gemeinwohl. Du denkst vorausschauend und wehrst dich dagegen, in eine Schublade gepresst zu werden.",
+   "Ihr innerstes Selbst ist einfallsreich und mitfühlend. Sie fühlen sich mit etwas Größerem verbunden und brauchen Zeit zum Träumen und Wiederherstellen."
+  ],
+  "Moon": [
+   "Ihre Gefühle entflammen schnell und vergehen schnell. Sie brauchen Tatkraft und Unabhängigkeit, um sich sicher zu fühlen, und möchten nicht warten müssen.",
+   "Sie finden Trost in ruhigen Routinen, gutem Essen und vertrauten Dingen. Ihre Stimmung ist stabil und plötzliche Veränderungen verunsichern Sie.",
+   "Sie verarbeiten Gefühle, indem Sie sie sprechen und durchdenken. Abwechslung beruhigt, Langeweile macht unruhig.",
+   "Der Mond regiert dieses Zeichen, daher sind Gefühle ganz natürlich. Sie brauchen Nähe und ein sicheres Zuhause und erinnern sich daran, wie die Menschen Sie behandelt haben.",
+   "Sie müssen gesehen und geschätzt werden. Sie schenken großzügig Zuneigung und fühlen sich verletzt, wenn Ihre Wärme unbemerkt bleibt.",
+   "Wenn das Leben in Ordnung ist, fühlt man sich wohl. Sie zeigen Fürsorge durch praktische Hilfe und machen sich Sorgen, wenn Dinge unvollendet bleiben.",
+   "Sie brauchen Ruhe und Gesellschaft. Konflikte verunsichern Sie und Sie fühlen sich ruhig, wenn die Beziehungen fair und die Umgebung angenehm sind.",
+   "Ihre Gefühle sind tief und privat. Sie brauchen Vertrauen und völlige Ehrlichkeit und vergessen nicht so schnell.",
+   "Sie brauchen Raum, Hoffnung und etwas, auf das Sie sich freuen können. Fröhlichkeit ist Ihr Zufluchtsort, und das Gefühl, eingeengt zu sein, frustriert Sie.",
+   "Sie behalten Ihre Gefühle unter Kontrolle und fühlen sich sicher, wenn Sie kompetent sind. Sich von anderen um einen kümmern zu lassen, erfordert Übung.",
+   "Sie treten einen Schritt zurück, um zu verstehen, was Sie fühlen. Sie brauchen Freiheit und Freundschaft und empfinden starke emotionale Anforderungen als ermüdend.",
+   "Du saugst die Stimmungen um dich herum auf. Mitgefühl kommt leicht, und Sie brauchen Ruhe, Musik oder Einsamkeit, um wieder zu sich selbst zu finden."
+  ],
+  "Mercury": [
+   "Sie denken schnell und sprechen direkt. Sie erfassen den Punkt sofort, haben Spaß an der Debatte und können voreilige Schlussfolgerungen ziehen.",
+   "Du denkst langsam und gründlich. Sie bevorzugen praktische Fakten, ändern selten Ihre Meinung und sprechen mit ruhiger Stimme.",
+   "Merkur beherrscht dieses Zeichen: Ihr Verstand ist schnell, witzig und vielseitig. Du lernst leicht und liebst Wörter und Zusammenhänge.",
+   "Sie denken mit Gedächtnis und Gefühl. Sie achten sowohl auf den Ton als auch auf den Inhalt und sprechen sorgfältig, wenn es um ein persönliches Thema geht.",
+   "Sie drücken Ideen mit Selbstvertrauen und Farbe aus. Sie sind ein geborener Geschichtenerzähler, der es nicht mag, wenn Ihre Meinung beiseite gewischt wird.",
+   "Hier ist Merkur stark: Sie analysieren, sortieren und verfeinern. Sie bemerken Fehler, die andere übersehen, und legen Wert auf eine klare, genaue Sprache.",
+   "Sie wägen Ideen sorgfältig ab und sprechen diplomatisch. Sie genießen eine faire Diskussion, auch wenn die Entscheidung eine Weile dauern kann.",
+   "Sie denken wie ein Ermittler. Sie stellen bohrende Fragen, spüren das Ungesagte und behalten Ihre Schlussfolgerungen für sich.",
+   "Sie denken in großen Bildern. Sie sind offenherzig und enthusiastisch, lieben die Philosophie und können die kleinen Details überfliegen.",
+   "Sie denken geordnet und realistisch. Sie planen im Voraus, sprechen mit der Wirtschaft und mögen Ideen, die sich umsetzen lassen.",
+   "Sie denken originell und objektiv. Neue Systeme und ungewöhnliche Ideen ziehen Sie an und Sie halten an Ihren eigenen Schlussfolgerungen fest.",
+   "Sie denken in Bildern und Eindrücken. Die Intuition leitet Sie mehr als die Logik, und Poesie oder Musik drücken es vielleicht am besten aus."
+  ],
+  "Venus": [
+   "Du liebst mit Funke und Direktheit. Sie genießen die Jagd, sagen, was Sie wollen, und brauchen eine Beziehung, die lebendig bleibt.",
+   "Venus regiert dieses Zeichen. Sie lieben treu und sinnlich, legen Wert auf Sicherheit und haben Freude an schönen, gut gemachten Dingen.",
+   "Sie fühlen sich von Witz und guten Gesprächen angezogen. Du magst Leichtigkeit und Abwechslung in der Liebe und einen Partner, der dich neugierig macht.",
+   "Du liebst zärtlich und beschützend. Sie zeigen Zuneigung durch Fürsorge und müssen sich emotional sicher fühlen.",
+   "Du liebst großzügig und mit Drama. Sie wollen Loyalität und Bewunderung und möchten den Menschen, die Sie lieben, das Gefühl geben, etwas Besonderes zu sein.",
+   "Du zeigst Liebe durch Aufmerksamkeit und praktische Hilfe. Sie gehen bescheiden mit Ihren Gefühlen um und wählen sorgfältig aus.",
+   "Venus regiert dieses Zeichen. Partnerschaft, Höflichkeit und Schönheit sind Ihnen sehr wichtig und Sie arbeiten daran, die Beziehungen im Gleichgewicht zu halten.",
+   "Du liebst alles oder nichts. Tiefe und Loyalität sind wichtiger als Trost, und Eifersucht kann eine Herausforderung sein.",
+   "Du liebst frei und hoffnungsvoll. Gemeinsames Abenteuer und Ehrlichkeit ziehen Sie an, Besitzgier schreckt Sie ab.",
+   "Du liebst ernsthaft und langfristig. Sie zeigen Hingabe durch Zuverlässigkeit und Ihre Zuneigung vertieft sich mit der Zeit.",
+   "Du schätzt Freundschaft in der Liebe. Sie brauchen Raum, um Sie selbst zu sein und fühlen sich zu originellen, unabhängigen Menschen hingezogen.",
+   "Du liebst mit Mitgefühl und Fantasie. Sie verzeihen bereitwillig und sehen in jemandem möglicherweise mehr das Ideal als die Realität."
+  ],
+  "Mars": [
+   "Der Mars beherrscht dieses Zeichen: Ihr Antrieb ist unmittelbar und furchtlos. Sie handeln zuerst, treten offen gegeneinander an und erholen sich schnell von der Wut.",
+   "Sie agieren langsam, aber mit großer Ausdauer. Sobald Sie sich bewegen, ist es schwierig, Sie aufzuhalten, und die Wut baut sich auf, lange bevor sie sich zeigt.",
+   "Ihre Energie steckt in Worten und vielen Projekten gleichzeitig. Sie argumentieren gut und brauchen Abwechslung, um motiviert zu bleiben.",
+   "Du handelst aus Gefühl und beschützt heftig. Möglicherweise nähern Sie sich Ihren Zielen seitwärts, und Wut kann sich in Launenhaftigkeit äußern.",
+   "Sie handeln mit Stolz und Mut. Sie geben Ihr Bestes für das, was Ihnen am Herzen liegt, und möchten, dass Ihr Einsatz anerkannt wird.",
+   "Sie arbeiten präzise und beharrlich. Sie bevorzugen eine klare Methode und aus Ärger kann Kritik werden.",
+   "Sie handeln durch Kooperation und Verhandlung. Sie mögen keine offenen Konflikte, kämpfen aber hart gegen Ungerechtigkeit.",
+   "Ihre Willenskraft ist intensiv und konzentriert. Sie verfolgen Ziele strategisch und geben selten auf oder zeigen Ihre Hand.",
+   "Ihre Energie folgt Ihren Überzeugungen. Sie handeln mutig und enthusiastisch und nehmen sich möglicherweise mehr vor, als Sie bewältigen können.",
+   "Mars ist hier erhöht: Ehrgeiz ist diszipliniert. Sie arbeiten konsequent auf entfernte Ziele hin und nutzen Energie effizient.",
+   "Sie kämpfen für Ideen und für Gruppen. Sie handeln unabhängig, manchmal rebellisch und weigern sich, sich herumkommandieren zu lassen.",
+   "Ihr Antrieb folgt der Inspiration und steigt und fällt wie eine Flut. Sie handeln gut für andere und vermeiden möglicherweise direkte Konfrontationen."
+  ],
+  "Jupiter": [
+   "Man wächst durch Initiative. Selbstvertrauen öffnet Ihnen Türen, wenn Sie den Anfang wagen, auch wenn Eile zu weit gehen kann.",
+   "Sie wachsen durch Geduld und gute Führung. Die Ressourcen nehmen tendenziell zu, wenn man sie stetig aufbaut und teilt.",
+   "Durch Lernen und Kontakte wächst man. Ihre Interessen sind vielfältig; Tiefe entsteht, wenn man einige auswählt und dabei bleibt.",
+   "Jupiter ist hier erhöht. Großzügigkeit, Fürsorge und Familiensinn bringen Wachstum und eine schützende Art von Glück.",
+   "Sie wachsen durch kreatives Selbstvertrauen. Ihre Großzügigkeit inspiriert andere, insbesondere wenn es nicht um Applaus geht.",
+   "Sie wachsen durch Kompetenz und Service. Kleine, sorgfältige Verbesserungen bringen Ihnen mehr als große Gesten.",
+   "Durch Partnerschaft und Fairness wächst man. Gute Verbündete, Diplomatie und Gerechtigkeitssinn ebnen Ihnen den Weg.",
+   "Man wächst durch Tiefe und Mut. Sie finden Chancen in der Forschung, gemeinsamen Ressourcen und Zeiten des Wandels.",
+   "Jupiter regiert dieses Zeichen: Glaube, Studium und Reisen sind eine Selbstverständlichkeit, und Optimismus bringt Sie oft voran.",
+   "Durch Disziplin wächst man. Erfolg beruht mehr auf realistischen Plänen und Verantwortung als auf Zufall.",
+   "Man wächst durch Gemeinschaft und neue Ideen. Sie sind tolerant und hoffnungsvoll gegenüber dem, was Menschen gemeinsam erreichen können.",
+   "Jupiter beherrscht dieses Zeichen: Mitgefühl und Vertrauen erweitern Ihr Leben. Spirituelle oder künstlerische Beschäftigungen nähren Sie."
+  ],
+  "Saturn": [
+   "Ihre Lektion besteht darin, mit Geduld zu handeln. Selbstbehauptung mag sich zunächst riskant anfühlen und wird mit der Übung zu stetigem Mut.",
+   "In Ihrer Lektion geht es um Sicherheit und Wert. Sie arbeiten hart für Stabilität und lernen, dass Sie mehr sind als das, was Sie besitzen.",
+   "In Ihrem Unterricht geht es um Denken und Sprechen. Zweifel an Ihrer Stimme können zu präziser, ernsthafter Intelligenz heranreifen.",
+   "In Ihrer Lektion geht es darum, sich sicher zu fühlen. Eine frühe Zurückhaltung gegenüber Emotionen kann zu einer verlässlichen Fürsorge für andere und sich selbst werden.",
+   "In Ihrer Lektion geht es um den Selbstausdruck. Möglicherweise zögern Sie, die Bühne zu betreten, und erlangen dann echte Autorität, indem Sie trotzdem etwas schaffen.",
+   "In Ihrer Lektion geht es um Perfektion und Pflicht. Ihre Fürsorge ist eine große Stärke, wenn Sie aufhören, jeden Fehler als Misserfolg zu betrachten.",
+   "Saturn ist hier erhaben: Sie nehmen Verpflichtungen ernst und können in der Partnerschaft fair, geduldig und zuverlässig sein.",
+   "In Ihrer Lektion geht es um Vertrauen und Kontrolle. Sich Ängsten direkt zu stellen, verleiht einem ungewöhnliche Ausdauer und Tiefe.",
+   "Ihre Lektion betrifft den Glauben. Sie testen Ideen, bevor Sie ihnen vertrauen, und entwickeln eine Philosophie, die Gewicht tragen kann.",
+   "Saturn beherrscht dieses Zeichen: Ehrgeiz, Struktur und Geduld sind selbstverständlich. Hüten Sie sich davor, alles alleine zu tragen.",
+   "Saturn regiert dieses Zeichen: Sie geben Idealen eine bleibende Form. Ihre Herausforderung besteht darin, warm zu bleiben, während Sie abseits stehen.",
+   "In Ihrer Lektion geht es um Grenzen. Den Träumen eine Form zu geben und Nein zu sagen, wo es nötig ist, verwandelt Sensibilität in Stärke."
+  ],
+  "Uranus": [
+   "Ihre Generation geht mutig neue Wege und schätzt den individuellen Mut und den plötzlichen Neuanfang.",
+   "Ihre Generation rüttelt an Geld, Land und materiellen Werten und sucht nach neuen Wegen, um sicher zu bleiben.",
+   "Ihre Generation erfindet die Art und Weise, wie Menschen kommunizieren, denken und sich bewegen, neu.",
+   "Ihre Generation verändert die Vorstellungen von Zuhause, Familie und wo wir hingehören.",
+   "Ihre Generation rebelliert durch Selbstdarstellung, Kreativität und neue Arten der Führung.",
+   "Ihre Generation verändert Arbeit, Gesundheit und Technik durch praktische Innovation.",
+   "Ihre Generation denkt Partnerschaft, Gerechtigkeit und die Regeln des Zusammenlebens neu.",
+   "Ihre Generation hinterfragt Tabus und strebt nach radikalen Veränderungen unter der Oberfläche.",
+   "Ihre Generation erweitert den Horizont und hinterfragt Überzeugungen, Bildung und Grenzen.",
+   "Ihre Generation stellt Institutionen auf den Kopf und baut neue Strukturen auf.",
+   "Uranus ist hier zu Hause: Ihre Generation setzt sich für Freiheit, Wissenschaft, Netzwerke und kollektiven Wandel ein.",
+   "Ihre Generation erweckt neue Formen der Vorstellungskraft, Spiritualität und Mitgefühl."
+  ],
+  "Neptune": [
+   "Ihre Generation träumt von Helden und Pionieren und kann Taten und individuellen Willen idealisieren.",
+   "Ihre Generation idealisiert Natur, Sicherheit und materiellen Komfort und hinterfragt, was wirklich von Wert ist.",
+   "Ihre Generation ist verzaubert von Worten, Medien und Ideen, wo Fakten und Fiktion leicht verschwimmen.",
+   "Ihre Generation idealisiert Heimat, Heimat und Zugehörigkeit.",
+   "Ihre Generation träumt von Kunst, Glamour und Romantik.",
+   "Ihre Generation strebt nach Idealen in den Bereichen Gesundheit, Arbeit und Dienstleistung und kann ihren eigenen Träumen skeptisch gegenüberstehen.",
+   "Ihre Generation sehnt sich nach Frieden, Liebe und Harmonie zwischen den Menschen.",
+   "Ihre Generation fühlt sich von Geheimnis und Intensität angezogen und von der Auflösung alter Tabus.",
+   "Ihre Generation sucht mit rastlosem Idealismus über alle Glaubensrichtungen und Kulturen hinweg nach der Wahrheit.",
+   "Ihre Generation löst Autorität, Tradition und Gesellschaftsstrukturen auf und überdenkt sie neu.",
+   "Ihre Generation träumt von einer vernetzten Menschheit, gemeinsamer Technologie und Gleichheit.",
+   "Neptun ist hier zu Hause: Ihre Generation ist sensibel für Mitgefühl, Vorstellungskraft und das Unsichtbare."
+  ],
+  "Pluto": [
+   "Ihre Generation verändert die Bedeutung von Identität und Mut, oft durch Umbrüche.",
+   "Ihre Generation ist von tiefgreifenden Veränderungen in Bezug auf Wohlstand, Ressourcen und die Erde geprägt.",
+   "Ihre Generation ist von starken Veränderungen in der Information und Kommunikation geprägt.",
+   "Ihre Generation ist geprägt von Umbrüchen rund um Heimat, Nation und Sicherheit.",
+   "Ihre Generation ist geprägt von Kämpfen um Macht, Führung und Selbstdarstellung.",
+   "Ihre Generation verändert die Arbeit, die Medizin und die Art und Weise, wie das tägliche Leben organisiert wird.",
+   "Ihre Generation gestaltet die Ehe, das Recht und die Machtverhältnisse zwischen den Menschen neu.",
+   "Pluto ist hier zu Hause: Ihre Generation konfrontiert Macht, Tabu und Krise frontal und sucht nach Erneuerung.",
+   "Ihre Generation verändert Glauben, Religion und die Reichweite einer globalen Welt.",
+   "Ihre Generation baut Regierungen, Volkswirtschaften und Institutionen ab und baut sie wieder auf.",
+   "Ihre Generation verändert die Gesellschaft durch Technologie, Netzwerke und kollektive Macht.",
+   "Ihre Generation ist geprägt von der Auflösung alter Grenzen und der Suche nach Sinn."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Ihre Identität ist sichtbar. Sie möchten nach Ihren eigenen Vorstellungen leben und Ihre Präsenz und Vitalität prägen, wie andere Sie sehen.",
+   "Sie finden sich selbst durch das, was Sie verdienen und aufbauen. Selbstwert und Ressourcen sind zentrale Themen.",
+   "Sie glänzen durch Lernen, Sprechen und Schreiben. Geschwister, Nachbarn und der tägliche Austausch sind wichtig für Ihr Selbstwertgefühl.",
+   "Heimat, Familie und Wurzeln stehen im Mittelpunkt. Sie können Ihr wichtigstes Gebäude außerhalb der Öffentlichkeit errichten.",
+   "Sie müssen etwas kreieren und genießen. Spiel, Romantik, Kinder und Selbstdarstellung erwecken Sie zum Leben.",
+   "Sie finden einen Sinn in Arbeit, Können und Dienst. Gesundheit und Alltag verdienen echte Aufmerksamkeit.",
+   "Durch Partnerschaft entdeckt man sich selbst. Bedeutende andere, enge Verbündete und offene Rivalen prägen Ihren Weg stark.",
+   "Sie fühlen sich von dem angezogen, was geteilt und verborgen ist. Krisen, Intimität und die Ressourcen anderer können Sie verändern.",
+   "Sie suchen einen weiteren Horizont. Lernen, Reisen, Glaube und Lehren geben Ihrem Leben eine Richtung.",
+   "Karriere und öffentliches Ansehen sind von großer Bedeutung. Sie wollen etwas Sichtbares erreichen und Verantwortung übernehmen.",
+   "Unter Freunden und in Gruppen kommen Sie auf Ihre Kosten und arbeiten für Hoffnungen, die größer sind als Sie selbst.",
+   "Sie brauchen Einsamkeit, um sich zu erneuern. Ein Großteil Ihrer Kraft arbeitet im Stillen, hinter den Kulissen."
+  ],
+  "Moon": [
+   "Deine Gefühle zeigen sich in deinem Gesicht. Sie sind reaktionsschnell und wandelbar, und die Leute spüren Ihre Stimmungen sofort.",
+   "Sicherheit ist emotional und materiell. Ihr Einkommen kann steigen und fallen, und der Besitz von Dingen kann Sie trösten.",
+   "Dein Geist ist durch Gefühle gefärbt. Sie mögen kurze Reisen, den engen Kontakt zu Verwandten und das Besprechen von Dingen.",
+   "Der Mond ist hier zu Hause. Familie, Zuhause und Erinnerung sind Ihr Anker, und Sie brauchen einen privaten Ort für sich.",
+   "Ihre Gefühle suchen kreativen Ausdruck. Romantik, Kinder und Spiel berühren einen tief.",
+   "Ihre Stimmung und Gesundheit hängen eng mit dem Tagesablauf zusammen. Sie kümmern sich gerne auf praktische Weise um andere.",
+   "Sie brauchen emotionale Nähe in einer Partnerschaft und erwarten möglicherweise, dass andere Ihre Gefühle vervollständigen.",
+   "Du spürst die Dinge intensiv. Intimität, Verlust und gemeinsame Finanzen rufen starke Reaktionen und tiefe Instinkte hervor.",
+   "Dein Herz sehnt sich nach Distanz und Sinn. Andere Kulturen, Glaubensrichtungen oder Studien können sich wie zu Hause anfühlen.",
+   "Ihre Gefühle hängen mit Ihrer Arbeit und Ihrem Ruf zusammen. Sie können mehr als einmal der Öffentlichkeit dienen oder die Richtung ändern.",
+   "Freunde fühlen sich wie eine Familie an. Ihre Hoffnungen ändern sich mit Ihrer Stimmung und die Zugehörigkeit zu einer Gruppe unterstützt Sie.",
+   "Ihr Innenleben ist reich und privat. Sie brauchen Rückzug und spüren möglicherweise Dinge, bevor Sie sie erklären können."
+  ],
+  "Mercury": [
+   "Du bist gesprächig, aufmerksam und lernfähig. Die Leute bemerken zuerst Ihren Verstand und Ihre Art zu sprechen.",
+   "Ihr Geist wendet sich dem Geld und dem praktischen Wert zu. Sie können durch Worte, Handel oder Know-how verdienen.",
+   "Merkur ist hier zu Hause. Schreiben, Lernen und Konversation fallen Ihnen leicht, und Sie bleiben neugierig auf Ihre Umgebung.",
+   "Zuhause ist ein Ort des Redens und Lernens. Familiengeschichte interessiert Sie und Sie können von zu Hause aus arbeiten.",
+   "Du denkst spielerisch und kreativ. Spiele, Geschichten und Unterricht für die Jugend können zu Ihnen passen.",
+   "Sie haben ein Gespür für Methode und Details. Die Analyse hilft Ihnen bei der Arbeit, obwohl Sie sich möglicherweise über Kleinigkeiten ärgern.",
+   "Sie suchen einen Partner, mit dem Sie reden können. Verhandlungen, Verträge und Beratung sind selbstverständlich.",
+   "Sie wollen wissen, was verborgen liegt. Recherche, Psychologie und die Verwaltung gemeinsamer Gelder passen zu Ihnen.",
+   "Du liebst große Fragen, Sprachen und Reisen. Studieren und Publizieren können Ihr Leben prägen.",
+   "Kommunikation ist Teil Ihrer Karriere. Möglicherweise sind Sie für das, was Sie sagen oder schreiben, bekannt.",
+   "Man tauscht sich in Gruppen und Netzwerken, mit Freunden verschiedenster Art und Plänen für die Zukunft aus.",
+   "Du denkst ruhig und innerlich. Es hilft, privat zu schreiben, und man sagt nicht immer, was man weiß."
+  ],
+  "Venus": [
+   "Sie haben ein angenehmes Auftreten und legen Wert auf die Art und Weise, wie Sie sich präsentieren. Charm öffnet Ihnen Türen.",
+   "Sie genießen Komfort und schöne Dinge und können durch Geschmack, Kunst oder gute Beziehungen Geld verdienen.",
+   "Sie sprechen freundlich und sorgen für den Frieden unter Geschwistern und Nachbarn. Worte und kurze Ausflüge machen Freude.",
+   "Sie machen Ihr Zuhause schön und harmonisch. Die Zuneigung innerhalb der Familie gibt Ihnen Halt.",
+   "Hier gedeihen Liebe, Kunst und Vergnügen. Du genießt Romantik, Kreativität und Zeit mit Kindern.",
+   "Sie mögen einen angenehmen Arbeitsplatz und gute Beziehungen zu Kollegen. Achten Sie auf ein ausgewogenes Verhältnis von Gesundheit und Gewohnheiten.",
+   "Partnerschaft ist eine wichtige Quelle des Glücks. Sie ziehen Mitstreiter an und legen Wert auf Fairness im Engagement.",
+   "Intimität ist tief und bindend. Partner oder gemeinsame Ressourcen können von Vorteil sein.",
+   "Sie fühlen sich zum Fremden und Schönen im Ausland hingezogen. Liebe kann durch Studium oder Reisen entstehen.",
+   "Sie genießen in der Öffentlichkeit ein hohes Ansehen. Kunst, Schönheit oder Diplomatie können Ihrer Karriere helfen.",
+   "Freundschaften sind herzlich und zahlreich. Gruppen bringen Zuneigung und Unterstützung für Ihre Hoffnungen.",
+   "Ihre Zuneigung ist privat. Du liebst im Stillen, genießt die Einsamkeit und kannst geben, ohne gesehen zu werden."
+  ],
+  "Mars": [
+   "Sie sind energisch, direkt und wettbewerbsfähig. Sie handeln schnell und andere könnten Sie als energisch betrachten.",
+   "Sie arbeiten hart für Geld und geben es möglicherweise genauso schnell aus. Sie verteidigen, was Ihnen gehört.",
+   "Sie sprechen mit Nachdruck und denken in Aktion. Lebhafte Debatten oder Reibereien mit Angehörigen sind möglich.",
+   "Ein Großteil Ihrer Energie fließt in Haus und Familie, wo es zu Streitigkeiten oder großen Renovierungsarbeiten kommen kann.",
+   "Sie stürzen sich in Sport, Kreativität und Romantik. Sie gehen gerne Risiken für das ein, was Sie begeistert.",
+   "Sie sind ein unermüdlicher Arbeiter, der gerne Dinge erledigt. Achten Sie auf Überanstrengung und übereilte Unfälle.",
+   "Beziehungen sind leidenschaftlich und manchmal kämpferisch. Sie fühlen sich zu starken Partnern und klaren Streitigkeiten hingezogen.",
+   "Sie haben starke Lust und Nerven in Krisen. Geteiltes Geld und Intimität können Schlachtfelder sein.",
+   "Sie kämpfen für Ihren Glauben und suchen das Abenteuer weit weg von zu Hause.",
+   "Sie sind ehrgeizig und bereit, sich um Positionen zu bewerben. Sie möchten Ihre eigene Arbeit leiten.",
+   "Sie motivieren Gruppen und verfolgen aktiv Ihre Hoffnungen, auch wenn es unter Freunden zu Rivalitäten kommen kann.",
+   "Deine Wut und dein Antrieb verschwinden aus den Augen. Das Finden offener Ventile schützt Ihre Energie und Ihren Frieden."
+  ],
+  "Jupiter": [
+   "Sie begegnen dem Leben mit Optimismus und Großzügigkeit. Sie wirken möglicherweise überlebensgroß und neigen dazu, sich auszudehnen.",
+   "Die Einkommens- und Wachstumschancen sind hier gut, sofern die Ausgaben nicht ebenso schnell wachsen.",
+   "Dein Geist ist weit und fröhlich. Sie profitieren durch Lernen, Schreiben, Nachbarn und Geschwister.",
+   "Das Haus ist großzügig und einladend. Familie oder Eigentum können eine Quelle der Unterstützung sein.",
+   "Du hast große Freude am Gestalten, Spielen und Lieben. Kinder und Unternehmungen können Glück bringen.",
+   "Arbeit bringt in der Regel Wachstum mit sich, und anderen zu helfen tut gut. Vermeiden Sie es, es zu übertreiben.",
+   "Partnerschaften bringen Wachstum und Unterstützung. Sie fühlen sich zu großzügigen oder weisen Gefährten hingezogen.",
+   "Sie können durch Partner, Erbschaften oder Forschung profitieren und in Zeiten des Wandels einen Sinn finden.",
+   "Jupiter ist hier zu Hause. Höheres Studium, Reisen, Jura und Glaube bereichern Ihr Leben.",
+   "Erfolg und Anerkennung werden bevorzugt. Ihre Integrität hilft Ihnen beim Aufstieg.",
+   "Freunde und Netzwerke bringen Glück. Große Hoffnungen finden Unterstützer.",
+   "Du hast stillen Schutz und Glauben. Hilfe kommt oft dann, wenn man gibt, ohne eine Gegenleistung zu erwarten."
+  ],
+  "Saturn": [
+   "Sie wirken zurückhaltend und verantwortungsbewusst. Das Selbstvertrauen wächst, wenn Sie sich selbst beweisen.",
+   "Sie nehmen Geld ernst und haben möglicherweise Angst vor Mangel. Patienteneinsparungen schaffen dauerhafte Sicherheit.",
+   "Sie denken sorgfältig nach und sprechen mit Vorsicht. Frühe Studienzeiten oder Geschwisterbindungen haben Ihnen möglicherweise viel abverlangt.",
+   "Das Familienleben war möglicherweise mit Pflichten oder Distanz verbunden. Sie arbeiten daran, ein solides Eigenheim zu bauen.",
+   "Freude und Selbstausdruck kommen möglicherweise nicht leicht. Kreative Disziplin und geduldige Liebe bringen tiefe Belohnung.",
+   "Sie sind gewissenhaft bei der Arbeit. Feste Gewohnheiten sind besser als lange Arbeitszeiten.",
+   "Sie gehen das Engagement vorsichtig an. Dauerhafte, ausgereifte Partnerschaften passen zu Ihnen und verbessern sich mit der Zeit.",
+   "Du begegnest tiefgreifenden Angelegenheiten nüchtern. Anderen mit Intimität und gemeinsamem Geld anzuvertrauen, ist eine langsame Lektion.",
+   "Sie hinterfragen Glaubenssätze kritisch. Durch ernsthaftes Studium können Sie echte Autorität erlangen.",
+   "Saturn ist hier stark. Eine Karriere erfordert lange Anstrengungen und kann dauerhafte Erfolge und Verantwortung mit sich bringen.",
+   "Du wählst deine Freunde sorgfältig aus. Ein paar Treue sind wichtiger als eine Menschenmenge.",
+   "Möglicherweise tragen Sie verborgene Sorgen in sich. Ehrliche Einsamkeit und Unterstützung verwandeln sie in stille Stärke."
+  ],
+  "Uranus": [
+   "Sie wirken originell und unberechenbar und brauchen die Freiheit, Sie selbst zu sein.",
+   "Das Einkommen kann sich plötzlich ändern. Sie finden ungewöhnliche Wege, sich Unabhängigkeit zu verdienen und sie über Sicherheit zu stellen.",
+   "Dein Verstand arbeitet blitzschnell. Sie haben unkonventionelle Ideen und unerwartete Neuigkeiten von Ihren Mitmenschen.",
+   "Das Zuhause kann sich oft verändern oder anders aussehen als das anderer. Sie brauchen Freiheit im Familienleben.",
+   "Liebe und Kreativität sind aufregend und unkonventionell. Sie genießen Überraschung und Originalität.",
+   "Sie benötigen Abwechslung und Autonomie bei der Arbeit und bevorzugen möglicherweise neue Gesundheitsmethoden.",
+   "Partnerschaften brauchen Raum und können plötzlich beginnen oder sich ändern.",
+   "Plötzliche Veränderungen erschüttern dich und befreien dich. Sie sind neugierig auf Tabuthemen.",
+   "Sie vertreten unabhängige Überzeugungen und fühlen sich zu ungeplanten Reisen und neuen Studiengebieten hingezogen.",
+   "Ihre Karriere kann überraschende Wendungen nehmen. Innovation oder Selbstständigkeit könnten zu Ihnen passen.",
+   "In progressiven Gruppen mit ungewöhnlichen Freunden und mutigen Hoffnungen fühlt man sich wohl.",
+   "Sie haben plötzliche Intuitionen und eine rebellische Ader, die unter der Oberfläche wirkt."
+  ],
+  "Neptune": [
+   "Sie wirken sanft, schwer fassbar oder bezaubernd, und andere projizieren möglicherweise ihre eigenen Bilder auf Sie.",
+   "Geld kann sich vage anfühlen. Klare Konten helfen, Fantasie kann eine Einnahmequelle sein.",
+   "Du denkst poetisch und intuitiv. Vermeiden Sie Missverständnisse im alltäglichen Austausch.",
+   "Heim und Familie tragen Sehnsucht oder Geheimnisse in sich. Sie suchen einen schützenden, friedlichen Zufluchtsort.",
+   "Du liebst romantisch und erschaffst mit Fantasie. Vergleichen Sie Ideale mit der Realität.",
+   "Sie dienen mit Mitgefühl. Sensibilität erfordert Ruhe und sorgfältige Aufmerksamkeit für das, was Sie aufnehmen.",
+   "Du suchst einen Seelenbegleiter. Sehen Sie Partner klar und liebevoll.",
+   "Sie spüren verborgene Strömungen in der Intimität. Sorgen Sie für Transparenz bei den gemeinsamen Finanzen.",
+   "Spirituelle Suche, ferne Orte und Inspiration leiten Ihre Sichtweise.",
+   "Sie mögen einer Berufung in der Kunst, der Fürsorge oder dem Glauben folgen, auch wenn der Weg manchmal unklar erscheinen kann.",
+   "Sie teilen Ideale mit Freunden und Gruppen und sollten die Anliegen mit offenen Augen wählen.",
+   "Neptun ist hier zu Hause: Träume, Meditation und Einsamkeit verbinden Sie mit einer tiefen inneren Quelle."
+  ],
+  "Pluto": [
+   "Sie haben eine kraftvolle, durchdringende Präsenz und erfinden sich mehr als einmal neu.",
+   "Geld und Wert sind Fragen der Intensität. Sie können verlieren und wieder aufbauen und dabei an Einfallsreichtum gewinnen.",
+   "Deine Worte und Gedanken haben tiefe Spuren hinterlassen. Sie recherchieren und überzeugen.",
+   "Die Familiengeschichte birgt mächtige Kräfte. Die Heilung deiner Wurzeln verändert dein Leben.",
+   "Liebe und Kreativität sind allgegenwärtig. Die Schöpfung kann dich erneuern.",
+   "Sie arbeiten mit großer Intensität und können Ihre täglichen Gewohnheiten verändern.",
+   "Beziehungen verändern einen tiefgreifend. Die Macht muss gerecht verteilt werden.",
+   "Pluto ist hier zu Hause. Sie sind darauf ausgelegt, Krisen, Verlusten und Erneuerungen mit ungewöhnlicher Stärke zu begegnen.",
+   "Ihre Überzeugungen sind leidenschaftlich und können durch Studium oder Reisen verändert werden.",
+   "Sie sind bestrebt, echten Einfluss auf Ihre Arbeit zu nehmen, und Ihre Karriere könnte wiederbelebt werden.",
+   "Sie suchen nach Veränderung in Gruppen und Freundschaften können intensiv sein.",
+   "Du besitzt eine tiefe, verborgene Kraft. Der ehrliche Blick nach innen löst es aus."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Wille und Gefühl wirken eine Einheit. Sie wissen, was Sie wollen und verfolgen es mit ganzem Herzen, auch wenn Sie möglicherweise nur langsam andere Ansichten erkennen.",
+   "sxt": "Ihre Ziele und Bedürfnisse stützen sich gegenseitig und sorgen für ein entspanntes Verhältnis zu anderen und ein ausgeglichenes Selbstbewusstsein.",
+   "sqr": "Was Sie wollen und was Sie brauchen, trennen Sie sich. Die Spannung treibt dich an, zu wachsen und Platz für beides zu schaffen.",
+   "tri": "Kopf und Herz fließen zusammen. Sie fühlen sich wohl und erholen sich gut von Rückschlägen.",
+   "opp": "Sie fühlen sich zwischen Ihrer eigenen Ausrichtung und Ihren Bedürfnissen oder engen Bindungen hin- und hergerissen. Ausgeglichenheit entsteht dadurch, dass man beide Seiten sieht."
+  },
+  "Sun-Mercury": {
+   "cnj": "Ihr Denken und Ihre Identität sind eng miteinander verbunden. Sie sprechen mit Überzeugung für sich selbst, auch wenn es hilfreich ist, Abstand zu gewinnen."
+  },
+  "Sun-Venus": {
+   "cnj": "Wärme, Charme und die Liebe zum Schönen sind Teil Ihrer Persönlichkeit. Sie suchen Zuneigung und Harmonie."
+  },
+  "Sun-Mars": {
+   "cnj": "Du hast jede Menge Energie und Mut. Sie handeln entschlossen und brauchen Ventile, damit Gewalt nicht zur Ungeduld wird.",
+   "sxt": "Ihr Wille und Ihr Antrieb wirken zusammen. Sie nehmen Chancen bereitwillig wahr und arbeiten gut mit aktiven Menschen zusammen.",
+   "sqr": "Energie trifft auf Widerstand, wodurch Reibung und großer Antrieb entstehen. Geduld verwandelt Streit in Erfolg.",
+   "tri": "Selbstvertrauen und Handeln sind ein natürlicher Prozess. Sie haben Durchhaltevermögen und führen ohne Zwang.",
+   "opp": "Andere fordern deinen Willen heraus. Eine direkte, aber faire Konfrontation ist besser als sich zurückzuhalten oder anzugreifen."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Sie sind optimistisch, großzügig und wachstumsfreudig. Behalten Sie Übermaß und Selbstüberschätzung im Auge.",
+   "sxt": "Chancen entstehen durch guten Willen und Neugier, wenn man danach greift.",
+   "sqr": "Ehrgeiz kann Grenzen sprengen. Große Begeisterung funktioniert am besten mit einem realistischen Plan.",
+   "tri": "Der Glaube an das Leben fällt einem leicht und zieht oft Unterstützung und Glück nach sich.",
+   "opp": "Möglicherweise versprechen Sie viel oder streiten sich über Überzeugungen. Moderation und Zuhören bringen Wachstum."
+  },
+  "Sun-Saturn": {
+   "cnj": "Du bist ernst und selbstdiszipliniert. Selbstzweifel können früh schwerwiegend sein und sich zu einer festen Autorität entwickeln.",
+   "sxt": "Disziplin unterstützt Ihre Ziele. Sie bauen stetig auf und übernehmen Verantwortung.",
+   "sqr": "Sie stoßen auf Hindernisse und innere Kritik. Die Beharrlichkeit durch sie schafft wahre Stärke.",
+   "tri": "Geduld und Zielstrebigkeit arbeiten zusammen. Langfristige Projekte gelingen und Ihre Zuverlässigkeit wird respektiert.",
+   "opp": "Autoritätspersonen oder Pflichten scheinen Sie zu blockieren. Wenn Sie Ihre Verantwortung wahrnehmen, werden Sie frei."
+  },
+  "Sun-Uranus": {
+   "cnj": "Sie sind unabhängig und originell. Sie brauchen Freiheit und können plötzlich den Kurs ändern.",
+   "sxt": "Sie begrüßen Veränderungen und frische Ideen, die zum Ausdruck bringen, wer Sie sind.",
+   "sqr": "Unruhe stößt an jede Grenze. Wählen Sie Ihre Rebellionen und aus Veränderung wird Erneuerung.",
+   "tri": "Originalität fließt leicht. Sie passen sich gut an und inspirieren andere, sie selbst zu sein.",
+   "opp": "Andere könnten Sie oder Sie verunsichern. Beziehungen brauchen sowohl Nähe als auch Raum."
+  },
+  "Sun-Neptune": {
+   "cnj": "Sie sind einfallsreich und sensibel und haben ein Selbst, das sich durchlässig anfühlen kann. Klare Ziele schützen Ihre Gaben.",
+   "sxt": "Inspiration und Mitgefühl stehen Ihrer Arbeit und Ihren Beziehungen jederzeit zur Verfügung.",
+   "sqr": "Verwirrung oder Idealismus können Ihre Richtung trüben. Wenn Sie Ihre Träume erden, bewahren Sie sich vor Enttäuschungen.",
+   "tri": "Fantasie und Empathie fließen ganz natürlich in die Kunst, die Pflege oder das spirituelle Leben ein.",
+   "opp": "Möglicherweise idealisieren Sie andere oder verlieren sich in ihnen. Ehrliche Grenzen helfen Ihnen, klar zu sehen."
+  },
+  "Sun-Pluto": {
+   "cnj": "Sie verfügen über eine starke Willenskraft und machen tiefgreifende Veränderungen durch. Bewusst eingesetzte Kraft macht Sie zu einer Kraft der Erneuerung.",
+   "sxt": "Sie können tiefe Reserven erschließen und auf ruhige, effektive Weise Veränderungen herbeiführen.",
+   "sqr": "Machtkämpfe stellen dich auf die Probe. Die Kontrolle loszulassen, wo es möglich ist, bringt Transformation.",
+   "tri": "Tiefe und Stärke kommen von selbst. Sie bewältigen Krisen mit Entschlossenheit.",
+   "opp": "Begegnungen mit mächtigen Menschen offenbaren die eigene Stärke. Kooperation ist besser als Herrschaft."
+  },
+  "Moon-Mercury": {
+   "cnj": "Fühlen und Denken sind eng miteinander verbunden. Sie drücken Gefühle bereitwillig aus und denken einfühlsam.",
+   "sxt": "Sie kommunizieren Gefühle mit Leichtigkeit und können andere Menschen gut lesen.",
+   "sqr": "Kopf und Herz mögen unterschiedlicher Meinung sein. Nervosität und Sorgen lassen nach, wenn Sie benennen, was Sie fühlen.",
+   "tri": "Ihr Geist und Ihre Instinkte arbeiten reibungslos zusammen, mit einem guten Gedächtnis und einem natürlichen Umgang mit Worten.",
+   "opp": "Sie schwanken zwischen Argumentation und Gefühl. Das Gespräch mit anderen hilft Ihnen, sie zu versöhnen."
+  },
+  "Moon-Venus": {
+   "cnj": "Sie sind liebevoll und liebenswürdig und brauchen Harmonie, Trost und Schönheit um sich herum.",
+   "sxt": "Freundlichkeit und Charme kommen Ihnen leicht und machen Sie zu einer angenehmen Gesellschaft.",
+   "sqr": "Was Sie beruhigt und wen Sie lieben, kann zu Konflikten führen. Achten Sie auf Nachsicht, wenn Gefühle unerfüllt bleiben.",
+   "tri": "Wärme fließt auf natürliche Weise. Du gibst und empfängst Zuneigung mit Leichtigkeit.",
+   "opp": "Sie suchen Nähe, wägen diese aber gegen Ihr eigenes Wohlbefinden ab. Ehrliches Fragen verbessert Beziehungen."
+  },
+  "Moon-Mars": {
+   "cnj": "Gefühle sind schnell und stark. Sie reagieren mit Mut und Hitze, und Bewegung hilft, diese zu lösen.",
+   "sxt": "Sie handeln effektiv aus Ihrem Instinkt heraus und setzen sich für die Menschen ein, die Ihnen nahe stehen.",
+   "sqr": "Gereiztheit und Impulse können das Leben zu Hause belasten. Kanalisieren Sie die Energie, bevor sie überschwappt.",
+   "tri": "Emotionen befeuern das reibungslose Handeln. Du bist mutig, direkt und beschützerisch.",
+   "opp": "Andere provozieren leicht Ihre Gefühle. Wenn Sie Ihre Wut besitzen, vermeiden Sie unnötige Kämpfe."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Du bist großzügig, warmherzig und hoffnungsvoll, mit großen Gefühlen und einem großen Herzen.",
+   "sxt": "Eine fröhliche, hilfsbereite Art zieht Wohlwollen und Unterstützung auf sich.",
+   "sqr": "Gefühle können ins Exzess übergehen. Mäßigung verhindert, dass Großzügigkeit zur Übertreibung wird.",
+   "tri": "Emotionales Selbstvertrauen und Freundlichkeit sind eine Selbstverständlichkeit, oft verbunden mit dem Gefühl, umsorgt zu werden.",
+   "opp": "Möglicherweise geben Sie zu viel oder erwarten zu viel. Gemessene Erwartungen halten Anleihen gesund."
+  },
+  "Moon-Saturn": {
+   "cnj": "Du bist zurückhaltend und pflichtbewusst im Umgang mit Gefühlen. Zu lernen, Fürsorge anzunehmen, mildert die alte Einsamkeit.",
+   "sxt": "Stabilität unterstützt Ihre Emotionen. Sie sind unter Druck zuverlässig und praktisch.",
+   "sqr": "Gefühle treffen auf Selbstkritik oder Schwere. Sanftmut mit sich selbst schafft dauerhafte Widerstandskraft.",
+   "tri": "Sie sind ruhig, geduldig und loyal und können Verantwortung tragen, ohne den Mut zu verlieren.",
+   "opp": "Nähe kann sich wie eine Verpflichtung anfühlen. Klare, ausgereifte Vereinbarungen lassen Wärme entstehen."
+  },
+  "Moon-Uranus": {
+   "cnj": "Sie brauchen emotionale Freiheit und Aufregung. Stimmungen können sich blitzschnell ändern.",
+   "sxt": "Sie genießen Neues und knüpfen ungewöhnliche, lebendige Kontakte.",
+   "sqr": "Unruhige Gefühle stören den Alltag. Es hilft, Raum für Freiheit in enge Bindungen zu schaffen.",
+   "tri": "Ihr Instinkt ist erfinderisch und Sie nehmen Veränderungen gelassen hin.",
+   "opp": "Sie ziehen unberechenbare Menschen an oder brauchen plötzlich Abstand. Sicherheit und Freiheit verlangen nach einem Gleichgewicht."
+  },
+  "Moon-Neptune": {
+   "cnj": "Sie sind zutiefst sensibel und einfallsreich, leicht zu bewegen und brauchen einen ruhigen Rückzugsort.",
+   "sxt": "Empathie und Fantasie bereichern sanft Ihre Beziehungen.",
+   "sqr": "Die Stimmung kann neblig und die Grenzen dünn sein. Ruhe und klare Fakten geben Ihnen Halt.",
+   "tri": "Mitgefühl und Intuition fließen, nährende Kunst, Fürsorge und spirituelles Gefühl.",
+   "opp": "Sie können andere idealisieren oder retten. Menschen so zu sehen, wie sie sind, schützt dein Herz."
+  },
+  "Moon-Pluto": {
+   "cnj": "Emotionen sind intensiv und alles oder nichts. Du fühlst tief und wirst durch das, was du fühlst, verändert.",
+   "sxt": "Emotionale Einsichten helfen Ihnen, andere bei schwierigen Veränderungen zu unterstützen.",
+   "sqr": "Verlustängste können zu Kontrolle oder Eifersucht führen. Vertrauen wächst, wenn man seinen Gefühlen offen begegnet.",
+   "tri": "Sie verfügen über große emotionale Stärke und können mit Leichtigkeit unter die Oberfläche blicken.",
+   "opp": "Enge Bindungen lösen tiefe Gefühle und Machtkämpfe aus. Ehrlichkeit ohne Kontrolle heilt sie."
+  },
+  "Mercury-Venus": {
+   "cnj": "Du sprichst und schreibst mit Anmut. Fingerspitzengefühl und ein künstlerisches Ohr färben Ihr Denken.",
+   "sxt": "Angenehme Worte und guter Geschmack helfen Ihnen, Freundschaften zu schließen und Vereinbarungen zu treffen."
+  },
+  "Mercury-Mars": {
+   "cnj": "Dein Geist ist scharf und kämpferisch. Sie entscheiden schnell und sprechen unverblümt.",
+   "sxt": "Sie setzen Ideen bereitwillig in die Tat um und argumentieren gut.",
+   "sqr": "Worte können zu Waffen werden. Eine Pause vor dem Antworten erspart Streit.",
+   "tri": "Schnelles Denken und Energie wirken zusammen und sorgen für praktischen Einfallsreichtum und Mut beim Sprechen.",
+   "opp": "Eine Debatte zieht Sie in ihren Bann. Zuhören macht Ihre Argumente viel stärker."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Sie denken in großen Dimensionen und haben Spaß am Lernen, Lehren und Diskutieren von Ideen.",
+   "sxt": "Neugier und Optimismus eröffnen Chancen durch Studium und Kontakte.",
+   "sqr": "Die Begeisterung kann die Fakten übertreffen. Überprüfen Sie die Details, bevor Sie etwas versprechen.",
+   "tri": "Sie verbinden Breite mit gesundem Menschenverstand und drücken sich großzügig aus.",
+   "opp": "Meinungen können gegensätzlich sein. Wenn Sie Ihren Blick leicht halten, wird er erweitert."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Ihr Denken ist ernst, präzise und methodisch, manchmal pessimistisch.",
+   "sxt": "Konzentration und gute Planung helfen Ihnen, anspruchsvolle Themen zu meistern.",
+   "sqr": "Zweifel können Ihr Sprechen oder Lernen verlangsamen. Durch die Praxis entsteht echtes Fachwissen.",
+   "tri": "Sie argumentieren fundiert und geduldig und Ihr Wort ist vertrauenswürdig.",
+   "opp": "Sie stoßen auf Kritik oder gegensätzliche Ansichten. Wenn Sie mit Beweisen antworten, stärken Sie Ihren Geist."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Sie haben einen schnellen, erfinderischen Geist, der anderen einen Schritt voraus ist.",
+   "sxt": "Frische Ideen und Technologien kommen Ihnen sofort in den Sinn.",
+   "sqr": "Ihre Gedanken rasen und Sie können provozieren, um Wirkung zu erzielen. Erdung hilft der Einsicht zu landen.",
+   "tri": "Ursprüngliches Denken fließt mit Klarheit. Sie sehen neue Lösungen.",
+   "opp": "Sie genießen es, akzeptierte Ansichten in Frage zu stellen. Seien Sie bereit, die andere Seite zu hören."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Sie denken in Bildern und Intuitionen. Die Fantasie ist reich; Überprüfen Sie die Fakten.",
+   "sxt": "Sie drücken subtile Gefühle und Ideen mit Sensibilität aus.",
+   "sqr": "Es kann sich Unbestimmtheit oder Selbsttäuschung einschleichen. Klares Aufschreiben hilft.",
+   "tri": "Intuition und Intellekt arbeiten zusammen und begünstigen Poesie, Musik und Einsicht.",
+   "opp": "Möglicherweise werden Sie in die Irre geführt oder missverstanden. Stellen Sie klare Fragen."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Dein Geist gräbt bis zur Wurzel. Sie sind überzeugend und schwer zu täuschen.",
+   "sxt": "Sie haben ein Talent zur Recherche und zum Sagen, worauf es ankommt.",
+   "sqr": "Gedanken können obsessiv werden oder Argumente beherrschen. Lassen Sie einige Fragen ruhen.",
+   "tri": "Sie verstehen verborgene Motive leicht und sprechen mit ruhiger Kraft.",
+   "opp": "Es kann zu verbalen Machtkämpfen kommen. Die Wahrheit, die man ohne Druck sagt, gewinnt mehr."
+  },
+  "Venus-Mars": {
+   "cnj": "Anziehung und Verlangen verschmelzen. Du bist leidenschaftlich, magnetisch und kreativ.",
+   "sxt": "Zuneigung und Initiative vermischen sich auf angenehme Weise und helfen Liebe und Kunst.",
+   "sqr": "Was Sie lieben und was Sie jagen, kann in Konflikt geraten und der Romantik Hitze und Spannung verleihen.",
+   "tri": "Verlangen und Zärtlichkeit vereinen sich mit natürlichem Charme.",
+   "opp": "Eine starke Anziehungskraft auf andere geht mit Reibung einher. Geben und Nehmen hält die Leidenschaft gesund."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Sie sind großzügig, kontaktfreudig und lieben Vergnügen und Schönheit.",
+   "sxt": "Freundlichkeit bringt angenehme Chancen und gute Gesellschaft.",
+   "sqr": "Genuss oder Extravaganz können Sie verführen. Genießen Sie in Maßen.",
+   "tri": "Gnade und Glück in Beziehungen kommen leicht.",
+   "opp": "Von der Liebe kann man viel erwarten. Dankbarkeit gleicht es aus."
+  },
+  "Venus-Saturn": {
+   "cnj": "Sie lieben vorsichtig und treu und haben möglicherweise Angst vor Ablehnung, bevor Sie vertrauen.",
+   "sxt": "Loyalität und gesunder Menschenverstand machen Beziehungen und Finanzen dauerhaft.",
+   "sqr": "Liebe kann sich eingeschränkt oder nicht erwidert anfühlen. Selbstwertgefühl ist hier die Arbeit.",
+   "tri": "Ihre Zuneigung ist beständig und wird mit der Zeit tiefer. Du bastelst die Dinge gut.",
+   "opp": "Pflicht und Zuneigung wirken gegeneinander. Reifes Engagement versöhnt sie."
+  },
+  "Venus-Uranus": {
+   "cnj": "Sie fühlen sich zum Ungewöhnlichen hingezogen und brauchen Freiheit in der Liebe.",
+   "sxt": "Spannende Freundschaften und frischer künstlerischer Geschmack beleben Ihr Leben.",
+   "sqr": "Attraktionen können plötzlich und instabil sein. Offen diskutierte Freiheit währt länger.",
+   "tri": "Du liebst auf eine offene, originelle Art und Weise, die andere aufatmen lässt.",
+   "opp": "Nähe und Unabhängigkeit wechseln sich ab. Eine ehrliche Vereinbarung passt zu Ihnen."
+  },
+  "Venus-Neptune": {
+   "cnj": "Sie lieben idealistisch und haben eine raffinierte, verträumte Fantasie.",
+   "sxt": "Zärtlichkeit und künstlerische Sensibilität sind leicht zu erkennen.",
+   "sqr": "Auf romantische Idealisierungen können Illusion oder Enttäuschung folgen. Schauen Sie hin, bevor Sie sich verraten.",
+   "tri": "Mitfühlende Liebe und kreative Inspiration fließen leicht.",
+   "opp": "Möglicherweise sehen Sie in einem Partner das, was Sie sehen möchten. Klarheit schützt Ihre Hingabe."
+  },
+  "Venus-Pluto": {
+   "cnj": "Liebe ist intensiv und transformierend. Sie wollen absolute Tiefe.",
+   "sxt": "Sie gehen treue, tiefe Bindungen ein und haben einen magnetischen Geschmack.",
+   "sqr": "Eifersucht oder Zwang können in die Liebe eindringen. Das Loslassen der Kontrolle stellt sie wieder her.",
+   "tri": "Tiefes Gefühl und Loyalität fließen auf natürliche Weise mit einer starken kreativen Kraft.",
+   "opp": "Beziehungen bringen Machtkämpfe und Erneuerung mit sich. Gleichheit ist unerlässlich."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Sie handeln mutig und im großen Stil. Zielen Sie mit Ihrer Begeisterung und Sie erreichen viel.",
+   "sxt": "Du ergreifst Chancen mit Energie und gutem Timing.",
+   "sqr": "Überforderung und Risikobereitschaft verführen Sie. Steigern Sie Ihre Ambitionen.",
+   "tri": "Souveränes Handeln trifft auf Glück. Sie sind unternehmungslustig und fair.",
+   "opp": "Es kann sein, dass Sie über Prinzipien streiten. Sport und ehrlicher Wettbewerb nutzen die Energie gut."
+  },
+  "Mars-Saturn": {
+   "cnj": "Tatendrang trifft auf Zurückhaltung. Du kannst viel ertragen und mit äußerster Disziplin arbeiten.",
+   "sxt": "Sie wenden Ihre Anstrengungen methodisch an und beenden, was Sie begonnen haben.",
+   "sqr": "Es fühlt sich an, als würde man mit angezogener Bremse fahren. Stetiges Tempo verwandelt Frust in Meisterschaft.",
+   "tri": "Mut und Geduld vereinen sich, ideal für schwere, lange Aufgaben.",
+   "opp": "Sie treffen direkt auf Opposition oder Autorität. Feste, ruhige Beharrlichkeit ist am besten."
+  },
+  "Mars-Uranus": {
+   "cnj": "Ihre Energie ist explosiv und unabhängig. Seien Sie vorsichtig und beeilen Sie sich.",
+   "sxt": "Sie agieren erfinderisch und haben Freude an mutigen Experimenten.",
+   "sqr": "Ungeduld und plötzliche Bewegungen können zu Unfällen oder Brüchen führen. Geben Sie der Energie einen sicheren Ausgang.",
+   "tri": "Sie handeln schnell und originell, mit guten Reflexen.",
+   "opp": "Andere provozieren Ihre Rebellion. Wenn Sie Ihren Moment wählen, bleiben Sie frei, ohne Schaden zu nehmen."
+  },
+  "Mars-Neptune": {
+   "cnj": "Ihr Antrieb ist von Idealen inspiriert, auch wenn die Energie ungleichmäßig sein kann.",
+   "sxt": "Sie stellen das Handeln in den Dienst der Vorstellungskraft und des Mitgefühls.",
+   "sqr": "Verwirrung kann Anstrengungen zerstreuen oder Ärger verbergen. Machen Sie sich klar, was Sie wollen.",
+   "tri": "Sie handeln mit Sensibilität und Anmut, sei es in der Kunst, bei der Heilung oder für eine Sache.",
+   "opp": "Andere könnten Sie in die Irre führen oder auslaugen. Direkte Ehrlichkeit schützt Ihre Stärke."
+  },
+  "Mars-Pluto": {
+   "cnj": "Sie verfügen über eine beeindruckende Willenskraft und Ausdauer. Nutzen Sie es bewusst.",
+   "sxt": "Sie verfolgen Ziele mit gezielter, strategischer Kraft.",
+   "sqr": "Machtkämpfe können heftig werden. Vermeiden Sie es, Ergebnisse zu erzwingen.",
+   "tri": "Besonders in einer Krise fließt große Kraft dorthin, wo sie gebraucht wird.",
+   "opp": "Du triffst starke Gegner. Wenn Sie sich weigern, in die Herrschaft hineingezogen zu werden, behalten Sie Ihre Macht."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Erweiterung und Vorsicht wirken zusammen, wenn Sie geduldig auf einer großen Vision aufbauen.",
+   "sxt": "Realistischer Optimismus hilft Ihnen beim Planen und Wachsen.",
+   "sqr": "Sie schwanken zwischen Hoffnung und Zweifel. Timing und Balance sind die Lektion.",
+   "tri": "Vision und Disziplin wirken zusammen und begünstigen dauerhaften Erfolg.",
+   "opp": "Wachstum und Sicherheit scheinen gegensätzlich zu sein. Wägen Sie beides ab, bevor Sie eine Entscheidung treffen."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Plötzliche Öffnungen und die Liebe zur Freiheit kennzeichnen Sie und die Menschen in Ihrer Nähe.",
+   "sxt": "Sie freuen sich über Fortschritte und glückliche Überraschungen.",
+   "sqr": "Unruhiges Eingehen von Risiken kann Pläne durcheinander bringen. Halten Sie einen Sicherheitsabstand ein.",
+   "tri": "Neue Ideen bringen glückliche Durchbrüche.",
+   "opp": "Sie widersetzen sich entschieden dem Dogma. Freiheit wächst, wenn man sie mit anderen teilt."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Sie sind idealistisch und spirituell offen und verfügen über eine großzügige Vorstellungskraft.",
+   "sxt": "Mitgefühl und Glaube erweitern still und leise Ihre Welt.",
+   "sqr": "Große Hoffnungen können sich zu Illusionen aufblähen. Testen Sie sie vorsichtig.",
+   "tri": "Inspiration und Freundlichkeit fließen und unterstützen Kunst und spirituelles Leben.",
+   "opp": "Der Glaube kann die Realität übertreffen. Urteilsvermögen schützt Ihre Großzügigkeit."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Sie haben großen Ehrgeiz und die Kraft zur Transformation.",
+   "sxt": "Sie nutzen Ihren Einfluss gut und wachsen durch gründliches Lernen.",
+   "sqr": "Der Drang nach Macht oder Gewissheit kann übermächtig sein. Handeln Sie mit Gewissen.",
+   "tri": "Sie regenerieren und haben Erfolg durch Entschlossenheit und Vision.",
+   "opp": "Konflikte zwischen Überzeugungen und Macht stellen Sie auf die Probe. Offenheit hält Ihre Stärke gesund."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Sie und Ihre Altersgruppe arbeiten daran, das Neue in dauerhafte Strukturen zu integrieren.",
+   "sxt": "Sie können geduldig und praktisch reformieren.",
+   "sqr": "Alt und Neu prallen aufeinander und erzeugen eine Spannung zwischen Sicherheit und Freiheit.",
+   "tri": "Innovation und Disziplin unterstützen sich gegenseitig.",
+   "opp": "Tradition und Wandel stehen einander gegenüber. Wählen Sie, was Sie behalten und was Sie erneuern möchten."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Sie versuchen, Idealen eine Form zu geben und kämpfen manchmal mit Zweifeln.",
+   "sxt": "Praktisches Mitgefühl verwandelt Träume in Ergebnisse.",
+   "sqr": "Angst und Verwirrung können sich vermischen. Kleine konkrete Schritte helfen.",
+   "tri": "Die Fantasie gewinnt an Struktur und Ausdauer.",
+   "opp": "Realität und Ideale geraten auseinander. Beide verdienen einen Platz."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Sie begegnen harten Belastungen mit großer Ausdauer.",
+   "sxt": "Entschlossenheit baut wieder auf, was wieder aufgebaut werden muss.",
+   "sqr": "Schwere Energie- und Kontrollprobleme stellen Ihre Generation auf die Probe. Resilienz ist das Geschenk.",
+   "tri": "Disziplinierte Stärke trägt Sie durch große Veränderungen.",
+   "opp": "Sie stehen unbeweglichen Kräften gegenüber. Geduld und Integrität überdauern sie."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Ihre Generation verbindet Erfindungen mit neuen Idealen.",
+   "sxt": "Ihre Generation findet neue Verbindungen zwischen Technologie, Vorstellungskraft und Mitgefühl.",
+   "sqr": "Ihre Generation spürt die Spannung zwischen plötzlichen Veränderungen und kollektiven Träumen.",
+   "tri": "Ihre Generation vereint Originalität und Inspiration mühelos.",
+   "opp": "Ihre Generation schwankt zwischen Revolution und Desillusionierung."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Ihre Generation trägt die Kraft einer radikalen Erneuerung in sich.",
+   "sxt": "Ihre Generation bringt Veränderung durch Innovation und Beharrlichkeit.",
+   "sqr": "Ihre Generation erlebt Umbrüche und Forderungen nach Befreiung von der alten Macht.",
+   "tri": "Ihre Generation gestaltet die Gesellschaft mit kreativem Selbstvertrauen neu.",
+   "opp": "Ihre Generation steht vor Konfrontationen zwischen Rebellion und festgefahrener Macht."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Ihre Generation erlebt einen tiefgreifenden Wandel der kollektiven Ideale.",
+   "sxt": "Ihre Generation verändert langsam die Spiritualität und die gemeinsame Vorstellungskraft.",
+   "sqr": "Ihre Generation kämpft mit Desillusionierung und der Neugestaltung von Werten.",
+   "tri": "Ihre Generation hat einen einfachen Zugang zu tiefer spiritueller Erneuerung.",
+   "opp": "Ihre Generation wägt Ideale gegen die Realität der Macht ab."
+  }
+ }
+}

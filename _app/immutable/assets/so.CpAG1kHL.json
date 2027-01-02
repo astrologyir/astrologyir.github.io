@@ -1,0 +1,606 @@
+{
+ "asc": [
+  "Waxaad si toos ah ula kulmaysaa aduunka. Qaar kale waxay u arkaan qof toos ah, degdeg ah oo diyaar u ah inuu marka hore aado, xitaa ka hor intaadan dareemin diyaarsanaan buuxda.",
+  "Waxaad la kulantay adigoo deggan oo deggan. Waxaad ku qaadanaysaa wakhtigaaga, aamina waxa aad taaban karto, wayna adagtahay inaad ka baxdo koorsada.",
+  "Waxaad la kulantay adiga oo firfircoon oo xiise leh. Waxaad ku xidhan tahay hadal, wax badan ayaad hal mar ku ogaanaysaa, oo si degdeg ah ayaad ula qabsanaysaa shirkad cusub.",
+  "Waxaad nolosha u wajahdaa si tartiib ah oo feejignaan leh. Marka hore waxaad akhridaa niyadda qolka, oo fur markaad ammaan dareento.",
+  "Waxaad la timaad diirimaad iyo joogitaan. Dadku way ku arkaan, oo waxaad jeceshahay inaad nolosha la kulanto si deeqsinimo leh oo qalbiga ka timid.",
+  "Waxaad la kulantaa sidii aad u fakaraysay oo sax ahayd. Waxaad daawataa tafaasiisha, waxaad jeceshahay inaad faa'iido yeelato, oo waxaad door bidaa inaad fahanto ka hor intaadan ficil samayn.",
+  "Waxaad dadka kale kula kulantaa nimco iyo cadaalad. Waxaad raadisaa dheelitirnaan, maskaxda ku hay sida wax u muuqdaan, oo inta badan waxaad aragtaa labada dhinac.",
+  "Waxaad la kulantay si daran oo qarsoodi ah. Waxaad si dhow u daawataa, muujisaa wax yar marka hore, oo aad si buuxda u go'aansato markaad go'aansato.",
+  "Nolosha waxaad ku salaaman tahay yididiilo iyo dhaqdhaqaaq. Waxaad u egtahay mid furfuran oo daacad ah, waxaana laguu soo jiidanayaa meel kasta oo wax badan laga barto.",
+  "Waxaad la kulantaa mid dhab ah, karti iyo is-xakameyn leh. Waxaad qorshaysaa tillaabooyinkaaga oo inta badan waad ku fududaanaysaa da'da.",
+  "Waxaad u egtahay madax banaan iyo wax yar oo aan caadi ahayn. Waxaad tahay saaxiib weli xoogaa masaafo ah, oo waxaad jeceshahay inaad sidaada wax u sameyso.",
+  "Waxaad la kulantaa mid jilicsan, furfuran oo ay adag tahay in la tilmaamo. Waxaad kor u qaadaysaa dareenka hareerahaaga oo aad ula qabsato sida biyaha oo kale."
+ ],
+ "sign": {
+  "Sun": [
+   "Naftaadu waa geesinimo iyo hormuudnimo. Waxa aad dareemaysaa in aad nooshahay marka aad wax bilowdo, tartanto, oo aad ku dhaqaaqdo geesinimadaada.",
+   "Naftaada xudunta u ah waxay raadisaa xasilooni iyo walax. Waxaad u dhistaa dulqaad, ku raaxaysato dareenka, oo daacad u ahaato waxa aad qiimeyso.",
+   "Naftaada xudunta ah waxay ku nooshahay fikrado iyo iswaydaarsi. Xiisaha ayaa ku kaxeeya, kala duwanaanshuhuna waxay kaa ilaalinayaan inaad soo jeeddo oo aad hawl gasho.",
+   "Naftaada xudunta u ah waxay ku qotontaa daryeelka iyo lahaanshaha. Waxaad ilaalisaa waxaga waxaana si adag u haga dareenka iyo xusuusta.",
+   "Naftaada xudunta u ah waxay doonaysaa in ay wax abuurto oo ay dhalaaliso. Diirimaad, faan iyo deeqsinimo ayaa udub dhexaad u ah qofka aad tahay.",
+   "Naftaada xudunta u ah waxay wanaajisaa waxay taabato. Waxaad macno ka helaysaa xirfad, shaqo taxaddar leh iyo inaad tahay mid si dhab ah loo isticmaalo.",
+   "Naftaada xudunta u ah waxay raadisaa wada noolaanshaha iyo iskaashiga. Waxaad naftaada ku fahmaysaa dadka kale oo waxaad danaysaa cadaalad iyo qurux.",
+   "Naftaada xudunta ah ayaa qoto dheer. Waxaad doonaysaa runta ka hoosaysa dusha sare, aad dareemayso, oo waxaad dib u dhisi kartaa naftaada dhibaato ka dib.",
+   "Naftaada xudunta ah waxay raadisaa macnaha. Xorriyadda, waxbarashada, safarka iyo aaminaadda daacadda ah ayaa ruuxaaga siiya korriin.",
+   "Naftaada xudunta u ah waxay higsanaysaa mid sare oo waarta. Mas'uuliyadda, anshaxa iyo guusha dhabta ah waxay ku siinayaa dareen qiimo leh.",
+   "Naftaada xudunta u ah waxay qiimeysaa madaxbannaanida iyo danta guud. Horay u fakaraysaa oo iska caabi in lagugu tujiyo caaryar.",
+   "Naftaada xudunta u ah waa male-awaal iyo naxariis. Waxaad dareemeysaa inaad ku xiran tahay wax ka weyn waxaadna u baahan tahay waqti aad ku riyootid oo aad soo celiso."
+  ],
+  "Moon": [
+   "Dareenkaagu si dhakhso ah ayuu u kacayaa oo dhaqso u dhaafaa. Waxaad u baahan tahay ficil iyo madax-bannaani si aad u dareento badbaado, oo aad neceb tahay in lagugu sameeyo inaad sugto.",
+   "Waxaad ka heli doontaa raaxo hab nololeed deggan, cunto wanaagsan iyo waxyaabo la yaqaan. Dareenkaagu wuu deggan yahay, oo isbeddel lama filaan ah ayaa ku dejinaya.",
+   "Waxaad habaysaa dareenka adiga oo hadlaya oo ka fakaraya. Noocyo kala duwan ayaa ku dejinaya, halka caajisnimadu ay kaa dhigayso nasasho la'aan.",
+   "Dayaxu wuxuu xukumaa calaamadan, markaa dareenku si dabiici ah ayuu u yimaadaa. Waxaad u baahan tahay isu soo dhawaansho iyo guri badbaado leh, oo xusuusnow sida ay dadku kuula dhaqmeen.",
+   "Waxaad u baahan tahay in la arko oo la mahadiyo. Waxaad u siisaa kalgacal si qurux badan oo aad dareento dhaawac marka diirimaadkaaga aan la dareemin.",
+   "Waxaad dareemaysaa degenaansho marka ay noloshu hagaagto. Waxaad daryeel ku muujisaa caawinaad wax ku ool ah, iyo welwel marka arrimuhu dhammeeyaan.",
+   "Waxaad u baahan tahay nabad iyo shirkad. Khilaafku wuu ku dejiyaa, oo waxaad dareemeysaa degganaansho marka xiriirku noqdo mid caddaalad ah oo hareeraha ku wanaagsan yahay.",
+   "Dareenkaaga ayaa qoto dheer oo qarsoodi ah. Waxaad u baahan tahay kalsooni iyo daacadnimo buuxda, oo si fudud kuma iloobin.",
+   "Waxaad u baahan tahay boos, rajo iyo wax aad sugi karto. Farxaddu waa magangalkaaga, oo dareenka xaddidan ayaa ku niyad jabinaya.",
+   "Waxaad xakameysaa dareenka oo waxaad dareemeysaa badbaado markaad karti u leedahay. U ogolow dadka kale inay ku daryeelaan waxay qaadanaysaa tababar.",
+   "Dib baad u socotaa si aad u fahanto waxaad dareemayso. Waxaad u baahan tahay xorriyad iyo saaxiibtinimo, oo waxaad heshaa rabitaan shucuureed oo culus.",
+   "Waxaad nuugtaa dareenka hareerahaaga. Naxariistu si sahal ah ayay u timaadaa, waxaadna u baahan tahay aamusnaan, muusig ama kalinimo si aad mar kale isu hesho."
+  ],
+  "Mercury": [
+   "Dhaqso ayaad u fakaraysaa oo si toos ah u hadal. Waxaad hal mar fahmeysaa qodobka, waxaad ku raaxaysataa doodda, waxaadna ka boodi kartaa gabagabada.",
+   "Si tartiib ah oo qoto dheer ayaad u fikirtaa. Waxaad door bidaysaa xaqiiqooyin wax ku ool ah, marar dhif ah ayaa maskaxdaada beddela, oo ku hadashaa cod joogto ah.",
+   "Meerkurigu wuxuu xukumaa calaamadan: maskaxdaadu waa degdeg, caqli badan iyo wax badan. Waxaad si fudud u baranaysaa oo aad u jeceshahay erayada iyo isku xidhka.",
+   "Waxaad ku fikirtaa xasuus iyo dareen. Waxaad qaadanaysaa codka inta nuxurka leh, oo si taxadar leh u hadal marka mawduucu yahay shakhsi.",
+   "Waxaad fikrado ku muujisaa kalsooni iyo midab. Waxaad tahay sheeko-yaqaan dabiici ah oo aan jeclayn in aragtidaada dhinac laga saaro.",
+   "Meerkurigu halkan wuu ku xoog badan yahay: waad falanqaysaa, kala saartaa oo nadiifisaa. Waxaad dareemeysaa khaladaad kuwa kale seegaan oo qiimeeyaan luqad sax ah oo cad.",
+   "Waxaad si taxadar leh u miisaamaysaa fikradaha oo aad u hadashaa si diblomaasiyadeed. Waxaad ku raaxaysanaysaa dood cadaalad ah, inkastoo go'aanku qaadan karo wakhti.",
+   "Waxaad u malaynaysaa sida baaraha. Waxaad waydiinaysaa su'aalo baaritaan ah, waxaad dareentaa waxa aan la sheegin, oo gabagabadaada naftaada ku hay.",
+   "Waxaad u malaynaysaa in sawiro waaweyn. Waxaad tahay qof daacad ah oo xamaasad leh, falsafada jacaylka, waxaana laga yaabaa inaad ku dul maasho tafaasiisha yaryar.",
+   "Waxaad u fikirtaa si nidaamsan, oo waaqici ah. Horey ayaad u qorsheysaa, ula hadal dhaqaalaha, oo waxaad jeceshahay fikradaha lagu shaqeyn karo.",
+   "Waxaad u malaynaysaa asal ahaan iyo si dhab ah. Nidaamyo cusub iyo fikrado aan caadi ahayn ayaa ku soo jiidanaya, waxaadna si adag u xajinaysaa gabagabadaada.",
+   "Waxaad ka fikirtaa muuqaalada iyo muuqaalada. Dareenku wuxuu ku hagayaa wax ka badan caqli-gal, gabayada ama muusiga ayaa laga yaabaa inay si fiican u sheegaan."
+  ],
+  "Venus": [
+   "Waxaad ku jeceshahay dhimbiil iyo toosan. Waxaad ku raaxaysataa cayrsiga, waxaad rabto sheeg, waxaadna u baahan tahay xidhiidh nool.",
+   "Venus ayaa xukuma calaamadan. Waxaad u jeceshahay si daacad ah oo dareen leh, waxaad qiimeysaa amniga, oo waxaad ku raaxaysataa quruxda, waxyaallaha si wanaagsan loo sameeyay.",
+   "Waxaad ku soo jiidatay caqli iyo sheeko wanaagsan. Waxaad jeceshahay nuur iyo kala duwanaansho jacayl, iyo lammaane ku siiya mid xiiso leh.",
+   "Waxaad u jeceshahay si jilicsan oo ilaalin ah. Waxa aad muujisaa kalgacal adiga oo kobcinaya oo aad u baahan tahay in aad dareento ammaan niyadeed.",
+   "Waxaad u jeceshahay si deeqsinimo leh iyo riwaayado. Waxaad doonaysaa daacadnimo iyo bogaadin, oo dadka aad jeceshahay ka dhig mid gaar ah.",
+   "Waxaad jacayl ku muujisaa fiiro gaar ah iyo caawinaad wax ku ool ah. Waxaad tahay qof daacad ah oo ku saabsan dareenkaaga oo si taxadar leh u dooro.",
+   "Venus ayaa xukuma calaamadan. Shuraakada, xushmada iyo quruxda aad bay adiga kuugu tahay, waxaadna ka shaqaynaysaa in xidhiidhku isu dheellitiro.",
+   "Waxaad jeceshahay dhammaan ama waxba. Qoto dheer iyo daacadnimadu waxay ka badan tahay raaxada, iyo hinaaso waxay noqon kartaa caqabad.",
+   "Waxaad jeceshahay si xor ah oo rajo leh. Tacaburka iyo daacadnimada la wadaago ayaa ku soo jiidanaya, lahaanshahana waxa ay kaa saartaa.",
+   "Waxaad u jeceshahay si dhab ah iyo muddada dheer. Waxaad ku muujisaa daacadnimo isku hallayn, kalgacalkaaguna wuu sii qotomaa waqti ka dib.",
+   "Waxaad ku qiimeysaa saaxiibtinimada jacaylka dhexdiisa. Waxaad u baahan tahay meel aad naftaada ku ahaato oo lagugu soo jiido dad asal ah oo madax banaan.",
+   "Waxaad ku jeceshahay naxariis iyo male. Waxaad si sahal ah u cafiday waxaana laga yaabaa inaad aragto qof ku habboon in ka badan xaqiiqda."
+  ],
+  "Mars": [
+   "Mars ayaa xukuma calaamadan: wadistaadu waa isla markiiba oo cabsi la'aan. Marka hore wax u qabato, si furan u tartamo oo si degdeg ah uga soo kabsato cadhada.",
+   "Waxaad u dhaqmaysaa si tartiib tartiib ah laakiin dulqaad weyn. Markaad dhaqaaqdo way adag tahay inaad joojiso, cadhaduna way sii korodhaa ka hor intaanay muujin.",
+   "Tamartaadu waxay gasho erayo iyo mashruucyo badan hal mar. Si fiican ayaad u doodaysaa oo waxaad u baahan tahay kala duwanaansho si aad u sii dhiirigeliso.",
+   "Waxaad u dhaqmaysaa inaad dareento oo aad u ilaaliso. Waxa laga yaabaa in aad hadafyada u wajahdo dhinac, cadhadana waxa ay u muujin kartaa niyad jab.",
+   "Waxaad u dhaqmaysaa si kibir iyo geesinimo leh. Waxaad wax walba siisaa waxa aad danaynayso oo aad rabto in dadaalkaaga la aqoonsado.",
+   "Waxaad ku shaqeysaa si sax ah oo adkeysi leh. Waxaad door bidaysaa hab cad, xanaaquna wuxuu isu rogi karaa dhaleecayn.",
+   "Waxaad ku dhaqmaysaa iskaashi iyo gorgortan. Ma jecli khilaaf furan, haddana si adag baad ula dagaalami doontaa xaqdarrada.",
+   "Awoodda doonistaadu waa mid xooggan oo diiradda saaraysa. Waxaad si xeeladaysan hadafyada u raacdaa oo aad dhif u tahay inaad ka quusato ama tusto gacantaada.",
+   "Tamartaadu waxay raacdaa waxa aad aaminsantahay. Waxaad u dhaqantaa si geesinimo leh oo xamaasad leh, waxaana laga yaabaa inaad qaadato wax ka badan intaad dhammayn karto.",
+   "Mars halkan baa lagu sarraysiiyaa: hammigu waa edbin. Waxaad si joogto ah uga shaqeysaa ujeedooyinka fog oo aad u isticmaasho tamarta si hufan.",
+   "Waxaad u halgamaysaa fikrado iyo kooxo. Waxaad u dhaqantaa si madax-banaan, mararka qaarkood si caasinimo ah, oo aad u diido in lagugu amro.",
+   "Wadistaadu waxa ay raacdaa waxyi oo u kaca oo u dhaca sida hir. Waxaad si fiican ugu dhaqantaa dadka kale waxaana laga yaabaa inaad iska ilaaliso iska hor imaad toos ah."
+  ],
+  "Jupiter": [
+   "Waxaad ku kortaa hindise Kalsoonida ayaa albaabada kuu furaysa marka aad ku dhiirato inaad bilowdo, inkasta oo degdegtu ay gaadhi karto.",
+   "Waxaad ku kortaa dulqaad iyo maamul wanaag. Ilaha waxay u muuqdaan inay kordhaan markaad si joogto ah u dhisto oo aad la wadaagto.",
+   "Waxaad ku kortaa waxbarashada iyo xiriirka. Danahaagu waa ballaadhan yahay; qoto dheer waxay timaaddaa markaad doorato qaar oo aad la joogtid.",
+   "Jupiter waa la sarraysiiyay halkan. Deeqsinimada, daryeelka iyo dareenka qoysku waxay keenaan korriin iyo nooc ka hortag ah nasiib.",
+   "Waxaad ku kortaa kalsooni hal abuur leh. Deeqsinnimadaadu waxay dhiirigelisaa kuwa kale, gaar ahaan marka aysan ahayn sacab.",
+   "Waxaad ku kortaa xirfad iyo adeeg. Horumarin yar oo taxaddar leh ayaa ku keenaya wax ka badan dhaqdhaqaaqyo waaweyn.",
+   "Waxaad ku kortaa iskaashi iyo cadaalad. Xulafada wanaagsan, diblumaasiyadda iyo dareenka cadaaladeed ayaa kuu furaya jidkaaga.",
+   "Waxaad ku kortaa qoto dheer iyo geesinimo. Waxaad fursad ka heleysaa cilmi-baarista, kheyraadka la wadaago iyo waqtiyada isbeddelka.",
+   "Jupiter wuxuu maamulaa calaamadan: iimaanka, daraasadda iyo socdaalku si dabiici ah ayay u yimaadaan, rajooyinkuna inta badan waxay ku sii qaadaan horay.",
+   "Waxaad ku kortaa edeb. Guushu waxay ka timaadaa qorshayaal iyo mas'uuliyad dhab ah oo ka badan si kadis ah.",
+   "Waxaad ku kortaa bulshada iyo fikrado cusub. Waxaad tahay qof dulqaad leh oo rajo ka qaba waxa ay dadku wada gaari karaan.",
+   "Jupiter ayaa xukumaya calaamadan: naxariista iyo kalsoonidaadu way balaadhiyaan noloshaada. Dabagal ruuxeed ama farshaxan ayaa ku quudiya."
+  ],
+  "Saturn": [
+   "Casharkaagu waa in aad u dhaqanto dulqaad. Is-sheegiddu waxay marka hore dareemi kartaa khatar waxayna noqotaa geesinnimo joogto ah oo ku celcelinaysa.",
+   "Casharkaagu wuxuu khuseeyaa amniga iyo qiimaha. Waxaad si adag uga shaqeysaa xasilloonida oo waxaad barataa inaad ka badan tahay waxaad leedahay.",
+   "Casharkaagu waxa uu quseeyaa fikirka iyo hadalka. Shakiga ku saabsan codkaaga wuxuu u bislaagi karaa si sax ah, sirdoon dhab ah.",
+   "Casharkaagu wuxuu quseeyaa inaad dareento badbaado. Kaydinta hore ee shucuurta waxay u kori kartaa daryeel lagu kalsoonaan karo oo loogu talagalay dadka kale iyo naftaada.",
+   "Casharkaagu wuxuu khuseeyaa is-muujinta. Waxaa laga yaabaa inaad ka labalabayso inaad qaadato masraxa, ka dibna aad kasbato awood dhab ah adoo abuuraya si kastaba.",
+   "Casharkaagu wuxuu quseeyaa dhammaystirka iyo waajibaadka. Daryeelkaagu waa xoog weyn markaad joojiso inaad cillad kasta ula dhaqanto sidii guuldarro.",
+   "Saturn halkan ayaa lagu sarraysiiyaa: waxaad u qaadataa ballanqaadyada si dhab ah oo waxay noqon kartaa caddaalad, dulqaad iyo la isku halleyn karo iskaashi.",
+   "Casharkaagu wuxuu khuseeyaa kalsoonida iyo xakamaynta. Cabsida aad la kulanto waxay si toos ah ku siinaysaa adkaysi iyo qoto dheeraan aan caadi ahayn.",
+   "Casharkaagu wuxuu khuseeyaa rumaysadka. Waxaad tijaabisaa fikradaha ka hor intaadan aaminin oo aad dhistaa falsafad miisaan qaadi karta.",
+   "Saturn ayaa xukuma calaamadan: hamiga, qaab-dhismeedka iyo dulqaadku waa dabiici. Ka ilaali inaad wax walba siddo kaligaa.",
+   "Saturn ayaa xukuma calaamadan: waxaad siisaa foom waara fikradaha. Caqabaddaada waa inaad diirran tahay markaad gooni u taagan tahay.",
+   "Casharkaagu wuxuu khuseeyaa xuduudaha. Qaabka riyooyinka oo la yiraahdo maya meel loo baahan yahay waxay u beddeshaa dareenka xoog."
+  ],
+  "Uranus": [
+   "Jiilkaagu wuxuu u jebiyaa dhul cusub si geesinimo leh, isagoo abaal marinaya geesinimada shakhsi ahaaneed iyo bilow cusub oo degdeg ah.",
+   "Jiilkiina waxa ay ruxayaan lacagta, dhulka iyo qiyamka maadiga, iyaga oo raadinaya habab cusub oo aad ammaan ku joogtid.",
+   "Jiilkaagu waxa uu dib u soo nooleeyaa sida dadku u wada xidhiidhaan, u fikiraan oo ay u guuraan.",
+   "Jiilkaagu wuxuu beddelaa fikradaha guriga, qoyska iyo meesha aan ka tirsanahay.",
+   "Jiilkiina waxay ku caasiyoobaan is-muujin, hal-abuur iyo hoggaan cusub.",
+   "Jiilkaagu wuxuu beddelaa shaqada, caafimaadka iyo farsamada iyada oo loo marayo hal-abuur la taaban karo.",
+   "Jiilkiina waxa uu dib uga fikiraa iskaashiga, cadaalada iyo xeerarka wada noolaanshaha.",
+   "Jiilkaagu wuxuu caqabad ku noqdaa xaaraanta wuxuuna raadiyaa isbeddel xagjir ah oo hoos yimaada.",
+   "Jiilkaagu waxa uu balaadhiyaa aragtiyaha, su'aalo caqiidada, waxbarashada iyo xuduudaha.",
+   "Jiilkaagu wuxuu kor u qaadaa hay'adaha wuxuuna dhisaa qaabab cusub.",
+   "Uranus wuxuu joogaa guriga halkan: jiilkiina wuxuu u taagan yahay xorriyadda, sayniska, shabakadaha iyo isbeddelka wadajirka ah.",
+   "Jiilkaagu wuxuu toosiyaa qaabab cusub oo male-awaal, ruuxiyan iyo naxariis."
+  ],
+  "Neptune": [
+   "Jiilkiina waxa ay ku riyoodaan geesiyaal iyo hormoodyo, waxayna ku fikiri karaan ficil iyo rabitaan shaqsiyeed.",
+   "Jiilkaagu waxa uu ku hamiyaa dabeecadda, amniga iyo raaxada maaddiga ah, waxana uu su'aalo waydiiyaa waxa run ahaantii qiimaha leh.",
+   "Jiilkiina waxaa lagu sixray erayo, warbaahin iyo fikrado, halkaas oo xaqiiqada iyo mala-awaalku si fudud u qarsoomaan.",
+   "Jiilkaagu waxa uu ku hamiyayaa guriga, dalka hooyo iyo lahaanshaha.",
+   "Jiilkaagu wuxuu ku riyoodaa farshaxan, soo jiidasho iyo jacayl.",
+   "Jiilkaagu wuxuu raadiyaa fikrado caafimaad, shaqo iyo adeeg, wuxuuna noqon karaa mid ka shakiyi riyooyinkiisa.",
+   "Jiilkiina waxay u ooman yihiin nabad, jacayl iyo wada noolaanshaha dadka.",
+   "Jiilkiina waxaa soo jiitay sirta iyo xoogga, iyo inay burburiyaan xaaraantii hore.",
+   "Jiilkaagu wuxuu raadiyaa runta dhammaan diimaha iyo dhaqamada oo leh fikrad aan xasilloonayn.",
+   "Jiilkaagu waxa uu kala diraa oo dib u milicsadaa awoodda, dhaqanka iyo haykalka bulshada.",
+   "Jiilkiina waxa ay ku riyoodaan dadnimo isku xidhan, tignoolajiyada la wadaago iyo sinnaanta.",
+   "Neptune waa guriga halkan: jiilkaagu wuxuu u nugul yahay naxariista, mala-awaalka iyo waxa aan la arki karin."
+  ],
+  "Pluto": [
+   "Jiilkaagu waxa uu beddelaa macnaha aqoonsiga iyo geesinimada, inta badan iyada oo loo marayo kacdoon.",
+   "Jiilkiina waxaa ku suntan is beddel qoto dheer oo xagga hantida, kheyraadka iyo dhulka ah.",
+   "Jiilkaaga waxaa lagu asteeyay isbedel xoog leh oo dhanka macluumaadka iyo isgaarsiinta ah.",
+   "Jiilkiina waxaa ku suntan kacdoonka guriga, qaranka iyo amniga.",
+   "Jiilkiina waxa ku suntan halgan ku dhisan awoodda, hoggaanka iyo is-muujinta.",
+   "Jiilkaagu wuxuu beddelaa shaqada, daawada iyo habka nolol maalmeedka loo habeeyo.",
+   "Jiilkaaga ayaa dib u qaabeeya guurka, sharciga iyo isku dheelitirka awoodda dadka.",
+   "Pluto halkan ayuu joogaa: jiilkaagu waxa uu wajahaa awooda, xaaraanta iyo qalalaasaha, oo raadiya cusboonaysiinta.",
+   "Jiilkaagu waxa uu beddelaa caqiidada, diinta iyo gaadhista adduun caalami ah.",
+   "Jiilkiina waxa uu dumiyaa oo dib u dhisaa dawlado, dhaqaale iyo hay’ado.",
+   "Jiilkaagu wuxuu bulshada ku beddelaa tignoolajiyada, shabakadaha iyo awoodda wadajirka ah.",
+   "Jiilkiina waxaa lagu asteeyay in la burburiyo xuduudihii hore iyo raadinta macnaha."
+  ]
+ },
+ "house": {
+  "Sun": [
+   "Aqoonsigaaga ayaa soo muuqda. Waxaad rabtaa inaad ku noolaato shuruudahaaga, joogitaankaaga iyo firfircoonidaaduna waxay qaabeeyaan sida ay dadka kale kuu arkaan.",
+   "Waxa aad kasbato oo aad dhisto waxa aad isku helaysaa. Is-qiimaynta iyo agabku waa mawduucyada udub-dhexaadka ah.",
+   "Waxaad ku iftiimaysaa barashada, hadalka iyo qoraalka. Walaalaha, deriska iyo maalin kasta wax-isweydaarsigu waa arrin ku xiran dareenkaaga nafsad ahaaneed.",
+   "Guriga, qoyska iyo xididadu waa udub dhexaadka. Waxaad samayn kartaa dhismahaaga ugu muhiimsan oo ka fog aragtida dadweynaha.",
+   "Waxaad u baahan tahay inaad abuurto oo aad ku raaxaysato. Ciyaar, jacayl, caruur iyo is muujin ayaa nolosha ku keenaysa.",
+   "Waxa aad ujeeddo ka helaysaa shaqada, xirfadda iyo adeegga. Caafimaadka iyo hawl maalmeedka waxay mudan yihiin feejignaan dhab ah.",
+   "Waxaad isku ogaataa shuraako. Kuwa kale ee muhiimka ah, xulafada dhow iyo kuwa xafiiltanka furan ayaa si adag u qaabeeya jidkaaga.",
+   "Waxa laguu soo jiiday waxa la wadaago oo qarsoon. Qalalaasaha, xiriirka iyo kheyraadka kuwa kale ayaa ku beddeli kara.",
+   "Waxaad raadinaysaa aragti ballaadhan. Waxbarasho, safar, aaminsanaan iyo waxbarid ayaa noloshaada ku hagaya.",
+   "Shaqada iyo joogitaanka dadweynuhu aad bay muhiim u yihiin. Waxa aad doonaysaa in aad gaadho wax muuqda oo aad xil iska saarto.",
+   "Waxaad ka dhex imanaysaa asxaabtaada iyo kooxaha adiga oo ka shaqaynaya rajo ka weyn naftaada.",
+   "Waxaad u baahan tahay kalinimo si aad naftaada u cusbooneysiiso. In badan oo xooggaaga ah waxay u shaqeysaa si deggan, muuqaallada gadaasheeda."
+  ],
+  "Moon": [
+   "Dareenkaaga ayaa ka muuqda wejigaaga. Waxaad tahay qof u jawaaba oo isbedeli kara, dadkuna waxay dareemayaan dareenkaaga hal mar.",
+   "Amnigu waa dareen iyo maadi. Dakhligaagu kor ayuu u kici karaa oo hoos u dhici karaa, wax lahaanshaha ayaa ku raaxayn kara.",
+   "Maskaxdaada waxaa midab leh dareen. Waxaad jeceshahay safar gaaban, xiriir dhow oo aad la yeelato qaraabada, iyo inaad wax walba ka hadasho.",
+   "Dayaxu waa guriga halkan. Qoyska, guriga iyo xusuusta ayaa ah barroosinkaaga, waxaadna u baahan tahay meel gaar ah oo adiga kuu gaar ah.",
+   "Dareenkaagu wuxuu raadiyaa meel hal abuur leh. Jacaylka, carruurta iyo ciyaarta ayaa si qoto dheer kuu taabanaysa.",
+   "Niyadaada iyo caafimaadkaagu waxay si dhow ugu xidhan yihiin hawl maalmeedka. Waxaad jeceshahay inaad dadka kale u daryeesho siyaabo wax ku ool ah.",
+   "Waxaad u baahan tahay isu soo dhawaansho shucuureed oo shuraako ah, waxaana laga yaabaa inaad eegto kuwa kale si aad u dhamaystirto sida aad dareemayso.",
+   "Waxaad dareemaysaa wax aad u daran. Xidhiidhka, luminta iyo dhaqaalaha la wadaago waxay kiciyaan falcelin xooggan iyo dareen qoto dheer.",
+   "Wadnahaagu wuxuu u hiloobay fogaan iyo macne. Dhaqamada kale, iimaanka ama waxbarashada waxay dareemi karaan sidii guri.",
+   "Dareenkaagu wuxuu ku xidhan yahay shaqadaada iyo sumcaddaada. Waxaad u adeegi kartaa dadweynaha ama aad bedeli kartaa jihada wax ka badan hal mar.",
+   "Saaxiibadu waxay dareemayaan sidii qoys. Rajadaadu waxay ku beddeshaa niyaddaada, ka mid ahaanshiyaha kooxduna way ku taageertaa.",
+   "Noloshaada gudeed waa qani iyo mid gaar ah. Waxaad u baahan tahay dib u gurasho, waxaana laga yaabaa inaad wax dareento ka hor intaadan sharaxin."
+  ],
+  "Mercury": [
+   "Waxaad tahay qof hadal badan, feejigan oo aad wax u barato. Dadku marka hore waxay ogaadaan maskaxdaada iyo habka aad u hadlayso.",
+   "Maskaxdaadu waxay u leexataa lacag iyo qiimo la taaban karo. Waxaad ku kasban kartaa erayo, ganacsi ama aqoon.",
+   "Meerkurigu halkan ayuu joogaa. Qoritaanka, barashada iyo sheekadu waxay ku yimaadaan si sahal ah, waxaadna aad u danaynaysaa agagaarkaaga.",
+   "Gurigu waa goob sheeko iyo waxbarasho. Taariikhda qoysku way ku xiiso gelisay, waxaana laga yaabaa inaad ka shaqeyso guriga.",
+   "Waxaad u fikirtaa si ciyaar iyo halabuur leh. Ciyaaraha, sheekooyinka iyo waxbaridda da'yarta ayaa kugu habboon.",
+   "Waxaad maskaxda ku haysaa habka iyo faahfaahinta. Falanqaynta ayaa kaa caawinaysa shaqadaada, inkastoo laga yaabo inaad ka xanaaqdo waxyaabo yaryar.",
+   "Waxaad raadisaa lamaane aad la hadli karto. Gorgortanka, qandaraasyada iyo la-talinta waa dhul dabiici ah.",
+   "Waxaad rabtaa inaad ogaato waxa qarsoon. Cilmi-baarista, cilmi-nafsiga iyo maareynta lacagta la wadaago ayaa maskaxdaada ku habboon.",
+   "Waxaad jeceshahay su'aalaha waaweyn, luqadaha iyo safarka. Waxbarasho iyo daabacaad ayaa qaabayn kara noloshaada.",
+   "Xidhiidhku waa qayb ka mid ah shaqadaada. Waxa laga yaabaa in lagu yaqaan waxaad tidhaahdo ama qorto.",
+   "Waxaad fikrado isku weydaarsataan kooxo iyo shabakado, saaxiibo noocyo badan leh iyo qorshayaasha mustaqbalka.",
+   "Waxaad u fakartaa aamusnaan iyo gudaha. Qoritaanka si gaar ah ayaa ku caawinaysa, oo had iyo jeer ma sheegto waxaad taqaan."
+  ],
+  "Venus": [
+   "Waxaad leedahay hab lagu raacsan yahay oo aad daryeesho sida aad isu soo bandhigto. Soo jiidashada ayaa albaabada kuu furaysa.",
+   "Waxaad ku raaxaysataa raaxada iyo waxyaabo qurxoon, oo waxaad ku kasban kartaa dhadhanka, farshaxanka ama xiriirka wanaagsan.",
+   "Si wacan baad u hadlaysaa oo ilaali nabadda walaalaha iyo deriska dhexdooda. Erayada iyo safarada gaaban waxay keenaan farxad.",
+   "Waxaad ka dhigtaa guriga mid qurux badan oo wada nool. Kalgacalka qoyska dhexdiisa ayaa ku ilaalinaya.",
+   "Jacayl, farshaxan iyo raynrayn ayaa halkan ku baraarugay. Waxaad ku raaxaysataa jacaylka, hal-abuurka iyo wakhtiga carruurta.",
+   "Waxaad jeceshahay goob shaqo oo wanaagsan iyo xiriir wanaagsan oo aad la yeelato asxaabtaada. Ka ilaali dheelitirnaanta caafimaadka iyo caadooyinka.",
+   "Iskaashigu waa il weyn oo farxadeed. Waxaad soo jiidataa asxaabta oo waxaad ku qiimeysaa caddaaladda ballanta.",
+   "Xidhiidhku waa qoto dheer oo xidhidh. Wada-hawlgalayaasha ama kheyraadka la wadaago waxay keeni karaan faa'iido.",
+   "Ajaanibka iyo Quruxda dibadda ayaa laguu soo jiiday. Jacaylku wuxuu ku iman karaa waxbarasho ama socdaal.",
+   "Si wanaagsan ayaa lagugu tixgalinayaa shacabka. Farshaxanka, quruxda ama diblomaasiyadda ayaa laga yaabaa inay ku caawiyaan xirfaddaada.",
+   "Saaxiibtinimadu waa diirran oo tiro badan. Kooxuhu waxay keenaan kalgacal iyo taageero rajadaada.",
+   "Jacaylkaagu waa mid gaar ah. Waxaad u jeceshahay aamusnaan, waxaad ku raaxaysataa kalinimada, waxaana laga yaabaa inaad wax siiso adigoon la arkin."
+  ],
+  "Mars": [
+   "Waxaad tahay qof tamar leh, toos ah oo tartamaya. Si degdeg ah ayaad wax u qabataa, kuwa kalena waxay kuu arki karaan mid xoog badan.",
+   "Waxaad si adag ugu shaqeysaa lacag waxaana laga yaabaa inaad ku bixiso si degdeg ah. Waxaad difaacdaa waxaga.",
+   "Xoog baad ku hadashaa oo ficil ahaan u fakartaa. Doodo toos ah, ama isqabqabsi, qaraabo ayaa suurtagal ah.",
+   "Inta badan tamartaadu waxay gashaa guriga iyo qoyska, halkaas oo murano ama dib-u-cusbooneysiyo waaweyn ay ka dhalan karaan.",
+   "Waxaad isku tuurtaa isboortiga, abuurista iyo jacaylka. Waxa aad jeceshahay in aad halis u gasho waxa ku xiiso galinaya.",
+   "Waxaad tahay shaqaale aan daalin oo jecel in wax la qabto. Iska ilaali cadaadiska iyo shilalka degdega ah.",
+   "Xidhiidhku waa xamaasad iyo mararka qaarkood dagaal. Waxa lagu soo jiitay lammaanayaal adag iyo khilaafyo cad.",
+   "Waxaad leedahay rabitaan xoog leh iyo neerfaha dhibaatooyinka. Lacagta la wadaago iyo isu soo dhawayntu waxay noqon kartaa goobo dagaal.",
+   "Waxaad u halgamaysaa waxa aad aaminsantahay oo waxaad raadisaa tacabur ka fog guriga.",
+   "Waxaad tahay qof hami leh oo diyaar u ah inaad u tartanto boos. Waxaad rabtaa inaad hogaamiso shaqadaada.",
+   "Waxaad xoojisaa kooxaha oo aad u raadisaa rajadaada si firfircoon, inkasta oo xafiiltanka asxaabta dhexdooda uu kicin karo.",
+   "Cadhadaada iyo eryadaadu waxay shaqeeyaan indhaha. Helitaanka goobo furan waxay ilaalinaysaa tamartaada iyo nabaddaada."
+  ],
+  "Jupiter": [
+   "Waxaad nolosha kula kulmaysaa yididiilo iyo deeqsinimo. Waxaa laga yaabaa inaad u muuqato mid ka weyn nolosha oo aad u janjeerto inaad ballaarato.",
+   "Fursadaha dakhliga iyo kobaca ayaa halkan ku fiican, waase haddii kharashku aanu si dhakhso ah u fidin.",
+   "Maskaxdaadu waa ballaadhan tahay oo farxad. Waxaad ka faa'iidaysanaysaa barashada, qorista, deriska iyo walaalaha.",
+   "Gurigu waa deeqsi iyo soo dhawayn. Qoyska ama hantidu waxay noqon karaan il taageero.",
+   "Waxaad ku qaadataa farxad weyn abuurista, ciyaarista iyo jacaylka. Carruurta iyo ganacsiyadu waxay keeni karaan nasiib wanaagsan.",
+   "Shaqadu waxay u janjeertaa inay bixiso korriin, caawinta kuwa kalena si fiican ayay kuugu adeegaysaa. Iska ilaali inaad xad dhaafto.",
+   "Iskaashigu wuxuu keenaa koboc iyo taageero. Waxaa laguu soo jiiday saaxiibo deeqsi ah ama caqli badan.",
+   "Waxaa laga yaabaa inaad ka faa'iidaysato lammaanaha, dhaxalka ama cilmi-baarista, oo aad macno u hesho waqtiyada isbeddelka.",
+   "Jupiter waa guriga halkan. Waxbarasho sare, safar, sharci iyo iimaan ayaa noloshaada hodmiya.",
+   "Guul iyo ictiraaf baa loo xaglinayaa. Daacadnimadaadu waxay kaa caawinaysaa inaad kor u kacdo.",
+   "Saaxiibada iyo shabakadaha waxay keenaan nasiib. Rajo waaweyn ayaa helaya taageerayaal.",
+   "Waxaad leedahay ilaalin xasilloon iyo iimaan. Caawimada inta badan waxay timaadaa marka aad bixiso adoon filayn soo laabasho."
+  ],
+  "Saturn": [
+   "Waxaad la kulmeysaa adigoo xafidan oo masuul ah. Kalsoonidu way korodhaa marka aad isu caddaynayso naftaada.",
+   "Lacagta waxaad u qaadanaysaa si dhab ah waxaana laga yaabaa inaad ka baqdo la'aanta. Badbaadinta bukaanku waxay dhistaa ammaan waarta.",
+   "Si taxadar leh u fakar oo si taxadar leh u hadal. Waxbarashada hore ama xidhiidhka walaalaha ayaa laga yaabaa inay wax badan ku waydiiyeen.",
+   "Nolosha qoysku waxaa laga yaabaa inay soo martay waajibaad ama masaafada. Waxaad ka shaqeysaa inaad dhisato guri adag oo adiga kuu gaar ah.",
+   "Farxadda iyo is-muujinta waxa laga yaabaa inaanay fududayn. Edbinta hal-abuurka leh iyo jacaylka dulqaadka leh waxay keenaan abaalmarin qoto dheer.",
+   "Waad ku mahadsantahay shaqada. Caadooyinka joogtada ah waxay kuugu adeegayaan si ka wanaagsan saacadaha dheer.",
+   "Waxaad si taxadar leh u wajahaysaa ballan qaadka. Wadashaqeyn waarta, qaan-gaar ah ayaa kugu habboon oo waqti ka dib horumarisa.",
+   "Arrimo qoto dheer baad la kulmaysaa si miyir qaba. Ku kalsoonaanta dadka kale si dhow iyo lacag la wadaago waa cashar gaabis ah.",
+   "Waxaad si qotodheer u baadhaysaa waxa la aaminsanyahay. Daraasad culus ayaa ku kasban karta awood dhab ah.",
+   "Saturn waa ku xoogan yahay halkan. Xirfaddu waxay waydiisa dadaal dheer waxayna keeni kartaa guul iyo masuuliyad waarta.",
+   "Waxaad si taxadar leh u doorataa asxaabta. In yar oo daacad ah ayaa ka muhiimsan dad badan.",
+   "Waxaa laga yaabaa inaad sido walaac qarsoon. Kalinimada daacadda ah iyo taageerada waxay u beddelaan xoog xasilloon."
+  ],
+  "Uranus": [
+   "Waxaad u muuqataa mid asal ah oo aan la saadaalin karin, waxaadna u baahan tahay xoriyad si aad naftaada u noqoto.",
+   "Dakhliga ayaa laga yaabaa inuu si lama filaan ah isu beddelo. Waxaad helaysaa habab aan caadi ahayn oo aad ku kasbato oo aad ku qiimayso madax banaanida amniga.",
+   "Maskaxdaadu waxay ku shaqeysaa iftiinka. Waxaad haysaa fikrado aan caadi ahayn iyo war lama filaan ah kuwa kuu dhow.",
+   "Guriga waxaa laga yaabaa inuu badiyaa is beddelo ama u ekaado si ka duwan kuwa kale'. Waxaad u baahan tahay xorriyad nolosha qoyska dhexdiisa ah.",
+   "Jacaylka iyo hal-abuurka ayaa ah mid xiiso leh oo aan caadi ahayn. Waxaad ku raaxaysanaysaa yaab iyo asal.",
+   "Waxaad u baahan tahay kala duwanaansho iyo madaxbannaani shaqada, waxaana laga yaabaa inaad door bidayso habab cusub oo caafimaadka ah.",
+   "Iskaashigu wuxuu u baahan yahay boos waxaana laga yaabaa inuu bilaabo ama isbeddelo si lama filaan ah.",
+   "Isbeddel lama filaan ah ayaa ku ruxay oo ku xoreeyay. Waxaad xiisaynaysaa maaddooyinka xaaraanta ah.",
+   "Waxaad haysataa caqiido madax-bannaan waxaana lagu jiidanayaa safarro aan qorshaysnayn iyo goobo cusub oo waxbarasho.",
+   "Xirfaddaadu waxay qaadan kartaa isbedelo la yaab leh. Hal-abuurnimo ama iskaa u shaqeyste ayaa ku habboon kara.",
+   "Waxaad ku faraxsan tahay kooxaha horumarka leh oo leh saaxiibo aan caadi ahayn iyo rajo geesinimo leh.",
+   "Waxaad leedahay dareen degdeg ah iyo xadhig fallaago ah oo ka shaqeeya dusha sare."
+  ],
+  "Neptune": [
+   "Waxaad u egtahay mid dabacsan, qarsoodi ah ama soo jiidasho leh, iyo kuwa kale ayaa laga yaabaa inay kuu sawiraan sawiradooda.",
+   "Lacagtu waxay dareemi kartaa mugdi. Koontada cad ayaa caawinaysa, halka mala-awaalku noqon karo il dakhli.",
+   "Si gabay iyo dareen leh ayaad u fakaraysaa. Ka ilaali ismaandhaafka maalin kasta.",
+   "Guriga iyo qoysku waxay wataan hilow ama sir. Waxaad raadsataan gabbaad, gabaad nabadeed.",
+   "Waxaad jeceshahay jacayl oo waxaad ku abuurtaa male. Hubi fikradaha lidka ku ah xaqiiqada.",
+   "Waxaad u adeegtaa si naxariis leh. Dareenku wuxuu u baahan yahay nasasho iyo fiiro gaar ah u leh waxa aad qaadato.",
+   "Waxaad raadisaa wehel nafeed. U arag lamaanayaasha si cad iyo sidoo kale jacayl.",
+   "Waxaad dareemeysaa qulqulo qarsoon marka aad xiriir la leedahay. Ka ilaali dhaqaalaha la wadaago mid hufan.",
+   "Raadinta ruuxiga ah, meelo fogfog iyo dhiirigelin ayaa haga aragtidaada.",
+   "Waxaa laga yaabaa inaad raacdo wacitaanka fanka, daryeelka ama iimaanka, in kasta oo waddadu u ekaan karto mid aan caddayn mararka qaarkood.",
+   "Waxaad la wadaagtaa fikradaha asxaabta iyo kooxaha, waana inaad ku doorataa sababaha indhaha furan.",
+   "Neptune waa guriga halkan: riyooyinka, ka fiirsashada iyo kalinimada ayaa kugu xiraya il qoto dheer oo gudaha ah."
+  ],
+  "Pluto": [
+   "Waxaad leedahay joogitaan xoog leh, dhex galisa oo naftaada dib u cusboonaysii wax ka badan hal mar.",
+   "Lacagta iyo qiimaha waa arrimaha xoojinta. Waxaa laga yaabaa inaad lumiso oo aad dib u dhisto, aad hesho kheyraad.",
+   "Hadalkaaga iyo fikirkaaga ayaa qoto dheer. baad baadhaysaa oo qancisaa.",
+   "Taariikhda qoysku waxay haysaa awood xoog leh. Bogsiinta xididadaada waxay beddeshaa noloshaada.",
+   "Jacaylka iyo hal-abuurku waa wax walba. Abuurku waa ku cusbooneysiin karaa.",
+   "Waxaad u shaqeysaa si xoog leh oo waxaad bedeli kartaa caadooyinkaaga maalinlaha ah.",
+   "Cilaaqaadku si qoto dheer ayey kuu beddelaan. Awoodda waa in si cadaalad ah loo wadaagaa.",
+   "Pluto waa guriga halkan. Waxa laguu dhisay inaad wajahdo dhibaato, lumis iyo cusboonaysiin xoog aan caadi ahayn.",
+   "Waxa aad aaminsantahay waa qiiro waxaana lagu bedeli karaa waxbarasho ama safar.",
+   "Waxaa laguu kaxeeyaa inaad saameyn dhab ah ku yeelato shaqadaada, waxaana laga yaabaa in xirfadaada dib u soo noqoto.",
+   "Waxaad isbeddel ku raadisaa kooxo, saaxiibtinimaduna waxay noqon kartaa mid adag.",
+   "Waxaad haysaa xoog qarsoon oo qoto dheer. In si daacad ah loo eego gudaha ayaa sii deynaysa."
+  ]
+ },
+ "aspect": {
+  "Sun-Moon": {
+   "cnj": "Dardaaran iyo dareenku waxay u dhaqmaan sidii hal. Waad garanaysaa waxaad rabto oo si niyad ah u daba gal, inkasta oo laga yaabo inaad ka gaabiso inaad aragto aragtiyo kale.",
+   "sxt": "Hadafyadiina iyo baahiyahaaga is taageera, idinkoo si fudud ula yeelanaya kuwa kale iyo dareenka nafsad ahaaneed ee deggan.",
+   "sqr": "Waxa aad rabto iyo waxa aad u baahan tahay kala saar. Xiisaddu waxay kugu kaxaynaysaa inaad kobocdo oo aad labadaba boos u samaysato.",
+   "tri": "Madaxa iyo wadnaha ayaa isla socda. Waxaad dareemaysaa xasillooni naftaada oo si fiican ayaad uga soo kabanaysaa dib u dhacyada.",
+   "opp": "Waxaad dareemaysaa inay u kala go'an tahay jihadaada iyo baahiyahaaga ama xidhiidh dhow. Dheelitirnaanta waxay ku timaadaa in la arko labada dhinac."
+  },
+  "Sun-Mercury": {
+   "cnj": "Fikirkaaga iyo aqoonsigaagu aad bay isugu xidhan yihiin. Waxaad u hadlaysaa naftada si dembi ah, in kastoo dib u noqoshada masaafada ay ku caawinayso."
+  },
+  "Sun-Venus": {
+   "cnj": "Diirimaad, soo jiidasho iyo jacayl qurux ayaa qayb ka ah qofka aad tahay. Waxaad raadisaa kalgacal iyo wada noolaansho."
+  },
+  "Sun-Mars": {
+   "cnj": "Waxaad leedahay tamar iyo geesinimo badan. Waxaad u dhaqantaa si go'aansan, oo waxaad u baahan tahay meelo laga soo galo si xooggu aanu u noqon mid samir-la'aan ah.",
+   "sxt": "Doonistaada iyo wadistaadu way wada shaqeeyaan. Waxaad fursad u qaadataa si diyaar ah oo si fiican ula shaqeyso dadka firfircoon.",
+   "sqr": "Tamartu waxay la kulantaa iska caabin, soo saarta khilaaf iyo dardar weyn. Dulqaadku wuxuu u beddelaa murannada guul.",
+   "tri": "Kalsoonida iyo ficilku waxay u socdaan si dabiici ah. Waxaad leedahay adkeysi iyo hogaan adigoon ku qasbin.",
+   "opp": "Qaar kale waxay xujeeyaan doonistaada. Iska horimaad toos ah balse cadaalad ah ayaa kuu adeegaya si ka wanaagsan dib u dhigista ama weerarka."
+  },
+  "Sun-Jupiter": {
+   "cnj": "Waxaad tahay qof yididiilo leh, deeqsi ah oo aad u hamuun qaba inaad koraan. Isha ku hay xad dhaafka iyo kalsoonida.",
+   "sxt": "Fursaduhu waxay ku yimaadaan niyad wanaag iyo xiiso markaad gaadho.",
+   "sqr": "Hamigu wuxuu dhaafi karaa xadka. Xamaasad weyn ayaa sida ugu fiican ugu shaqeysa qorshe macquul ah.",
+   "tri": "Rumaynta noloshu waxay ku timaadaa si fudud, waxayna inta badan soo jiidataa taageero iyo nasiib wanaagsan.",
+   "opp": "Waxa laga yaabaa inaad wax badan ballan-qaaddo ama aad isku khilaafto waxa aad aaminsan tahay. Dhexdhexaadnimada iyo dhegaysigu waxay keenaan korriin."
+  },
+  "Sun-Saturn": {
+   "cnj": "Waxaad tahay qof dhab ah oo is edbin. Shakiga nafta wuxuu noqon karaa mid culus goor hore oo wuxuu noqdaa awood adag.",
+   "sxt": "Anshaxu waxay taageertaa ujeedooyinkaaga. Waxaad u dhistaa si joogto ah waxaana lagugu aaminayaa masuuliyad.",
+   "sqr": "Waxaad la kulmeysaa caqabado iyo dhaleecayn gudaha ah. Ku adkaysashada iyaga waxay abuurtaa xoog dhab ah.",
+   "tri": "Dulqaad iyo ujeedo ayaa wada shaqeeya. Mashruucyo dhaadheer ayaa guulaysta, kalsoonidaadana waa la ixtiraamaa.",
+   "opp": "Tirooyinka maamulka ama waajibaadka ayaa laga yaabaa inay u muuqdaan inay ku xannibayaan. Lahaanshaha masuuliyadaada waxay ku siinaysaa xornimo."
+  },
+  "Sun-Uranus": {
+   "cnj": "Waxaad tahay madax banaan oo asal ah. Waxaad u baahan tahay xoriyad waxaana laga yaabaa inaad si lama filaan ah u beddesho koorsada.",
+   "sxt": "Waxaad soo dhawaynaysaa isbedel iyo fikrado cusub oo muujinaya qofka aad tahay.",
+   "sqr": "Degenaansho la'aantu waxay ku riixdaa xad kasta. Dooro jabhadahaaga, oo isbeddelku wuxuu noqdaa mid cusub.",
+   "tri": "Asal ahaan si fudud ayay u socotaa. Waxaad si fiican ula qabsanaysaa oo aad ku dhiirigelisaa dadka kale inay naftooda noqdaan.",
+   "opp": "Qaar kale ayaa laga yaabaa inay ku dejiyaan adiga, ama adiga. Cilaaqaadku wuxuu u baahan yahay isku soo dhawaansho iyo qol labadaba."
+  },
+  "Sun-Neptune": {
+   "cnj": "Waxaad tahay qof male-awaal ah oo dareen leh, oo leh nafsad dareemi karta dalool. Ujeedooyinka cad waxay ilaalinayaan hadiyadahaaga.",
+   "sxt": "Dhiirrigelin iyo naxariis ayaa diyaar u ah shaqadaada iyo xiriirkaaga.",
+   "sqr": "Jahwareerka ama fikradda ku habboon ayaa mugdi gelin karta jihadaada. Dhiirigelinta riyadaada waxay kaa ilaalinaysaa niyad jab.",
+   "tri": "Male-awaalka iyo dareenka ayaa si dabiici ah ugu qulqula fanka, daryeelka ama nolosha ruuxiga ah.",
+   "opp": "Waxaa laga yaabaa inaad dadka kale fikrad ka dhiibato ama aad naftaada ku weydo iyaga. Xuduudaha daacadda ah waxay kaa caawinayaan inaad si cad wax u aragto."
+  },
+  "Sun-Pluto": {
+   "cnj": "Waxaad leedahay rabitaan xoog leh oo waxaad ku martaa isbedello qoto dheer. Awoodda si miyir leh loo isticmaalo ayaa kaa dhigaysa xoog dib u cusboonaysiinta.",
+   "sxt": "Waxaad ku dhufan kartaa kayd qoto dheer oo waxaad ku keeni kartaa isbeddel si deggan oo waxtar leh.",
+   "sqr": "Halganka awoodda ayaa ku tijaabiya. In la iska daayo xakamaynta meesha ay suurtagal tahay waxay keenaysaa isbeddel.",
+   "tri": "Qoto dheer iyo xoog ayaa si dabiici ah u yimaada. Waxaad xallisaa dhibaatada.",
+   "opp": "La kulanka dad awood leh ayaa muujinaya xooggaaga. Iskaashigu wuxuu u adeegaa si ka wanaagsan kan xukunka."
+  },
+  "Moon-Mercury": {
+   "cnj": "Dareenka iyo fikirka ayaa si dhow isugu xiran. Waxaad u muujisaa shucuurta si diyaarsan oo aad uga fikirto si dareen leh.",
+   "sxt": "Waxaad si fudud ula xidhiidhi kartaa dareenka oo aad si fiican u akhridaa dadka kale.",
+   "sqr": "Madaxa iyo wadnaha ayaa laga yaabaa inay is khilaafaan. Dareemayaasha iyo walwalku way fududaanayaan markaad magacawdo waxaad dareemayso.",
+   "tri": "Maskaxdaada iyo dareenkaagu waxay u wada shaqeeyaan si habsami leh, iyagoo leh xasuus wanaagsan iyo hab dabiici ah oo ereyo leh.",
+   "opp": "Waxaad u kala lulaysaa sababaynta iyo dareenka. La sheekaysiga dadka kale waxay kaa caawinaysaa inaad heshiisiiso."
+  },
+  "Moon-Venus": {
+   "cnj": "Waxaad tahay qof jecel oo naxariis badan, waxaadna u baahan tahay wada noolaanshaha, raaxada iyo quruxda hareerahaaga.",
+   "sxt": "Naxariista iyo soo jiidashada ayaa si fudud ku yimaada waxayna kaa dhigayaan shirkad wacan.",
+   "sqr": "Waxa adiga iyo qofka aad jeceshahay ay isku dhacaan waxa ku dejin kara. U fiirso raaxaysi marka dareenku aanu buuxin.",
+   "tri": "Diirimaadku si dabiici ah ayuu u socdaa. Waxaad si fudud ku bixisaa oo aad ku heshaa kalgacal.",
+   "opp": "Waxaad raadinaysaa isu-dhowaansho haddana waxay ku miisaamaysaa raaxadaada. Weydiinta daacadda ah waxay wanaajisaa xiriirka."
+  },
+  "Moon-Mars": {
+   "cnj": "Dareenku waa degdeg iyo xoog. Waxaad ula falgashaa geesinimo iyo kulayl, dhaqdhaqaaquna wuxuu caawiyaa sii deynta.",
+   "sxt": "Waxaad si hufan ugu dhaqantaa dareenka oo u istaagtaa kuwa kuu dhow.",
+   "sqr": "Xanaaqa iyo xamaasadu waxay culaysin karaan nolosha guriga. Kanaalka tamarta ka hor inta aysan daadan.",
+   "tri": "Dareenku wuxuu u huriyaa ficilka si habsami leh. Waxaad tahay geesi, toos ah iyo ilaalinta.",
+   "opp": "Kuwo kalena si fudud ayay dareenkaaga uga cadhaysiiyaan. Lahaanshaha cadhadaada waxay ka hortagtaa dagaal aan loo baahnayn."
+  },
+  "Moon-Jupiter": {
+   "cnj": "Waxaad tahay deeqsi, diiran oo rajo leh, leh shucuur weyn iyo qalbi weyn.",
+   "sxt": "Dabeecadda faraxsan, waxtarka leh waxay soo jiidataa niyad-wanaag iyo taageero.",
+   "sqr": "Dareenku wuxuu ku socon karaa xad dhaaf. Dhexdhexaadnimadu waxay ka ilaalisaa deeqsinimada inay noqoto mid xad dhaaf ah.",
+   "tri": "Kalsoonida shucuurta iyo naxariistu waxay ku yimaadaan si dabiici ah, inta badana leh dareen ah in la daryeelo.",
+   "opp": "Waxaa laga yaabaa inaad wax badan siiso ama aad filan karto wax badan. Rajada la qiyaasay waxay ilaalinaysaa curaarta caafimaad qabta."
+  },
+  "Moon-Saturn": {
+   "cnj": "Waxaad tahay qof dhawrsan oo dareen leh. Barashada qaadashada daryeelka waxay jilcisaa kalinimada hore.",
+   "sxt": "Degenaansho ayaa taageerta shucuurtaada. Waxaad tahay mid la isku halleyn karo oo wax ku ool ah cadaadis.",
+   "sqr": "Dareenku wuxuu la kulmaa dhaleecayn ama culeys. Debcaanta naftaada waxay dhistaa adkeysi waarta.",
+   "tri": "Waxaad tahay qof deggan, samir iyo daacad ah, oo awood u leh inuu qaado mas'uuliyadda adigoon qalbi jabin.",
+   "opp": "Xiritaanka ayaa laga yaabaa inuu dareemo waajibaad. Heshiisyo cad oo qaan-gaar ah ayaa u oggolaanaya diirimaad si ay u koraan."
+  },
+  "Moon-Uranus": {
+   "cnj": "Waxaad u baahan tahay xoriyad shucuureed iyo raynrayn. Dareenku wuxuu isku bedeli karaa toosh.",
+   "sxt": "Waxaad ku raaxaysataa wax cusub oo waxaad samaysaa xidhiidhyo aan caadi ahayn, oo firfircoon.",
+   "sqr": "Dareenka nasasho la'aantu waxay carqaladeeyaan nidaamka caadiga ah. Dhisidda booska xorriyadda ee xiriir dhow ayaa caawinaysa.",
+   "tri": "Dareenkaagu waa hindise oo waxaad ku dhaqaaqdaa isbedel.",
+   "opp": "Waxaad sawirtaa dad aan la saadaalin karin ama waxaad u baahan tahay masaafada si lama filaan ah. Nabadgelyada iyo xorriyaddu waxay codsanayaan in la isku dheelitiro."
+  },
+  "Moon-Neptune": {
+   "cnj": "Waxaad tahay mid dareen qoto dheer leh oo male-awaal ah, si fudud u dhaqaaqday oo u baahan dib u gurasho aamusan.",
+   "sxt": "Dareenka iyo mala-awaalka ayaa si tartiib ah u kobciya cilaaqaadkaaga.",
+   "sqr": "Dareenku wuxuu noqon karaa ceeryaamo oo xuduuduhu waa khafiif. Nasasho iyo xaqiiqooyin cad ayaa ku ilaalinaya inaad joogto.",
+   "tri": "Naxariista iyo socodka dareenka, fanka nafaqada, daryeelka iyo dareenka ruuxiga ah.",
+   "opp": "Waxaa laga yaabaa inaad fikrad ka dhiibato ama badbaadiso kuwa kale. Inaad dadka u aragto sida ay yihiin waxay ilaalinaysaa qalbigaaga."
+  },
+  "Moon-Pluto": {
+   "cnj": "Dareenku waa mid daran oo dhan ama waxba. Waxaad dareemeysaa si qoto dheer waxaana lagu bedelay waxaad dareemeyso.",
+   "sxt": "Aragtida shucuurtu waxay kaa caawinaysaa inaad ku taageerto dadka kale isbeddello adag.",
+   "sqr": "Cabsida luminta waxay keeni kartaa xakameyn ama hinaaso. Kalsoonidu waxay korodhaa marka dareenka si cad loo wajaho.",
+   "tri": "Waxaad leedahay awood shucuureed oo aad u fiican oo si sahlan u arag dusha sare.",
+   "opp": "Xidhiidhada dhow waxay kiciyaan dareen qoto dheer iyo dagaal awoodeed. Daacadnimada oo aan xakameynin iyaga ayaa bogsiiya."
+  },
+  "Mercury-Venus": {
+   "cnj": "Nimco ayaad ku hadashaa oo wax ku qortaa. Xeelad iyo dheg faneed ayaa midabaysa fikirkaaga.",
+   "sxt": "Erayada wanaagsan iyo dhadhanka wanaagsan ayaa kaa caawinaya inaad samaysato saaxiibo iyo heshiisyo."
+  },
+  "Mercury-Mars": {
+   "cnj": "Maskaxdaadu waa af badan oo dagaal badan. Degdeg u go'aanso oo si badheedh ah u hadal.",
+   "sxt": "Waxaad fikradaha u beddeshaa ficil si diyaar ah oo aad si fiican uga dooddo kiis.",
+   "sqr": "Erayadu waxay noqon karaan hub. Joojinta ka hor inta aanad jawaabin waxay badbaadisaa murannada.",
+   "tri": "Fekerka degdega ah iyo tamartu way wada shaqeeyaan, iyagoo siinaya xariif wax ku ool ah iyo geesinimada hadalka.",
+   "opp": "Dooddu waxay ku soo jiidataa. Dhegaysigu wuxuu ka dhigayaa doodahaaga mid aad u xoog badan."
+  },
+  "Mercury-Jupiter": {
+   "cnj": "Waxaad u malaynaysaa wax weyn oo waxaad ku raaxaysataa barashada, baridda iyo ka doodista fikradaha.",
+   "sxt": "Xiisaha iyo yididiilodu waxay ku furaan fursado waxbarasho iyo xidhiidh.",
+   "sqr": "Xamaasadu waxay ka adkaan kartaa xaqiiqada. Hubi faahfaahinta ka hor intaadan ballan qaadin.",
+   "tri": "Waxaad isku dartaa ballaadhka iyo dareenka wanaagsan oo waxaad u muujisaa naftaada si deeqsinimo leh.",
+   "opp": "Fikradaha ayaa laga yaabaa inay isku dhacaan. Qabashada aragtidaada si fudud ayay u ballaadhinaysaa."
+  },
+  "Mercury-Saturn": {
+   "cnj": "Fikirkaagu waa mid dhab ah, sax ah oo habaysan, mararka qaarkoodna rajo xumo.",
+   "sxt": "Xoog-saarista iyo qorsheynta wanaagsan waxay kaa caawinayaan inaad si fiican u maamusho maaddooyinka baahida badan.",
+   "sqr": "Shaki ayaa laga yaabaa inuu gaabiyo hadalkaaga ama barashadaada. Tababarku wuxuu dhisaa khibrad dhab ah.",
+   "tri": "Run iyo samir baad u fikirtaa, Oo eraygaaguna waa la aaminay.",
+   "opp": "Waxaad la kulantaa dhaleecayn ama aragtiyo iska soo horjeeda. Ku jawaabida caddayntu waxay xoojisaa maskaxdaada."
+  },
+  "Mercury-Uranus": {
+   "cnj": "Waxaad leedahay maskax degdeg ah, hal abuur leh oo ka boodda dadka kale.",
+   "sxt": "Fikrado cusub iyo teknoloji ayaa diyaar kuugu ah.",
+   "sqr": "Fikirkaagu wuu baratan yahay waxaana laga yaabaa inaad ka cadhaysiiso waxtarka. Grounding waxay caawisaa dhulka garashada.",
+   "tri": "Fikradda asalka ah waxay ku socotaa si cad. Waxaad arkaysaa xalal cusub.",
+   "opp": "Waxaad ku raaxaysanaysaa aragtiyo adag oo la aqbalay. Diyaar u noqo inaad maqasho dhanka kale."
+  },
+  "Mercury-Neptune": {
+   "cnj": "Waxaad ka fikirtaa sawirada iyo dareenka. Male-awaalku waa hodan; hubi xaqiiqooyinka.",
+   "sxt": "Waxaad ku muujisaa dareen iyo fikrado khiyaano leh si dareen leh.",
+   "sqr": "Caqli-xumo ama is-khiyaano ayaa soo geli kara. In si cad wax loo qoro way caawinaysaa.",
+   "tri": "Caqliga iyo garaadka ayaa iska kaashada, doorbidaya gabayada, muusiga iyo garashada.",
+   "opp": "Waxaa laga yaabaa in lagu qaldo ama lagu fahmo. Weydii su'aalo cad."
+  },
+  "Mercury-Pluto": {
+   "cnj": "Maskaxdaadu waxay qodaysaa xididka. Waxaad tahay qof wax qanciya oo ay adag tahay in la khiyaaneeyo.",
+   "sxt": "Waxaad leedahay karti cilmi baaris iyo inaad sheegto waxa muhiimka ah.",
+   "sqr": "Fekerku waxay noqon karaan kuwo waswaas ah ama doodo xakameeya. Su'aalaha qaar ha nastaan.",
+   "tri": "Waxaad si sahal ah u fahmaysaa ujeedooyinka qarsoon oo waxaad ku hadashaa xoog aamusan.",
+   "opp": "Waxaa dhici karta loolan dhanka awoodda afka ah. Runta oo la sheego iyada oo aan cadaadis la saarin ayaa wax badan badisa."
+  },
+  "Venus-Mars": {
+   "cnj": "Soo jiidashada iyo rabitaanka ayaa isku dhafan. Waxaad tahay mid xamaasad leh, magnet iyo hal abuur leh.",
+   "sxt": "Kalgacalka iyo hindisaha ayaa si wacan isugu dhafan, iyaga oo caawinaya jacaylka iyo farshaxanka.",
+   "sqr": "Waxa aad jeceshahay iyo waxa aad eryanayso ayaa laga yaabaa in ay isku dhacaan, taas oo keenta kulayl iyo xiisad jacayl.",
+   "tri": "Rabitaanka iyo jilicsanaanta ayaa si wadajir ah ula socda soo jiidashada dabiiciga ah.",
+   "opp": "Soo jiidashada xooggan ee dadka kale waxay la timaadaa khilaaf. Sii oo qaado waxay ilaalisaa dareenka caafimaad."
+  },
+  "Venus-Jupiter": {
+   "cnj": "Waxaad tahay deeqsi, dad badan oo jecel raaxada iyo quruxda.",
+   "sxt": "Saaxiibtinimadu waxay keentaa fursado wacan iyo shirkad wanaagsan.",
+   "sqr": "Xasilloonida ama xad-dhaafka ayaa ku tijaabin kara. Ku raaxayso qiyaas ahaan.",
+   "tri": "Nimcada iyo nasiibka wanaagsan ee cilaaqaadka ayaa si fudud ku yimaada.",
+   "opp": "Waxaa laga yaabaa inaad wax weyn ka filayso jacaylka. Mahad-naq ayaa dheeli tiran."
+  },
+  "Venus-Saturn": {
+   "cnj": "Waxaad u jeceshahay si taxadar leh oo daacad ah, waxaana laga yaabaa inaad ka cabsato diidmo ka hor intaadan aamini karin.",
+   "sxt": "Daacadnimada iyo caqliga wanaagsan ayaa ka dhiga xiriirka iyo dhaqaalaha mid waara.",
+   "sqr": "Jacaylku wuxuu dareemi karaa xaddidaad ama aan loo celin. Is-qiimaynta waa shaqada halkan.",
+   "tri": "Jacaylkaagu waa mid deggan oo qoto dheer waqti ka dib. Si fiican ayaad wax u farsamaysaa.",
+   "opp": "Waajib iyo kalgacal ayaa is jiid jiid. Ballanqaadka qaangaadhka ah ayaa heshiisiinaya."
+  },
+  "Venus-Uranus": {
+   "cnj": "Waxaad ku soo jiidatay wax aan caadi ahayn oo u baahan xorriyad jacayl.",
+   "sxt": "Saaxiibtinimada xiisaha leh iyo dhadhan faneed cusub ayaa noloshaada soo nooleeya.",
+   "sqr": "Soojiidashadu waxay noqon kartaa lama filaan ah oo aan degganayn. Xorriyadda laga wadahadlo waxay qaadataa waqti dheer.",
+   "tri": "Waxaad ku jeceshahay si furan, oo asal ah oo u oggolaanaya dadka kale inay neefsadaan.",
+   "opp": "Isku soo dhawaanshaha iyo madax-bannaanida ayaa beddelan. Nidaam daacad ah ayaa kugu habboon."
+  },
+  "Venus-Neptune": {
+   "cnj": "Waxaad u jeceshahay si qumman oo aad leedahay male-awaal la safeeyey oo riyo leh.",
+   "sxt": "Dareenka iyo dareenka faneed si diyaar ah ayay u yimaadaan.",
+   "sqr": "dhalanteed ama niyad jab ayaa raaci kara fikrado jacayl. Eeg intaadan is dhiibin.",
+   "tri": "Jacaylka naxariista leh iyo dhiirigelinta hal-abuurka leh ayaa si fudud u socda.",
+   "opp": "Waxaa laga yaabaa inaad ku aragto lammaanaha waxaad rabto inaad aragto. Caddayntu waxay ilaalisaa cibaadadaada."
+  },
+  "Venus-Pluto": {
+   "cnj": "Jacaylku waa mid daran oo isbedelaya. Waxaad rabtaa wadarta qoto dheer.",
+   "sxt": "Waxaad samaysaa daacad, curaarta qoto dheer oo waxay leedahay dhadhan birlab ah.",
+   "sqr": "Masayrka ama qasbidu waxay geli kartaa jacaylka. Xakamaynta sii deynta ayaa soo celinaysa.",
+   "tri": "Dareen qoto dheer iyo daacadnimo ayaa si dabiici ah u socota, oo leh awood halabuureed oo xooggan.",
+   "opp": "Cilaaqaadku wuxuu keenaa loolan awoodeed iyo dib u cusbooneysiin. Sinnaanta waa lama huraan."
+  },
+  "Mars-Jupiter": {
+   "cnj": "Waxaad u dhaqantaa si geesinimo leh oo baaxad weyn. Ujeedo xamaasaddaada, wax badanna way gaadhaysaa.",
+   "sxt": "Waxaad fursadaha uga faa'iidaysataa tamar iyo waqti wanaagsan.",
+   "sqr": "Xad-dhaafka iyo khatarta-qaadista ayaa ku jiidaya. Kor u qaad hamigaaga.",
+   "tri": "Ficilka kalsoonida leh ayaa la kulma nasiib wacan. Waxaad tahay ganacsi iyo cadaalad.",
+   "opp": "Waxaa laga yaabaa inaad isku khilaafto mabaadi'da. Isboortiga iyo tartanka daacadda ah ayaa si fiican u isticmaala tamarta."
+  },
+  "Mars-Saturn": {
+   "cnj": "Darawalka ayaa la kulmay xakameyn. Waxaad u adkeysan kartaa wax badan oo aad ku shaqeyn karto edeb daran.",
+   "sxt": "Waxaad si habaysan u codsataa dadaal oo dhammayn waxaad bilawdo.",
+   "sqr": "Waxa aad mooddaa in aad baabuurka ku waddo. Dhaqdhaqaaqa joogtada ahi waxa uu u beddelaa niyad-jabka oo u beddela xirfad.",
+   "tri": "Geesinimada iyo samirka ayaa isku dhafan, oo ku habboon hawlo adag oo dheer.",
+   "opp": "Waxaad la kulmaysaa mucaarad ama maamul madax-furan. Ku adkeysiga adag, deganaanshaha ayaa u adeega sida ugu fiican."
+  },
+  "Mars-Uranus": {
+   "cnj": "Tamartaadu waa wax qarxa oo madax banaan. Si degdeg ah u taxaddar.",
+   "sxt": "Waxaad u dhaqantaa si hal abuur leh oo waxaad ku raaxaysataa tijaabooyin geesinimo leh.",
+   "sqr": "Samir la'aanta iyo dhaqaaqa degdega ah waxay sababi karaan shilal ama nasasho. Sii tamarta meel ammaan ah.",
+   "tri": "Waxaad u dhaqantaa si dhakhso ah oo asal ah, oo leh falcelin wanaagsan.",
+   "opp": "Kuwo kale ayaa kaa cadhaysiinaya. Doorashada waqtigaaga waxay ku ilaalinaysaa inaad xorowdo dhaawac la'aan."
+  },
+  "Mars-Neptune": {
+   "cnj": "Wadaadkaagu waxa dhiirigeliyay fikradaha, in kastoo tamartu ay noqon karto mid aan sinnayn.",
+   "sxt": "Waxaad wax ka qabataa adeegga mala-awaalka iyo naxariista.",
+   "sqr": "Jahwareerka ayaa kala firdhi kara dadaalka ama qarin kara cadhada. U caddee waxaad rabto.",
+   "tri": "Waxaad ku dhaqantaa dareen iyo nimco, xagga farshaxanka, bogsiinta ama sabab.",
+   "opp": "Qaar kale ayaa laga yaabaa inay ku marin habaabiyaan ama ku daadin karaan. Daacadnimada tooska ah ayaa ilaalinaysa xooggaaga."
+  },
+  "Mars-Pluto": {
+   "cnj": "Waxaad leedahay rabitaan iyo adkeysi cabsi leh. U isticmaal si miyir leh.",
+   "sxt": "Waxaad ujeeddooyinka ku eryanaysaa xooga istaraatiijiyadeed.",
+   "sqr": "Loolanka awoodda ayaa isu rogi kara mid daran. Ka fogow inaad ku dirto natiijooyinka.",
+   "tri": "Xoog weyn ayaa ku qulqula meesha loo baahan yahay, gaar ahaan marka ay dhibaato jirto.",
+   "opp": "Waxaad la kulmeysaa mucaarad xooggan. Diidmada in lagu soo jiido xukunka ayaa ilaalinaysa awoodaada."
+  },
+  "Jupiter-Saturn": {
+   "cnj": "Ballaadhinta iyo taxaddarkuba way wada shaqeeyaan markaad samir ku dhistaan ​​aragti ballaadhan.",
+   "sxt": "Rajada dhabta ah waxay kaa caawinaysaa inaad qorsheysato oo aad koraan.",
+   "sqr": "Rajada iyo shakiga dhexdooda ayaad ka lulaysaa. Waqtiga iyo dheelitirka ayaa ah casharka.",
+   "tri": "Aragtida iyo edaabtu way iska kaashadaan, iyagoo door bidaya guul waarta.",
+   "opp": "Kobaca iyo amniga waxaad mooddaa in laga soo horjeedo. Labadaba miisaan ka hor inta aanad go'aansan."
+  },
+  "Jupiter-Uranus": {
+   "cnj": "Furfuran degdega ah iyo jacaylka xorriyadda ayaa calaamad u ah adiga iyo kuwa kuu dhow.",
+   "sxt": "Waxaad soo dhawaynaysaa horumarka iyo nasiib wanaag.",
+   "sqr": "Khatar-qaadista aan xasilloonayn waxay ka xumaan kartaa qorshayaasha. Ilaali xad badbaado.",
+   "tri": "Fikradaha cusub waxay keenaan nasasho nasiib leh.",
+   "opp": "Waxaad si adag uga hortagtaa diinta. Xoriyaddu waxay koraan marka dadka kale lala wadaago."
+  },
+  "Jupiter-Neptune": {
+   "cnj": "Waxaad tahay qof ku habboon oo ruux ahaan furfuran, oo leh male-awaal deeqsinimo leh.",
+   "sxt": "Naxariista iyo iimaanka ayaa si deggan u balaadhiya adduunkaaga.",
+   "sqr": "Rajada weyni waxay ku kici kartaa dhalanteed. Si tartiib ah u tijaabi.",
+   "tri": "Dhiirrigelin iyo raxmad qulqulaya, taageeridda fanka iyo nolosha ruuxiga ah.",
+   "opp": "Rumaynta ayaa laga yaabaa inay ka adkaato xaqiiqada. Caqligu wuxuu ilaaliyaa deeqsinimadaada."
+  },
+  "Jupiter-Pluto": {
+   "cnj": "Waxaad leedahay hami weyn iyo awood aad wax ku beddesho.",
+   "sxt": "Waxaad si fiican u isticmaashaa saamaynta oo aad ku korto daraasad qoto dheer.",
+   "sqr": "Damaca awoodda ama hubaalnimada ayaa laga yaabaa inay dhaafto. Damiir ku dhaqan.",
+   "tri": "Waxaad dib u soo cusboonaataa oo aad ku guulaysataa xal iyo aragti.",
+   "opp": "Isku dhacyada rumaysadka iyo awoodda ayaa ku tijaabinaya. Furfurnaanta ayaa ilaalinaysa codkaaga xooggaaga."
+  },
+  "Saturn-Uranus": {
+   "cnj": "Adiga iyo kooxdaada da'da waxaad ka shaqeysaan sidii aad ugu habboonaan lahayd kuwa cusub qaab dhismeed waara.",
+   "sxt": "Waxaad dib u habeyn kartaa si samir iyo ficil ahaanba ah.",
+   "sqr": "Isku dhac hore iyo mid cusub, oo keenaya xiisad u dhaxaysa amniga iyo xorriyadda.",
+   "tri": "Hal-abuurnimada iyo edaabtu way is taageeraan.",
+   "opp": "Dhaqan iyo isbedel ayaa iska hor imanaya. Dooro waxa la hayo iyo waxa la cusboonaysiinayo."
+  },
+  "Saturn-Neptune": {
+   "cnj": "Waxaad raadineysaa inaad qaab ku sameyso fikradaha, mararka qaarkood waxaad la legdameysaa shaki.",
+   "sxt": "Naxariista wax ku oolka ahi waxay riyooyin u beddeshaa natiijooyin.",
+   "sqr": "Cabsida iyo jaahwareerka ayaa isku dari kara. Tallaabooyin yaryar oo la taaban karo ayaa ku caawinaya.",
+   "tri": "Male-awaalku wuxuu helaa qaab dhismeed iyo dulqaad.",
+   "opp": "Xaqiiqda iyo himilooyinka ayaa kala fogeeya. Labaduba meel bay mudan yihiin."
+  },
+  "Saturn-Pluto": {
+   "cnj": "Waxaad la kulantaa cadaadisyo adag oo leh dulqaad weyn.",
+   "sxt": "Go'aanku wuxuu dib u dhisaa waxa u baahan dib u dhiska.",
+   "sqr": "Awoodda culus iyo arrimaha xakamaynta tijaabi jiilkaaga. Adkeysiga waa hadiyadda.",
+   "tri": "Awoodda edbintu waxay kugu qaadaysaa isbeddel weyn.",
+   "opp": "Waxaad la hor imanaysaa xoogag ma guurto ah. Dulqaad iyo daacadnimo iyagaa ka dheereeya."
+  },
+  "Uranus-Neptune": {
+   "cnj": "Jiilkaagu waxa uu ku daraa hal-abuurnimo iyo fikrado cusub.",
+   "sxt": "Jiilkaagu wuxuu helaa xiriir cusub oo u dhexeeya tignoolajiyada, mala-awaalka iyo naxariista.",
+   "sqr": "Jiilkaagu waxa uu dareemaa xiisad u dhaxaysa isbeddel degdeg ah iyo riyo wadareed.",
+   "tri": "Jiilkaagu wuxuu si fudud isugu daraa asalka iyo waxyiga.",
+   "opp": "Jiilkiina waxa u dhexeeya kacaan iyo niyad jab."
+  },
+  "Uranus-Pluto": {
+   "cnj": "Jiilkaagu wuxuu wataa xoog dib u cusboonaysiinta xagjirka ah.",
+   "sxt": "Jiilkaagu wuxuu isbeddel ku keenaa hal-abuurnimo iyo adkaysi.",
+   "sqr": "Jiilkiina wuxuu ku dhex nool yahay kacdoon iyo dalabaadyo xorriyadda oo ah awooddii hore.",
+   "tri": "Jiilkaagu wuxuu dib u qaabeeyaa bulshada isagoo leh kalsooni hal abuur leh.",
+   "opp": "Jiilkiina waxa soo food saaray iska hor imaadyo u dhexeeya jabhado iyo awood xididaysan."
+  },
+  "Neptune-Pluto": {
+   "cnj": "Jiilkiina waxa uu maro isbedel qoto dheer oo ku wajahan fikradaha wadareed.",
+   "sxt": "Jiilkaaga ayaa si tartiib ah u beddela ruuxnimada iyo male-awaalka la wadaago.",
+   "sqr": "Jiilkiina waxay la halgamayaan niyad-jab iyo dib-u-samaynta qiyamka.",
+   "tri": "Jiilkaagu wuxuu si sahlan u heli karaa cusboonaysiinta ruuxiga qoto dheer.",
+   "opp": "Jiilkaagu waxa uu ku miisaamaa fikradaha ka dhanka ah xaqiiqada awoodda."
+  }
+ }
+}

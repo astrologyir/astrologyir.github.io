@@ -1,0 +1,1 @@
+var e={ckb:null,ug:null,ps:null,yo:null,ha:null,tg:null,tk:null,ff:null,tt:null,ky:null,so:null,sq:null,az:null,kk:null,sd:null,uz:null,bs:null},t=new Map;function n(n){let r=String(n).split(`-`)[0],i=new Intl.DisplayNames([n,`en`],{type:`region`}),a=e[r];return a?(t.has(r)||t.set(r,new Map(a.split(`|`).map(e=>e.split(`=`)))),{of:e=>t.get(r).get(e)??i.of(e)}):i}export{n as t};
